@@ -3,7 +3,7 @@ import { useParams } from 'react-router-dom';
 import { useLearning } from '../context/LearningContext';
 import { useLearningNavigate } from '../hooks/useLearningNavigation';
 import { examProgressPath, recordQuizPass, setContentStatus, getContentStatus } from '../utils/courseProgress';
-import { scoreExam, type ExamData } from '../utils/unitExam';
+import { scoreExam, type ExamData, type ExamProductivePractice } from '../utils/unitExam';
 import './UnitExam.css';
 
 export default function UnitExam() {
@@ -11,6 +11,20 @@ export default function UnitExam() {
     const { language, courses } = useLearning();
     return <ExamAttempt key={`${language}/${level}/${unit}`} language={language} level={level} unit={unit}
         unitTitle={courses.find(course => course.level.toLowerCase() === level.toLowerCase())?.units?.find(item => unit === 'final' ? item.kind === 'final-exam' : String(item.number) === unit)?.title} />;
+}
+
+function ProductivePractice({ speaking, writing }: ExamProductivePractice) {
+    return <details className="exam-notice">
+        <summary>Speaking and writing practice</summary>
+        <p>Use these tasks with a teacher or practice partner. They are separate from the quiz score.</p>
+        <h2>Speaking · {speaking.target}</h2>
+        <p>{speaking.prompt}</p>
+        <details><summary>Prompt for your practice partner</summary><p>{speaking.partnerPrompt}</p></details>
+        <ul>{speaking.criteria.map(criterion => <li key={criterion}>{criterion}</li>)}</ul>
+        <h2>Writing · {writing.target}</h2>
+        <p>{writing.prompt}</p>
+        <ul>{writing.criteria.map(criterion => <li key={criterion}>{criterion}</li>)}</ul>
+    </details>;
 }
 
 function ExamAttempt({ language, level, unit, unitTitle }: {
@@ -76,6 +90,7 @@ function ExamAttempt({ language, level, unit, unitTitle }: {
                 'Examen de démonstration : ces questions illustrent le format, sans couvrir toute l’unité.') :
             (isFinal ? 'Demo exam: these sample questions show the format and do not cover the whole level.' :
                 'Demo exam: these sample questions show the format and do not cover the whole unit.')}</p>}
+        {exam.productivePractice && <ProductivePractice {...exam.productivePractice} />}
         {!exam.questions.length ? <><p>{french ? 'Bientôt disponible.' : 'Coming soon.'}</p>{back}</> : result ? <>
             <h2 ref={resultHeading} tabIndex={-1}>{result.correct}/{exam.questions.length} · {Math.round(result.percent)}%</h2>
             <p role="status">{result.passed ?

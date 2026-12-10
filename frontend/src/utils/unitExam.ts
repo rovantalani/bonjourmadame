@@ -9,6 +9,17 @@ export interface ExamQuestion {
     answers: string[];
     explanation: string;
 }
+interface ExamPracticeTask {
+    prompt: string;
+    target: string;
+    criteria: string[];
+}
+
+export interface ExamProductivePractice {
+    speaking: ExamPracticeTask & { partnerPrompt: string };
+    writing: ExamPracticeTask;
+}
+
 export interface ExamData {
     level: string;
     unit: number | 'final';
@@ -16,6 +27,7 @@ export interface ExamData {
     passPercent: number;
     progressVersion?: number;
     questions: ExamQuestion[];
+    productivePractice?: ExamProductivePractice;
 }
 
 export function scoreExam(exam: ExamData, answers: Record<string, string>) {

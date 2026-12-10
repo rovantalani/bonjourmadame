@@ -53,7 +53,7 @@ export const readingA2: ReadingPassage[] = [
       "Il y a un mois, je suis arrivée à Nantes pour commencer un nouvel emploi. Au début, je connaissais seulement une collègue et j'avais peur de me sentir seule. Pendant les premières semaines, j'ai demandé beaucoup de conseils à mes voisins.",
       "J'ai participé à une rencontre dans une maison de quartier. Nous avons préparé une soirée de jeux et j'ai fait connaissance avec des personnes de plusieurs générations. J'ai aussi découvert un atelier de couture gratuit.",
       "Hier, j'ai pris le tram jusqu'à l'île de Nantes et j'ai marché au bord de la Loire. Je suis rentrée avec des photos et de nouvelles idées de sorties.",
-      "Je n'ai pas encore trouvé mes habitudes, mais je commence à me sentir chez moi. Le plus important, pour moi, c'est la gentillesse des gens rencontrés."
+      "Je n’ai pas encore pris de nouvelles habitudes, mais je commence à me sentir chez moi. Le plus important, pour moi, c'est la gentillesse des gens rencontrés."
     ]
   },
   {
@@ -189,7 +189,7 @@ export const readingA2: ReadingPassage[] = [
       "CLIENT — Bonjour, j'ai envoyé mon dossier d'inscription vendredi. Pouvez-vous le retrouver ?",
       "AGENTE — Bonjour. Je vois votre demande, mais il manque une pièce justificative.",
       "CLIENT — Pourtant, je l'ai jointe au formulaire. Je peux vous la renvoyer.",
-      "AGENTE — Pour joindre une nouvelle pièce, utilisez le portail. Oui, envoyez-la par le portail. Nous la vérifierons aujourd'hui.",
+      "AGENTE — Oui, envoyez-la en utilisant le portail. Nous la vérifierons aujourd'hui.",
       "CLIENT — J'ai aussi rempli deux formulaires. Est-ce que vous les avez reçus ?",
       "AGENTE — Oui, nous les avons bien reçus. Il manque seulement la copie de votre carte d'identité.",
       "CLIENT — D'accord. Je vais la scanner et vous l'envoyer immédiatement.",
@@ -253,7 +253,7 @@ export const readingA2: ReadingPassage[] = [
       "Romain — Bonne idée. Mais si l'imprimante tombe en panne, comment ferons-nous ?",
       "Lina — Nous utiliserons celle de la médiathèque. Elle est disponible le matin.",
       "Romain — Et si des bénévoles arrivent en retard ?",
-      "Lina — Dans ce cas, on commencera par les photos. Pour accrocher les panneaux, nous les installerons quand tout le monde sera là.",
+      "Lina — Dans ce cas, on commencera par les photos. Nous accrocherons les panneaux quand tout le monde sera là.",
       "Romain — Si nous avons encore du temps vendredi, nous organiserons une répétition de la visite guidée.",
       "Lina — D'accord. Je vais envoyer une liste des tâches à l'équipe. Chacun saura ainsi ce qu'il doit préparer.",
       "Romain — Parfait. Si tout se passe bien, nous accueillerons les premiers visiteurs samedi à dix heures."
@@ -322,7 +322,7 @@ export const readingA2: ReadingPassage[] = [
       "Malo — Je vais au café réparation samedi. Vous y allez aussi ?",
       "Aïcha — Oui, j'y apporte ma vieille radio. Elle ne s'allume plus.",
       "Malo — Je connais l'adresse. On s'y retrouve à onze heures ?",
-      "Aïcha — D'accord. J'y vais en vélo. Je prendrai un petit tournevis, au cas où.",
+      "Aïcha — D'accord. J’y vais à vélo. Je prendrai un petit tournevis, au cas où.",
       "Organisateurs — Pour des raisons de sécurité, ne branchez aucun appareil avant l'arrivée d'un bénévole. Merci !"
     ]
   },
@@ -335,7 +335,7 @@ export const readingA2: ReadingPassage[] = [
     "paragraphs": [
       "Dans notre immeuble, plusieurs habitudes ont changé depuis le printemps. Avant, les habitants jetaient beaucoup de nourriture. Aujourd'hui, ils ne laissent plus leurs aliments au fond du réfrigérateur : chacun regarde les dates avant de faire les courses.",
       "« Je n'achète jamais de fruits en trop grande quantité », explique Aïcha. « Si je prépare trop de soupe, je la partage avec mes voisins. »",
-      "Dans le local commun, personne ne prend les objets encore utiles pour les jeter. Une étagère permet de déposer des livres et de petits appareils. On ne paie rien pour les emporter.",
+      "Dans le local commun, on donne une seconde vie aux objets encore utiles. Une étagère permet de déposer des livres et de petits appareils. On ne paie rien pour les emporter.",
       "Le conseil des habitants a publié un bilan simple : moins de déchets, des dépenses plus faibles et davantage de rencontres. Tout n'est pas parfait, mais le projet avance."
     ]
   },

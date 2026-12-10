@@ -177,7 +177,7 @@ export const grammarA2: GrammarLesson[] = [
       },
       {
         "title": "Asking about completed events",
-        "explanation": "For accessible everyday exchanges, use rising intonation or est-ce que with a passé composé clause. Inversion is possible but less central at A2. A yes/no question can ask whether something occurred; où, quand and pourquoi can request detail. Do not split the participle from its auxiliary in the basic form.",
+        "explanation": "For accessible everyday exchanges, use rising intonation or est-ce que with a passé composé clause. Inversion is possible but less central at A2. A yes/no question can ask whether something occurred; où, quand and pourquoi can request detail. In inversion, the subject pronoun follows the auxiliary: Avez-vous reçu le colis ?",
         "examples": [
           {
             "french": "Vous avez vérifié le suivi ?",
@@ -307,7 +307,7 @@ export const grammarA2: GrammarLesson[] = [
     "sections": [
       {
         "title": "Form and common endings",
-        "explanation": "The imparfait describes how things used to be, what regularly happened and what was in progress in a past setting. Start from the present nous form, remove -ons and add -ais, -ais, -ait, -ions, -iez, -aient. The one important irregular stem is être → ét-: j'étais, nous étions. Most -ais, -ait and -aient endings sound alike.",
+        "explanation": "The imparfait describes how things used to be, what regularly happened and what was in progress in a past setting. Start from the present nous form, remove -ons and add -ais, -ais, -ait, -ions, -iez, -aient. The main exception to this stem rule is être → ét-: j'étais, nous étions. Most -ais, -ait and -aient endings sound alike.",
         "examples": [
           {
             "french": "Nous avions un jardin.",
@@ -473,7 +473,7 @@ export const grammarA2: GrammarLesson[] = [
       },
       {
         "title": "Natural comparison and common traps",
-        "explanation": "French says aussi + adjective for equal qualities, but autant de + noun for equal amounts: aussi grand, autant de chambres. With de plus a vowel use d'; comparisons are not automatic plurals. Avoid writing *plus des pièces* when you mean 'more rooms': plus de pièces.",
+        "explanation": "French says aussi + adjective for equal qualities, but autant de + noun for equal amounts: aussi grand, autant de chambres. Use d’ before a vowel or mute h: plus d’espace. Keep the noun singular or plural according to what it describes. Avoid writing *plus des pièces* when you mean 'more rooms': plus de pièces.",
         "examples": [
           {
             "french": "Les deux logements ont autant de pièces.",
@@ -655,8 +655,8 @@ export const grammarA2: GrammarLesson[] = [
         "hint": "Location"
       },
       {
-        "sentence": "Le film ___ il regarde est intéressant.",
-        "answer": "qu'",
+        "sentence": "Le film ___’il regarde est intéressant.",
+        "answer": "qu",
         "hint": "Before a vowel, que → qu'"
       },
       {
@@ -1084,7 +1084,7 @@ export const grammarA2: GrammarLesson[] = [
     ],
     "exercises": [
       {
-        "sentence": "Il ___ arriver avant neuf heures.",
+        "sentence": "Il ___ arriver avant neuf heures. (form an impersonal rule)",
         "answer": "faut",
         "hint": "Impersonal obligation"
       },
@@ -1094,7 +1094,7 @@ export const grammarA2: GrammarLesson[] = [
         "hint": "devoir with nous"
       },
       {
-        "sentence": "Elle étudie ___ devenir infirmière.",
+        "sentence": "Elle étudie ___ devenir infirmière. (in order to)",
         "answer": "pour",
         "hint": "Purpose + infinitive"
       },
@@ -1237,12 +1237,12 @@ export const grammarA2: GrammarLesson[] = [
         "hint": "Place = y"
       },
       {
-        "sentence": "Nous allons ___ passer l'après-midi.",
+        "sentence": "La médiathèque est ouverte. Nous allons ___ passer l’après-midi.",
         "answer": "y",
         "hint": "Before infinitive"
       },
       {
-        "sentence": "Ils n'___ travaillent plus.",
+        "sentence": "Ils ont quitté le centre. Ils n’___ travaillent plus.",
         "answer": "y",
         "hint": "Place in a negative sentence"
       },
@@ -1287,7 +1287,7 @@ export const grammarA2: GrammarLesson[] = [
       },
       {
         "title": "Different placements and natural usage",
-        "explanation": "Rien can act as a subject: rien ne fonctionne. With an infinitive, rien may follow the infinitive or introduce de + infinitive in different constructions; focus first on finite clauses and compound tenses. Informal speech often drops ne, but formal writing retains it. Avoid adding pas beside plus/jamais/rien in the same basic negative pattern.",
+        "explanation": "Rien can act as a subject: rien ne fonctionne. Rien can also appear before an infinitive: Je préfère ne rien dire. Informal speech often drops ne, but formal writing retains it. Avoid adding pas beside plus/jamais/rien in the same basic negative pattern.",
         "examples": [
           {
             "french": "Rien ne change.",
@@ -1361,7 +1361,7 @@ export const grammarA2: GrammarLesson[] = [
       },
       {
         "title": "Polite register and agreement",
-        "explanation": "The conditional is not automatically more polite than every present form, but it is valuable in requests. Vous pourriez is appropriate for asking an unfamiliar person. Je voudrais is a set phrase with vouloir. A suggestion can be framed with on pourrait plus an infinitive; don't confuse pourrait (conditional) with pourra (future).",
+        "explanation": "The conditional is not automatically more polite than every present form, but it is valuable in requests. Use Pourriez-vous… ? when making a polite request to someone you do not know well. Je voudrais is a set phrase with vouloir. A suggestion can be framed with on pourrait plus an infinitive; don't confuse pourrait (conditional) with pourra (future).",
         "examples": [
           {
             "french": "Pourriez-vous m'aider ?",
@@ -1528,8 +1528,8 @@ export const grammarA2: GrammarLesson[] = [
     ],
     "exercises": [
       {
-        "sentence": "Il pleut, ___ la fête est à l'intérieur. (consequence)",
-        "answer": "donc",
+        "sentence": "Il pleut, ___ la fête est à l’intérieur. (therefore)",
+        "answer": "donc / alors",
         "hint": "Result"
       },
       {
@@ -1543,8 +1543,8 @@ export const grammarA2: GrammarLesson[] = [
         "hint": "Beginning of sequence"
       },
       {
-        "sentence": "La salle est petite, ___ elle est pratique. (contrast)",
-        "answer": "mais",
+        "sentence": "La salle est petite, ___ elle est pratique. (but)",
+        "answer": "mais / pourtant",
         "hint": "Simple contrast"
       },
       {

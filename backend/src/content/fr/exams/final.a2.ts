@@ -53,11 +53,11 @@ export const finalExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-final-q04",
         "sourceStepId": "a2-grammar-a2-g03",
-        "prompt": "___-vous envoyé les photos hier ?",
+        "prompt": "Use the passé composé to ask about the photographs: « ___-vous envoyé les photos hier ? »",
         "answers": [
           "Avez"
         ],
-        "explanation": "A completed question with voir uses avoir.",
+        "explanation": "Envoyer takes avoir in the passé composé. Inversion gives Avez-vous envoyé… ?",
         "options": [
           "Avez",
           "Êtes",
@@ -67,7 +67,7 @@ export const finalExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-final-q05",
         "sourceStepId": "a2-vocab-a2-general-u1-1",
-        "prompt": "Which French term best fits the meaning “to settle in” in an unfamiliar workplace or community situation?",
+        "prompt": "Which French term means “to settle in”?",
         "answers": [
           "s’installer"
         ],
@@ -81,7 +81,7 @@ export const finalExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-final-q06",
         "sourceStepId": "a2-vocab-a2-general-u1-2",
-        "prompt": "Which French term best fits the meaning “a missed appointment” in an unfamiliar workplace or community situation?",
+        "prompt": "Which French term means “a missed appointment”?",
         "answers": [
           "un rendez-vous manqué"
         ],
@@ -95,7 +95,7 @@ export const finalExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-final-q07",
         "sourceStepId": "a2-phrases-a2-phrases-u1",
-        "prompt": "Which sentence correctly expresses this A2 communicative aim: “I will explain tomorrow.”?",
+        "prompt": "Which French sentence means “I will explain tomorrow.”?",
         "answers": [
           "Je t’expliquerai demain."
         ],
@@ -139,35 +139,35 @@ export const finalExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-final-q10",
         "sourceStepId": "a2-grammar-a2-g04",
-        "prompt": "Autrefois, je ___ en montagne. (vivre)",
+        "prompt": "Use an imparfait of habit: « Autrefois, nous ___ chaque matin devant la boulangerie. » (passer)",
         "answers": [
-          "vivais"
+          "passions"
         ],
-        "explanation": "Habitual past uses imparfait.",
+        "explanation": "Passions is the nous form of passer in the imparfait. The sentence describes a regular past habit.",
         "options": [
-          "vivais",
-          "ai vécu",
-          "vivrai"
+          "sommes passés",
+          "passerons",
+          "passions"
         ]
       },
       {
         "id": "fr-a2-final-q11",
         "sourceStepId": "a2-grammar-a2-g06",
-        "prompt": "Je ___ une lettre quand on a frappé à la porte. (lire)",
+        "prompt": "The audience was already waiting when the doors opened: « Le public ___ quand les portes ont ouvert. » (attendre)",
         "answers": [
-          "lisais"
+          "attendait"
         ],
-        "explanation": "An ongoing past activity uses imparfait.",
+        "explanation": "Attendre in the imparfait describes the waiting that was already going on.",
         "options": [
-          "ai lu",
-          "lisais",
-          "lirai"
+          "attendra",
+          "attendait",
+          "a attendu"
         ]
       },
       {
         "id": "fr-a2-final-q12",
         "sourceStepId": "a2-vocab-a2-general-u2-1",
-        "prompt": "Which French term best fits the meaning “a cancellation” in an unfamiliar workplace or community situation?",
+        "prompt": "Which French term means “a cancellation”?",
         "answers": [
           "une annulation"
         ],
@@ -181,7 +181,7 @@ export const finalExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-final-q13",
         "sourceStepId": "a2-vocab-a2-general-u2-2",
-        "prompt": "Which French term best fits the meaning “childhood” in an unfamiliar workplace or community situation?",
+        "prompt": "Which French term means “childhood”?",
         "answers": [
           "l’enfance"
         ],
@@ -195,7 +195,7 @@ export const finalExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-final-q14",
         "sourceStepId": "a2-phrases-a2-phrases-u2",
-        "prompt": "Which sentence correctly expresses this A2 communicative aim: “Luckily, we found a solution.”?",
+        "prompt": "Which French sentence means “Luckily, we found a solution.”?",
         "answers": [
           "Heureusement, nous avons trouvé une solution."
         ],
@@ -267,7 +267,7 @@ export const finalExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-final-q19",
         "sourceStepId": "a2-vocab-a2-general-u3-1",
-        "prompt": "Which French term best fits the meaning “a landlord/owner” in an unfamiliar workplace or community situation?",
+        "prompt": "Which French term means “the landlord of an apartment”?",
         "answers": [
           "un propriétaire"
         ],
@@ -281,7 +281,7 @@ export const finalExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-final-q20",
         "sourceStepId": "a2-vocab-a2-general-u3-2",
-        "prompt": "Which French term best fits the meaning “a cycle lane” in an unfamiliar workplace or community situation?",
+        "prompt": "Which French term means “a cycle lane”?",
         "answers": [
           "une piste cyclable"
         ],
@@ -295,7 +295,7 @@ export const finalExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-final-q21",
         "sourceStepId": "a2-phrases-a2-phrases-u3",
-        "prompt": "Which sentence correctly expresses this A2 communicative aim: “I propose splitting the costs.”?",
+        "prompt": "Which French sentence means “I propose splitting the costs.”?",
         "answers": [
           "Je propose de partager les frais."
         ],
@@ -339,15 +339,15 @@ export const finalExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-final-q24",
         "sourceStepId": "a2-grammar-a2-g10",
-        "prompt": "Ne ___ pas si tard ce soir, vous serez fatigués. (se coucher)",
+        "prompt": "You are addressing a group. Complete the negative imperative: « Ne ___ pas tout de suite ! » (se lever)",
         "answers": [
-          "vous couchez"
+          "vous levez"
         ],
-        "explanation": "Negative reflexive imperative takes vous before verb.",
+        "explanation": "In the negative reflexive imperative, the pronoun precedes the verb: ne vous levez pas.",
         "options": [
-          "couchez-vous",
-          "vous couche",
-          "vous couchez"
+          "levez-vous",
+          "vous lève",
+          "vous levez"
         ]
       },
       {
@@ -367,13 +367,13 @@ export const finalExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-final-q26",
         "sourceStepId": "a2-vocab-a2-general-u4-1",
-        "prompt": "Which French term best fits the meaning “a cough” in an unfamiliar workplace or community situation?",
+        "prompt": "Which French term means “a cough”?",
         "answers": [
           "une toux"
         ],
         "explanation": "In this context the relevant expression is « une toux ».",
         "options": [
-          "une prévention",
+          "la prévention",
           "une toux",
           "un justificatif"
         ]
@@ -381,7 +381,7 @@ export const finalExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-final-q27",
         "sourceStepId": "a2-vocab-a2-general-u4-2",
-        "prompt": "Which French term best fits the meaning “a deadline” in an unfamiliar workplace or community situation?",
+        "prompt": "Which French term means “a deadline”?",
         "answers": [
           "une échéance"
         ],
@@ -395,11 +395,11 @@ export const finalExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-final-q28",
         "sourceStepId": "a2-phrases-a2-phrases-u4",
-        "prompt": "Which sentence correctly expresses this A2 communicative aim: “I replied to him/her yesterday.”?",
+        "prompt": "Which French sentence means “I replied to her yesterday”?",
         "answers": [
           "Je lui ai répondu hier."
         ],
-        "explanation": "The expression « Je lui ai répondu hier. » is appropriate in the given situation.",
+        "explanation": "Lui replaces a person introduced by à in répondre à quelqu’un. It can refer to a woman or a man.",
         "options": [
           "Je lui ai répondu hier.",
           "Il me manque une pièce justificative.",
@@ -467,11 +467,11 @@ export const finalExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-final-q33",
         "sourceStepId": "a2-vocab-a2-general-u5-1",
-        "prompt": "Which French term best fits the meaning “learning/training” in an unfamiliar workplace or community situation?",
+        "prompt": "Which French noun names the process of learning a skill?",
         "answers": [
           "un apprentissage"
         ],
-        "explanation": "In this context the relevant expression is « un apprentissage ».",
+        "explanation": "Apprentissage is the process of acquiring a skill or knowledge. A module is one part of a course.",
         "options": [
           "un module de formation",
           "un horaire flexible",
@@ -481,7 +481,7 @@ export const finalExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-final-q34",
         "sourceStepId": "a2-vocab-a2-general-u5-2",
-        "prompt": "Which French term best fits the meaning “a salary” in an unfamiliar workplace or community situation?",
+        "prompt": "Which French term means “a salary”?",
         "answers": [
           "un salaire"
         ],
@@ -495,7 +495,7 @@ export const finalExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-final-q35",
         "sourceStepId": "a2-phrases-a2-phrases-u5",
-        "prompt": "Which sentence correctly expresses this A2 communicative aim: “To learn this occupation…”?",
+        "prompt": "Which opening introduces a purpose, “To learn this trade…”?",
         "answers": [
           "Pour apprendre ce métier…"
         ],
@@ -553,21 +553,21 @@ export const finalExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-final-q39",
         "sourceStepId": "a2-grammar-a2-g18",
-        "prompt": "Il n'a ___ trouvé dans la boîte. (nothing)",
+        "prompt": "You no longer read the news on the bus: « Je ne lis ___ les nouvelles dans le bus. »",
         "answers": [
-          "rien"
+          "plus"
         ],
-        "explanation": "Rien = nothing.",
+        "explanation": "Ne… plus describes something that no longer happens. Ne… jamais means never.",
         "options": [
+          "rien",
           "jamais",
-          "plus",
-          "rien"
+          "plus"
         ]
       },
       {
         "id": "fr-a2-final-q40",
         "sourceStepId": "a2-vocab-a2-general-u6-1",
-        "prompt": "Which French term best fits the meaning “recycling” in an unfamiliar workplace or community situation?",
+        "prompt": "Which French term means “recycling”?",
         "answers": [
           "le recyclage"
         ],
@@ -581,7 +581,7 @@ export const finalExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-final-q41",
         "sourceStepId": "a2-vocab-a2-general-u6-2",
-        "prompt": "Which French term best fits the meaning “a detailed listing” in an unfamiliar workplace or community situation?",
+        "prompt": "Which French term means “a detailed listing”?",
         "answers": [
           "une annonce détaillée"
         ],
@@ -595,7 +595,7 @@ export const finalExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-final-q42",
         "sourceStepId": "a2-phrases-a2-phrases-u6",
-        "prompt": "Which sentence correctly expresses this A2 communicative aim: “This product is second-hand.”?",
+        "prompt": "Which French sentence means “This product is second-hand.”?",
         "answers": [
           "Ce produit est d’occasion."
         ],
@@ -639,11 +639,11 @@ export const finalExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-final-q45",
         "sourceStepId": "a2-grammar-a2-g19",
-        "prompt": "Je ___ participer à cette rencontre, si possible. (polite)",
+        "prompt": "Choose the conditional in a polite request: « Je ___ participer à cette rencontre, si possible. »",
         "answers": [
           "voudrais"
         ],
-        "explanation": "Je voudrais softens a request.",
+        "explanation": "Voudrais expresses a wish using the conditional.",
         "options": [
           "veux",
           "voudrai",
@@ -667,7 +667,7 @@ export const finalExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-final-q47",
         "sourceStepId": "a2-vocab-a2-general-u7-1",
-        "prompt": "Which French term best fits the meaning “a collection/fundraiser” in an unfamiliar workplace or community situation?",
+        "prompt": "Which French term means “a collection/fundraiser”?",
         "answers": [
           "une collecte"
         ],
@@ -681,7 +681,7 @@ export const finalExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-final-q48",
         "sourceStepId": "a2-vocab-a2-general-u7-2",
-        "prompt": "Which French term best fits the meaning “a dialogue” in an unfamiliar workplace or community situation?",
+        "prompt": "Which French term means “a dialogue”?",
         "answers": [
           "un dialogue"
         ],
@@ -695,7 +695,7 @@ export const finalExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-final-q49",
         "sourceStepId": "a2-phrases-a2-phrases-u7",
-        "prompt": "Which sentence correctly expresses this A2 communicative aim: “Nevertheless, the workshops are still taking place.”?",
+        "prompt": "Which French sentence means “Nevertheless, the workshops are still taking place.”?",
         "answers": [
           "Pourtant, les ateliers sont maintenus."
         ],
@@ -745,20 +745,20 @@ export const finalExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-final-q54",
         "sourceStepId": "a2-grammar-a2-g13",
-        "prompt": "Complete the timetable prediction: « Nous ___ (être, future) prêts lundi. »",
+        "prompt": "Complete the meeting invitation using the futur simple: « Vous ___ (être) présent à la réunion de jeudi ? »",
         "answers": [
-          "serons"
+          "serez"
         ],
-        "explanation": "The futur simple of être with nous is serons."
+        "explanation": "Serez is the vous form of être in the futur simple."
       },
       {
         "id": "fr-a2-final-q55",
         "sourceStepId": "a2-grammar-a2-g17",
-        "prompt": "Complete the place reference: « Tu vas au café réparation ? Oui, j'___ vais. »",
+        "prompt": "Complete the place reference: « Les bénévoles travaillent à l’atelier ? Oui, ils ___ travaillent le samedi. »",
         "answers": [
           "y"
         ],
-        "explanation": "Y replaces a previously mentioned place or destination."
+        "explanation": "Y refers back to à l’atelier. It goes before travaillent."
       },
       {
         "id": "fr-a2-final-q56",

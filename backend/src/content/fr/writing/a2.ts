@@ -12,9 +12,8 @@ export const frenchWritingLessonsA2: WritingLesson[] = [
       "max": 75
     },
     "learningObjectives": [
-      "Tell someone what happened recently, exchange news, ask follow-up questions and explain a change of plans.",
-      "Use cohesive A2 French sentences, audience-appropriate register and clear organisation.",
-      "Self-check verb tense, noun agreement and punctuation before submitting."
+      "Give a clear sequence of events in the passé composé",
+      "Apologise and propose a new meeting time"
     ]
   },
   {
@@ -29,9 +28,8 @@ export const frenchWritingLessonsA2: WritingLesson[] = [
       "max": 85
     },
     "learningObjectives": [
-      "Relate a trip, recall a familiar setting, describe past habits, and contrast an event with its circumstances.",
-      "Use cohesive A2 French sentences, audience-appropriate register and clear organisation.",
-      "Self-check verb tense, noun agreement and punctuation before submitting."
+      "Use the imparfait to set the scene",
+      "Describe three completed events in the passé composé"
     ]
   },
   {
@@ -46,9 +44,14 @@ export const frenchWritingLessonsA2: WritingLesson[] = [
       "max": 90
     },
     "learningObjectives": [
-      "Compare accommodations, give preferences with reasons, identify people and places, and negotiate simple shared-living arrangements.",
-      "Use cohesive A2 French sentences, audience-appropriate register and clear organisation.",
-      "Self-check verb tense, noun agreement and punctuation before submitting."
+      "Compare the two listings using two specific details",
+      "Give two reasons for your choice and ask about a viewing"
+    ],
+    "sources": [
+      {
+        "title": "Deux annonces, un choix",
+        "text": "ANNONCE A — Deux pièces près du centre. Le logement est plus lumineux que celui de la rue des Écoles. Il coûte 720 euros par mois. La cuisine est équipée et l'arrêt de tram est à trois minutes.\nANNONCE B — Trois pièces dans une rue calme. Le logement est moins cher : 680 euros par mois. Il possède un garage, mais il est moins proche des commerces."
+      }
     ]
   },
   {
@@ -57,15 +60,20 @@ export const frenchWritingLessonsA2: WritingLesson[] = [
     "level": "A2",
     "unit": 4,
     "title": "Writing task 4: Prendre soin de soi et régler un problème",
-    "prompt": "Write a polite problem-solving message to a service office. Explain the issue, mention the document, request a solution and close politely.",
+    "prompt": "Reply to the service office in French. Explain that you already attached your ID, say how you will send another copy, and ask when they can confirm receipt. Use a polite closing.",
     "suggestedWords": {
       "min": 65,
       "max": 90
     },
     "learningObjectives": [
-      "Explain a problem or symptom, follow advice and instructions, refer to people and objects, and complete a routine service interaction.",
-      "Use cohesive A2 French sentences, audience-appropriate register and clear organisation.",
-      "Self-check verb tense, noun agreement and punctuation before submitting."
+      "Explain what happened to the attachment",
+      "State a next step and ask for confirmation politely"
+    ],
+    "sources": [
+      {
+        "title": "Où est mon dossier ?",
+        "text": "CLIENT — Bonjour, j'ai envoyé mon dossier d'inscription vendredi. Pouvez-vous le retrouver ?\nAGENTE — Bonjour. Je vois votre demande, mais il manque une pièce justificative.\nCLIENT — Pourtant, je l'ai jointe au formulaire. Je peux vous la renvoyer.\nAGENTE — Oui, envoyez-la en utilisant le portail. Nous la vérifierons aujourd'hui."
+      }
     ]
   },
   {
@@ -80,9 +88,14 @@ export const frenchWritingLessonsA2: WritingLesson[] = [
       "max": 95
     },
     "learningObjectives": [
-      "Describe a course or job project, explain conditions, predict simple future events and express needs or purposes.",
-      "Use cohesive A2 French sentences, audience-appropriate register and clear organisation.",
-      "Self-check verb tense, noun agreement and punctuation before submitting."
+      "State your purpose and availability",
+      "Ask two practical questions about the training"
+    ],
+    "sources": [
+      {
+        "title": "Une formation pour changer de métier",
+        "text": "FORMATION « DÉCOUVRIR LES MÉTIERS DU LIVRE »\nVous aimez lire et vous souhaitez travailler dans une librairie ? Cette formation de six semaines vous permettra de découvrir le métier et de rencontrer des professionnels."
+      }
     ]
   },
   {
@@ -91,15 +104,20 @@ export const frenchWritingLessonsA2: WritingLesson[] = [
     "level": "A2",
     "unit": 6,
     "title": "Writing task 6: Consommer, s’informer et agir au quotidien",
-    "prompt": "Write a practical recommendation of a repair or second-hand option, including a reason, a comparison and a limit.",
+    "prompt": "Recommend one of the two second-hand cameras from the listings. Compare the prices, explain your choice, and mention one drawback.",
     "suggestedWords": {
       "min": 70,
       "max": 95
     },
     "learningObjectives": [
-      "Discuss quantities and habits, refer back to places and previously mentioned goods, and explain what has changed.",
-      "Use cohesive A2 French sentences, audience-appropriate register and clear organisation.",
-      "Self-check verb tense, noun agreement and punctuation before submitting."
+      "Compare both prices and a feature",
+      "Give a reason for your choice and mention a drawback"
+    ],
+    "sources": [
+      {
+        "title": "Un cadeau de seconde main",
+        "text": "ANNONCE A — Appareil photo d'occasion, bon état, 45 euros. Batterie et étui compris. Le vendeur peut remettre l'appareil en main propre au centre-ville.\nANNONCE B — Appareil photo presque neuf, 70 euros. Il possède un écran plus grand, mais le chargeur n'est pas inclus. Envoi possible."
+      }
     ]
   },
   {
@@ -114,9 +132,14 @@ export const frenchWritingLessonsA2: WritingLesson[] = [
       "max": 95
     },
     "learningObjectives": [
-      "Make polite suggestions, relay simple messages, explain reasons and consequences, and complete a short connected interaction.",
-      "Use cohesive A2 French sentences, audience-appropriate register and clear organisation.",
-      "Self-check verb tense, noun agreement and punctuation before submitting."
+      "Report information from one person",
+      "Explain why the venue changed and what members should do"
+    ],
+    "sources": [
+      {
+        "title": "La fête change de lieu",
+        "text": "MISE À JOUR — FÊTE DU QUARTIER\nLa fête devait avoir lieu dans le parc dimanche. Pourtant, les organisateurs ont reçu une alerte météo : de fortes pluies sont prévues. Le terrain risque donc d'être trop humide.\nLa fête aura finalement lieu dans le gymnase de l'école. D'abord, les bénévoles installeront les tables près de l'entrée. Ensuite, les musiciens prépareront la scène. Enfin, les familles pourront arriver à partir de quatorze heures."
+      }
     ]
   }
 ];

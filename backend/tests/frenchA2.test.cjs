@@ -53,3 +53,26 @@ test('A2 reflexive conjugations elide before vowel-initial auxiliaries', () => {
     assert.equal(rows[2].passeCompose, 's’est senti(e)');
     assert.equal(rows[0].plusQueParfait, 'm’étais senti(e)');
 });
+
+test('French A2 vocabulary introduces distinct entries beyond the rebuilt A1', () => {
+    const key = french => french.normalize('NFC').toLowerCase().replace(/’/g, "'").trim();
+    const wordsAt = level => fr.modules.filter(module => module.level === level)
+        .flatMap(module => fr.vocabulary[module.id].map(word => key(word.french)));
+    const a1 = new Set(wordsAt('A1'));
+    const a2 = wordsAt('A2');
+    assert.equal(a2.length, 248);
+    assert.equal(new Set(a2).size, a2.length);
+    assert.deepEqual(a2.filter(word => a1.has(word)), []);
+});
+
+test('French A2 exam banks use distinct questions and each has a teacher or partner practice task', () => {
+    const exams = fr.exams.filter(exam => exam.level === 'A2');
+    assert.deepEqual(exams.map(exam => exam.questions.length), [17, 17, 17, 17, 17, 17, 17, 56]);
+    const questions = exams.flatMap(exam => exam.questions);
+    const keys = new Set(questions.map(q => JSON.stringify([q.prompt, q.context ?? ''])));
+    assert.equal(keys.size, questions.length);
+    for (const { productivePractice: { speaking, writing } } of exams) {
+        assert.ok(speaking.prompt && speaking.partnerPrompt && speaking.target && speaking.criteria.length);
+        assert.ok(writing.prompt && writing.target && writing.criteria.length);
+    }
+});

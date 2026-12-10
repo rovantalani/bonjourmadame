@@ -34,7 +34,7 @@ export const phrasesA2: PhraseCategory[] = [
       {
         "id": 5,
         "french": "Je suis désolé(e) pour ce contretemps.",
-        "english": "I am sorry about this setback."
+        "english": "I’m sorry about the inconvenience."
       },
       {
         "id": 6,
@@ -203,7 +203,7 @@ export const phrasesA2: PhraseCategory[] = [
       {
         "id": 1,
         "french": "Depuis quand avez-vous mal ?",
-        "english": "How long have you had pain?"
+        "english": "How long have you been in pain?"
       },
       {
         "id": 2,
@@ -238,7 +238,7 @@ export const phrasesA2: PhraseCategory[] = [
       {
         "id": 8,
         "french": "Je lui ai répondu hier.",
-        "english": "I replied to him/her yesterday."
+        "english": "I replied to them yesterday."
       },
       {
         "id": 9,
@@ -301,7 +301,7 @@ export const phrasesA2: PhraseCategory[] = [
       {
         "id": 8,
         "french": "Pour apprendre ce métier…",
-        "english": "To learn this occupation…"
+        "english": "To learn this trade…"
       },
       {
         "id": 9,

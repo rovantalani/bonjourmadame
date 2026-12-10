@@ -10,10 +10,22 @@ export interface ExamQuestion {
     explanation: string;
 }
 
+interface ExamPracticeTask {
+    prompt: string;
+    target: string;
+    criteria: string[];
+}
+
+export interface ExamProductivePractice {
+    speaking: ExamPracticeTask & { partnerPrompt: string };
+    writing: ExamPracticeTask;
+}
+
 export interface UnitExam {
     level: CourseLevel;
     unit: number | 'final';
     isDemo: boolean;
     passPercent: number;
     questions: ExamQuestion[];
+    productivePractice?: ExamProductivePractice;
 }

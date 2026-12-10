@@ -112,7 +112,13 @@ export const speakingLessonsA2: SpeakingLesson[] = [
         "translation": "Who is responsible for the repair?"
       }
     ],
-    "taskRecordingSeconds": 180
+    "taskRecordingSeconds": 180,
+    "sources": [
+      {
+        "title": "Deux annonces, un choix",
+        "text": "ANNONCE A — Deux pièces près du centre. Le logement est plus lumineux que celui de la rue des Écoles. Il coûte 720 euros par mois. La cuisine est équipée et l'arrêt de tram est à trois minutes.\nANNONCE B — Trois pièces dans une rue calme. Le logement est moins cher : 680 euros par mois. Il possède un garage, mais il est moins proche des commerces."
+      }
+    ]
   },
   {
     "id": "a2-speaking-u4",
@@ -150,12 +156,18 @@ export const speakingLessonsA2: SpeakingLesson[] = [
         "translation": "Could you check it?"
       }
     ],
-    "taskRecordingSeconds": 180
+    "taskRecordingSeconds": 180,
+    "sources": [
+      {
+        "title": "Où est mon dossier ?",
+        "text": "CLIENT — Bonjour, j'ai envoyé mon dossier d'inscription vendredi. Pouvez-vous le retrouver ?\nAGENTE — Bonjour. Je vois votre demande, mais il manque une pièce justificative.\nCLIENT — Pourtant, je l'ai jointe au formulaire. Je peux vous la renvoyer.\nAGENTE — Oui, envoyez-la en utilisant le portail. Nous la vérifierons aujourd'hui."
+      }
+    ]
   },
   {
     "id": "a2-speaking-u5",
     "title": "Speaking task 5: Apprendre, travailler et préparer l’avenir",
-    "description": "Explain a realistic study or job plan to a partner. Respond to one si question and express a purpose. Aim for 2–3 minutes; assess clarity, interactive responses, accurate A2 structures and repair strategies.",
+    "description": "Explain a realistic study or job plan to a partner. Answer this question: « Si tu trouves une formation, quand commenceras-tu ? » Give a reason for your plan. Aim for 2–3 minutes; assess clarity, interactive responses, accurate A2 structures and repair strategies.",
     "level": "A2",
     "unit": 5,
     "phrases": [
@@ -193,7 +205,7 @@ export const speakingLessonsA2: SpeakingLesson[] = [
   {
     "id": "a2-speaking-u6",
     "title": "Speaking task 6: Consommer, s’informer et agir au quotidien",
-    "description": "Choose between buying and repairing an item. Explain quantities, cost and your change in habits. Aim for 2–3 minutes; assess clarity, interactive responses, accurate A2 structures and repair strategies.",
+    "description": "Your toaster has stopped working. A replacement costs €35 and the repair workshop is free. Explain which option you would choose, what you would bring, and how the decision would change your shopping habits.",
     "level": "A2",
     "unit": 6,
     "phrases": [
@@ -226,7 +238,13 @@ export const speakingLessonsA2: SpeakingLesson[] = [
         "translation": "I never throw this item away."
       }
     ],
-    "taskRecordingSeconds": 180
+    "taskRecordingSeconds": 180,
+    "sources": [
+      {
+        "title": "Rendez-vous au café réparation",
+        "text": "CAFÉ RÉPARATION — SAMEDI DE 10 H À 16 H"
+      }
+    ]
   },
   {
     "id": "a2-speaking-u7",
@@ -280,7 +298,7 @@ export const speakingLessonsA2: SpeakingLesson[] = [
     ],
     "listeningQuestions": [
       {
-        "prompt": "Which day and place is the new meeting?",
+        "prompt": "When and where will they meet?",
         "answers": [
           "demain à midi, devant le musée"
         ]
@@ -354,17 +372,17 @@ export const speakingLessonsA2: SpeakingLesson[] = [
     "id": "a2-listening-u2-2",
     "level": "A2",
     "unit": 2,
-    "title": "Une arrivée retardée",
+    "title": "Un train supprimé",
     "description": "Train information after a delayed departure. Clear endings in être / participles; /ɛ/ in -ais/-ait/-aient versus /e/ in -é; oral recognition of auxiliaries.",
     "phrases": [
       {
-        "text": "Le train de 16 h 20 est supprimé. Les voyageurs pour Lyon prendront le service de 17 h 10, voie quatre.",
+        "text": "Le train de seize heures vingt pour Lyon est supprimé. Les voyageurs prendront le train de dix-sept heures dix, voie quatre.",
         "translation": "French listening script"
       }
     ],
     "listeningQuestions": [
       {
-        "prompt": "Which new service should travellers take?",
+        "prompt": "What time does the replacement train leave, and from which platform?",
         "answers": [
           "17 h 10, voie quatre"
         ]
@@ -379,7 +397,7 @@ export const speakingLessonsA2: SpeakingLesson[] = [
     "description": "A brief personal story with background and interruption. Clear endings in être / participles; /ɛ/ in -ais/-ait/-aient versus /e/ in -é; oral recognition of auxiliaries.",
     "phrases": [
       {
-        "text": "Nous marchions près du port quand une forte pluie est arrivée. Nous sommes rentrés dans un café.",
+        "text": "Nous marchions près du port quand il s’est mis à pleuvoir très fort. Nous sommes entrés dans un café.",
         "translation": "French listening script"
       }
     ],
@@ -387,7 +405,7 @@ export const speakingLessonsA2: SpeakingLesson[] = [
       {
         "prompt": "What happened while they were walking?",
         "answers": [
-          "une forte pluie est arrivée"
+          "il s’est mis à pleuvoir très fort"
         ]
       }
     ]
@@ -442,13 +460,13 @@ export const speakingLessonsA2: SpeakingLesson[] = [
     "description": "Two residents discussing a shared building problem. Relative-pronoun linking; /ply/, /plyz/ and /plys/ in context-specific uses of plus; stress groups in comparisons.",
     "phrases": [
       {
-        "text": "Le chauffage fonctionne de nouveau. Pourtant, l’ascenseur restera fermé jusqu’à mardi.",
+        "text": "Le chauffage fonctionne de nouveau. Pourtant, l’ascenseur restera hors service jusqu’à mardi.",
         "translation": "French listening script"
       }
     ],
     "listeningQuestions": [
       {
-        "prompt": "Which facility remains closed?",
+        "prompt": "What will remain out of service?",
         "answers": [
           "l’ascenseur"
         ]
@@ -469,7 +487,7 @@ export const speakingLessonsA2: SpeakingLesson[] = [
     ],
     "listeningQuestions": [
       {
-        "prompt": "Name two instructions.",
+        "prompt": "What are the first two instructions?",
         "answers": [
           "boire de l’eau et se reposer"
         ]
@@ -505,7 +523,7 @@ export const speakingLessonsA2: SpeakingLesson[] = [
     "description": "Customer-service exchange with object references. Imperative intonation and clitic pronouns as unstressed syllables; grouping in je lui réponds.",
     "phrases": [
       {
-        "text": "Nous avons reçu votre formulaire, mais il manque la copie de votre carte. Envoyez-la avant vendredi.",
+        "text": "Nous avons reçu votre formulaire, mais il manque la copie de votre carte d’identité. Envoyez-la avant vendredi.",
         "translation": "French listening script"
       }
     ],
@@ -513,7 +531,7 @@ export const speakingLessonsA2: SpeakingLesson[] = [
       {
         "prompt": "What is missing?",
         "answers": [
-          "la copie de la carte"
+          "la copie de la carte d’identité"
         ]
       }
     ]
@@ -679,9 +697,9 @@ export const speakingLessonsA2: SpeakingLesson[] = [
     ],
     "listeningQuestions": [
       {
-        "prompt": "Which two activities are suggested?",
+        "prompt": "What should the group start with, and what should it do next?",
         "answers": [
-          "les photos puis une discussion"
+          "commencer par les photos, puis organiser une discussion"
         ]
       }
     ]
@@ -702,7 +720,7 @@ export const speakingLessonsA2: SpeakingLesson[] = [
       {
         "prompt": "What does the coordinator request?",
         "answers": [
-          "des sièges supplémentaires"
+          "préparer des sièges supplémentaires"
         ]
       }
     ]

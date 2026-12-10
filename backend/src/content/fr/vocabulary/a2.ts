@@ -80,7 +80,7 @@ export const modulesA2: (VocabularyModule & { words: VocabularyWord[] })[] = [
       {
         "id": 5,
         "french": "un délai",
-        "english": "a delay/time limit"
+        "english": "a timeframe / time allowed"
       },
       {
         "id": 6,
@@ -392,8 +392,8 @@ export const modulesA2: (VocabularyModule & { words: VocabularyWord[] })[] = [
       },
       {
         "id": 6,
-        "french": "un entretien collectif",
-        "english": "communal maintenance"
+        "french": "l’entretien des parties communes",
+        "english": "maintenance of shared areas"
       }
     ]
   },
@@ -431,12 +431,12 @@ export const modulesA2: (VocabularyModule & { words: VocabularyWord[] })[] = [
       },
       {
         "id": 5,
-        "french": "une prévention",
+        "french": "la prévention",
         "english": "prevention"
       },
       {
         "id": 6,
-        "french": "un repos",
+        "french": "le repos",
         "english": "rest"
       }
     ]
@@ -652,11 +652,11 @@ export const modulesA2: (VocabularyModule & { words: VocabularyWord[] })[] = [
       {
         "id": 5,
         "french": "une ressourcerie",
-        "english": "a reuse center"
+        "english": "a reuse centre"
       },
       {
         "id": 6,
-        "french": "une consommation",
+        "french": "la consommation",
         "english": "consumption"
       }
     ]
@@ -763,7 +763,7 @@ export const modulesA2: (VocabularyModule & { words: VocabularyWord[] })[] = [
     "words": [
       {
         "id": 1,
-        "french": "une francophonie",
+        "french": "la francophonie",
         "english": "the French-speaking world"
       },
       {
@@ -1163,8 +1163,8 @@ export const modulesA2: (VocabularyModule & { words: VocabularyWord[] })[] = [
       },
       {
         "id": 2,
-        "french": "un dock",
-        "english": "a dock"
+        "french": "dépendre de",
+        "english": "to depend on"
       },
       {
         "id": 3,
@@ -1314,8 +1314,8 @@ export const modulesA2: (VocabularyModule & { words: VocabularyWord[] })[] = [
     "words": [
       {
         "id": 1,
-        "french": "une pièce justificative",
-        "english": "a supporting document"
+        "french": "un dossier",
+        "english": "an application file"
       },
       {
         "id": 2,
@@ -1364,7 +1364,7 @@ export const modulesA2: (VocabularyModule & { words: VocabularyWord[] })[] = [
       {
         "id": 3,
         "french": "une attestation",
-        "english": "a certificate/official confirmation"
+        "english": "a written confirmation"
       },
       {
         "id": 4,
@@ -1797,7 +1797,7 @@ export const modulesA2: (VocabularyModule & { words: VocabularyWord[] })[] = [
       },
       {
         "id": 4,
-        "french": "un trésorier",
+        "french": "une trésorière",
         "english": "a treasurer"
       },
       {

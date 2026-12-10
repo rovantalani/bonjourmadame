@@ -69,11 +69,11 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u01-q05",
         "sourceStepId": "a2-grammar-a2-g01",
-        "prompt": "Hier, Marc ___ la réunion. (organiser)",
+        "prompt": "Use the passé composé: « Hier, Marc ___ la réunion. » (organiser)",
         "answers": [
           "a organisé"
         ],
-        "explanation": "A completed event uses avoir + organisé.",
+        "explanation": "A organisé combines the third-person singular of avoir and the past participle organisé.",
         "options": [
           "organisait",
           "a organisé",
@@ -125,11 +125,11 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u01-q09",
         "sourceStepId": "a2-grammar-a2-g03",
-        "prompt": "___ vous vu le nouveau document ?",
+        "prompt": "Choose the auxiliary for the passé composé: « ___-vous vu le nouveau document ? »",
         "answers": [
           "Avez"
         ],
-        "explanation": "A completed question with voir uses avoir.",
+        "explanation": "Voir takes avoir in the passé composé. The inverted form is avez-vous.",
         "options": [
           "Êtes",
           "Aviez",
@@ -153,11 +153,11 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u01-q11",
         "sourceStepId": "a2-vocab-a2-general-u1-1",
-        "prompt": "Choose the French expression for “a stage/step” in a new A2 situation.",
+        "prompt": "Choose the French expression for “a stage in a process”.",
         "answers": [
           "une étape"
         ],
-        "explanation": "The correct expression is « une étape » for “a stage/step”.",
+        "explanation": "The correct expression is « une étape » for “a stage in a process”.",
         "options": [
           "un projet de vie",
           "une étape",
@@ -167,7 +167,7 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u01-q12",
         "sourceStepId": "a2-vocab-a2-general-u1-1",
-        "prompt": "Choose the French expression for “a change” in a new A2 situation.",
+        "prompt": "Choose the French expression for “a change”.",
         "answers": [
           "un changement"
         ],
@@ -181,7 +181,7 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u01-q13",
         "sourceStepId": "a2-vocab-a2-general-u1-2",
-        "prompt": "Choose the French expression for “an unexpected setback” in a new A2 situation.",
+        "prompt": "Choose the French expression for “an unexpected setback”.",
         "answers": [
           "un contretemps"
         ],
@@ -195,7 +195,7 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u01-q14",
         "sourceStepId": "a2-vocab-a2-general-u1-2",
-        "prompt": "Choose the French expression for “confirmation” in a new A2 situation.",
+        "prompt": "Choose the French expression for “confirmation”.",
         "answers": [
           "la confirmation"
         ],
@@ -223,15 +223,15 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u01-q16",
         "sourceStepId": "a2-phrases-a2-phrases-u1",
-        "prompt": "A colleague tells you about a setback. What is a suitable reassuring response?",
+        "prompt": "Your colleague is still worried after a cancelled meeting. Which response reassures them?",
         "answers": [
-          "Heureusement, tout va bien."
+          "Ne t’inquiète pas, on peut fixer une autre date."
         ],
-        "explanation": "The answer uses the appropriate communicative function and register in this independent situation.",
+        "explanation": "Ne t’inquiète pas reassures the colleague, and the rest of the sentence offers a solution.",
         "options": [
-          "Heureusement, tout va bien.",
-          "Vous devez payer la caution.",
-          "La salle est à gauche."
+          "Le rendez-vous est toujours annulé.",
+          "Ne t’inquiète pas, on peut fixer une autre date.",
+          "Je ne sais pas quand la salle sera libre."
         ]
       },
       {
@@ -328,11 +328,11 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u02-q06",
         "sourceStepId": "a2-grammar-a2-g04",
-        "prompt": "Quand j’étais petit, je ___ près de la mer. (vivre)",
+        "prompt": "Use the imparfait to describe a childhood setting: « Quand j’étais petit, je ___ près de la mer. » (vivre)",
         "answers": [
           "vivais"
         ],
-        "explanation": "Habitual past uses imparfait.",
+        "explanation": "Vivais is the je form of vivre in the imparfait and describes the past setting.",
         "options": [
           "vivais",
           "ai vécu",
@@ -342,11 +342,11 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u02-q07",
         "sourceStepId": "a2-grammar-a2-g05",
-        "prompt": "Il ___ quand nous sommes sortis. (pleuvoir)",
+        "prompt": "Which form means it was already raining when we went out? « Il ___ quand nous sommes sortis. »",
         "answers": [
           "pleuvait"
         ],
-        "explanation": "Background weather takes imparfait.",
+        "explanation": "Pleuvait is the imparfait, which describes rain that was already falling when we went out.",
         "options": [
           "a plu",
           "pleuvait",
@@ -356,11 +356,11 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u02-q08",
         "sourceStepId": "a2-grammar-a2-g05",
-        "prompt": "Ce matin, ils ___ à huit heures. (partir)",
+        "prompt": "Choose the passé composé: « Ce matin, ils ___ à huit heures. » (partir)",
         "answers": [
           "sont partis"
         ],
-        "explanation": "Completed intransitive partir uses être.",
+        "explanation": "Partir uses être in the passé composé. The participle partis agrees with ils.",
         "options": [
           "ont parti",
           "étaient partis",
@@ -370,11 +370,11 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u02-q09",
         "sourceStepId": "a2-grammar-a2-g06",
-        "prompt": "Pendant que je ___, le train est arrivé. (lire)",
+        "prompt": "Which form makes the reading the background action? « Pendant que je ___, le train est arrivé. »",
         "answers": [
           "lisais"
         ],
-        "explanation": "An ongoing past activity uses imparfait.",
+        "explanation": "Lisais describes reading that was in progress when the train arrived.",
         "options": [
           "lisais",
           "ai lu",
@@ -384,11 +384,11 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u02-q10",
         "sourceStepId": "a2-grammar-a2-g06",
-        "prompt": "Elle ___ toujours cette photo quand elle était enfant. (regarder)",
+        "prompt": "Use the imparfait to express a childhood habit: « Elle ___ souvent cette photo quand elle était enfant. » (regarder)",
         "answers": [
           "regardait"
         ],
-        "explanation": "Repeated past habit uses imparfait.",
+        "explanation": "Regardait presents looking at the photo as a repeated past habit.",
         "options": [
           "a regardé",
           "regardait",
@@ -398,7 +398,7 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u02-q11",
         "sourceStepId": "a2-vocab-a2-general-u2-1",
-        "prompt": "Choose the French expression for “a delay (transport)” in a new A2 situation.",
+        "prompt": "Choose the French expression for “a delay (transport)”.",
         "answers": [
           "un retard"
         ],
@@ -412,7 +412,7 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u02-q12",
         "sourceStepId": "a2-vocab-a2-general-u2-1",
-        "prompt": "Choose the French expression for “a refund” in a new A2 situation.",
+        "prompt": "Choose the French expression for “a refund”.",
         "answers": [
           "un remboursement"
         ],
@@ -426,7 +426,7 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u02-q13",
         "sourceStepId": "a2-vocab-a2-general-u2-2",
-        "prompt": "Choose the French expression for “a memory” in a new A2 situation.",
+        "prompt": "Choose the French expression for “a memory”.",
         "answers": [
           "un souvenir"
         ],
@@ -440,7 +440,7 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u02-q14",
         "sourceStepId": "a2-vocab-a2-general-u2-2",
-        "prompt": "Choose the French expression for “a tradition” in a new A2 situation.",
+        "prompt": "Choose the French expression for “a tradition”.",
         "answers": [
           "une tradition"
         ],
@@ -482,11 +482,11 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u02-q17",
         "sourceStepId": "a2-grammar-a2-g05",
-        "prompt": "Complete this childhood memory: « Quand j'étais petit, je ___ (jouer) au parc. »",
+        "prompt": "Complete the past habit using the imparfait: « Chaque hiver, ma cousine ___ (skier) dans le Jura. »",
         "answers": [
-          "jouais"
+          "skiait"
         ],
-        "explanation": "A repeated past habit takes the imparfait."
+        "explanation": "Skiait is the third-person singular imparfait. Chaque hiver signals a repeated winter activity."
       }
     ]
   },
@@ -643,7 +643,7 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u03-q11",
         "sourceStepId": "a2-vocab-a2-general-u3-1",
-        "prompt": "Choose the French expression for “a security deposit” in a new A2 situation.",
+        "prompt": "Choose the French expression for “a security deposit”.",
         "answers": [
           "une caution"
         ],
@@ -657,7 +657,7 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u03-q12",
         "sourceStepId": "a2-vocab-a2-general-u3-1",
-        "prompt": "Choose the French expression for “a tenant” in a new A2 situation.",
+        "prompt": "Choose the French expression for “a tenant”.",
         "answers": [
           "un locataire"
         ],
@@ -671,7 +671,7 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u03-q13",
         "sourceStepId": "a2-vocab-a2-general-u3-2",
-        "prompt": "Choose the French expression for “accessible” in a new A2 situation.",
+        "prompt": "Choose the French expression for “accessible”.",
         "answers": [
           "accessible"
         ],
@@ -685,7 +685,7 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u03-q14",
         "sourceStepId": "a2-vocab-a2-general-u3-2",
-        "prompt": "Choose the French expression for “childcare service” in a new A2 situation.",
+        "prompt": "Choose the French expression for “childcare service”.",
         "answers": [
           "un service de garde"
         ],
@@ -888,21 +888,21 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u04-q11",
         "sourceStepId": "a2-vocab-a2-general-u4-1",
-        "prompt": "Choose the French expression for “a cold” in a new A2 situation.",
+        "prompt": "Choose the French expression for “a cold”.",
         "answers": [
           "un rhume"
         ],
         "explanation": "The correct expression is « un rhume » for “a cold”.",
         "options": [
-          "une prévention",
+          "la prévention",
           "un rhume",
-          "un repos"
+          "le repos"
         ]
       },
       {
         "id": "fr-a2-u04-q12",
         "sourceStepId": "a2-vocab-a2-general-u4-1",
-        "prompt": "Choose the French expression for “a treatment” in a new A2 situation.",
+        "prompt": "Choose the French expression for “a treatment”.",
         "answers": [
           "un traitement"
         ],
@@ -916,21 +916,21 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u04-q13",
         "sourceStepId": "a2-vocab-a2-general-u4-2",
-        "prompt": "Choose the French expression for “supporting proof/document” in a new A2 situation.",
+        "prompt": "Choose the French expression for “a supporting document”.",
         "answers": [
           "un justificatif"
         ],
-        "explanation": "The correct expression is « un justificatif » for “supporting proof/document”.",
+        "explanation": "The correct expression is « un justificatif » for “a supporting document”.",
         "options": [
           "un justificatif",
-          "une prévention",
-          "un repos"
+          "la prévention",
+          "le repos"
         ]
       },
       {
         "id": "fr-a2-u04-q14",
         "sourceStepId": "a2-vocab-a2-general-u4-2",
-        "prompt": "Choose the French expression for “a signed form” in a new A2 situation.",
+        "prompt": "Choose the French expression for “a signed form”.",
         "answers": [
           "un formulaire signé"
         ],
@@ -1091,11 +1091,11 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u05-q08",
         "sourceStepId": "a2-grammar-a2-g14",
-        "prompt": "Il ___ apporter sa carte pour entrer.",
+        "prompt": "Which verb makes this a general requirement? « Pour entrer, il ___ apporter sa carte. »",
         "answers": [
           "faut"
         ],
-        "explanation": "Impersonal il faut + infinitive.",
+        "explanation": "Il faut expresses a rule that applies generally. Il doit and il peut refer to a particular person.",
         "options": [
           "doit",
           "peut",
@@ -1133,7 +1133,7 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u05-q11",
         "sourceStepId": "a2-vocab-a2-general-u5-1",
-        "prompt": "Choose the French expression for “a qualification” in a new A2 situation.",
+        "prompt": "Choose the French expression for “a qualification”.",
         "answers": [
           "une qualification"
         ],
@@ -1147,7 +1147,7 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u05-q12",
         "sourceStepId": "a2-vocab-a2-general-u5-1",
-        "prompt": "Choose the French expression for “a certificate” in a new A2 situation.",
+        "prompt": "Choose the French expression for “a certificate”.",
         "answers": [
           "un certificat"
         ],
@@ -1161,7 +1161,7 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u05-q13",
         "sourceStepId": "a2-vocab-a2-general-u5-2",
-        "prompt": "Choose the French expression for “a flexible schedule” in a new A2 situation.",
+        "prompt": "Choose the French expression for “a flexible schedule”.",
         "answers": [
           "un horaire flexible"
         ],
@@ -1175,7 +1175,7 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u05-q14",
         "sourceStepId": "a2-vocab-a2-general-u5-2",
-        "prompt": "Choose the French expression for “a team” in a new A2 situation.",
+        "prompt": "Choose the French expression for “a team”.",
         "answers": [
           "une équipe"
         ],
@@ -1322,11 +1322,11 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u06-q07",
         "sourceStepId": "a2-grammar-a2-g17",
-        "prompt": "Elle n’___ veut pas. (some of them)",
+        "prompt": "« Elle n’___ veut pas. » Which pronoun replaces « de ces biscuits »?",
         "answers": [
           "en"
         ],
-        "explanation": "Use en for an unspecified amount.",
+        "explanation": "En replaces the de phrase in Elle ne veut pas de ces biscuits.",
         "options": [
           "y",
           "la",
@@ -1378,7 +1378,7 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u06-q11",
         "sourceStepId": "a2-vocab-a2-general-u6-1",
-        "prompt": "Choose the French expression for “to repair” in a new A2 situation.",
+        "prompt": "Choose the French expression for “to repair”.",
         "answers": [
           "réparer"
         ],
@@ -1386,13 +1386,13 @@ export const unitExamsA2: UnitExam[] = [
         "options": [
           "réparer",
           "une ressourcerie",
-          "une consommation"
+          "la consommation"
         ]
       },
       {
         "id": "fr-a2-u06-q12",
         "sourceStepId": "a2-vocab-a2-general-u6-1",
-        "prompt": "Choose the French expression for “a responsible purchase” in a new A2 situation.",
+        "prompt": "Choose the French expression for “a responsible purchase”.",
         "answers": [
           "un achat responsable"
         ],
@@ -1406,7 +1406,7 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u06-q13",
         "sourceStepId": "a2-vocab-a2-general-u6-2",
-        "prompt": "Choose the French expression for “an online review” in a new A2 situation.",
+        "prompt": "Choose the French expression for “an online review”.",
         "answers": [
           "un avis en ligne"
         ],
@@ -1420,14 +1420,14 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u06-q14",
         "sourceStepId": "a2-vocab-a2-general-u6-2",
-        "prompt": "Choose the French expression for “a comparison” in a new A2 situation.",
+        "prompt": "Choose the French expression for “a comparison”.",
         "answers": [
           "une comparaison"
         ],
         "explanation": "The correct expression is « une comparaison » for “a comparison”.",
         "options": [
           "une comparaison",
-          "une consommation",
+          "la consommation",
           "une source"
         ]
       },
@@ -1553,11 +1553,11 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u07-q06",
         "sourceStepId": "a2-grammar-a2-g19",
-        "prompt": "Je ___ recevoir le programme, s’il vous plaît.",
+        "prompt": "Choose the conditional to make a polite request: « Je ___ recevoir le programme, s’il vous plaît. »",
         "answers": [
           "voudrais"
         ],
-        "explanation": "Je voudrais softens a request.",
+        "explanation": "Voudrais is the first-person singular of vouloir in the conditional.",
         "options": [
           "veux",
           "voudrai",
@@ -1567,11 +1567,11 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u07-q07",
         "sourceStepId": "a2-grammar-a2-g20",
-        "prompt": "Luc demande ___ nous venons samedi.",
+        "prompt": "Luc asked « Vous venez samedi ? » How do you report his question? « Luc demande ___ nous venons samedi. »",
         "answers": [
           "si"
         ],
-        "explanation": "Indirect yes/no questions use si.",
+        "explanation": "Demander si reports a yes/no question.",
         "options": [
           "si",
           "que",
@@ -1623,7 +1623,7 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u07-q11",
         "sourceStepId": "a2-vocab-a2-general-u7-1",
-        "prompt": "Choose the French expression for “an event” in a new A2 situation.",
+        "prompt": "Which French noun means “an event”?",
         "answers": [
           "un événement"
         ],
@@ -1637,7 +1637,7 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u07-q12",
         "sourceStepId": "a2-vocab-a2-general-u7-1",
-        "prompt": "Choose the French expression for “an organization” in a new A2 situation.",
+        "prompt": "Choose the French expression for “an organization”.",
         "answers": [
           "une organisation"
         ],
@@ -1651,7 +1651,7 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u07-q13",
         "sourceStepId": "a2-vocab-a2-general-u7-2",
-        "prompt": "Choose the French expression for “a cultural exchange” in a new A2 situation.",
+        "prompt": "Choose the French expression for “a cultural exchange”.",
         "answers": [
           "un échange culturel"
         ],
@@ -1665,7 +1665,7 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u07-q14",
         "sourceStepId": "a2-vocab-a2-general-u7-2",
-        "prompt": "Choose the French expression for “a collaboration” in a new A2 situation.",
+        "prompt": "Choose the French expression for “a collaboration”.",
         "answers": [
           "une collaboration"
         ],
@@ -1673,7 +1673,7 @@ export const unitExamsA2: UnitExam[] = [
         "options": [
           "une initiative",
           "une collaboration",
-          "une francophonie"
+          "la francophonie"
         ]
       },
       {
@@ -1693,15 +1693,15 @@ export const unitExamsA2: UnitExam[] = [
       {
         "id": "fr-a2-u07-q16",
         "sourceStepId": "a2-phrases-a2-phrases-u7",
-        "prompt": "You relay an organiser’s information. Which sentence reports it?",
+        "prompt": "Which sentence reports that the venue is changing?",
         "answers": [
-          "La responsable dit que…"
+          "La responsable dit que le lieu change."
         ],
-        "explanation": "The answer uses the appropriate communicative function and register in this independent situation.",
+        "explanation": "Dire que reports a statement. Demander si reports a yes/no question.",
         "options": [
-          "La responsable dit que…",
-          "La responsable si…",
-          "La responsable parce que…"
+          "La responsable demande si le lieu change.",
+          "La responsable dit que le lieu change.",
+          "La responsable dit que l’heure change."
         ]
       },
       {

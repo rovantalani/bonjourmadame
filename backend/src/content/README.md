@@ -63,21 +63,25 @@ stored without counting as passes on the replacement exams.
 
 ## French A2 replacement
 
-French A2 now contains seven teaching units and a final exam, with paired reading
-and vocabulary modules, grammar, phrases and verbs. Unit/final exams contain 122
-questions in total. Writing and speaking each have seven A2 activities, available
-through their own overview pages; the course roadmap currently supports neither
-activity type. Speaking assessment remains a separate, unfinished integration.
+The `French_A2_Complete_Course.zip` package replaces the earlier French A2
+curriculum. Its 120 roadmap steps cover seven teaching units and a final exam:
+28 readings paired with vocabulary quizzes, 18 standalone vocabulary quizzes,
+21 grammar lessons, 10 verbs, seven phrase lessons and eight exams. The unit
+exams contain 119 questions and the final contains 56.
 
-Content originates from the supplied `French_A2` package and was adapted to the
-repository's level filenames. Integration corrects reflexive verb elisions and
-an exam answer, expands selected accepted answers, and gives colliding grammar
-and verb entries unique A2 IDs. The replaced past-tense comparison lesson also
-gets a new ID, so its previous quiz completion cannot complete the new lesson.
-Existing learner data is retained. New module IDs start fresh; the unchanged
-voir/dire/partir identities retain any existing verb practice history. Removed
-lesson bookmarks may no longer resolve. English and other French levels retain
-their content. This is a course practice assessment, not DELF certification.
+The speaking overview includes seven recording tasks and 21 listening exercises
+with French browser speech synthesis, transcripts and self-check answers. Seven
+writing activities are available in the writing overview. The housing and service
+tasks include reference materials. Each A2 exam also has optional speaking and
+writing tasks with criteria and instructions for a practice partner or teacher.
+Those tasks are scored manually outside the app's quiz score.
+
+Integration corrects reflexive elision for `se sentir`, clarifies vocabulary
+senses and replaces ambiguous exam prompts. The final exam uses fresh contexts
+for skills assessed in the unit exams. The A2 vocabulary quizzes introduce 248
+entries with no exact normalized matches within A2 or against the rebuilt A1.
+Replaced lessons use new content IDs. Exam URLs stay stable, with the new exams
+tracked separately from previous passes.
 
 ## French B1–C2 replacement
 
