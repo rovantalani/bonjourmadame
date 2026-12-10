@@ -1,40 +1,774 @@
 import type { UnitExam } from '../../../types/exams';
-
-export const finalExamA2: UnitExam = {
-    level: 'A2',
-    unit: 'final',
-    isDemo: false,
-    passPercent: 80,
-    questions: [
-        { id: "a2-final-u1-reading-une-semaine-bien-remplie", sourceStepId: "a2-reading-une-semaine-bien-remplie", context: "Depuis trois mois, Inès travaille dans une bibliothèque. Elle commence à huit heures trente et finit à seize heures. Le lundi, elle se lève plus tôt parce qu'elle doit préparer les activités pour les enfants. Le mardi et le jeudi, après son travail, elle suit un cours de photographie. Elle rentre chez elle vers vingt heures, prépare un repas simple et se repose. Le mercredi, elle rend visite à sa grand-mère. Inès aime cette organisation, mais elle trouve parfois ses journées trop longues. Le vendredi soir, elle ne prévoit rien : elle lit, écoute de la musique ou retrouve ses amis. Le week-end, elle essaie de prendre du temps pour elle.", prompt: "Où travaille Inès ?", answers: ["dans une bibliothèque"], explanation: "Le texte « Une semaine bien remplie » donne cette information : dans une bibliothèque." },
-        { id: "a2-final-u1-reading-de-nouvelles-habitudes", sourceStepId: "a2-reading-de-nouvelles-habitudes", context: "Au début de l'année, Karim a décidé de changer quelques habitudes. Avant, il prenait souvent sa voiture pour de petits trajets. Aujourd'hui, il va au travail à vélo quand il ne pleut pas. Karim prépare aussi ses repas à l'avance. Le dimanche, il cuisine pour plusieurs jours. Comme il rentre tard le soir, cela lui permet de manger correctement sans passer une heure dans la cuisine. Il n'arrive pas toujours à suivre son programme. Certains jours, il préfère regarder une série plutôt que sortir marcher. Mais il pense que de petits changements sont plus faciles à garder pendant longtemps.", prompt: "Quel moyen de transport Karim utilise-t-il maintenant pour aller au travail ?", answers: ["le vélo"], explanation: "Le texte « De nouvelles habitudes » donne cette information : le vélo." },
-        { id: "a2-final-u1-grammar-depuis-il-y-a-ca-fait-3", sourceStepId: "a2-grammar-depuis-il-y-a-ca-fait", prompt: "Complétez la phrase : Nous sommes restés ___ cinq jours.", answers: ["pendant"], explanation: "finished duration." },
-        { id: "a2-final-u1-vocab-habitudes-modes-de-vie", sourceStepId: "a2-vocabulary-habitudes-modes-de-vie", prompt: "Traduisez en français : habit", answers: ["une habitude"], explanation: "La traduction est « une habitude »." },
-        { id: "a2-final-u2-reading-un-anniversaire-inattendu", sourceStepId: "a2-reading-un-anniversaire-inattendu", context: "Samedi dernier, Lucie a organisé un dîner pour son frère Antoine. Elle a invité six amis et a préparé un gâteau au chocolat. Antoine croyait venir pour un repas ordinaire. Quand il est entré dans le salon, tout le monde a crié « Surprise ! ». Antoine a beaucoup ri. Ses amis lui ont donné un album de photos et un billet pour un concert. Il a ouvert les cadeaux avec émotion. Après le dîner, ils ont joué à un jeu et ont parlé de leurs souvenirs. La soirée s'est terminée vers une heure du matin. Le lendemain, Antoine a envoyé un message à chacun pour dire merci.", prompt: "Quel dessert Lucie a-t-elle préparé ?", answers: ["un gâteau au chocolat"], explanation: "Le texte « Un anniversaire inattendu » donne cette information : un gâteau au chocolat." },
-        { id: "a2-final-u2-reading-une-journee-pleine-de-surprises", sourceStepId: "a2-reading-une-journee-pleine-de-surprises", context: "Hier matin, Émilie a voulu aller au marché, mais elle a oublié son portefeuille. Elle est rentrée chez elle, puis elle est repartie avec un peu de retard. À la sortie du métro, elle a rencontré une ancienne collègue. Elles ont pris un café ensemble et ont parlé de leur travail. Ensuite, Émilie a acheté des légumes et du pain. En rentrant, elle a trouvé un petit colis devant sa porte : sa sœur lui avait envoyé un livre. Le soir, Émilie a écrit à sa sœur pour la remercier. Elle avait prévu une journée très simple, mais elle a finalement retrouvé une amie et reçu une belle surprise.", prompt: "Qu'avait oublié Émilie le matin ?", answers: ["son portefeuille"], explanation: "Le texte « Une journée pleine de surprises » donne cette information : son portefeuille." },
-        { id: "a2-final-u2-grammar-passe-compose-etre-3", sourceStepId: "a2-grammar-passe-compose-etre", prompt: "Complétez la phrase : Nous ___ revenus hier.", answers: ["sommes"], explanation: "être with revenir." },
-        { id: "a2-final-u2-phrase", sourceStepId: "a2-phrases-raconter-evenement-passe", prompt: "Écrivez en français : What did you do this weekend?", answers: ["Qu'est-ce que tu as fait ce week-end ?", "Qu’as-tu fait ce week-end ?", "Qu’avez-vous fait ce week-end ?", "Qu’est-ce que vous avez fait ce week-end ?"], explanation: "Formule utile : « Qu'est-ce que tu as fait ce week-end ? »." },
-        { id: "a2-final-u3-reading-un-week-end-a-strasbourg", sourceStepId: "a2-reading-un-week-end-a-strasbourg", context: "L'hiver dernier, Marc et sa sœur ont passé deux jours à Strasbourg. Il faisait froid et les rues étaient décorées pour les fêtes. Leur hôtel se trouvait près du centre historique. Le samedi, ils ont visité la cathédrale et se sont promenés au bord de la rivière. Pendant qu'ils regardaient les maisons anciennes, un guide leur a expliqué l'histoire du quartier. Le dimanche matin, il pleuvait un peu, alors ils ont choisi de visiter un musée. Avant de repartir, ils ont acheté quelques spécialités locales. Marc garde un très bon souvenir de ce court voyage.", prompt: "Où se trouvait leur hôtel ?", answers: ["près du centre historique"], explanation: "Le texte « Un week-end à Strasbourg » donne cette information : près du centre historique." },
-        { id: "a2-final-u3-reading-un-sejour-en-famille", sourceStepId: "a2-reading-un-sejour-en-famille", context: "Au printemps, Mei a passé dix jours chez une famille française à Montpellier. Elle voulait améliorer son français et découvrir la vie quotidienne. La famille vivait dans une maison entourée d'arbres. Chaque matin, Mei accompagnait les enfants à l'école avant de suivre ses cours. Le soir, tout le monde dînait ensemble. Elle racontait sa journée et posait beaucoup de questions sur les traditions françaises. Le dernier jour, la famille a organisé un petit repas d'adieu. Mei a préparé une spécialité de son pays. Elle est rentrée chez elle avec de nouveaux mots, de bons souvenirs et l'envie de revenir bientôt.", prompt: "Combien de jours Mei est-elle restée dans sa famille d'accueil ?", answers: ["dix"], explanation: "Le texte « Un séjour en famille » donne cette information : dix." },
-        { id: "a2-final-u3-grammar-pronom-y-lieu-3", sourceStepId: "a2-grammar-pronom-y-lieu", prompt: "Complétez la phrase : Elle veut ___ retourner.", answers: ["y"], explanation: "before infinitive." },
-        { id: "a2-final-u3-vocab-hebergement-reservations", sourceStepId: "a2-vocabulary-hebergement-reservations", prompt: "Traduisez en français : a booking", answers: ["une réservation"], explanation: "La traduction est « une réservation »." },
-        { id: "a2-final-u4-reading-deux-appartements-un-choix", sourceStepId: "a2-reading-deux-appartements-un-choix", context: "Camille cherche un logement près de son travail. Elle a visité deux appartements. Le premier est plus grand que le second et il possède un balcon. En revanche, il est aussi plus cher et plus loin du métro. Le deuxième appartement est moins lumineux, mais le loyer est plus raisonnable. Il est situé dans une rue tranquille, à cinq minutes à pied de son bureau. Camille trouve que son quartier est agréable. Après avoir comparé les deux annonces, Camille choisit le deuxième logement. Pour elle, le trajet quotidien est plus important que la taille du salon. Elle téléphone au propriétaire pour confirmer sa décision.", prompt: "Quel appartement Camille choisit-elle ?", answers: ["le deuxième"], explanation: "Le texte « Deux appartements, un choix » donne cette information : le deuxième." },
-        { id: "a2-final-u4-reading-un-rendez-vous-a-la-mairie", sourceStepId: "a2-reading-un-rendez-vous-a-la-mairie", context: "Romain doit renouveler un document administratif. Il consulte le site de sa mairie pour connaître les horaires et la liste des documents nécessaires. Il voit qu'il faut prendre rendez-vous. Il téléphone au service d'accueil : « Bonjour, je voudrais un rendez-vous jeudi matin. Est-ce que ce serait possible ? » L'agent lui propose jeudi à dix heures. Romain accepte et note l'heure. Le jour du rendez-vous, Romain apporte son ancien document, une photo et un justificatif de domicile. L'agent vérifie son dossier et lui explique quand il pourra récupérer le nouveau document.", prompt: "À quelle heure est le rendez-vous de Romain ?", answers: ["dix heures", "à dix heures", "10 heures", "10 h", "10h"], explanation: "Le texte « Un rendez-vous à la mairie » donne cette information : dix heures." },
-        { id: "a2-final-u4-grammar-conditionnel-poli-3", sourceStepId: "a2-grammar-conditionnel-poli", prompt: "Complétez la phrase : J’___ prendre rendez-vous. (would like)", answers: ["aimerais"], explanation: "conditional of aimer." },
-        { id: "a2-final-u4-phrase", sourceStepId: "a2-phrases-demande-signaler-probleme", prompt: "Écrivez en français : I'd like some information.", answers: ["Je voudrais obtenir un renseignement.", "Je voudrais des renseignements.", "Je voudrais des informations.", "J’aimerais avoir des renseignements."], explanation: "Formule utile : « Je voudrais obtenir un renseignement. »." },
-        { id: "a2-final-u5-reading-une-fete-surprise", sourceStepId: "a2-reading-une-fete-surprise", context: "Pour les trente ans de Julie, ses amis ont organisé une fête dans un petit restaurant. Mathieu a réservé une table et Nora a préparé les invitations. Ils ont demandé à Julie de venir pour un dîner ordinaire. Pendant la soirée, chacun lui a offert un petit cadeau. Son amie Léa lui a donné un carnet de voyage, car Julie adore découvrir de nouveaux pays. Julie était émue et a remercié tous ses amis. Avant de partir, ils ont pris une photo de groupe. Le lendemain, Julie a envoyé un message à chacun : « Merci pour cette soirée ! Vous m'avez fait très plaisir. » Elle gardera longtemps ce souvenir.", prompt: "Qui a réservé la table ?", answers: ["Mathieu"], explanation: "Le texte « Une fête surprise » donne cette information : Mathieu." },
-        { id: "a2-final-u5-reading-la-fete-du-quartier", sourceStepId: "a2-reading-la-fete-du-quartier", context: "Chaque année, les habitants de la rue des Tilleuls organisent une fête de quartier. Les voisins installent des tables dans la cour de l'immeuble. Chacun apporte un plat ou une boisson. Cette année, Samira s'occupe de la musique et Benoît prépare un jeu pour les enfants. Une nouvelle famille arrive dans l'immeuble. Les voisins leur présentent les autres habitants et leur proposent de participer aux activités. À la fin de la soirée, tout le monde aide à ranger la cour. Samira est contente : elle a rencontré plusieurs personnes qu'elle ne connaissait pas. Elle pense que ces moments rendent la vie du quartier plus agréable.", prompt: "Qui s'occupe de la musique ?", answers: ["Samira"], explanation: "Le texte « La fête du quartier » donne cette information : Samira." },
-        { id: "a2-final-u5-grammar-imperatif-positif-negatif-3", sourceStepId: "a2-grammar-imperatif-positif-negatif", prompt: "Complétez la phrase : ___-toi bien ! (reposer, tu)", answers: ["Repose"], explanation: "-er imperative." },
-        { id: "a2-final-u5-vocab-relations-sentiments", sourceStepId: "a2-vocabulary-relations-sentiments", prompt: "Traduisez en français : a neighbor", answers: ["un voisin"], explanation: "La traduction est « un voisin »." },
-        { id: "a2-final-u6-reading-une-nouvelle-formation", sourceStepId: "a2-reading-une-nouvelle-formation", context: "Après cinq ans dans la vente, David veut changer de métier. Il a trouvé une formation en informatique qui commence en septembre. Le programme propose des cours en ligne et des ateliers en groupe. La formatrice, qui travaille dans une entreprise locale, présente les objectifs. Les participants doivent apprendre à créer de petits sites Internet et à travailler en équipe. David apprécie les exercices pratiques. Il a envoyé son dossier d'inscription et attend une réponse. S'il est accepté, il organisera son emploi du temps pour suivre les cours après son travail. Il espère acquérir de nouvelles compétences.", prompt: "Dans quel domaine David veut-il se former ?", answers: ["en informatique"], explanation: "Le texte « Une nouvelle formation » donne cette information : en informatique." },
-        { id: "a2-final-u6-reading-changer-de-metier", sourceStepId: "a2-reading-changer-de-metier", context: "Pendant dix ans, Olivier a travaillé comme cuisinier. Il aimait son équipe, mais les horaires étaient difficiles. Il voulait un métier qui lui permettrait de passer plus de temps avec sa famille. Il a suivi une formation de jardinier et a commencé à travailler dans un parc municipal. Aujourd'hui, il entretient les plantes et conseille les visiteurs. Il n'a jamais regretté sa décision. Olivier explique souvent son parcours aux personnes qui souhaitent changer de métier. Il leur dit qu'il faut bien préparer son projet, demander des conseils et accepter d'apprendre de nouvelles choses.", prompt: "Quel métier Olivier exerce-t-il maintenant ?", answers: ["jardinier"], explanation: "Le texte « Changer de métier » donne cette information : jardinier." },
-        { id: "a2-final-u6-grammar-negation-extended-3", sourceStepId: "a2-grammar-negation-extended", prompt: "Complétez la phrase : Nous n’avons ___ compris. (nothing)", answers: ["rien"], explanation: "ne… rien." },
-        { id: "a2-final-u6-phrase", sourceStepId: "a2-phrases-competences-renseignements", prompt: "Écrivez en français : I worked in sales for two years.", answers: ["J'ai travaillé deux ans dans la vente.", "J’ai travaillé dans la vente pendant deux ans.", "J’ai travaillé pendant deux ans dans la vente."], explanation: "Formule utile : « J'ai travaillé deux ans dans la vente. »." },
-        { id: "a2-final-u7-reading-le-festival-de-mon-quartier", sourceStepId: "a2-reading-le-festival-de-mon-quartier", context: "Le mois prochain, notre quartier organisera un petit festival de musique. Les concerts auront lieu sur la place principale. Plusieurs groupes locaux joueront le vendredi et le samedi soir. Les habitants pourront aussi participer à des ateliers de danse et de cuisine. La mairie installera des tables et des bancs près de la scène. Les bénévoles accueilleront les visiteurs à l'entrée. Je pense que cet événement sera une bonne occasion de rencontrer des voisins. J'irai au concert du samedi avec ma sœur. Nous arriverons tôt pour trouver de bonnes places et profiter de l'ambiance.", prompt: "Quels soirs les groupes joueront-ils ?", answers: ["vendredi et samedi"], explanation: "Le texte « Le festival de mon quartier » donne cette information : vendredi et samedi." },
-        { id: "a2-final-u7-reading-une-ville-plus-verte-demain", sourceStepId: "a2-reading-une-ville-plus-verte-demain", context: "La mairie de Saint-Martin présente un projet pour améliorer le centre-ville. L'année prochaine, elle plantera des arbres et créera de nouvelles pistes cyclables. Les habitants pourront donner leur avis pendant une réunion publique. Certains commerçants pensent que le chantier sera difficile au début. D'autres trouvent que le quartier deviendra plus agréable. Si les transports publics sont plus fréquents, davantage de personnes laisseront leur voiture chez elles. Louise, qui habite près de la place, espère que le projet réussira. Elle aimerait voir plus d'espaces verts pour les enfants. Elle participera à la réunion afin de poser des questions et d'écouter les idées des voisins.", prompt: "Que plantera la mairie l'année prochaine ?", answers: ["des arbres"], explanation: "Le texte « Une ville plus verte demain » donne cette information : des arbres." },
-        { id: "a2-final-u7-grammar-si-present-futur-3", sourceStepId: "a2-grammar-si-present-futur", prompt: "Complétez la phrase : Si nous ___ le temps, nous irons au parc. (avoir)", answers: ["avons"], explanation: "present after si." },
-        { id: "a2-final-u7-vocab-culture-medias", sourceStepId: "a2-vocabulary-culture-medias", prompt: "Traduisez en français : a show", answers: ["un spectacle"], explanation: "La traduction est « un spectacle »." },
-    ],
-};
-
-export const finalExam = finalExamA2;
+export const finalExamsA2: UnitExam[] = [
+  {
+    "level": "A2",
+    "unit": "final",
+    "isDemo": false,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "fr-a2-final-q01",
+        "sourceStepId": "a2-reading-a2-r01",
+        "prompt": "When did Cécile discover the new office?",
+        "answers": [
+          "mardi"
+        ],
+        "explanation": "In the independent final-exam source, the answer is: Cécile a quitté Marseille vendredi et a découvert son nouveau bureau mardi.",
+        "options": [
+          "mardi",
+          "vendredi",
+          "samedi"
+        ],
+        "context": "Cécile a quitté Marseille vendredi et a découvert son nouveau bureau mardi."
+      },
+      {
+        "id": "fr-a2-final-q02",
+        "sourceStepId": "a2-reading-a2-r02",
+        "prompt": "What has not happened?",
+        "answers": [
+          "l’expédition"
+        ],
+        "explanation": "In the independent final-exam source, the answer is: Le vendeur précise : « Votre commande n’a pas été expédiée. »",
+        "options": [
+          "le paiement",
+          "l’expédition",
+          "le remboursement"
+        ],
+        "context": "Le vendeur précise : « Votre commande n’a pas été expédiée. »"
+      },
+      {
+        "id": "fr-a2-final-q03",
+        "sourceStepId": "a2-grammar-a2-g01",
+        "prompt": "J’ai ___ la meilleure option pour mon stage. (choisir)",
+        "answers": [
+          "choisi"
+        ],
+        "explanation": "The participle of choisir is choisi.",
+        "options": [
+          "choisis",
+          "choisissons",
+          "choisi"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q04",
+        "sourceStepId": "a2-grammar-a2-g03",
+        "prompt": "___-vous envoyé les photos hier ?",
+        "answers": [
+          "Avez"
+        ],
+        "explanation": "A completed question with voir uses avoir.",
+        "options": [
+          "Avez",
+          "Êtes",
+          "Aviez"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q05",
+        "sourceStepId": "a2-vocab-a2-general-u1-1",
+        "prompt": "Which French term best fits the meaning “to settle in” in an unfamiliar workplace or community situation?",
+        "answers": [
+          "s’installer"
+        ],
+        "explanation": "In this context the relevant expression is « s’installer ».",
+        "options": [
+          "un projet de vie",
+          "s’installer",
+          "un contretemps"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q06",
+        "sourceStepId": "a2-vocab-a2-general-u1-2",
+        "prompt": "Which French term best fits the meaning “a missed appointment” in an unfamiliar workplace or community situation?",
+        "answers": [
+          "un rendez-vous manqué"
+        ],
+        "explanation": "In this context the relevant expression is « un rendez-vous manqué ».",
+        "options": [
+          "un délai",
+          "puis",
+          "un rendez-vous manqué"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q07",
+        "sourceStepId": "a2-phrases-a2-phrases-u1",
+        "prompt": "Which sentence correctly expresses this A2 communicative aim: “I will explain tomorrow.”?",
+        "answers": [
+          "Je t’expliquerai demain."
+        ],
+        "explanation": "The expression « Je t’expliquerai demain. » is appropriate in the given situation.",
+        "options": [
+          "Je t’expliquerai demain.",
+          "Je suis désolé(e) pour ce contretemps.",
+          "Est-ce que tu as reçu mon message ?"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q08",
+        "sourceStepId": "a2-reading-a2-r05",
+        "prompt": "How many nights did Loïc stay?",
+        "answers": [
+          "deux"
+        ],
+        "explanation": "In the independent final-exam source, the answer is: En décembre, Loïc est allé à Genève, où il a passé deux nuits chez son frère.",
+        "options": [
+          "trois",
+          "deux",
+          "quatre"
+        ],
+        "context": "En décembre, Loïc est allé à Genève, où il a passé deux nuits chez son frère."
+      },
+      {
+        "id": "fr-a2-final-q09",
+        "sourceStepId": "a2-reading-a2-r06",
+        "prompt": "When did the café usually open?",
+        "answers": [
+          "à six heures"
+        ],
+        "explanation": "In the independent final-exam source, the answer is: Autrefois, le café du village ouvrait à six heures tous les matins.",
+        "options": [
+          "à sept heures",
+          "à huit heures",
+          "à six heures"
+        ],
+        "context": "Autrefois, le café du village ouvrait à six heures tous les matins."
+      },
+      {
+        "id": "fr-a2-final-q10",
+        "sourceStepId": "a2-grammar-a2-g04",
+        "prompt": "Autrefois, je ___ en montagne. (vivre)",
+        "answers": [
+          "vivais"
+        ],
+        "explanation": "Habitual past uses imparfait.",
+        "options": [
+          "vivais",
+          "ai vécu",
+          "vivrai"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q11",
+        "sourceStepId": "a2-grammar-a2-g06",
+        "prompt": "Je ___ une lettre quand on a frappé à la porte. (lire)",
+        "answers": [
+          "lisais"
+        ],
+        "explanation": "An ongoing past activity uses imparfait.",
+        "options": [
+          "ai lu",
+          "lisais",
+          "lirai"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q12",
+        "sourceStepId": "a2-vocab-a2-general-u2-1",
+        "prompt": "Which French term best fits the meaning “a cancellation” in an unfamiliar workplace or community situation?",
+        "answers": [
+          "une annulation"
+        ],
+        "explanation": "In this context the relevant expression is « une annulation ».",
+        "options": [
+          "une réservation modifiée",
+          "un souvenir",
+          "une annulation"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q13",
+        "sourceStepId": "a2-vocab-a2-general-u2-2",
+        "prompt": "Which French term best fits the meaning “childhood” in an unfamiliar workplace or community situation?",
+        "answers": [
+          "l’enfance"
+        ],
+        "explanation": "In this context the relevant expression is « l’enfance ».",
+        "options": [
+          "l’enfance",
+          "un récit",
+          "le ciel couvert"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q14",
+        "sourceStepId": "a2-phrases-a2-phrases-u2",
+        "prompt": "Which sentence correctly expresses this A2 communicative aim: “Luckily, we found a solution.”?",
+        "answers": [
+          "Heureusement, nous avons trouvé une solution."
+        ],
+        "explanation": "The expression « Heureusement, nous avons trouvé une solution. » is appropriate in the given situation.",
+        "options": [
+          "Il faisait très beau.",
+          "Heureusement, nous avons trouvé une solution.",
+          "Pendant que nous attendions…"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q15",
+        "sourceStepId": "a2-reading-a2-r09",
+        "prompt": "Which home has three bedrooms?",
+        "answers": [
+          "le logement vert"
+        ],
+        "explanation": "In the independent final-exam source, the answer is: Le logement vert a trois chambres, alors que le logement bleu n’en a que deux.",
+        "options": [
+          "le logement bleu",
+          "les deux",
+          "le logement vert"
+        ],
+        "context": "Le logement vert a trois chambres, alors que le logement bleu n’en a que deux."
+      },
+      {
+        "id": "fr-a2-final-q16",
+        "sourceStepId": "a2-reading-a2-r10",
+        "prompt": "What equals one month’s rent?",
+        "answers": [
+          "la caution"
+        ],
+        "explanation": "In the independent final-exam source, the answer is: L’annonce précise : « La caution représente un mois de loyer. »",
+        "options": [
+          "la caution",
+          "la facture d’eau",
+          "la commission"
+        ],
+        "context": "L’annonce précise : « La caution représente un mois de loyer. »"
+      },
+      {
+        "id": "fr-a2-final-q17",
+        "sourceStepId": "a2-grammar-a2-g07",
+        "prompt": "Ce studio possède ___ de fenêtres que celui-là. (fewer)",
+        "answers": [
+          "moins"
+        ],
+        "explanation": "Quantity comparison uses moins de.",
+        "options": [
+          "aussi",
+          "moins",
+          "meilleur"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q18",
+        "sourceStepId": "a2-grammar-a2-g09",
+        "prompt": "Le professeur ___ arrive demain est suisse.",
+        "answers": [
+          "qui"
+        ],
+        "explanation": "Qui is the subject of garde.",
+        "options": [
+          "que",
+          "où",
+          "qui"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q19",
+        "sourceStepId": "a2-vocab-a2-general-u3-1",
+        "prompt": "Which French term best fits the meaning “a landlord/owner” in an unfamiliar workplace or community situation?",
+        "answers": [
+          "un propriétaire"
+        ],
+        "explanation": "In this context the relevant expression is « un propriétaire ».",
+        "options": [
+          "un propriétaire",
+          "une surface",
+          "accessible"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q20",
+        "sourceStepId": "a2-vocab-a2-general-u3-2",
+        "prompt": "Which French term best fits the meaning “a cycle lane” in an unfamiliar workplace or community situation?",
+        "answers": [
+          "une piste cyclable"
+        ],
+        "explanation": "In this context the relevant expression is « une piste cyclable ».",
+        "options": [
+          "un espace vert",
+          "une piste cyclable",
+          "un syndic"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q21",
+        "sourceStepId": "a2-phrases-a2-phrases-u3",
+        "prompt": "Which sentence correctly expresses this A2 communicative aim: “I propose splitting the costs.”?",
+        "answers": [
+          "Je propose de partager les frais."
+        ],
+        "explanation": "The expression « Je propose de partager les frais. » is appropriate in the given situation.",
+        "options": [
+          "C’est trop loin du travail.",
+          "Qui s’occupe de la réparation ?",
+          "Je propose de partager les frais."
+        ]
+      },
+      {
+        "id": "fr-a2-final-q22",
+        "sourceStepId": "a2-reading-a2-r13",
+        "prompt": "When can the client come?",
+        "answers": [
+          "mercredi"
+        ],
+        "explanation": "In the independent final-exam source, the answer is: « La pharmacie est fermée mardi ; nous pouvons vous recevoir mercredi », précise l’accueil.",
+        "options": [
+          "mercredi",
+          "mardi",
+          "jeudi"
+        ],
+        "context": "« La pharmacie est fermée mardi ; nous pouvons vous recevoir mercredi », précise l’accueil."
+      },
+      {
+        "id": "fr-a2-final-q23",
+        "sourceStepId": "a2-reading-a2-r14",
+        "prompt": "What is still missing?",
+        "answers": [
+          "la copie du contrat"
+        ],
+        "explanation": "In the independent final-exam source, the answer is: L’agent a retrouvé le passeport, mais cherche encore la copie du contrat.",
+        "options": [
+          "le passeport",
+          "la copie du contrat",
+          "la carte d’assurance"
+        ],
+        "context": "L’agent a retrouvé le passeport, mais cherche encore la copie du contrat."
+      },
+      {
+        "id": "fr-a2-final-q24",
+        "sourceStepId": "a2-grammar-a2-g10",
+        "prompt": "Ne ___ pas si tard ce soir, vous serez fatigués. (se coucher)",
+        "answers": [
+          "vous couchez"
+        ],
+        "explanation": "Negative reflexive imperative takes vous before verb.",
+        "options": [
+          "couchez-vous",
+          "vous couche",
+          "vous couchez"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q25",
+        "sourceStepId": "a2-grammar-a2-g12",
+        "prompt": "Je ___ téléphone ce soir. (to my mother)",
+        "answers": [
+          "lui"
+        ],
+        "explanation": "Parler à takes indirect object lui.",
+        "options": [
+          "lui",
+          "le",
+          "les"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q26",
+        "sourceStepId": "a2-vocab-a2-general-u4-1",
+        "prompt": "Which French term best fits the meaning “a cough” in an unfamiliar workplace or community situation?",
+        "answers": [
+          "une toux"
+        ],
+        "explanation": "In this context the relevant expression is « une toux ».",
+        "options": [
+          "une prévention",
+          "une toux",
+          "un justificatif"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q27",
+        "sourceStepId": "a2-vocab-a2-general-u4-2",
+        "prompt": "Which French term best fits the meaning “a deadline” in an unfamiliar workplace or community situation?",
+        "answers": [
+          "une échéance"
+        ],
+        "explanation": "In this context the relevant expression is « une échéance ».",
+        "options": [
+          "un avis de passage",
+          "un défaut",
+          "une échéance"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q28",
+        "sourceStepId": "a2-phrases-a2-phrases-u4",
+        "prompt": "Which sentence correctly expresses this A2 communicative aim: “I replied to him/her yesterday.”?",
+        "answers": [
+          "Je lui ai répondu hier."
+        ],
+        "explanation": "The expression « Je lui ai répondu hier. » is appropriate in the given situation.",
+        "options": [
+          "Je lui ai répondu hier.",
+          "Il me manque une pièce justificative.",
+          "Pourriez-vous le vérifier ?"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q29",
+        "sourceStepId": "a2-reading-a2-r17",
+        "prompt": "When will registration begin?",
+        "answers": [
+          "en mai"
+        ],
+        "explanation": "In the independent final-exam source, the answer is: L’atelier ouvrira en juin ; les inscriptions commenceront en mai.",
+        "options": [
+          "en juin",
+          "en mai",
+          "en juillet"
+        ],
+        "context": "L’atelier ouvrira en juin ; les inscriptions commenceront en mai."
+      },
+      {
+        "id": "fr-a2-final-q30",
+        "sourceStepId": "a2-reading-a2-r18",
+        "prompt": "How many placements are available?",
+        "answers": [
+          "six"
+        ],
+        "explanation": "In the independent final-exam source, the answer is: L’entreprise annonce six places pour le stage de septembre.",
+        "options": [
+          "quatre",
+          "huit",
+          "six"
+        ],
+        "context": "L’entreprise annonce six places pour le stage de septembre."
+      },
+      {
+        "id": "fr-a2-final-q31",
+        "sourceStepId": "a2-grammar-a2-g13",
+        "prompt": "Si vous ___ lundi, nous visiterons la salle. (arriver)",
+        "answers": [
+          "arrivez"
+        ],
+        "explanation": "A realistic si-condition uses present.",
+        "options": [
+          "arrivez",
+          "arriverez",
+          "êtes arrivés"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q32",
+        "sourceStepId": "a2-grammar-a2-g15",
+        "prompt": "Je travaille ___ payer mon stage.",
+        "answers": [
+          "pour"
+        ],
+        "explanation": "Pour + infinitive expresses purpose.",
+        "options": [
+          "parce que",
+          "pour",
+          "donc"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q33",
+        "sourceStepId": "a2-vocab-a2-general-u5-1",
+        "prompt": "Which French term best fits the meaning “learning/training” in an unfamiliar workplace or community situation?",
+        "answers": [
+          "un apprentissage"
+        ],
+        "explanation": "In this context the relevant expression is « un apprentissage ».",
+        "options": [
+          "un module de formation",
+          "un horaire flexible",
+          "un apprentissage"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q34",
+        "sourceStepId": "a2-vocab-a2-general-u5-2",
+        "prompt": "Which French term best fits the meaning “a salary” in an unfamiliar workplace or community situation?",
+        "answers": [
+          "un salaire"
+        ],
+        "explanation": "In this context the relevant expression is « un salaire ».",
+        "options": [
+          "un salaire",
+          "un objectif",
+          "une qualification"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q35",
+        "sourceStepId": "a2-phrases-a2-phrases-u5",
+        "prompt": "Which sentence correctly expresses this A2 communicative aim: “To learn this occupation…”?",
+        "answers": [
+          "Pour apprendre ce métier…"
+        ],
+        "explanation": "The expression « Pour apprendre ce métier… » is appropriate in the given situation.",
+        "options": [
+          "Si je suis libre, je participerai.",
+          "Pour apprendre ce métier…",
+          "J’aimerais recevoir des renseignements."
+        ]
+      },
+      {
+        "id": "fr-a2-final-q36",
+        "sourceStepId": "a2-reading-a2-r21",
+        "prompt": "What is the total price?",
+        "answers": [
+          "seize euros"
+        ],
+        "explanation": "In the independent final-exam source, the answer is: Une cliente achète deux objets recyclés à huit euros chacun.",
+        "options": [
+          "huit euros",
+          "vingt euros",
+          "seize euros"
+        ],
+        "context": "Une cliente achète deux objets recyclés à huit euros chacun."
+      },
+      {
+        "id": "fr-a2-final-q37",
+        "sourceStepId": "a2-reading-a2-r22",
+        "prompt": "What does the shop refuse?",
+        "answers": [
+          "les piles usagées"
+        ],
+        "explanation": "In the independent final-exam source, the answer is: Le magasin reprend les vieux téléphones mais refuse les piles usagées.",
+        "options": [
+          "les piles usagées",
+          "les téléphones",
+          "les ordinateurs"
+        ],
+        "context": "Le magasin reprend les vieux téléphones mais refuse les piles usagées."
+      },
+      {
+        "id": "fr-a2-final-q38",
+        "sourceStepId": "a2-grammar-a2-g16",
+        "prompt": "Je vais à l'atelier samedi et j'___ reste une heure.",
+        "answers": [
+          "y"
+        ],
+        "explanation": "A place/destination takes y.",
+        "options": [
+          "en",
+          "y",
+          "le"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q39",
+        "sourceStepId": "a2-grammar-a2-g18",
+        "prompt": "Il n'a ___ trouvé dans la boîte. (nothing)",
+        "answers": [
+          "rien"
+        ],
+        "explanation": "Rien = nothing.",
+        "options": [
+          "jamais",
+          "plus",
+          "rien"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q40",
+        "sourceStepId": "a2-vocab-a2-general-u6-1",
+        "prompt": "Which French term best fits the meaning “recycling” in an unfamiliar workplace or community situation?",
+        "answers": [
+          "le recyclage"
+        ],
+        "explanation": "In this context the relevant expression is « le recyclage ».",
+        "options": [
+          "le recyclage",
+          "une ressourcerie",
+          "un avis en ligne"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q41",
+        "sourceStepId": "a2-vocab-a2-general-u6-2",
+        "prompt": "Which French term best fits the meaning “a detailed listing” in an unfamiliar workplace or community situation?",
+        "answers": [
+          "une annonce détaillée"
+        ],
+        "explanation": "In this context the relevant expression is « une annonce détaillée ».",
+        "options": [
+          "un moteur de recherche",
+          "une annonce détaillée",
+          "réparer"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q42",
+        "sourceStepId": "a2-phrases-a2-phrases-u6",
+        "prompt": "Which sentence correctly expresses this A2 communicative aim: “This product is second-hand.”?",
+        "answers": [
+          "Ce produit est d’occasion."
+        ],
+        "explanation": "The expression « Ce produit est d’occasion. » is appropriate in the given situation.",
+        "options": [
+          "Est-ce qu’on peut le réparer ?",
+          "Je ne jette jamais cet objet.",
+          "Ce produit est d’occasion."
+        ]
+      },
+      {
+        "id": "fr-a2-final-q43",
+        "sourceStepId": "a2-reading-a2-r25",
+        "prompt": "What is the new start time?",
+        "answers": [
+          "dix-neuf heures"
+        ],
+        "explanation": "In the independent final-exam source, the answer is: La rencontre devait commencer à dix-huit heures ; elle débutera finalement à dix-neuf heures.",
+        "options": [
+          "dix-neuf heures",
+          "dix-huit heures",
+          "vingt heures"
+        ],
+        "context": "La rencontre devait commencer à dix-huit heures ; elle débutera finalement à dix-neuf heures."
+      },
+      {
+        "id": "fr-a2-final-q44",
+        "sourceStepId": "a2-reading-a2-r26",
+        "prompt": "What is the Belgian group preparing?",
+        "answers": [
+          "les légendes"
+        ],
+        "explanation": "In the independent final-exam source, the answer is: Le groupe québécois envoie les photos ; le groupe belge prépare les légendes.",
+        "options": [
+          "les photos",
+          "les légendes",
+          "les billets"
+        ],
+        "context": "Le groupe québécois envoie les photos ; le groupe belge prépare les légendes."
+      },
+      {
+        "id": "fr-a2-final-q45",
+        "sourceStepId": "a2-grammar-a2-g19",
+        "prompt": "Je ___ participer à cette rencontre, si possible. (polite)",
+        "answers": [
+          "voudrais"
+        ],
+        "explanation": "Je voudrais softens a request.",
+        "options": [
+          "veux",
+          "voudrai",
+          "voudrais"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q46",
+        "sourceStepId": "a2-grammar-a2-g21",
+        "prompt": "Le bus ne passe plus, ___ nous irons à pied. (result)",
+        "answers": [
+          "donc"
+        ],
+        "explanation": "Donc introduces the consequence.",
+        "options": [
+          "donc",
+          "parce que",
+          "pourtant"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q47",
+        "sourceStepId": "a2-vocab-a2-general-u7-1",
+        "prompt": "Which French term best fits the meaning “a collection/fundraiser” in an unfamiliar workplace or community situation?",
+        "answers": [
+          "une collecte"
+        ],
+        "explanation": "In this context the relevant expression is « une collecte ».",
+        "options": [
+          "une participation",
+          "une collecte",
+          "un échange culturel"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q48",
+        "sourceStepId": "a2-vocab-a2-general-u7-2",
+        "prompt": "Which French term best fits the meaning “a dialogue” in an unfamiliar workplace or community situation?",
+        "answers": [
+          "un dialogue"
+        ],
+        "explanation": "In this context the relevant expression is « un dialogue ».",
+        "options": [
+          "une proposition",
+          "un événement",
+          "un dialogue"
+        ]
+      },
+      {
+        "id": "fr-a2-final-q49",
+        "sourceStepId": "a2-phrases-a2-phrases-u7",
+        "prompt": "Which sentence correctly expresses this A2 communicative aim: “Nevertheless, the workshops are still taking place.”?",
+        "answers": [
+          "Pourtant, les ateliers sont maintenus."
+        ],
+        "explanation": "The expression « Pourtant, les ateliers sont maintenus. » is appropriate in the given situation.",
+        "options": [
+          "Pourtant, les ateliers sont maintenus.",
+          "Elle demande si vous êtes disponibles.",
+          "Donc, nous commencerons plus tard."
+        ]
+      },
+      {
+        "id": "fr-a2-final-q50",
+        "sourceStepId": "a2-grammar-a2-g03",
+        "prompt": "In a different customer-service situation, complete: « Il n'___ pas reçu votre dossier. »",
+        "answers": [
+          "a"
+        ],
+        "explanation": "The auxiliary avoir with il is a, placed between n' and pas."
+      },
+      {
+        "id": "fr-a2-final-q51",
+        "sourceStepId": "a2-grammar-a2-g04",
+        "prompt": "Complete the report about a woman: « Elle est ___ (partir) pour Lyon à huit heures. »",
+        "answers": [
+          "partie"
+        ],
+        "explanation": "With être, the participle agrees with a feminine singular subject."
+      },
+      {
+        "id": "fr-a2-final-q52",
+        "sourceStepId": "a2-grammar-a2-g09",
+        "prompt": "Complete the identifying clause: « Voici la personne ___ nous avons rencontrée lundi. »",
+        "answers": [
+          "que"
+        ],
+        "explanation": "The person is the direct object of avons rencontrée."
+      },
+      {
+        "id": "fr-a2-final-q53",
+        "sourceStepId": "a2-grammar-a2-g11",
+        "prompt": "Complete the pronoun reference: « J'ai vu vos documents, je ___ renverrai demain. »",
+        "answers": [
+          "les"
+        ],
+        "explanation": "A previously mentioned plural direct object is les."
+      },
+      {
+        "id": "fr-a2-final-q54",
+        "sourceStepId": "a2-grammar-a2-g13",
+        "prompt": "Complete the timetable prediction: « Nous ___ (être, future) prêts lundi. »",
+        "answers": [
+          "serons"
+        ],
+        "explanation": "The futur simple of être with nous is serons."
+      },
+      {
+        "id": "fr-a2-final-q55",
+        "sourceStepId": "a2-grammar-a2-g17",
+        "prompt": "Complete the place reference: « Tu vas au café réparation ? Oui, j'___ vais. »",
+        "answers": [
+          "y"
+        ],
+        "explanation": "Y replaces a previously mentioned place or destination."
+      },
+      {
+        "id": "fr-a2-final-q56",
+        "sourceStepId": "a2-grammar-a2-g19",
+        "prompt": "Complete the polite offer: « Je ___ (pouvoir, conditional) aider samedi. »",
+        "answers": [
+          "pourrais"
+        ],
+        "explanation": "Conditional of pouvoir with je is pourrais."
+      }
+    ]
+  }
+];

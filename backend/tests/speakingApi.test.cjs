@@ -15,20 +15,21 @@ test('guests can load French and English speaking exercises without scores', asy
         assert.equal(response.status, 200);
         const lessons = await response.json();
         assert.equal(lessons.filter(lesson => lesson.level === 'A1').length, language === 'fr' ? 28 : 12);
-        assert.equal(lessons.filter(lesson => lesson.level === 'A2').length, language === 'fr' ? 7 : 12);
+        assert.equal(lessons.filter(lesson => lesson.level === 'A2').length, language === 'fr' ? 28 : 12);
         assert.equal(lessons.filter(lesson => lesson.level === 'B1').length, language === 'fr' ? 7 : 12);
         assert.equal(lessons.filter(lesson => lesson.level === 'C1').length, language === 'fr' ? 7 : 12);
         assert.equal(lessons.filter(lesson => lesson.level === 'C2').length, language === 'fr' ? 7 : 12);
         if (language === 'fr') {
-            const a1 = lessons.filter(lesson => lesson.level === 'A1');
-            for (let unit = 1; unit <= 7; unit++) {
-                const unitLessons = a1.filter(lesson => lesson.unit === unit);
-                assert.equal(unitLessons.filter(lesson => lesson.taskRecordingSeconds === 120).length, 1);
-                assert.equal(unitLessons.filter(lesson => lesson.listeningQuestions?.length === 1).length, 3);
+            for (const [level, seconds] of [['A1', 120], ['A2', 180]]) {
+                for (let unit = 1; unit <= 7; unit++) {
+                    const unitLessons = lessons.filter(lesson => lesson.level === level && lesson.unit === unit);
+                    assert.equal(unitLessons.filter(lesson => lesson.taskRecordingSeconds === seconds).length, 1);
+                    assert.equal(unitLessons.filter(lesson => lesson.listeningQuestions?.length === 1).length, 3);
+                }
             }
         }
         for (const lesson of lessons) {
-            assert(lesson.phrases.length >= (language === 'fr' && lesson.level !== 'A1' ? 4 : 1));
+            assert(lesson.phrases.length >= (language === 'fr' && lesson.level !== 'A1' && !lesson.listeningQuestions ? 4 : 1));
             assert.equal(lesson.rating, undefined);
             assert(lesson.phrases.every(phrase => phrase.text && phrase.translation));
         }

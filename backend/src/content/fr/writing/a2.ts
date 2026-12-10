@@ -1,13 +1,122 @@
 import type { WritingLesson } from '../../../types/writing';
-
 export const frenchWritingLessonsA2: WritingLesson[] = [
-    { id: "a2-decrire-ma-semaine", targetLanguage: 'fr', level: 'A2', unit: 1, title: "My Weekly Routine", prompt: "Describe your typical week, explain one habit you have changed, and say how long you have followed your new routine.", suggestedWords: { min: 60, max: 100 }, learningObjectives: ["Describe repeated routines in the present", "Use depuis or ça fait… que", "Link ideas with simple time expressions"] },
-    { id: "a2-un-evenement-memorable", targetLanguage: 'fr', level: 'A2', unit: 2, title: "A Memorable Event", prompt: "Write to a friend about a memorable day. Explain what happened, in what order, who was there and how you felt.", suggestedWords: { min: 60, max: 100 }, learningObjectives: ["Use passé composé for finished events", "Sequence actions with connectors", "Express a personal reaction"] },
-    { id: "a2-courriel-de-vacances", targetLanguage: 'fr', level: 'A2', unit: 3, title: "A Holiday Email", prompt: "Write an email describing a recent trip. Set the scene, recount activities and mention a problem or unexpected discovery.", suggestedWords: { min: 60, max: 100 }, learningObjectives: ["Distinguish background and completed events", "Describe a past journey", "Organize a short account"] },
-    { id: "a2-courriel-de-reclamation", targetLanguage: 'fr', level: 'A2', unit: 4, title: "A Simple Complaint Email", prompt: "Write to a shop about an incorrect or delayed purchase. State your order, explain the problem and request a solution politely.", suggestedWords: { min: 60, max: 100 }, learningObjectives: ["Explain an everyday issue clearly", "Make a polite conditional request", "Use object pronouns when helpful"] },
-    { id: "a2-invitation-et-reponse", targetLanguage: 'fr', level: 'A2', unit: 5, title: "An Invitation and a Reply", prompt: "Invite a friend to a celebration, give the necessary details, then write a short reply accepting or refusing with a reason.", suggestedWords: { min: 60, max: 100 }, learningObjectives: ["Invite and reply politely", "Propose a time and place", "Provide simple explanations"] },
-    { id: "a2-demande-information-formation", targetLanguage: 'fr', level: 'A2', unit: 6, title: "Training Information Request", prompt: "Write to a training center. Introduce your situation, explain why the training interests you and ask about dates, price and registration.", suggestedWords: { min: 60, max: 100 }, learningObjectives: ["Introduce education or work experience", "Ask specific questions formally", "Use linked sentences"] },
-    { id: "a2-proposer-activite", targetLanguage: 'fr', level: 'A2', unit: 7, title: "Suggest a Cultural Activity", prompt: "Write a message suggesting a film, festival or excursion. Give a reason for your choice, a proposed date and a plan if the weather changes.", suggestedWords: { min: 60, max: 100 }, learningObjectives: ["Express and justify a simple opinion", "Use future forms", "Use si + present to describe realistic conditions"] },
+  {
+    "id": "a2-writing-u1",
+    "targetLanguage": "fr",
+    "level": "A2",
+    "unit": 1,
+    "title": "Writing task 1: Des nouvelles et des changements",
+    "prompt": "Write to an old classmate explaining a change of plans and what happened. Include a clear sequence, one apology and a new arrangement.",
+    "suggestedWords": {
+      "min": 55,
+      "max": 75
+    },
+    "learningObjectives": [
+      "Tell someone what happened recently, exchange news, ask follow-up questions and explain a change of plans.",
+      "Use cohesive A2 French sentences, audience-appropriate register and clear organisation.",
+      "Self-check verb tense, noun agreement and punctuation before submitting."
+    ]
+  },
+  {
+    "id": "a2-writing-u2",
+    "targetLanguage": "fr",
+    "level": "A2",
+    "unit": 2,
+    "title": "Writing task 2: Voyages, souvenirs et expériences",
+    "prompt": "Write a travel account for a friend using the imperfect to set a scene and the compound past for at least three events.",
+    "suggestedWords": {
+      "min": 65,
+      "max": 85
+    },
+    "learningObjectives": [
+      "Relate a trip, recall a familiar setting, describe past habits, and contrast an event with its circumstances.",
+      "Use cohesive A2 French sentences, audience-appropriate register and clear organisation.",
+      "Self-check verb tense, noun agreement and punctuation before submitting."
+    ]
+  },
+  {
+    "id": "a2-writing-u3",
+    "targetLanguage": "fr",
+    "level": "A2",
+    "unit": 3,
+    "title": "Writing task 3: Choisir son logement et son quartier",
+    "prompt": "Write a housing enquiry to an agent, compare the two options and give two specific reasons for your preference.",
+    "suggestedWords": {
+      "min": 65,
+      "max": 90
+    },
+    "learningObjectives": [
+      "Compare accommodations, give preferences with reasons, identify people and places, and negotiate simple shared-living arrangements.",
+      "Use cohesive A2 French sentences, audience-appropriate register and clear organisation.",
+      "Self-check verb tense, noun agreement and punctuation before submitting."
+    ]
+  },
+  {
+    "id": "a2-writing-u4",
+    "targetLanguage": "fr",
+    "level": "A2",
+    "unit": 4,
+    "title": "Writing task 4: Prendre soin de soi et régler un problème",
+    "prompt": "Write a polite problem-solving message to a service office. Explain the issue, mention the document, request a solution and close politely.",
+    "suggestedWords": {
+      "min": 65,
+      "max": 90
+    },
+    "learningObjectives": [
+      "Explain a problem or symptom, follow advice and instructions, refer to people and objects, and complete a routine service interaction.",
+      "Use cohesive A2 French sentences, audience-appropriate register and clear organisation.",
+      "Self-check verb tense, noun agreement and punctuation before submitting."
+    ]
+  },
+  {
+    "id": "a2-writing-u5",
+    "targetLanguage": "fr",
+    "level": "A2",
+    "unit": 5,
+    "title": "Writing task 5: Apprendre, travailler et préparer l’avenir",
+    "prompt": "Request information about a training opportunity: motivation, availability, goal and two practical questions.",
+    "suggestedWords": {
+      "min": 70,
+      "max": 95
+    },
+    "learningObjectives": [
+      "Describe a course or job project, explain conditions, predict simple future events and express needs or purposes.",
+      "Use cohesive A2 French sentences, audience-appropriate register and clear organisation.",
+      "Self-check verb tense, noun agreement and punctuation before submitting."
+    ]
+  },
+  {
+    "id": "a2-writing-u6",
+    "targetLanguage": "fr",
+    "level": "A2",
+    "unit": 6,
+    "title": "Writing task 6: Consommer, s’informer et agir au quotidien",
+    "prompt": "Write a practical recommendation of a repair or second-hand option, including a reason, a comparison and a limit.",
+    "suggestedWords": {
+      "min": 70,
+      "max": 95
+    },
+    "learningObjectives": [
+      "Discuss quantities and habits, refer back to places and previously mentioned goods, and explain what has changed.",
+      "Use cohesive A2 French sentences, audience-appropriate register and clear organisation.",
+      "Self-check verb tense, noun agreement and punctuation before submitting."
+    ]
+  },
+  {
+    "id": "a2-writing-u7",
+    "targetLanguage": "fr",
+    "level": "A2",
+    "unit": 7,
+    "title": "Writing task 7: Participer à la vie sociale et francophone",
+    "prompt": "Write to club members about an event change, relay another member’s information, explain a cause and summarize actions.",
+    "suggestedWords": {
+      "min": 70,
+      "max": 95
+    },
+    "learningObjectives": [
+      "Make polite suggestions, relay simple messages, explain reasons and consequences, and complete a short connected interaction.",
+      "Use cohesive A2 French sentences, audience-appropriate register and clear organisation.",
+      "Self-check verb tense, noun agreement and punctuation before submitting."
+    ]
+  }
 ];
-
-export const frenchWritingLessons = frenchWritingLessonsA2;
