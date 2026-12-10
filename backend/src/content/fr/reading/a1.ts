@@ -1,317 +1,436 @@
 import type { ReadingPassage } from '../../../types/lectures/reading';
 
 export const readingA1: ReadingPassage[] = [
-    {
-        level: 'A1', unit: 1,
-        moduleId: 'a1-bonjour-je-mappelle-marie',
-        title: 'Bonjour, je m’appelle Marie',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'Bonjour ! Je m’appelle Marie. J’ai vingt-six ans et je suis française. J’habite à Toulouse, dans le sud de la France. Je travaille dans une petite agence de voyages.',
-            'Je parle français et anglais. J’apprends aussi l’espagnol. J’aime les langues, les voyages et la musique. Le week-end, j’aime aller au cinéma ou boire un café avec mes amis.',
-            'J’habite avec mon chat, Oscar, dans un petit appartement. Ma famille habite à Bordeaux. Je téléphone souvent à mes parents et je vais les voir une fois par mois.',
-        ],
-    },
-    {
-        level: 'A1', unit: 1,
-        moduleId: 'a1-une-nouvelle-collegue',
-        title: 'Une Nouvelle Collègue',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'Ce matin, Léa arrive dans son nouveau bureau. C’est son premier jour de travail. Une femme vient vers elle et sourit. « Bonjour ! Tu es Léa ? Moi, c’est Sarah. Bienvenue ! »',
-            'Léa répond : « Bonjour Sarah, enchantée ! » Sarah travaille dans l’entreprise depuis trois ans. Elle montre le bureau à Léa et présente les autres personnes de l’équipe.',
-            'À midi, Sarah propose de déjeuner ensemble. « Il y a un bon restaurant à côté du bureau. Tu veux venir ? » Léa accepte. Elle est contente de connaître sa nouvelle collègue.',
-        ],
-    },
-    {
-        level: 'A1', unit: 1,
-        moduleId: 'a1-mon-ami-thomas',
-        title: 'Mon Ami Thomas',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'Thomas est mon ami. Il a vingt-neuf ans et il habite à Nantes. Il est grand, il a les cheveux bruns et les yeux marron. Il est calme et très drôle.',
-            'Thomas travaille dans une librairie au centre-ville. Il adore les livres et il lit beaucoup. Il aime aussi cuisiner, faire du vélo et écouter de la musique.',
-            'Nous nous voyons souvent le samedi. Nous allons parfois au restaurant ou nous faisons une promenade. Avec Thomas, je passe toujours un bon moment.',
-        ],
-    },
-    {
-        level: 'A1', unit: 1,
-        moduleId: 'a1-la-famille-martin',
-        title: 'La Famille Martin',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'Je m’appelle Marie Martin. J’ai trente-cinq ans et j’habite à Lyon avec ma famille. Mon mari s’appelle Thomas. Il a trente-huit ans. Il est médecin. Il travaille à l’hôpital tous les jours. C’est un homme très gentil.',
-            'Nous avons deux enfants. Notre fils s’appelle Léo. Il a huit ans. Il aime le football et les jeux vidéo. Notre fille s’appelle Emma. Elle a cinq ans. Elle aime dessiner et chanter. Les enfants vont à l’école près de chez nous.',
-            'Notre appartement est grand et confortable. Il y a quatre chambres, un salon, une cuisine et une salle de bain. Nous avons aussi un petit jardin. Le week-end, nous aimons manger ensemble et faire des promenades dans le parc. Ma famille est ma grande joie !',
-        ],
-    },
-    {
-        level: 'A1', unit: 2,
-        moduleId: 'a1-une-journee-typique',
-        title: 'Une Journée Typique',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'Je m’appelle Lucas. J’ai onze ans et je vais au collège. Ma journée typique commence à sept heures. Je me lève, je prends une douche et je m’habille. Ensuite, je mange mon petit-déjeuner : du pain avec du beurre et un verre de jus d’orange.',
-            'À huit heures, je prends le bus pour aller à l’école. Les cours commencent à huit heures et demie. J’ai cours de français, de maths et d’anglais le matin. À midi, je mange à la cantine avec mes amis. L’après-midi, j’ai cours de sport et de sciences.',
-            'À cinq heures, je rentre à la maison. Je fais mes devoirs pendant une heure. Après, je joue avec mon chien ou je regarde la télévision. À sept heures et demie, nous dînons en famille. Je me couche à neuf heures et demie. C’est ma journée normale !',
-        ],
-    },
-    {
-        level: 'A1', unit: 2,
-        moduleId: 'a1-le-samedi-de-sophie',
-        title: 'Le Samedi de Sophie',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'Le samedi, Sophie ne travaille pas. Elle se lève vers neuf heures et prend son petit-déjeuner tranquillement. Elle boit du café et mange du pain avec de la confiture.',
-            'Le matin, elle fait quelques courses dans son quartier. Ensuite, elle rentre chez elle et prépare le déjeuner. L’après-midi, elle retrouve souvent une amie en ville.',
-            'Le soir, Sophie aime rester à la maison. Elle prépare quelque chose à manger, regarde un film ou lit un livre. Pour elle, le samedi est une journée simple et agréable.',
-        ],
-    },
-    {
-        level: 'A1', unit: 2,
-        moduleId: 'a1-une-journee-au-travail',
-        title: 'Une Journée au Travail',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'Nicolas travaille dans un hôtel à Nice. Il commence à neuf heures du matin. Quand il arrive, il ouvre son ordinateur et regarde les réservations de la journée.',
-            'Il accueille les clients, répond au téléphone et donne des informations sur la ville. Il parle français avec ses collègues et souvent anglais avec les touristes.',
-            'À midi, Nicolas déjeune avec deux collègues. Il termine son travail à dix-sept heures. Après le travail, il rentre chez lui en tramway.',
-        ],
-    },
-    {
-        level: 'A1', unit: 2,
-        moduleId: 'a1-apres-le-travail',
-        title: 'Après le Travail',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'Il est dix-huit heures. Amélie quitte son bureau et retrouve son amie Inès devant une station de métro. Elles travaillent toutes les deux dans le centre de Paris.',
-            '« Tu veux prendre un verre ? » demande Inès. Amélie accepte. Elles vont dans un petit café et parlent de leur journée. Inès commande un thé et Amélie prend un jus de fruit.',
-            'Vers dix-neuf heures trente, elles se disent au revoir. Amélie rentre chez elle, prépare son dîner et écoute un peu de musique avant de dormir.',
-        ],
-    },
-    {
-        level: 'A1', unit: 3,
-        moduleId: 'a1-mon-appartement',
-        title: 'Mon Appartement',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'J’habite dans un appartement à Montpellier. Il n’est pas très grand, mais il est lumineux et confortable. Il y a un salon, une chambre, une cuisine et une salle de bain.',
-            'Dans le salon, il y a un canapé, une petite table et une bibliothèque. J’aime beaucoup cette pièce parce qu’il y a une grande fenêtre.',
-            'Ma chambre est à côté du salon. La cuisine est petite, mais je cuisine souvent. Mon appartement n’est pas parfait, mais je me sens bien chez moi.',
-        ],
-    },
-    {
-        level: 'A1', unit: 3,
-        moduleId: 'a1-chez-mes-parents',
-        title: 'Chez Mes Parents',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'Mes parents habitent dans une maison près de Rennes. Je vais chez eux environ deux fois par mois. Leur maison est dans une rue calme avec beaucoup d’arbres.',
-            'Au rez-de-chaussée, il y a une cuisine, un salon et une salle à manger. À l’étage, il y a trois chambres et une salle de bain.',
-            'Derrière la maison, mes parents ont un jardin. Mon père aime y travailler et ma mère aime prendre son café sur la terrasse quand il fait beau.',
-        ],
-    },
-    {
-        level: 'A1', unit: 3,
-        moduleId: 'a1-mon-quartier',
-        title: 'Mon Quartier',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'J’habite dans un quartier animé de Strasbourg. Ma rue est près du centre-ville. Il y a beaucoup de magasins, de cafés et de restaurants.',
-            'À côté de mon immeuble, il y a une boulangerie. En face, il y a une pharmacie. Le supermarché est à cinq minutes à pied et la station de tramway est au bout de la rue.',
-            'J’aime mon quartier parce que je peux presque tout faire à pied. Le dimanche, je vais souvent au parc avec des amis. C’est un quartier pratique et agréable.',
-        ],
-    },
-    {
-        level: 'A1', unit: 3,
-        moduleId: 'a1-une-promenade-dans-le-quartier',
-        title: 'Une Promenade dans le Quartier',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'Paul vient rendre visite à son amie Nora. Il ne connaît pas encore son quartier. Après le déjeuner, Nora lui propose de faire une promenade.',
-            'Ils sortent de l’immeuble et tournent à droite. Nora montre la boulangerie, la poste et son café préféré. Un peu plus loin, ils passent devant une petite place avec une fontaine.',
-            'Ils continuent jusqu’au parc. Beaucoup de personnes sont dehors : des enfants jouent et des gens promènent leur chien. Paul trouve le quartier très agréable.',
-        ],
-    },
-    {
-        level: 'A1', unit: 4,
-        moduleId: 'a1-au-cafe',
-        title: 'Au Café de la Paix',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'Marie et Thomas entrent dans un café. Il y a une table libre près de la fenêtre. Le serveur arrive. « Bonjour ! Vous désirez ? » demande-t-il. Marie répond : « Je voudrais un café au lait, s’il vous plaît. » Thomas dit : « Et moi, je prends un chocolat chaud. »',
-            'Le serveur apporte les boissons. Thomas goûte son chocolat chaud. « C’est délicieux ! » dit-il. Marie regarde la carte. « Vous avez des croissants ? » demande-t-elle. « Oui, bien sûr », répond le serveur. « Alors un croissant pour moi, s’il vous plaît. »',
-            'Ils parlent pendant une heure. Dehors, il pleut. À l’intérieur, il fait chaud et c’est très agréable. Marie aime beaucoup ce café. Elle habite dans le quartier et elle vient ici chaque semaine.',
-            'À la fin, Thomas appelle le serveur. « L’addition, s’il vous plaît. » Le serveur apporte l’addition. « C’est douze euros, monsieur. » « Service compris ? » demande Thomas. « Oui, monsieur. » Ils paient et quittent le café. « À bientôt ! » dit le serveur.',
-        ],
-    },
-    {
-        level: 'A1', unit: 4,
-        moduleId: 'a1-au-marche',
-        title: 'Au Marché',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'Le samedi matin, Sophie va au marché. Il y a beaucoup de légumes, de fruits et de fromages. Sophie parle avec le marchand de légumes.',
-            '— Bonjour ! Je voudrais des tomates, s’il vous plaît. C’est combien ?\n— Bonjour madame ! Les tomates, c’est deux euros le kilo. Vous en voulez combien ?\n— Un kilo, s’il vous plaît. Et les carottes ?\n— Un euro cinquante le kilo, madame.\n— Très bien. Je prends aussi un kilo de carottes. Ça fait combien en tout ?\n— Ça fait trois euros cinquante, s’il vous plaît.',
-            'Sophie donne quatre euros au marchand. Il lui rend cinquante centimes de monnaie. « Merci, au revoir ! » dit Sophie. « Bonne journée, madame ! » répond le marchand. Sophie continue sa promenade au marché. Elle achète aussi du pain et des pommes. Elle adore le marché du samedi !',
-        ],
-    },
-    {
-        level: 'A1', unit: 4,
-        moduleId: 'a1-a-la-boulangerie',
-        title: 'À la Boulangerie',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'Il est huit heures du matin et Julien entre dans la boulangerie près de chez lui. Il y a déjà trois personnes devant lui.',
-            'Quand c’est son tour, la boulangère demande : « Bonjour monsieur, qu’est-ce que vous désirez ? » Julien répond : « Une baguette et deux croissants, s’il vous plaît. »',
-            '« Ce sera quatre euros vingt », dit la boulangère. Julien paie et prend son sac. « Merci, bonne journée ! » dit-il. « Merci, à vous aussi ! » répond la boulangère.',
-        ],
-    },
-    {
-        level: 'A1', unit: 4,
-        moduleId: 'a1-au-restaurant',
-        title: 'Au Restaurant',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'Ce soir, Ana et Karim dînent dans un petit restaurant. Le serveur leur apporte la carte. Ana regarde les plats et Karim regarde les boissons.',
-            '« Pour moi, une salade et le poulet, s’il vous plaît », dit Ana. Karim choisit le poisson avec du riz. Ils commandent aussi une bouteille d’eau.',
-            'Après le repas, le serveur demande : « Vous désirez un dessert ? » Ana prend une glace. Karim préfère un café. Ils demandent ensuite l’addition et paient avant de partir.',
-        ],
-    },
-    {
-        level: 'A1', unit: 5,
-        moduleId: 'a1-jaime-le-sport',
-        title: 'J’aime le Sport',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'Je m’appelle Hugo et j’adore le sport. Je joue au football avec mes amis le mercredi soir et je vais courir le dimanche matin.',
-            'Ma sœur préfère la natation. Elle va à la piscine deux fois par semaine. Mon père, lui, aime regarder le rugby à la télévision, mais il ne fait pas beaucoup de sport.',
-            'En été, nous faisons parfois du vélo ensemble. Pour moi, le sport est une bonne façon de passer du temps avec les autres et de sortir de la maison.',
-        ],
-    },
-    {
-        level: 'A1', unit: 5,
-        moduleId: 'a1-on-va-au-cinema',
-        title: 'On Va au Cinéma ?',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'Vendredi après-midi, Chloé envoie un message à son ami Maxime. « Tu fais quoi ce soir ? Il y a un nouveau film au cinéma. Tu veux venir ? »',
-            'Maxime répond : « Oui, bonne idée ! Le film commence à quelle heure ? » Chloé regarde les horaires. Il y a une séance à dix-neuf heures trente.',
-            'Ils décident de se retrouver devant le cinéma à dix-neuf heures. Après le film, ils vont manger quelque chose ensemble.',
-        ],
-    },
-    {
-        level: 'A1', unit: 5,
-        moduleId: 'a1-une-soiree-entre-amis',
-        title: 'Une Soirée Entre Amis',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'Samedi soir, Émilie invite quatre amis chez elle. Ses amis arrivent vers vingt heures. Ils apportent des boissons et un gâteau au chocolat.',
-            'Émilie prépare des pizzas et une grande salade. Tout le monde mange dans le salon. Ils parlent de leur travail, de leurs vacances et de leurs projets.',
-            'Après le dîner, ils écoutent de la musique et jouent à un jeu. La soirée se termine vers minuit. Émilie est fatiguée, mais très contente.',
-        ],
-    },
-    {
-        level: 'A1', unit: 5,
-        moduleId: 'a1-tu-viens-samedi',
-        title: 'Tu Viens Samedi ?',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'Emma téléphone à son frère Léo. « Samedi, je fais un petit repas à la maison. Tu veux venir ? » Léo demande qui vient au repas.',
-            'Emma invite aussi leurs cousins Camille et Nathan. Elle propose de commencer vers midi. Léo accepte, mais il explique qu’il doit partir vers seize heures.',
-            '« Pas de problème », répond Emma. « Tu peux apporter du pain ? » Léo accepte. Ils se disent au revoir et Emma continue de préparer son déjeuner de samedi.',
-        ],
-    },
-    {
-        level: 'A1', unit: 6,
-        moduleId: 'a1-je-vais-au-travail',
-        title: 'Je Vais au Travail',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'Chaque matin, Salomé quitte son appartement à sept heures quarante-cinq. Son bureau est dans un autre quartier de la ville.',
-            'Elle marche cinq minutes jusqu’à l’arrêt de bus. Elle prend le bus numéro douze et descend près de la gare. Ensuite, elle marche encore quelques minutes.',
-            'Quand il fait beau, Salomé va parfois au travail à vélo. C’est un peu plus long, mais elle préfère le vélo au bus.',
-        ],
-    },
-    {
-        level: 'A1', unit: 6,
-        moduleId: 'a1-ou-est-la-gare',
-        title: 'Où Est la Gare ?',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'David est en vacances à Tours. Il veut aller à la gare, mais il ne connaît pas bien la ville. Il demande de l’aide à une femme dans la rue.',
-            '« Excusez-moi madame, où est la gare, s’il vous plaît ? » La femme répond : « Continuez tout droit jusqu’au feu, puis tournez à gauche. La gare est en face de l’hôtel. »',
-            'David la remercie et suit ses indications. Après quelques minutes, il voit la gare. Il regarde l’heure : il a encore vingt minutes avant son train.',
-        ],
-    },
-    {
-        level: 'A1', unit: 6,
-        moduleId: 'a1-a-la-gare',
-        title: 'À la Gare',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'Julie arrive à la gare de Lille. Elle veut prendre le train pour Paris. Elle regarde le grand écran pour trouver son train et son quai.',
-            'Son train part à quatorze heures dix du quai six. Julie a un peu de temps, alors elle achète une bouteille d’eau et un sandwich.',
-            'À quatorze heures, elle va sur le quai. Elle trouve sa voiture et sa place près de la fenêtre. Quelques minutes plus tard, le train part.',
-        ],
-    },
-    {
-        level: 'A1', unit: 6,
-        moduleId: 'a1-un-week-end-a-lyon',
-        title: 'Un Week-end à Lyon',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'Manon et Alex vont passer le week-end à Lyon. Ils partent samedi matin en train et arrivent vers dix heures. Leur hôtel est près du centre-ville.',
-            'Le samedi, ils veulent visiter la vieille ville, déjeuner dans un restaurant et se promener près de la rivière. Le soir, ils vont retrouver une amie qui habite à Lyon.',
-            'Le dimanche matin, ils vont au marché puis dans un parc. Leur train de retour part à dix-huit heures. Le week-end est court, mais leur programme est bien rempli.',
-        ],
-    },
-    {
-        level: 'A1', unit: 7,
-        moduleId: 'a1-une-journee-a-marseille',
-        title: 'Une Journée à Marseille',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'Laura habite à Aix-en-Provence et passe la journée à Marseille avec son amie Zoé. Elles arrivent le matin en train et commencent leur journée près du Vieux-Port.',
-            'Elles marchent près de l’eau et s’arrêtent dans un café. Laura prend un café et Zoé commande un jus d’orange. Ensuite, elles visitent quelques rues du centre et entrent dans plusieurs petites boutiques.',
-            'À midi, elles déjeunent dans un restaurant. Après le repas, elles prennent un bus pour aller près de la mer. Il fait beau et elles restent dehors une grande partie de l’après-midi.',
-            'En fin de journée, Laura et Zoé retournent à la gare. Elles sont fatiguées, mais elles sont contentes de leur journée.',
-        ],
-    },
-    {
-        level: 'A1', unit: 7,
-        moduleId: 'a1-une-visite-chez-des-amis',
-        title: 'Une Visite Chez des Amis',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'Dimanche, Mehdi et Claire vont déjeuner chez leurs amis Pauline et Victor. Ils habitent dans une maison à trente minutes de la ville.',
-            'Quand Mehdi et Claire arrivent, Pauline prépare encore le repas. Victor leur montre la maison et le jardin. Leur nouveau chien court partout et veut jouer avec tout le monde.',
-            'Ils déjeunent ensemble sur la terrasse. Pauline prépare du poulet avec des légumes et Claire apporte un gâteau. Après le repas, ils prennent un café et parlent de leurs prochaines vacances.',
-            'Vers dix-sept heures, Mehdi et Claire rentrent chez eux. Avant de partir, ils invitent Pauline et Victor à venir dîner chez eux le mois prochain.',
-        ],
-    },
-    {
-        level: 'A1', unit: 7,
-        moduleId: 'a1-mes-premieres-semaines-en-france',
-        title: 'Mes Premières Semaines en France',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'Je m’appelle Sofia et je viens du Portugal. Maintenant, j’habite à Bordeaux parce que j’étudie le français. Je partage un appartement avec une étudiante française qui s’appelle Louise.',
-            'Le matin, je vais à mon cours de français en tramway. J’étudie avec des personnes de plusieurs pays. Après les cours, nous déjeunons parfois ensemble dans un café près de l’école.',
-            'Au début, parler français est difficile pour moi. Dans les magasins ou au restaurant, les personnes parlent parfois trop vite. Mais chaque jour, je comprends un peu plus.',
-            'J’aime beaucoup ma nouvelle ville. Le week-end, Louise me montre différents quartiers et je rencontre ses amis. Je suis loin de ma famille, mais je suis contente de vivre cette nouvelle expérience.',
-        ],
-    },
-    {
-        level: 'A1', unit: 7,
-        moduleId: 'a1-un-week-end-a-la-campagne',
-        title: 'Un Week-end à la Campagne',
-        source: 'Texte original — niveau A1',
-        paragraphs: [
-            'Vendredi soir, Adrien quitte la ville avec deux amis pour passer le week-end à la campagne. Ils vont dans la maison des parents de son amie Louise. La maison est petite, mais elle a un grand jardin.',
-            'Le samedi matin, ils prennent un long petit-déjeuner puis vont faire une promenade. À midi, ils achètent du pain, du fromage et des légumes dans un village voisin.',
-            'L’après-midi, Adrien lit dans le jardin pendant que ses amis jouent aux cartes. Le soir, ils préparent le dîner ensemble et mangent dehors.',
-            'Le dimanche, ils se lèvent tard et profitent encore un peu du calme. Ils retournent en ville dans l’après-midi. Adrien aime la ville, mais il trouve aussi agréable de passer quelques jours à la campagne.',
-        ],
-    },
+  {
+    "level": "A1",
+    "unit": 1,
+    "moduleId": "a1-r01",
+    "title": "Welcome to the neighbourhood centre",
+    "source": "Original A1 dialogue — course-authored",
+    "paragraphs": [
+      "LINA: Bonjour, madame. Je suis Lina. Et vous ?",
+      "CLAIRE: Bonjour ! Moi, je suis Claire. Vous êtes nouvelle ici ?",
+      "LINA: Oui. Je suis anglaise. Et lui, c’est mon ami Sami. Il est marocain.",
+      "CLAIRE: Enchantée ! Nous sommes les bénévoles du centre. Voici Ana et Paul. Ils sont français.",
+      "LINA: Merci, Claire. Le centre est très agréable.",
+      "CLAIRE: Bienvenue, Lina et Sami !"
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 1,
+    "moduleId": "a1-r02",
+    "title": "An enrolment card",
+    "source": "Original A1 form and information exchange — course-authored",
+    "paragraphs": [
+      "ATELIER DE FRANÇAIS — FICHE D’INSCRIPTION",
+      "Nom : Diallo. Prénom : Awa. Âge : vingt-trois ans. Nationalité : sénégalaise. Ville : Rennes.",
+      "— Bonjour, Awa. Vous avez une adresse électronique ?",
+      "— Oui, j’ai une adresse : awa@example.fr.",
+      "— Et un numéro de téléphone ?",
+      "— Oui : zéro six, douze, trente, quarante, cinquante.",
+      "— Très bien. Vous avez votre carte ?",
+      "— Oui, la voici. Merci !"
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 1,
+    "moduleId": "a1-r03",
+    "title": "A note for new learners",
+    "source": "Original A1 classroom notice — course-authored",
+    "paragraphs": [
+      "BIENVENUE DANS LA SALLE 4",
+      "Sur la table : un dictionnaire et une feuille. Près de la fenêtre : des livres et des stylos.",
+      "Le professeur est dans la salle. Les étudiants sont à la porte.",
+      "Merci de prendre une feuille. Les cours commencent à neuf heures.",
+      "Une question ? Le professeur est disponible après le cours.",
+      "Bonne journée et bon travail !"
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 1,
+    "moduleId": "a1-r04",
+    "title": "A first message to a classmate",
+    "source": "Original A1 friendly email — course-authored",
+    "paragraphs": [
+      "Salut Maya !",
+      "Je suis Ben, le nouvel étudiant du cours de français. J’ai vingt ans et j’habite à Lille. Ma sœur est aussi étudiante, mais elle habite à Lyon.",
+      "Le cours est intéressant. Il y a dix personnes dans notre groupe. Le professeur s’appelle Olivier.",
+      "Tu es libre vendredi après le cours ? Nous pouvons prendre un café.",
+      "À bientôt,",
+      "Ben"
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 2,
+    "moduleId": "a1-r05",
+    "title": "Three volunteers at the association",
+    "source": "Original A1 newsletter profiles — course-authored",
+    "paragraphs": [
+      "À l’association, Nadia parle français et arabe. Elle travaille à la bibliothèque et elle aide les nouveaux étudiants.",
+      "Luc et Emma habitent à Nantes. Luc étudie l’histoire. Emma prépare des repas pour les voisins.",
+      "Le samedi, ils organisent un atelier. Nadia explique les activités, Luc apporte les livres et Emma accueille les personnes.",
+      "Tous les trois aiment rencontrer de nouvelles personnes."
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 2,
+    "moduleId": "a1-r06",
+    "title": "Whose bag is this?",
+    "source": "Original A1 family group chat — course-authored",
+    "paragraphs": [
+      "LÉO : Salut ! Mon sac est chez toi, Inès ?",
+      "INÈS : Oui, ton sac est dans ma chambre. Et tes clés sont sur la table.",
+      "LÉO : Merci ! Notre mère cherche aussi son téléphone.",
+      "INÈS : Son téléphone est dans le salon. Nos parents arrivent à six heures.",
+      "LÉO : Parfait. Je passe après mon travail.",
+      "INÈS : À tout à l’heure !"
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 2,
+    "moduleId": "a1-r07",
+    "title": "Meet the neighbours",
+    "source": "Original A1 portrait notices — course-authored",
+    "paragraphs": [
+      "Dans notre immeuble, il y a des voisins très différents.",
+      "Au premier étage, Farah est une jeune photographe. Elle est curieuse et souriante. Elle porte souvent une veste bleue.",
+      "Au deuxième étage, Hugo est un grand monsieur calme. Il travaille dans une petite librairie.",
+      "Au troisième étage, les deux étudiantes sont sportives. Elles ont un petit chien blanc.",
+      "Tout le monde se retrouve dans la cour le dimanche."
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 2,
+    "moduleId": "a1-r08",
+    "title": "A language-exchange partner",
+    "source": "Original A1 classified advertisement — course-authored",
+    "paragraphs": [
+      "RECHERCHE : PARTENAIRE POUR PARLER FRANÇAIS",
+      "Je suis Daniel. Je suis canadien et j’habite à Angers. Je parle anglais et un peu français.",
+      "J’aime les promenades et les films. Je cherche une personne patiente pour parler une heure par semaine.",
+      "Ma compagne parle aussi français. Nous aimons recevoir des amis le dimanche.",
+      "Écrivez-moi un message si vous êtes disponible le mercredi."
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 3,
+    "moduleId": "a1-r09",
+    "title": "Wednesday at the community centre",
+    "source": "Original A1 timetable — course-authored",
+    "paragraphs": [
+      "CENTRE CULTUREL — MERCREDI",
+      "09 h 00 : accueil des familles.",
+      "10 h 15 : atelier de dessin.",
+      "12 h 30 : pause déjeuner.",
+      "14 h 00 : conversation en français.",
+      "16 h 45 : musique pour enfants.",
+      "Le centre est ouvert du lundi au vendredi. Il est fermé le samedi et le dimanche.",
+      "Pour les inscriptions, téléphonez avant dix-sept heures."
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 3,
+    "moduleId": "a1-r10",
+    "title": "Not free on Thursday",
+    "source": "Original A1 text message exchange — course-authored",
+    "paragraphs": [
+      "JULIE : Bonjour Rémi ! Tu travailles jeudi ?",
+      "RÉMI : Non, je ne travaille pas jeudi, mais je ne suis pas libre le matin.",
+      "JULIE : Tu veux déjeuner à midi ?",
+      "RÉMI : Désolé, je ne peux pas. Je garde ma nièce jusqu’à treize heures.",
+      "JULIE : Et à quinze heures ?",
+      "RÉMI : Oui, parfait ! Nous pouvons nous retrouver devant le musée.",
+      "JULIE : D’accord, à jeudi !"
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 3,
+    "moduleId": "a1-r11",
+    "title": "A morning routine",
+    "source": "Original A1 short interview — course-authored",
+    "paragraphs": [
+      "— Vous vous levez à quelle heure ?",
+      "— Je me lève à sept heures. Je me lave, puis je m’habille.",
+      "— Vous prenez votre petit-déjeuner ?",
+      "— Oui, je prends du pain et du lait. À huit heures, je pars au travail.",
+      "— Et votre fille ?",
+      "— Elle se réveille à sept heures et demie. Elle se prépare pour l’école. Nous sortons ensemble.",
+      "— Et le soir ?",
+      "— Je me couche vers vingt-deux heures."
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 3,
+    "moduleId": "a1-r12",
+    "title": "Two daily schedules",
+    "source": "Original A1 parallel diaries — course-authored",
+    "paragraphs": [
+      "LA JOURNÉE D’ALMA",
+      "Le matin, Alma étudie à la maison. Elle commence à huit heures trente. Elle déjeune à midi et travaille dans un magasin l’après-midi. Elle ne travaille pas le lundi.",
+      "LA JOURNÉE DE NOÉ",
+      "Noé est cuisinier. Il commence tôt, à six heures. Il fait une pause à dix heures. Il finit à quatorze heures et rentre chez lui à quinze heures.",
+      "Le soir, Alma et Noé se retrouvent pour dîner."
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 4,
+    "moduleId": "a1-r13",
+    "title": "A studio for rent",
+    "source": "Original A1 housing advertisement — course-authored",
+    "paragraphs": [
+      "À LOUER — PETIT STUDIO À TOULOUSE",
+      "Il y a une grande pièce avec une table et deux chaises. Il y a aussi une cuisine, une salle de bains et un balcon.",
+      "Le logement est calme. La fenêtre donne sur un jardin.",
+      "Il n’y a pas de parking, mais il y a un arrêt de bus à cinq minutes.",
+      "Loyer : 520 euros par mois. Pour visiter, appelez Mme Perrin."
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 4,
+    "moduleId": "a1-r14",
+    "title": "The building directory",
+    "source": "Original A1 building guide — course-authored",
+    "paragraphs": [
+      "RÉSIDENCE DES TILLEULS — GUIDE DES VISITEURS",
+      "Au rez-de-chaussée, il y a une laverie à côté de la réception.",
+      "Au premier étage, la salle commune est en face de l’ascenseur.",
+      "Au deuxième étage, une terrasse est au-dessus de la laverie.",
+      "Le local à vélos est derrière le bâtiment.",
+      "Pour aller au jardin, passez devant la réception puis tournez à gauche."
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 4,
+    "moduleId": "a1-r15",
+    "title": "Where is the library?",
+    "source": "Original A1 message exchange — course-authored",
+    "paragraphs": [
+      "SARA : Tu sais où est la médiathèque ?",
+      "LOUIS : Oui. Elle est près de la mairie.",
+      "SARA : Est-ce qu’il y a un arrêt de tram devant ?",
+      "LOUIS : Oui, le tram A s’arrête devant la médiathèque.",
+      "SARA : Je prends quelle rue ?",
+      "LOUIS : La rue Victor-Hugo. Tu continues tout droit, puis tu tournes à droite.",
+      "SARA : Merci ! Et quel est le numéro du bâtiment ?",
+      "LOUIS : C’est le douze."
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 4,
+    "moduleId": "a1-r16",
+    "title": "Our neighbourhood guide",
+    "source": "Original A1 visitor mini-guide — course-authored",
+    "paragraphs": [
+      "BIENVENUE À LA ROCHELLE",
+      "Dans le quartier de la gare, il y a une boulangerie, un petit marché et plusieurs cafés.",
+      "La poste est entre la pharmacie et le cinéma. Le parc est à dix minutes à pied.",
+      "Vous cherchez un restaurant tranquille ? Le restaurant du port ouvre à midi.",
+      "Pour les enfants, le jardin public est gratuit.",
+      "Le samedi, un marché de livres se tient près du musée."
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 5,
+    "moduleId": "a1-r17",
+    "title": "Shopping for dinner",
+    "source": "Original A1 shopping-list exchange — course-authored",
+    "paragraphs": [
+      "MÉMO POUR LE DÎNER",
+      "— Est-ce qu’on a du riz ?",
+      "— Oui, mais il faut acheter de la soupe, des carottes et un peu de fromage.",
+      "— On prend aussi deux bouteilles d’eau ?",
+      "— Bonne idée. Il reste du pain, mais nous n’avons pas de beurre.",
+      "— Très bien. Je vais au marché maintenant.",
+      "— Merci ! Nous mangeons à dix-neuf heures trente."
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 5,
+    "moduleId": "a1-r18",
+    "title": "Which coat?",
+    "source": "Original A1 shop display and dialogue — course-authored",
+    "paragraphs": [
+      "VITRINE — LES VÊTEMENTS DE L’HIVER",
+      "Ce manteau noir : 65 €. Cette écharpe rouge : 14 €. Ces gants gris : 12 €. Cet imperméable bleu : 49 €.",
+      "— Bonjour, je cherche un manteau.",
+      "— Vous préférez ce manteau ou cet imperméable ?",
+      "— Cet imperméable, s’il vous plaît. Il est pratique.",
+      "— Quelle taille ?",
+      "— Une taille M.",
+      "— Voilà. Vous pouvez l’essayer."
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 5,
+    "moduleId": "a1-r19",
+    "title": "A table for two",
+    "source": "Original A1 restaurant dialogue — course-authored",
+    "paragraphs": [
+      "— Bonsoir ! Vous avez une table pour deux personnes ?",
+      "— Oui, près de la fenêtre. Voici la carte.",
+      "— Merci. Je voudrais une salade et du poulet, s’il vous plaît.",
+      "— Et pour vous, monsieur ?",
+      "— Je peux avoir du poisson avec des pommes de terre ?",
+      "— Bien sûr. Vous voulez de l’eau ?",
+      "— Oui, une carafe d’eau, merci.",
+      "— Très bien. Je reviens tout de suite."
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 5,
+    "moduleId": "a1-r20",
+    "title": "A receipt and a message",
+    "source": "Original A1 receipt with customer note — course-authored",
+    "paragraphs": [
+      "BOULANGERIE LE MOULIN — TICKET",
+      "1 baguette : 1,30 €",
+      "2 pains au chocolat : 2,80 € au total",
+      "1 tarte aux pommes : 4,50 €",
+      "TOTAL : 8,60 €",
+      "MESSAGE À ÉLISE",
+      "Les enfants ont leur goûter. Le vendeur est gentil. Je suis à la maison. Tu peux apporter des serviettes, s’il te plaît ? À tout à l’heure !"
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 6,
+    "moduleId": "a1-r21",
+    "title": "Activities at the cultural centre",
+    "source": "Original A1 programme leaflet — course-authored",
+    "paragraphs": [
+      "MAISON DES CULTURES — ACTIVITÉS DU MOIS",
+      "Mardi : on fait de la danse.",
+      "Mercredi : les enfants jouent au tennis.",
+      "Jeudi : un groupe joue de la guitare.",
+      "Samedi : atelier de photographie.",
+      "Moi, j’aime dessiner et écouter de la musique. Ma sœur préfère faire du yoga. Nous allons au centre chaque semaine.",
+      "Pour participer, écrivez à l’accueil avant vendredi."
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 6,
+    "moduleId": "a1-r22",
+    "title": "Plans for Saturday",
+    "source": "Original A1 group chat — course-authored",
+    "paragraphs": [
+      "NORA : Samedi, je vais visiter le jardin botanique. Qui vient ?",
+      "SAMIR : Je vais travailler le matin, mais je vais être libre à quinze heures.",
+      "NORA : Pas de problème. Nous allons nous retrouver à l’entrée.",
+      "MAYA : Je vais apporter des biscuits.",
+      "SAMIR : Je vais prendre mon appareil photo.",
+      "NORA : Super ! À samedi, à quinze heures devant le jardin."
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 6,
+    "moduleId": "a1-r23",
+    "title": "An invitation and a reply",
+    "source": "Original A1 invitation email — course-authored",
+    "paragraphs": [
+      "Bonjour Amine,",
+      "Dimanche, nous organisons un pique-nique au parc parce que la météo annonce du soleil. Nous pouvons jouer au badminton et écouter de la musique.",
+      "Tu peux venir avec ta sœur. Apporte un sandwich ou un fruit, mais pas de boissons : nous avons déjà de l’eau.",
+      "À dimanche !",
+      "Mina",
+      "RÉPONSE : Merci pour l’invitation ! Je viens, mais ma sœur travaille dimanche. À bientôt !"
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 6,
+    "moduleId": "a1-r24",
+    "title": "An evening at the cinema",
+    "source": "Original A1 event listing and review — course-authored",
+    "paragraphs": [
+      "CINÉMA LES LUMIÈRES",
+      "Vendredi à 19 h 30 : film « Une famille en voyage ». Durée : 85 minutes. Tarif étudiant : 6 €.",
+      "AVIS DE LÉNA",
+      "J’aime cette petite salle. Le film est amusant et les acteurs parlent clairement. Mon ami préfère les films d’action, mais il aime aussi cette histoire.",
+      "La semaine prochaine, nous allons revenir pour une autre séance."
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 7,
+    "moduleId": "a1-r25",
+    "title": "Platform change",
+    "source": "Original A1 station announcement — course-authored",
+    "paragraphs": [
+      "GARE DE BORDEAUX — ANNONCE",
+      "Attention, voyageurs ! Le train numéro 8426 pour Nantes part à 14 h 20.",
+      "Changement de quai : utilisez maintenant le quai 5, et non le quai 3.",
+      "Présentez votre billet au personnel avant de monter dans le train.",
+      "Ne laissez pas vos bagages sans surveillance.",
+      "Merci de votre attention et bon voyage !"
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 7,
+    "moduleId": "a1-r26",
+    "title": "A journey to Brussels",
+    "source": "Original A1 booking confirmation — course-authored",
+    "paragraphs": [
+      "CONFIRMATION DE VOYAGE",
+      "Bonjour, Fatima,",
+      "Votre trajet est confirmé : départ de Paris pour Bruxelles le 12 mai à 08 h 25, arrivée à 09 h 47.",
+      "Vous voyagez en train, en deuxième classe.",
+      "À Bruxelles, l’hôtel est dans le centre, près de la Grand-Place. Vous pouvez aller à l’hôtel à pied depuis la gare.",
+      "Pour toute question, contactez notre service clients.",
+      "Bon séjour !"
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 7,
+    "moduleId": "a1-r27",
+    "title": "Postcard from Québec",
+    "source": "Original A1 postcard — course-authored",
+    "paragraphs": [
+      "Chère Zoé,",
+      "Je suis à Québec avec mon cousin. Hier, nous avons visité le musée de la civilisation et nous avons regardé les bateaux sur le fleuve.",
+      "Le matin, j’ai acheté une carte postale pour toi. Nous avons mangé dans un petit restaurant. Le soir, j’ai téléphoné à mes parents.",
+      "Aujourd’hui, nous allons marcher dans la vieille ville. Il fait froid, mais le paysage est magnifique.",
+      "À bientôt !",
+      "Emma"
+    ]
+  },
+  {
+    "level": "A1",
+    "unit": 7,
+    "moduleId": "a1-r28",
+    "title": "At the pharmacy",
+    "source": "Original A1 help-seeking dialogue — course-authored",
+    "paragraphs": [
+      "— Bonjour, madame. J’ai mal à la tête et j’ai un peu de fièvre.",
+      "— Depuis quand ?",
+      "— Depuis ce matin. Je suis fatigué.",
+      "— Vous avez une allergie ?",
+      "— Non. Je voudrais un conseil, s’il vous plaît.",
+      "— Vous pouvez boire de l’eau et vous reposer. Si les symptômes continuent, contactez un médecin.",
+      "— Merci beaucoup. Au revoir.",
+      "— Bonne journée, monsieur."
+    ]
+  }
 ];

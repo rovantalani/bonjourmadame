@@ -96,23 +96,29 @@ function PhrasePractice({ lesson, index, fr, onMove }: { lesson: SpeakingLesson;
     </div>;
 }
 
-function TaskPractice({ seconds }: { seconds: number }) {
+function TaskPractice({ seconds, fr }: { seconds: number; fr: boolean }) {
     const [recording, setRecording] = useState<RecordingState>({ status: 'idle', seconds: 0 });
     const [recorder] = useState(() => new Recorder(setRecording, seconds));
     useEffect(() => () => recorder.dispose(), [recorder]);
     const busy = recording.status === 'recording' || recording.status === 'requesting';
     return <section className="speaking-paper speaking-task-practice">
-        <h2>À vous de parler</h2>
-        <p>Répondez librement à la consigne ci-dessus, puis réécoutez-vous. Durée maximale : {Math.floor(seconds / 60)} minutes.</p>
-        <p>Votre enregistrement reste sur cet appareil et est effacé lorsque vous quittez l’exercice ou changez de mode. Aucune note automatique n’est attribuée.</p>
+        <h2>{fr ? 'À vous de parler' : 'Your turn to speak'}</h2>
+        <p>{fr ? 'Répondez librement à la consigne ci-dessus, puis réécoutez-vous.' : 'Respond to the prompt above, then play back your recording.'} {fr ? 'Durée maximale' : 'Time limit'}: {Math.floor(seconds / 60)} minutes.</p>
+        <p>{fr ? 'Votre enregistrement reste sur cet appareil et est effacé lorsque vous quittez l’exercice ou changez de mode. Aucune note automatique n’est attribuée.' : 'Your recording stays on this device and is cleared when you leave the exercise or switch modes. Recordings are ungraded.'}</p>
         <button className="speaking-button" onClick={() => {
             if (recording.status === 'recording') recorder.stop();
             else if (recording.status === 'requesting') recorder.reset();
             else { window.speechSynthesis?.cancel(); void recorder.start(); }
-        }}>{recording.status === 'recording' ? 'Terminer' : recording.status === 'requesting' ? 'Annuler' : recording.url ? 'Réessayer la tâche' : 'Enregistrer ma réponse'}</button>
-        {busy && <span role="status">{recording.status === 'requesting' ? 'Autorisez le microphone…' : `${Math.floor(recording.seconds / 60)}:${String(recording.seconds % 60).padStart(2, '0')}`}</span>}
-        {recording.url && <audio controls src={recording.url} aria-label="Votre réponse complète" />}
-        {recording.error && <p role="alert">{recording.error === 'permission' ? 'Autorisez le microphone, puis réessayez.' : recording.error === 'unsupported' ? 'Enregistrement indisponible dans ce navigateur.' : 'Enregistrement impossible. Vérifiez votre microphone et réessayez.'}</p>}
+        }}>{recording.status === 'recording' ? (fr ? 'Terminer' : 'Stop recording') : recording.status === 'requesting' ? (fr ? 'Annuler' : 'Cancel') : recording.url ? (fr ? 'Réessayer la tâche' : 'Record again') : (fr ? 'Enregistrer ma réponse' : 'Record my response')}</button>
+        {busy && <span role="status">{recording.status === 'requesting' ? (fr ? 'Autorisez le microphone…' : 'Allow microphone access…') : `${Math.floor(recording.seconds / 60)}:${String(recording.seconds % 60).padStart(2, '0')}`}</span>}
+        {recording.url && <audio controls src={recording.url} aria-label={fr ? 'Votre réponse complète' : 'Your recorded response'} />}
+        {recording.error && <p role="alert">{{
+            permission: fr ? 'Autorisez le microphone, puis réessayez.' : 'Allow microphone access, then try again.',
+            missing: fr ? 'Branchez un microphone et réessayez.' : 'Connect a microphone and try again.',
+            unsupported: fr ? 'Enregistrement indisponible dans ce navigateur.' : 'Recording is unavailable in this browser.',
+            empty: fr ? 'Enregistrement vide. Réessayez.' : 'Empty recording. Try again.',
+            failed: fr ? 'Enregistrement impossible. Vérifiez votre microphone et réessayez.' : 'Check your microphone, then try recording again.',
+        }[recording.error]}</p>}
     </section>;
 }
 
@@ -120,32 +126,34 @@ function SpeakingPractice({ lesson, index, fr, onMove }: { lesson: SpeakingLesso
     const [task, setTask] = useState(!!lesson.taskRecordingSeconds);
     return <>
         {lesson.taskRecordingSeconds && <div className="speaking-controls speaking-mode-controls">
-            <button className="speaking-button" aria-pressed={!task} onClick={() => setTask(false)}>Phrases modèles</button>
-            <button className="speaking-button" aria-pressed={task} onClick={() => setTask(true)}>Réponse libre</button>
+            <button className="speaking-button" aria-pressed={!task} onClick={() => setTask(false)}>{fr ? 'Phrases modèles' : 'Model phrases'}</button>
+            <button className="speaking-button" aria-pressed={task} onClick={() => setTask(true)}>{fr ? 'Réponse libre' : 'Free response'}</button>
         </div>}
-        {task && lesson.taskRecordingSeconds ? <TaskPractice seconds={lesson.taskRecordingSeconds} /> : <PhrasePractice key={index} lesson={lesson} index={index} fr={fr} onMove={onMove} />}
+        {task && lesson.taskRecordingSeconds ? <TaskPractice seconds={lesson.taskRecordingSeconds} fr={fr} /> : <PhrasePractice key={index} lesson={lesson} index={index} fr={fr} onMove={onMove} />}
     </>;
 }
 
-function ListeningPractice({ lesson }: { lesson: SpeakingLesson }) {
+function ListeningPractice({ lesson, language }: { lesson: SpeakingLesson; language: 'fr' | 'en' }) {
     const speech = useSpeech();
+    const frenchUI = language === 'en';
+    const locale = language === 'fr' ? 'fr-FR' : 'en-GB';
     const [rate, setRate] = useState(['C1', 'C2'].includes(lesson.level) ? 1 : 0.8);
     return <section className="speaking-paper speaking-task-practice">
         <p style={{ whiteSpace: 'pre-line' }}>{lesson.description}</p>
         <button className="speaking-button" disabled={!speech.supported} onClick={() => {
-            if (speech.speaking) speech.stop(); else speech.speak(lesson.phrases[0].text, 'en-GB', rate);
-        }}>{speech.speaking ? 'Arrêter' : 'Écouter le dialogue'}</button>
-        {!speech.supported && <p role="status">Lecture vocale indisponible dans ce navigateur. Vous pouvez lire le script ci-dessous.</p>}
-        <label>Vitesse de lecture <select value={rate} onChange={event => { speech.stop(); setRate(Number(event.target.value)); }}>
-            <option value={1}>Normale</option><option value={0.8}>Ralentie</option>
+            if (speech.speaking) speech.stop(); else speech.speak(lesson.phrases[0].text, locale, rate);
+        }}>{speech.speaking ? (frenchUI ? 'Arrêter' : 'Stop') : (frenchUI ? 'Écouter le dialogue' : 'Play audio')}</button>
+        {!speech.supported && <p role="status">{frenchUI ? 'Lecture vocale indisponible dans ce navigateur. Vous pouvez lire le script ci-dessous.' : 'Speech playback is unavailable in this browser. You can read the script below.'}</p>}
+        <label>{frenchUI ? 'Vitesse de lecture' : 'Playback speed'} <select value={rate} onChange={event => { speech.stop(); setRate(Number(event.target.value)); }}>
+            <option value={1}>{frenchUI ? 'Normale' : 'Normal'}</option><option value={0.8}>{frenchUI ? 'Ralentie' : 'Slow'}</option>
         </select></label>
-        <p>Écoutez, répondez à voix haute ou sur papier, puis vérifiez vos réponses.</p>
+        <p>{frenchUI ? 'Écoutez, répondez à voix haute ou sur papier, puis vérifiez vos réponses.' : 'Listen, answer aloud or on paper, then check your answer.'}</p>
         <ol>{lesson.listeningQuestions?.map(question => <li key={question.prompt}>
             <p>{question.prompt}</p>
             {question.options && <ul>{question.options.map(option => <li key={option}>{option}</li>)}</ul>}
-            <details><summary>Voir la réponse</summary><p>{question.answers.join(' / ')}</p>{question.explanation && <p>{question.explanation}</p>}</details>
+            <details><summary>{frenchUI ? 'Voir la réponse' : 'Show answer'}</summary><p>{question.answers.join(' / ')}</p>{question.explanation && <p>{question.explanation}</p>}</details>
         </li>)}</ol>
-        <details><summary>Lire le script</summary><p lang="en">{lesson.phrases[0].text}</p></details>
+        <details><summary>{frenchUI ? 'Lire le script' : 'Read the script'}</summary><p lang={language}>{lesson.phrases[0].text}</p></details>
         {lesson.pronunciationPractice && <details><summary>Prononciation et accent contrastif</summary>
             <p>Les majuscules signalent les mots à mettre en relief. Écoutez, puis répétez en variant l’accent de phrase.</p>
             <ul>{lesson.pronunciationPractice.map(text => <li key={text}><p lang="en">{text}</p>
@@ -164,6 +172,6 @@ export default function SpeakingExercise() {
     const lesson = lessons.find(item => item.id === exerciseId && item.level.toLowerCase() === level);
     return <main className="speaking-page">
         <Link className="speaking-back" to={learningPath(language, `/courses/${level}/speaking`)}>← {fr ? 'Tous les exercices' : 'All speaking exercises'}</Link>
-        {loading ? <p role="status">{fr ? 'Chargement…' : 'Loading…'}</p> : failed ? <p role="alert">{fr ? 'Impossible de charger cet exercice.' : 'Could not load this exercise.'} <button className="speaking-button" onClick={reload}>{fr ? 'Réessayer' : 'Retry'}</button></p> : lesson ? <><header className="speaking-header"><span className="speaking-label">{lesson.level} / {lesson.listeningQuestions ? (fr ? 'COMPRÉHENSION ORALE' : 'LISTENING') : (fr ? 'EXPRESSION ORALE' : 'SPEAKING')}</span><h1>{lesson.title}</h1></header><p style={{ whiteSpace: 'pre-line' }}>{!lesson.listeningQuestions && lesson.description}</p>{lesson.sources && <section className="speaking-paper speaking-task-practice speaking-sources"><h2>Documents de référence</h2>{lesson.sources.map(source => <details key={source.title}><summary>{source.title}</summary><p lang={language} style={{ whiteSpace: 'pre-line' }}>{source.text}</p></details>)}</section>}{lesson.listeningQuestions ? <ListeningPractice key={`${language}-${lesson.id}`} lesson={lesson} /> : <SpeakingPractice key={`${language}-${lesson.id}`} lesson={lesson} index={index} fr={fr} onMove={setIndex} />}</> : <h1>{fr ? 'Exercice introuvable' : 'Exercise not found'}</h1>}
+        {loading ? <p role="status">{fr ? 'Chargement…' : 'Loading…'}</p> : failed ? <p role="alert">{fr ? 'Impossible de charger cet exercice.' : 'Could not load this exercise.'} <button className="speaking-button" onClick={reload}>{fr ? 'Réessayer' : 'Retry'}</button></p> : lesson ? <><header className="speaking-header"><span className="speaking-label">{lesson.level} / {lesson.listeningQuestions ? (fr ? 'COMPRÉHENSION ORALE' : 'LISTENING') : (fr ? 'EXPRESSION ORALE' : 'SPEAKING')}</span><h1>{lesson.title}</h1></header><p style={{ whiteSpace: 'pre-line' }}>{!lesson.listeningQuestions && lesson.description}</p>{lesson.sources && <section className="speaking-paper speaking-task-practice speaking-sources"><h2>Documents de référence</h2>{lesson.sources.map(source => <details key={source.title}><summary>{source.title}</summary><p lang={language} style={{ whiteSpace: 'pre-line' }}>{source.text}</p></details>)}</section>}{lesson.listeningQuestions ? <ListeningPractice key={`${language}-${lesson.id}`} lesson={lesson} language={language} /> : <SpeakingPractice key={`${language}-${lesson.id}`} lesson={lesson} index={index} fr={fr} onMove={setIndex} />}</> : <h1>{fr ? 'Exercice introuvable' : 'Exercise not found'}</h1>}
     </main>;
 }

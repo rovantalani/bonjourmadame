@@ -8,7 +8,7 @@ const { WritingError } = require('../dist/services/writing/evaluate');
 let server, base;
 let calls, cached, error, configured;
 const savedSecret = process.env.JWT_SECRET;
-const review = { lessonId: 'fr-writing-preview', originalText: 'Bonjour !', feedbackLanguage: 'en', rating: 5, corrections: [], unplacedCorrections: [], overallNotes: ['Clear.'] };
+const review = { lessonId: 'a1-writing-u1', originalText: 'Bonjour !', feedbackLanguage: 'en', rating: 5, corrections: [], unplacedCorrections: [], overallNotes: ['Clear.'] };
 before(async () => {
     process.env.JWT_SECRET = 'writing-test-secret';
     const app = express(); app.use(express.json()); app.use(cookieParser());
@@ -23,13 +23,14 @@ before(async () => {
 });
 after(async () => { await new Promise(resolve => server.close(resolve)); if(savedSecret === undefined) delete process.env.JWT_SECRET; else process.env.JWT_SECRET = savedSecret; });
 function reset() { calls=[]; cached=false; error=''; configured=true; }
-function request(body, language='fr', id='fr-writing-preview', authenticated=true) {
+function request(body, language='fr', id='a1-writing-u1', authenticated=true) {
     return fetch(`${base}/${language}/lessons/${id}/review`, { method:'POST', headers: { 'Content-Type':'application/json', ...(authenticated ? { Cookie: `token=${jwt.sign({ sub: 7 }, process.env.JWT_SECRET)}` } : {}) }, body:JSON.stringify(body) });
 }
 test('catalog is public, language scoped and contains no prepared review', async () => {
     for(const language of ['fr','en']) {
         const response=await fetch(`${base}/${language}/lessons`); const lessons=await response.json();
         assert.equal(response.status,200); assert.equal(lessons[0].targetLanguage, language); assert(!('review' in lessons[0]));
+        if (language === 'fr') assert.deepEqual(lessons.filter(lesson => lesson.level === 'A1').map(lesson => lesson.unit), [1, 2, 3, 4, 5, 6, 7]);
     }
     assert.equal((await fetch(`${base}/de/lessons`)).status,400);
 });
@@ -59,7 +60,7 @@ test('missing key and quota reject before evaluation; provider failure records f
 test('guest review requires no authentication cookie, JWT secret or database', async () => {
     reset(); const previous = process.env.JWT_SECRET; delete process.env.JWT_SECRET;
     try {
-        const response = await request({text:'Bonjour !',feedbackLanguage:'en'},'fr','fr-writing-preview',false);
+        const response = await request({text:'Bonjour !',feedbackLanguage:'en'},'fr','a1-writing-u1',false);
         assert.equal(response.status,200); assert.deepEqual(await response.json(),review);
         assert.deepEqual(calls.map(c=>c[0]),['reserve','evaluate','finish']);
     } finally { process.env.JWT_SECRET = previous; }
@@ -75,5 +76,5 @@ test('advanced writing admits longer essays within a fixed bound; A1 retains its
     reset();
     assert.equal((await request({ text: 'x'.repeat(12001), feedbackLanguage: 'en' }, 'fr', 'c2-writing-1', false)).status, 400);
     assert.equal(calls.length, 0);
-    assert.equal((await request({ text, feedbackLanguage: 'en' }, 'fr', 'fr-writing-preview', false)).status, 400);
+    assert.equal((await request({ text, feedbackLanguage: 'en' }, 'fr', 'a1-writing-u1', false)).status, 400);
 });

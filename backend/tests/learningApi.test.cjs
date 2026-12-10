@@ -142,13 +142,14 @@ test('unknown routes and prototype property IDs return JSON 404 in both language
     }
 });
 
-test('unit exams return demos, drafts, and JSON 404s for invalid units without language fallback', async () => {
-    for (const [language, unit, count] of [['fr', 1, 5], ['fr', 2, 5], ['en', 3, 12], ['en', 1, 12], ['fr', 7, 0], ['fr', 'final', 7], ['en', 'final', 35]]) {
+test('A1 returns full unit and final exams in each language and 404s for invalid units', async () => {
+    for (const [language, unit, count] of [['fr', 1, 16], ['fr', 2, 16], ['en', 3, 12], ['en', 1, 12], ['fr', 7, 16], ['fr', 'final', 49], ['en', 'final', 35]]) {
         const response = await fetch(`${base}/api/learning/${language}/exams/a1/${unit}`);
         assert.equal(response.status, 200);
         const exam = await response.json();
         assert.equal(exam.questions.length, count);
-        assert.equal(exam.isDemo, language === 'fr' && count > 0);
+        assert.equal(exam.isDemo, false);
+        assert.equal(exam.progressVersion, language === 'fr' ? 2 : undefined);
         assert.equal(exam.unit, unit);
     }
     for (const path of ['fr/exams/invalid/1', 'fr/exams/a1/999', 'fr/exams/invalid/final', 'fr/exams/a1/8', 'en/exams/a1/9', 'fr/exams/a1/0', 'fr/exams/a1/01', 'fr/exams/a1/1.0', 'fr/exams/a1/__proto__']) {
@@ -169,5 +170,22 @@ test('levels without authored final questions return a draft final exam', async 
         assert.equal(exam.unit, 'final');
         assert.equal(exam.questions.length, 0);
         assert.equal(exam.isDemo, false);
+    }
+});
+
+
+test('French A1 roadmap verb lessons all load six conjugations through the practice API', async () => {
+    const prefix = '/api/learning/fr';
+    const course = await get(`${prefix}/courses/a1`);
+    const steps = course.steps.filter(step => step.type === 'verbs');
+    assert.equal(steps.length, 11);
+    for (const step of steps) {
+        assert.equal(step.path, `/verbs/${step.contentId}/learn`);
+        const verb = await get(`${prefix}/verbs/conjugation/${step.contentId}`);
+        assert.equal(verb.level, 'A1');
+        assert.equal(verb.unit, step.unit);
+        assert.equal(verb.groupId, 'a1');
+        assert.equal(verb.rows.length, 6);
+        assert.ok(verb.rows.every(row => row.present));
     }
 });
