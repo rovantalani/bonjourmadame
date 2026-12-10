@@ -39,6 +39,28 @@ completion in the learner's current local progress; a retry starts a fresh attem
 Answers are delivered to the browser, like existing lesson quizzes. These are
 practice exams, not secure certification tests.
 
+## French A1 replacement
+
+The `french_a1_complete_redownload.zip` package replaces the seven-unit French A1
+course. The roadmap has 123 steps, including 28 readings paired with vocabulary
+quizzes, 19 standalone vocabulary quizzes, 22 grammar lessons, 11 verbs, seven
+phrase lessons and eight exams. The unit exams contain 112 questions and the
+final contains 49. The first lesson incorporates the supplied alphabet, sound
+and number guides.
+
+The speaking overview includes seven free-response recording tasks and 21
+listening exercises using French browser speech synthesis, with transcripts and
+self-check answers. Seven writing activities are available in the writing
+overview. Conjugation quizzes focus on the present at A1, and unit seven
+introduces the passé composé through a dedicated grammar lesson.
+
+Integration gives reading questions enough context to identify speakers and
+interpret signs, resolves ambiguous exam prompts and accepts valid alternative
+translations. It also corrects the grammar examples for elision, the sound of
+`cet`, and `téléphoner à`. New module IDs identify replaced lessons. The new
+exams use versioned progress on the existing exam URLs so demo passes remain
+stored without counting as passes on the replacement exams.
+
 ## French A2 replacement
 
 French A2 now contains seven teaching units and a final exam, with paired reading

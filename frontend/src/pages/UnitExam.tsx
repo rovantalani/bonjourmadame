@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { useParams } from 'react-router-dom';
 import { useLearning } from '../context/LearningContext';
 import { useLearningNavigate } from '../hooks/useLearningNavigation';
-import { recordQuizPass, setContentStatus, getContentStatus } from '../utils/courseProgress';
+import { examProgressPath, recordQuizPass, setContentStatus, getContentStatus } from '../utils/courseProgress';
 import { scoreExam, type ExamData } from '../utils/unitExam';
 import './UnitExam.css';
 
@@ -28,6 +28,7 @@ function ExamAttempt({ language, level, unit, unitTitle }: {
     const title = isFinal ? (french ? `Examen final ${level.toUpperCase()}` : `${level.toUpperCase()} final exam`) :
         (french ? `Examen de l’unité ${unit}` : `Unit ${unit} exam`);
     const coursePath = `/courses/${level.toLowerCase()}`;
+    const examPath = `${coursePath}/exams/${unit}`;
 
     useEffect(() => {
         const controller = new AbortController();
@@ -36,13 +37,14 @@ function ExamAttempt({ language, level, unit, unitTitle }: {
             .then((data: ExamData) => {
                 if (controller.signal.aborted) return;
                 setExam(data);
-                if (data.questions.length && getContentStatus(`${coursePath}/exams/${unit}`) !== 'complete') {
-                    setContentStatus(`${coursePath}/exams/${unit}`, 'visited');
+                const path = examProgressPath(examPath, data.progressVersion);
+                if (data.questions.length && getContentStatus(path) !== 'complete') {
+                    setContentStatus(path, 'visited');
                 }
             })
             .catch(() => { if (!controller.signal.aborted) setError(true); });
         return () => controller.abort();
-    }, [language, level, unit, coursePath, retryLoad]);
+    }, [language, level, unit, examPath, retryLoad]);
 
     useEffect(() => { if (result) resultHeading.current?.focus(); }, [result]);
 
@@ -60,7 +62,7 @@ function ExamAttempt({ language, level, unit, unitTitle }: {
         const scored = scoreExam(exam, answers);
         setResult(scored);
         if (scored.passed) {
-            const path = `${coursePath}/exams/${unit}`;
+            const path = examProgressPath(examPath, exam.progressVersion);
             recordQuizPass(path);
             setContentStatus(path, 'complete');
         }

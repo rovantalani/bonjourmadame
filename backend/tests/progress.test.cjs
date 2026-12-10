@@ -7,7 +7,7 @@ const auth = require('../dist/middleware/auth');
 let server, base;
 // Deliberately share an ID to test language isolation independently of curriculum changes.
 const { learningContent } = require('../dist/services/learningContent');
-learningContent.en.vocabulary['greetings-basics'] = learningContent.en.vocabulary['a1en-vocab-01'];
+learningContent.en.vocabulary['a1-first-contact'] = learningContent.en.vocabulary['a1en-vocab-01'];
 const saved = new Map();
 const sessions = [];
 auth.requireAuth = (req, _res, next) => { req.userId = Number(req.headers['x-test-user'] || 1); next(); };
@@ -52,20 +52,20 @@ async function request(url, body, status = 200, user = 1) {
     assert.equal(response.status, status, url);
     return response.json();
 }
-const answer = correct => ({ word_id: 'greetings-basics:1', module_id: 'greetings-basics', correct });
+const answer = correct => ({ word_id: 'a1-first-contact:1', module_id: 'a1-first-contact', correct });
 
 test('answers, histories and due words stay separate for identical FR/EN IDs and different accounts', async () => {
     for (const correct of [true, false, true]) {
         await request('/fr/word', answer(correct));
-        assert.equal((await request('/fr')).mastery['greetings-basics:1'].known, correct);
+        assert.equal((await request('/fr')).mastery['a1-first-contact:1'].known, correct);
     }
     await request('/en/word', answer(false));
     for (const [lang, score] of [['fr', 8], ['en', 2]]) {
-        await request(`/${lang}/session`, { module_id: 'greetings-basics', session_type: 'vocabulary', score, total: 10 });
+        await request(`/${lang}/session`, { module_id: 'a1-first-contact', session_type: 'vocabulary', score, total: 10 });
         assert.equal((await request(`/${lang}`)).sessions[0].score, score);
     }
-    assert.equal((await request('/fr')).mastery['greetings-basics:1'].correct, 2);
-    assert.equal((await request('/en')).mastery['greetings-basics:1'].correct, 0);
+    assert.equal((await request('/fr')).mastery['a1-first-contact:1'].correct, 2);
+    assert.equal((await request('/en')).mastery['a1-first-contact:1'].correct, 0);
     assert.equal((await request('/fr/due'))[0].known, true);
     assert.equal((await request('/en/due'))[0].known, false);
     assert.deepEqual(await request('/en', null, 200, 2), { mastery: {}, sessions: [] });

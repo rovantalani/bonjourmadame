@@ -95,8 +95,9 @@ export default function VerbQuiz() {
     const isReviewVerb = verbLevelIdx >= 0 && currentLevelIdx > verbLevelIdx;
 
     // Which tenses to quiz: if review verb → only new tenses for this level; if new verb → all cumulative tenses
+    const presentOnly = language === 'fr' && levelKey === 'a1';
     const available = (TENSES_BY_LEVEL[levelKey] ?? []).filter(tense =>
-        tense.quizzable && verb.rows.every(row => !!row[tense.key] && !/^[—–-]/.test(String(row[tense.key]))));
+        tense.quizzable && (!presentOnly || tense.key === 'present') && verb.rows.every(row => !!row[tense.key] && !/^[—–-]/.test(String(row[tense.key]))));
     const previousKeys = new Set((TENSES_BY_LEVEL[CEFR_ORDER[currentLevelIdx - 1]] ?? []).map(tense => tense.key));
     const newTenses = available.filter(tense => !previousKeys.has(tense.key));
     const TENSES = isReviewVerb && newTenses.length ? newTenses : available;

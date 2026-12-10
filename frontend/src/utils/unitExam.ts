@@ -14,6 +14,7 @@ export interface ExamData {
     unit: number | 'final';
     isDemo: boolean;
     passPercent: number;
+    progressVersion?: number;
     questions: ExamQuestion[];
 }
 

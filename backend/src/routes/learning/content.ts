@@ -25,7 +25,10 @@ export function createContentRouter(content: LearningContent): Router {
             res.status(404).json({ error: 'Unit not found' }); return;
         }
         const exam = content.exams.find(item => item.level === course.level && item.unit === unit);
-        res.json(exam ?? { level: course.level, unit, isDemo: false, passPercent: 80, questions: [] });
+        const step = course.steps.find(item => item.module === 'exams' && item.path === `/exams/${unit}`);
+        res.json(exam
+            ? { ...exam, progressVersion: step?.module === 'exams' ? step.progressVersion : undefined }
+            : { level: course.level, unit, isDemo: false, passPercent: 80, questions: [] });
     });
     router.get('/courses/:level', (req, res) => {
         const course = content.courses.find(item => item.level.toLowerCase() === req.params.level.toLowerCase());
@@ -80,9 +83,16 @@ export function createContentRouter(content: LearningContent): Router {
         res.json({ ...group, verbs: (lookup(content.verbs, req.params.groupId) ?? []).map(summarizeVerb) });
     });
     router.get('/verbs/conjugation/:verbId', (req, res) => {
-        const verb = lookup(content.verbById, req.params.verbId);
-        if (!verb) { res.status(404).json({ error: 'Verb not found' }); return; }
-        res.json({ ...verb, groupId: lookup(content.verbGroupMap, req.params.verbId) });
+        const id = req.params.verbId;
+        const verb = lookup(content.verbById, id);
+        if (verb) {
+            res.json({ ...verb, groupId: lookup(content.verbGroupMap, id) });
+            return;
+        }
+        const helper = lookup(content.helpers, id);
+        if (!helper || 'columns' in helper) { res.status(404).json({ error: 'Verb not found' }); return; }
+        const { title, ...data } = helper;
+        res.json({ ...data, id, infinitive: title.toLowerCase(), type: 'Irregular', groupId: helper.level.toLowerCase() });
     });
     router.get('/verbs/courses/:level', (req, res) => {
         const level = req.params.level.toLowerCase();

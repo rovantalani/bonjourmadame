@@ -14,13 +14,21 @@ test('guests can load French and English speaking exercises without scores', asy
         const response = await fetch(`${base}/${language}/lessons`);
         assert.equal(response.status, 200);
         const lessons = await response.json();
-        assert.equal(lessons.filter(lesson => lesson.level === 'A1').length, language === 'fr' ? 2 : 12);
+        assert.equal(lessons.filter(lesson => lesson.level === 'A1').length, language === 'fr' ? 28 : 12);
         assert.equal(lessons.filter(lesson => lesson.level === 'A2').length, language === 'fr' ? 7 : 12);
         assert.equal(lessons.filter(lesson => lesson.level === 'B1').length, language === 'fr' ? 7 : 12);
         assert.equal(lessons.filter(lesson => lesson.level === 'C1').length, language === 'fr' ? 7 : 12);
         assert.equal(lessons.filter(lesson => lesson.level === 'C2').length, language === 'fr' ? 7 : 12);
+        if (language === 'fr') {
+            const a1 = lessons.filter(lesson => lesson.level === 'A1');
+            for (let unit = 1; unit <= 7; unit++) {
+                const unitLessons = a1.filter(lesson => lesson.unit === unit);
+                assert.equal(unitLessons.filter(lesson => lesson.taskRecordingSeconds === 120).length, 1);
+                assert.equal(unitLessons.filter(lesson => lesson.listeningQuestions?.length === 1).length, 3);
+            }
+        }
         for (const lesson of lessons) {
-            assert(lesson.phrases.length >= (language === 'fr' ? 4 : 1));
+            assert(lesson.phrases.length >= (language === 'fr' && lesson.level !== 'A1' ? 4 : 1));
             assert.equal(lesson.rating, undefined);
             assert(lesson.phrases.every(phrase => phrase.text && phrase.translation));
         }
@@ -28,7 +36,7 @@ test('guests can load French and English speaking exercises without scores', asy
     assert.equal((await fetch(`${base}/de/lessons`)).status, 400);
 });
 test('assessment explicitly unavailable, never returns fabricated feedback', async () => {
-    const response = await fetch(`${base}/fr/lessons/first-hello/review`, { method: 'POST' });
+    const response = await fetch(`${base}/fr/lessons/a1-speaking-u1/review`, { method: 'POST' });
     assert.equal(response.status, 503);
     assert.deepEqual(await response.json(), { code: 'assessment_unavailable' });
     assert.equal((await fetch(`${base}/fr/lessons/missing/review`, { method: 'POST' })).status, 404);

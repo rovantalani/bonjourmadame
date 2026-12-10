@@ -136,7 +136,7 @@ export default function VerbLearn() {
                         </thead>
                         <tbody>
                             {verb.rows.map((row, i) => {
-                                const speakText = `${row.sujet} ${row.present}`;
+                                const speakText = row.sujet.endsWith('’') ? row.sujet + row.present : `${row.sujet} ${row.present}`;
                                 return (
                                     <tr
                                         key={row.sujet}

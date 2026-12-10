@@ -242,3 +242,15 @@ test('resume records are isolated by language and level and ignore removed modul
     assert.equal(progress.getCourseResumePath(course, steps[1]), '/courses/a1/vocabulary/two');
     assert.equal(progress.getNextStep({ ...course, steps: [steps[0]] }).id, 'one');
 });
+
+test('a replaced exam keeps its route but requires a fresh pass', () => {
+    const { progress } = setup();
+    const step = { id: 'fr-a1-exam-1', module: 'exams', path: '/exams/1', available: true, progressVersion: 2 };
+    const path = '/courses/a1/exams/1';
+    progress.completeLesson(path);
+    assert.equal(progress.getStepStatus(step, 'A1'), 'not-started');
+    const replacement = progress.examProgressPath(path, step.progressVersion);
+    progress.completeLesson(replacement);
+    assert.equal(progress.getStepStatus(step, 'A1'), 'complete');
+    assert.equal(progress.hasPassedQuiz(path), true);
+});

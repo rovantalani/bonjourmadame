@@ -75,10 +75,15 @@ export function markStepVisited(stepId: string): void {
     localStorage.setItem(learningStorageKey(VISITED_KEY), JSON.stringify([...visited]));
 }
 
+export function examProgressPath(path: string, version?: number): string {
+    return version === undefined ? path : `${path}?version=${version}`;
+}
+
 export function getStepStatus(step: CourseStep, level?: string): StepStatus {
     const visited = loadVisited();
     if (level) {
-        const status = getContentStatus(`/courses/${level.toLowerCase()}${step.path}`);
+        const path = `/courses/${level.toLowerCase()}${step.path}`;
+        const status = getContentStatus(step.module === 'exams' ? examProgressPath(path, step.progressVersion) : path);
         if (status !== 'not-started') return status;
     }
 
