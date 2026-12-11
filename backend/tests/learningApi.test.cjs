@@ -189,3 +189,15 @@ test('French A1 roadmap verb lessons all load six conjugations through the pract
         assert.ok(verb.rows.every(row => row.present));
     }
 });
+
+test('French A2 exams expose practice tasks without affecting the quiz bank or other languages', async () => {
+    for (const unit of ['1', 'final']) {
+        const exam = await get(`/api/learning/fr/exams/a2/${unit}`);
+        assert.equal(exam.progressVersion, 2);
+        assert.equal(exam.questions.length, unit === 'final' ? 56 : 17);
+        assert.ok(exam.productivePractice.speaking.partnerPrompt);
+        assert.ok(exam.productivePractice.writing.criteria.length);
+    }
+    const english = await get('/api/learning/en/exams/a2/final');
+    assert.equal(english.productivePractice, undefined);
+});

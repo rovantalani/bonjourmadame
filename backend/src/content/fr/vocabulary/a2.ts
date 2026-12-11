@@ -1,679 +1,1890 @@
 import type { VocabularyModule, VocabularyData, VocabularyWord } from '../../../types/vocabulary';
 
 export const modulesA2: (VocabularyModule & { words: VocabularyWord[] })[] = [
-    { level: 'A2', unit: 1, id: "a2-une-semaine-bien-remplie", title: "Reading Vocabulary: Une semaine bien remplie", titleFR: "Vocabulaire de lecture : Une semaine bien remplie", description: "Words from Une semaine bien remplie", descriptionFR: "Vocabulaire du texte Une semaine bien remplie", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "une bibliothèque", english: "a library" },
-        { id: 2, french: "commencer", english: "to start" },
-        { id: 3, french: "finir", english: "to finish" },
-        { id: 4, french: "se lever", english: "to get up" },
-        { id: 5, french: "préparer", english: "to prepare" },
-        { id: 6, french: "une activité", english: "an activity" },
-        { id: 7, french: "suivre un cours", english: "to attend a class" },
-        { id: 8, french: "la photographie", english: "photography" },
-        { id: 9, french: "se reposer", english: "to rest" },
-        { id: 10, french: "rendre visite à", english: "to visit someone" },
-        { id: 11, french: "une organisation", english: "an arrangement" },
-        { id: 12, french: "prévoir", english: "to plan" },
-        { id: 13, french: "prendre du temps pour soi", english: "to take time for oneself" },
-    ] },
-    { level: 'A2', unit: 1, id: "a2-le-teletravail-de-clara", title: "Reading Vocabulary: Le télétravail de Clara", titleFR: "Vocabulaire de lecture : Le télétravail de Clara", description: "Words from Le télétravail de Clara", descriptionFR: "Vocabulaire du texte Le télétravail de Clara", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "le télétravail", english: "remote working" },
-        { id: 2, french: "une entreprise", english: "a company" },
-        { id: 3, french: "un logiciel", english: "software" },
-        { id: 4, french: "le bureau", english: "the office" },
-        { id: 5, french: "chez soi", english: "at home" },
-        { id: 6, french: "une habitude", english: "a habit" },
-        { id: 7, french: "ouvrir", english: "to open" },
-        { id: 8, french: "un ordinateur", english: "a computer" },
-        { id: 9, french: "une promenade", english: "a walk" },
-        { id: 10, french: "les transports", english: "public transport" },
-        { id: 11, french: "tranquillement", english: "peacefully" },
-        { id: 12, french: "un collègue", english: "a colleague" },
-        { id: 13, french: "organiser", english: "to organize" },
-    ] },
-    { level: 'A2', unit: 1, id: "a2-la-vie-en-colocation", title: "Reading Vocabulary: La vie en colocation", titleFR: "Vocabulaire de lecture : La vie en colocation", description: "Words from La vie en colocation", descriptionFR: "Vocabulaire du texte La vie en colocation", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "une colocation", english: "shared housing" },
-        { id: 2, french: "partager", english: "to share" },
-        { id: 3, french: "chacun", english: "each person" },
-        { id: 4, french: "une chambre", english: "a bedroom" },
-        { id: 5, french: "une tâche ménagère", english: "a household chore" },
-        { id: 6, french: "passer l'aspirateur", english: "to vacuum" },
-        { id: 7, french: "les courses", english: "groceries" },
-        { id: 8, french: "s'occuper de", english: "to take care of" },
-        { id: 9, french: "un colocataire", english: "a flatmate" },
-        { id: 10, french: "se disputer", english: "to argue" },
-        { id: 11, french: "occupé", english: "occupied" },
-        { id: 12, french: "une solution", english: "a solution" },
-        { id: 13, french: "respecter", english: "to respect" },
-    ] },
-    { level: 'A2', unit: 1, id: "a2-de-nouvelles-habitudes", title: "Reading Vocabulary: De nouvelles habitudes", titleFR: "Vocabulaire de lecture : De nouvelles habitudes", description: "Words from De nouvelles habitudes", descriptionFR: "Vocabulaire du texte De nouvelles habitudes", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "une habitude", english: "a habit" },
-        { id: 2, french: "un trajet", english: "a journey" },
-        { id: 3, french: "à vélo", english: "by bike" },
-        { id: 4, french: "à l'avance", english: "in advance" },
-        { id: 5, french: "plusieurs", english: "several" },
-        { id: 6, french: "permettre", english: "to allow" },
-        { id: 7, french: "correctement", english: "properly" },
-        { id: 8, french: "un programme", english: "a plan" },
-        { id: 9, french: "suivre", english: "to follow" },
-        { id: 10, french: "une série", english: "a series" },
-        { id: 11, french: "plutôt que", english: "rather than" },
-        { id: 12, french: "un changement", english: "a change" },
-        { id: 13, french: "garder", english: "to keep" },
-    ] },
-    { level: 'A2', unit: 2, id: "a2-un-anniversaire-inattendu", title: "Reading Vocabulary: Un anniversaire inattendu", titleFR: "Vocabulaire de lecture : Un anniversaire inattendu", description: "Words from Un anniversaire inattendu", descriptionFR: "Vocabulaire du texte Un anniversaire inattendu", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "un anniversaire", english: "a birthday" },
-        { id: 2, french: "inattendu", english: "unexpected" },
-        { id: 3, french: "organiser", english: "to organize" },
-        { id: 4, french: "inviter", english: "to invite" },
-        { id: 5, french: "un gâteau", english: "a cake" },
-        { id: 6, french: "ordinaire", english: "ordinary" },
-        { id: 7, french: "crier", english: "to shout" },
-        { id: 8, french: "surprendre", english: "to surprise" },
-        { id: 9, french: "un album de photos", english: "a photo album" },
-        { id: 10, french: "un billet", english: "a ticket" },
-        { id: 11, french: "un cadeau", english: "a gift" },
-        { id: 12, french: "un souvenir", english: "a memory" },
-        { id: 13, french: "le lendemain", english: "the next day" },
-    ] },
-    { level: 'A2', unit: 2, id: "a2-mon-premier-jour-a-lyon", title: "Reading Vocabulary: Mon premier jour à Lyon", titleFR: "Vocabulaire de lecture : Mon premier jour à Lyon", description: "Words from Mon premier jour à Lyon", descriptionFR: "Vocabulaire du texte Mon premier jour à Lyon", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "quitter", english: "to leave" },
-        { id: 2, french: "un emploi", english: "a job" },
-        { id: 3, french: "un trajet", english: "a journey" },
-        { id: 4, french: "une arrivée", english: "an arrival" },
-        { id: 5, french: "chercher", english: "to look for" },
-        { id: 6, french: "un propriétaire", english: "a landlord" },
-        { id: 7, french: "une clé", english: "a key" },
-        { id: 8, french: "une boîte", english: "a box" },
-        { id: 9, french: "découvrir", english: "to discover" },
-        { id: 10, french: "un marché couvert", english: "an indoor market" },
-        { id: 11, french: "fatigant", english: "tiring" },
-        { id: 12, french: "une étape", english: "a stage" },
-        { id: 13, french: "presque personne", english: "almost nobody" },
-    ] },
-    { level: 'A2', unit: 2, id: "a2-une-rencontre-dans-le-train", title: "Reading Vocabulary: Une rencontre dans le train", titleFR: "Vocabulaire de lecture : Une rencontre dans le train", description: "Words from Une rencontre dans le train", descriptionFR: "Vocabulaire du texte Une rencontre dans le train", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "un carnet", english: "a notebook" },
-        { id: 2, french: "une rencontre", english: "an encounter" },
-        { id: 3, french: "un cousin", english: "a cousin" },
-        { id: 4, french: "s'asseoir", english: "to sit down" },
-        { id: 5, french: "remarquer", english: "to notice" },
-        { id: 6, french: "un dessin", english: "a drawing" },
-        { id: 7, french: "un séjour", english: "a stay" },
-        { id: 8, french: "la semaine précédente", english: "the previous week" },
-        { id: 9, french: "montrer", english: "to show" },
-        { id: 10, french: "raconter", english: "to recount" },
-        { id: 11, french: "échanger", english: "to exchange" },
-        { id: 12, french: "une exposition", english: "an exhibition" },
-        { id: 13, french: "imprévu", english: "unexpected" },
-    ] },
-    { level: 'A2', unit: 2, id: "a2-une-journee-pleine-de-surprises", title: "Reading Vocabulary: Une journée pleine de surprises", titleFR: "Vocabulaire de lecture : Une journée pleine de surprises", description: "Words from Une journée pleine de surprises", descriptionFR: "Vocabulaire du texte Une journée pleine de surprises", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "un portefeuille", english: "a wallet" },
-        { id: 2, french: "oublier", english: "to forget" },
-        { id: 3, french: "rentrer", english: "to go back home" },
-        { id: 4, french: "repartir", english: "to leave again" },
-        { id: 5, french: "un retard", english: "a delay" },
-        { id: 6, french: "une ancienne collègue", english: "a former colleague" },
-        { id: 7, french: "un légume", english: "a vegetable" },
-        { id: 8, french: "un colis", english: "a parcel" },
-        { id: 9, french: "recevoir", english: "to receive" },
-        { id: 10, french: "remercier", english: "to thank" },
-        { id: 11, french: "finalement", english: "in the end" },
-        { id: 12, french: "prévoir", english: "to plan" },
-        { id: 13, french: "retrouver", english: "to meet again" },
-    ] },
-    { level: 'A2', unit: 3, id: "a2-un-week-end-a-strasbourg", title: "Reading Vocabulary: Un week-end à Strasbourg", titleFR: "Vocabulaire de lecture : Un week-end à Strasbourg", description: "Words from Un week-end à Strasbourg", descriptionFR: "Vocabulaire du texte Un week-end à Strasbourg", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "une cathédrale", english: "a cathedral" },
-        { id: 2, french: "un centre historique", english: "a historic centre" },
-        { id: 3, french: "décoré", english: "decorated" },
-        { id: 4, french: "au bord de", english: "along" },
-        { id: 5, french: "une rivière", english: "a river" },
-        { id: 6, french: "ancien", english: "old" },
-        { id: 7, french: "un guide", english: "a guide" },
-        { id: 8, french: "expliquer", english: "to explain" },
-        { id: 9, french: "un musée", english: "a museum" },
-        { id: 10, french: "repartir", english: "to leave again" },
-        { id: 11, french: "une spécialité locale", english: "a local specialty" },
-        { id: 12, french: "un souvenir", english: "a memory" },
-        { id: 13, french: "un court voyage", english: "a short trip" },
-    ] },
-    { level: 'A2', unit: 3, id: "a2-des-vacances-sous-la-pluie", title: "Reading Vocabulary: Des vacances sous la pluie", titleFR: "Vocabulaire de lecture : Des vacances sous la pluie", description: "Words from Des vacances sous la pluie", descriptionFR: "Vocabulaire du texte Des vacances sous la pluie", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "réserver", english: "to book" },
-        { id: 2, french: "ensoleillé", english: "sunny" },
-        { id: 3, french: "presque", english: "almost" },
-        { id: 4, french: "le vent", english: "wind" },
-        { id: 5, french: "fort", english: "strong" },
-        { id: 6, french: "changer de programme", english: "to change plans" },
-        { id: 7, french: "un libraire", english: "a bookseller" },
-        { id: 8, french: "conseiller", english: "to recommend" },
-        { id: 9, french: "une crêpe", english: "a crêpe" },
-        { id: 10, french: "une plage", english: "a beach" },
-        { id: 11, french: "malgré", english: "despite" },
-        { id: 12, french: "un habitant", english: "a resident" },
-        { id: 13, french: "accueillant", english: "welcoming" },
-    ] },
-    { level: 'A2', unit: 3, id: "a2-un-train-manque", title: "Reading Vocabulary: Un train manqué", titleFR: "Vocabulaire de lecture : Un train manqué", description: "Words from Un train manqué", descriptionFR: "Vocabulaire du texte Un train manqué", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "manquer un train", english: "to miss a train" },
-        { id: 2, french: "un quai", english: "a platform" },
-        { id: 3, french: "une annonce", english: "an announcement" },
-        { id: 4, french: "un guichet", english: "a ticket counter" },
-        { id: 5, french: "une employée", english: "an employee" },
-        { id: 6, french: "indiquer", english: "to indicate" },
-        { id: 7, french: "immédiatement", english: "immediately" },
-        { id: 8, french: "un billet", english: "a ticket" },
-        { id: 9, french: "une attente", english: "a wait" },
-        { id: 10, french: "prévenir", english: "to inform" },
-        { id: 11, french: "ne t'inquiète pas", english: "do not worry" },
-        { id: 12, french: "venir chercher", english: "to pick up" },
-        { id: 13, french: "à l'heure", english: "on time" },
-    ] },
-    { level: 'A2', unit: 3, id: "a2-un-sejour-en-famille", title: "Reading Vocabulary: Un séjour en famille", titleFR: "Vocabulaire de lecture : Un séjour en famille", description: "Words from Un séjour en famille", descriptionFR: "Vocabulaire du texte Un séjour en famille", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "une famille d'accueil", english: "a host family" },
-        { id: 2, french: "améliorer", english: "to improve" },
-        { id: 3, french: "entouré", english: "surrounded" },
-        { id: 4, french: "accompagner", english: "to accompany" },
-        { id: 5, french: "suivre un cours", english: "to attend a class" },
-        { id: 6, french: "une tradition", english: "a tradition" },
-        { id: 7, french: "un repas d'adieu", english: "a farewell meal" },
-        { id: 8, french: "un pays", english: "a country" },
-        { id: 9, french: "une envie", english: "a desire" },
-        { id: 10, french: "revenir", english: "to return" },
-        { id: 11, french: "découvrir", english: "to discover" },
-        { id: 12, french: "poser une question", english: "to ask a question" },
-        { id: 13, french: "rentrer chez soi", english: "to return home" },
-    ] },
-    { level: 'A2', unit: 4, id: "a2-deux-appartements-un-choix", title: "Reading Vocabulary: Deux appartements, un choix", titleFR: "Vocabulaire de lecture : Deux appartements, un choix", description: "Words from Deux appartements, un choix", descriptionFR: "Vocabulaire du texte Deux appartements, un choix", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "un logement", english: "housing" },
-        { id: 2, french: "un balcon", english: "a balcony" },
-        { id: 3, french: "un loyer", english: "rent" },
-        { id: 4, french: "une annonce", english: "an advertisement" },
-        { id: 5, french: "lumineux", english: "bright" },
-        { id: 6, french: "raisonnable", english: "reasonable" },
-        { id: 7, french: "tranquille", english: "quiet" },
-        { id: 8, french: "un trajet", english: "a journey" },
-        { id: 9, french: "comparer", english: "to compare" },
-        { id: 10, french: "la taille", english: "the size" },
-        { id: 11, french: "un propriétaire", english: "a landlord" },
-        { id: 12, french: "confirmer", english: "to confirm" },
-        { id: 13, french: "une décision", english: "a decision" },
-    ] },
-    { level: 'A2', unit: 4, id: "a2-un-colis-en-retard", title: "Reading Vocabulary: Un colis en retard", titleFR: "Vocabulaire de lecture : Un colis en retard", description: "Words from Un colis en retard", descriptionFR: "Vocabulaire du texte Un colis en retard", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "commander", english: "to order" },
-        { id: 2, french: "un colis", english: "a parcel" },
-        { id: 3, french: "une livraison", english: "a delivery" },
-        { id: 4, french: "le service client", english: "customer service" },
-        { id: 5, french: "un transporteur", english: "a carrier" },
-        { id: 6, french: "un retard", english: "a delay" },
-        { id: 7, french: "une commande", english: "an order" },
-        { id: 8, french: "vérifier", english: "to check" },
-        { id: 9, french: "le lendemain", english: "the following day" },
-        { id: 10, french: "une confirmation", english: "a confirmation" },
-        { id: 11, french: "à temps", english: "on time" },
-        { id: 12, french: "contacter", english: "to contact" },
-        { id: 13, french: "proposer", english: "to offer" },
-    ] },
-    { level: 'A2', unit: 4, id: "a2-un-vetement-a-echanger", title: "Reading Vocabulary: Un vêtement à échanger", titleFR: "Vocabulaire de lecture : Un vêtement à échanger", description: "Words from Un vêtement à échanger", descriptionFR: "Vocabulaire du texte Un vêtement à échanger", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "échanger", english: "to exchange" },
-        { id: 2, french: "une veste", english: "a jacket" },
-        { id: 3, french: "essayer", english: "to try on" },
-        { id: 4, french: "un pull", english: "a sweater" },
-        { id: 5, french: "un pantalon", english: "trousers" },
-        { id: 6, french: "la couleur", english: "the color" },
-        { id: 7, french: "un ticket de caisse", english: "a receipt" },
-        { id: 8, french: "une vendeuse", english: "a saleswoman" },
-        { id: 9, french: "une taille", english: "a size" },
-        { id: 10, french: "la réserve", english: "the stockroom" },
-        { id: 11, french: "trouver", english: "to find" },
-        { id: 12, french: "aller à quelqu'un", english: "to fit someone" },
-        { id: 13, french: "satisfait", english: "satisfied" },
-    ] },
-    { level: 'A2', unit: 4, id: "a2-un-rendez-vous-a-la-mairie", title: "Reading Vocabulary: Un rendez-vous à la mairie", titleFR: "Vocabulaire de lecture : Un rendez-vous à la mairie", description: "Words from Un rendez-vous à la mairie", descriptionFR: "Vocabulaire du texte Un rendez-vous à la mairie", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "une mairie", english: "a town hall" },
-        { id: 2, french: "renouveler", english: "to renew" },
-        { id: 3, french: "administratif", english: "administrative" },
-        { id: 4, french: "nécessaire", english: "required" },
-        { id: 5, french: "prendre rendez-vous", english: "to make an appointment" },
-        { id: 6, french: "un service d'accueil", english: "reception service" },
-        { id: 7, french: "un agent", english: "an agent" },
-        { id: 8, french: "un justificatif de domicile", english: "proof of address" },
-        { id: 9, french: "un dossier", english: "an application file" },
-        { id: 10, french: "récupérer", english: "to collect" },
-        { id: 11, french: "un document", english: "a document" },
-        { id: 12, french: "possible", english: "possible" },
-        { id: 13, french: "vérifier", english: "to verify" },
-    ] },
-    { level: 'A2', unit: 5, id: "a2-une-fete-surprise", title: "Reading Vocabulary: Une fête surprise", titleFR: "Vocabulaire de lecture : Une fête surprise", description: "Words from Une fête surprise", descriptionFR: "Vocabulaire du texte Une fête surprise", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "une fête", english: "a party" },
-        { id: 2, french: "une surprise", english: "a surprise" },
-        { id: 3, french: "réserver", english: "to reserve" },
-        { id: 4, french: "une invitation", english: "an invitation" },
-        { id: 5, french: "offrir", english: "to give as a gift" },
-        { id: 6, french: "un carnet de voyage", english: "a travel journal" },
-        { id: 7, french: "ému", english: "moved" },
-        { id: 8, french: "remercier", english: "to thank" },
-        { id: 9, french: "une photo de groupe", english: "a group photo" },
-        { id: 10, french: "le lendemain", english: "the next day" },
-        { id: 11, french: "faire plaisir", english: "to delight" },
-        { id: 12, french: "un souvenir", english: "a memory" },
-        { id: 13, french: "un cadeau", english: "a present" },
-    ] },
-    { level: 'A2', unit: 5, id: "a2-un-malentendu-entre-amis", title: "Reading Vocabulary: Un malentendu entre amis", titleFR: "Vocabulaire de lecture : Un malentendu entre amis", description: "Words from Un malentendu entre amis", descriptionFR: "Vocabulaire du texte Un malentendu entre amis", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "un malentendu", english: "a misunderstanding" },
-        { id: 2, french: "attendre", english: "to wait" },
-        { id: 3, french: "en réalité", english: "actually" },
-        { id: 4, french: "se tromper", english: "to make a mistake" },
-        { id: 5, french: "une adresse", english: "an address" },
-        { id: 6, french: "fâché", english: "angry" },
-        { id: 7, french: "exact", english: "exact" },
-        { id: 8, french: "une séance", english: "a screening" },
-        { id: 9, french: "oublier", english: "to forget" },
-        { id: 10, french: "une erreur", english: "an error" },
-        { id: 11, french: "un rendez-vous", english: "an appointment" },
-        { id: 12, french: "de l'autre côté", english: "on the other side" },
-        { id: 13, french: "se retrouver", english: "to meet" },
-    ] },
-    { level: 'A2', unit: 5, id: "a2-un-rendez-vous-chez-le-medecin", title: "Reading Vocabulary: Un rendez-vous chez le médecin", titleFR: "Vocabulaire de lecture : Un rendez-vous chez le médecin", description: "Words from Un rendez-vous chez le médecin", descriptionFR: "Vocabulaire du texte Un rendez-vous chez le médecin", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "tousser", english: "to cough" },
-        { id: 2, french: "avoir mal à la gorge", english: "to have a sore throat" },
-        { id: 3, french: "un médecin", english: "a doctor" },
-        { id: 4, french: "une salle d'attente", english: "a waiting room" },
-        { id: 5, french: "examiner", english: "to examine" },
-        { id: 6, french: "se reposer", english: "to rest" },
-        { id: 7, french: "un médicament", english: "a medicine" },
-        { id: 8, french: "un repas", english: "a meal" },
-        { id: 9, french: "prévenir", english: "to inform" },
-        { id: 10, french: "un responsable", english: "a manager" },
-        { id: 11, french: "une tisane", english: "herbal tea" },
-        { id: 12, french: "se coucher", english: "to go to bed" },
-        { id: 13, french: "aller mieux", english: "to get better" },
-    ] },
-    { level: 'A2', unit: 5, id: "a2-la-fete-du-quartier", title: "Reading Vocabulary: La fête du quartier", titleFR: "Vocabulaire de lecture : La fête du quartier", description: "Words from La fête du quartier", descriptionFR: "Vocabulaire du texte La fête du quartier", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "un habitant", english: "a resident" },
-        { id: 2, french: "un voisin", english: "a neighbor" },
-        { id: 3, french: "une cour", english: "a courtyard" },
-        { id: 4, french: "un immeuble", english: "an apartment building" },
-        { id: 5, french: "chacun", english: "everyone individually" },
-        { id: 6, french: "un plat", english: "a dish" },
-        { id: 7, french: "une boisson", english: "a drink" },
-        { id: 8, french: "une activité", english: "an activity" },
-        { id: 9, french: "participer", english: "to take part" },
-        { id: 10, french: "ranger", english: "to tidy" },
-        { id: 11, french: "rencontrer", english: "to meet" },
-        { id: 12, french: "rendre", english: "to make" },
-        { id: 13, french: "agréable", english: "pleasant" },
-    ] },
-    { level: 'A2', unit: 6, id: "a2-une-nouvelle-formation", title: "Reading Vocabulary: Une nouvelle formation", titleFR: "Vocabulaire de lecture : Une nouvelle formation", description: "Words from Une nouvelle formation", descriptionFR: "Vocabulaire du texte Une nouvelle formation", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "une formation", english: "a training course" },
-        { id: 2, french: "changer de métier", english: "to change careers" },
-        { id: 3, french: "l'informatique", english: "computing" },
-        { id: 4, french: "un programme", english: "a program" },
-        { id: 5, french: "un atelier", english: "a workshop" },
-        { id: 6, french: "une formatrice", english: "a trainer" },
-        { id: 7, french: "un objectif", english: "a goal" },
-        { id: 8, french: "un participant", english: "a participant" },
-        { id: 9, french: "un dossier d'inscription", english: "an application file" },
-        { id: 10, french: "un emploi du temps", english: "a timetable" },
-        { id: 11, french: "une compétence", english: "a skill" },
-        { id: 12, french: "acquérir", english: "to acquire" },
-        { id: 13, french: "pratique", english: "practical" },
-    ] },
-    { level: 'A2', unit: 6, id: "a2-une-offre-demploi", title: "Reading Vocabulary: Une offre d'emploi", titleFR: "Vocabulaire de lecture : Une offre d'emploi", description: "Words from Une offre d'emploi", descriptionFR: "Vocabulaire du texte Une offre d'emploi", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "une offre d'emploi", english: "a job advertisement" },
-        { id: 2, french: "une librairie", english: "a bookshop" },
-        { id: 3, french: "un vendeur", english: "a salesperson" },
-        { id: 4, french: "accueillir", english: "to welcome" },
-        { id: 5, french: "une caisse", english: "a till" },
-        { id: 6, french: "une expérience", english: "experience" },
-        { id: 7, french: "obligatoire", english: "mandatory" },
-        { id: 8, french: "une annonce", english: "an advert" },
-        { id: 9, french: "un poste", english: "a position" },
-        { id: 10, french: "disponible", english: "available" },
-        { id: 11, french: "un entretien", english: "an interview" },
-        { id: 12, french: "une responsable", english: "a manager" },
-        { id: 13, french: "une occasion", english: "an opportunity" },
-    ] },
-    { level: 'A2', unit: 6, id: "a2-mon-premier-stage", title: "Reading Vocabulary: Mon premier stage", titleFR: "Vocabulaire de lecture : Mon premier stage", description: "Words from Mon premier stage", descriptionFR: "Vocabulaire du texte Mon premier stage", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "un stage", english: "an internship" },
-        { id: 2, french: "une équipe", english: "a team" },
-        { id: 3, french: "un visiteur", english: "a visitor" },
-        { id: 4, french: "un employé", english: "an employee" },
-        { id: 5, french: "timide", english: "shy" },
-        { id: 6, french: "patient", english: "patient" },
-        { id: 7, french: "un plan", english: "a map" },
-        { id: 8, french: "corriger", english: "to correct" },
-        { id: 9, french: "une erreur", english: "a mistake" },
-        { id: 10, french: "répondre", english: "to answer" },
-        { id: 11, french: "apprendre", english: "to learn" },
-        { id: 12, french: "poursuivre", english: "to continue" },
-        { id: 13, french: "le domaine culturel", english: "the cultural sector" },
-    ] },
-    { level: 'A2', unit: 6, id: "a2-changer-de-metier", title: "Reading Vocabulary: Changer de métier", titleFR: "Vocabulaire de lecture : Changer de métier", description: "Words from Changer de métier", descriptionFR: "Vocabulaire du texte Changer de métier", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "un cuisinier", english: "a cook" },
-        { id: 2, french: "un horaire", english: "a schedule" },
-        { id: 3, french: "permettre", english: "to allow" },
-        { id: 4, french: "un jardinier", english: "a gardener" },
-        { id: 5, french: "un parc municipal", english: "a public park" },
-        { id: 6, french: "entretenir", english: "to maintain" },
-        { id: 7, french: "une plante", english: "a plant" },
-        { id: 8, french: "conseiller", english: "to advise" },
-        { id: 9, french: "regretter", english: "to regret" },
-        { id: 10, french: "un parcours", english: "a career path" },
-        { id: 11, french: "souhaiter", english: "to wish" },
-        { id: 12, french: "accepter", english: "to accept" },
-        { id: 13, french: "un projet", english: "a project" },
-    ] },
-    { level: 'A2', unit: 7, id: "a2-le-festival-de-mon-quartier", title: "Reading Vocabulary: Le festival de mon quartier", titleFR: "Vocabulaire de lecture : Le festival de mon quartier", description: "Words from Le festival de mon quartier", descriptionFR: "Vocabulaire du texte Le festival de mon quartier", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "un festival", english: "a festival" },
-        { id: 2, french: "un concert", english: "a concert" },
-        { id: 3, french: "une place principale", english: "a main square" },
-        { id: 4, french: "un groupe local", english: "a local band" },
-        { id: 5, french: "un atelier", english: "a workshop" },
-        { id: 6, french: "un banc", english: "a bench" },
-        { id: 7, french: "une scène", english: "a stage" },
-        { id: 8, french: "un bénévole", english: "a volunteer" },
-        { id: 9, french: "un visiteur", english: "a visitor" },
-        { id: 10, french: "une occasion", english: "an opportunity" },
-        { id: 11, french: "une ambiance", english: "an atmosphere" },
-        { id: 12, french: "profiter de", english: "to enjoy" },
-        { id: 13, french: "organiser", english: "to organize" },
-    ] },
-    { level: 'A2', unit: 7, id: "a2-un-film-a-recommander", title: "Reading Vocabulary: Un film à recommander", titleFR: "Vocabulaire de lecture : Un film à recommander", description: "Words from Un film à recommander", descriptionFR: "Vocabulaire du texte Un film à recommander", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "recommander", english: "to recommend" },
-        { id: 2, french: "un personnage", english: "a character" },
-        { id: 3, french: "touchant", english: "moving" },
-        { id: 4, french: "une critique", english: "a review" },
-        { id: 5, french: "un ciné-club", english: "a film club" },
-        { id: 6, french: "un acteur", english: "an actor" },
-        { id: 7, french: "une comédie", english: "a comedy" },
-        { id: 8, french: "un dialogue", english: "a dialogue" },
-        { id: 9, french: "une séance", english: "a screening" },
-        { id: 10, french: "vérifier", english: "to check" },
-        { id: 11, french: "manquer", english: "to miss" },
-        { id: 12, french: "une histoire", english: "a story" },
-        { id: 13, french: "triste", english: "sad" },
-    ] },
-    { level: 'A2', unit: 7, id: "a2-nos-projets-pour-lete", title: "Reading Vocabulary: Nos projets pour l’été", titleFR: "Vocabulaire de lecture : Nos projets pour l’été", description: "Words from Nos projets pour l’été", descriptionFR: "Vocabulaire du texte Nos projets pour l’été", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "un projet", english: "a plan" },
-        { id: 2, french: "la montagne", english: "the mountains" },
-        { id: 3, french: "réserver", english: "to reserve" },
-        { id: 4, french: "une randonnée", english: "a hike" },
-        { id: 5, french: "la météo", english: "the weather" },
-        { id: 6, french: "un lac", english: "a lake" },
-        { id: 7, french: "tandis que", english: "whereas" },
-        { id: 8, french: "emporter", english: "to pack" },
-        { id: 9, french: "frais", english: "cool" },
-        { id: 10, french: "un horaire", english: "a timetable" },
-        { id: 11, french: "laisser", english: "to leave" },
-        { id: 12, french: "le rythme", english: "the pace" },
-        { id: 13, french: "une occasion", english: "an opportunity" },
-    ] },
-    { level: 'A2', unit: 7, id: "a2-une-ville-plus-verte-demain", title: "Reading Vocabulary: Une ville plus verte demain", titleFR: "Vocabulaire de lecture : Une ville plus verte demain", description: "Words from Une ville plus verte demain", descriptionFR: "Vocabulaire du texte Une ville plus verte demain", icon: '📚', color: '#2563EB', wordCount: 13, words: [
-        { id: 1, french: "une mairie", english: "a town hall" },
-        { id: 2, french: "améliorer", english: "to improve" },
-        { id: 3, french: "une piste cyclable", english: "a cycle lane" },
-        { id: 4, french: "une réunion publique", english: "a public meeting" },
-        { id: 5, french: "un commerçant", english: "a shopkeeper" },
-        { id: 6, french: "un chantier", english: "construction works" },
-        { id: 7, french: "davantage de", english: "more" },
-        { id: 8, french: "fréquent", english: "frequent" },
-        { id: 9, french: "un espace vert", english: "a green space" },
-        { id: 10, french: "réussir", english: "to succeed" },
-        { id: 11, french: "participer", english: "to participate" },
-        { id: 12, french: "un avis", english: "an opinion" },
-        { id: 13, french: "un voisin", english: "a neighbor" },
-    ] },
-    { level: 'A2', unit: 1, id: "habitudes-modes-de-vie", title: "Habits & Lifestyles", titleFR: "Habitudes et modes de vie", description: "A2 vocabulary for habits & lifestyles", descriptionFR: "Vocabulaire A2 : habitudes et modes de vie", icon: '📘', color: '#0891B2', wordCount: 16, words: [
-        { id: 1, french: "une routine", english: "routine" },
-        { id: 2, french: "une habitude", english: "habit" },
-        { id: 3, french: "un rythme", english: "pace" },
-        { id: 4, french: "une activité", english: "activity" },
-        { id: 5, french: "se détendre", english: "to relax" },
-        { id: 6, french: "se préparer", english: "to get ready" },
-        { id: 7, french: "se dépêcher", english: "to hurry" },
-        { id: 8, french: "se reposer", english: "to rest" },
-        { id: 9, french: "travailler à distance", english: "to work remotely" },
-        { id: 10, french: "faire une pause", english: "to take a break" },
-        { id: 11, french: "prendre soin de", english: "to take care of" },
-        { id: 12, french: "être occupé", english: "to be busy" },
-        { id: 13, french: "avoir du temps libre", english: "to have free time" },
-        { id: 14, french: "changer", english: "to change" },
-        { id: 15, french: "se sentir", english: "to feel" },
-        { id: 16, french: "partager", english: "to share" },
-    ] },
-    { level: 'A2', unit: 1, id: "temps-frequence-duree", title: "Time, Frequency & Duration", titleFR: "Temps, fréquence et durée", description: "A2 vocabulary for time, frequency & duration", descriptionFR: "Vocabulaire A2 : temps, fréquence et durée", icon: '📘', color: '#0891B2', wordCount: 16, words: [
-        { id: 1, french: "depuis", english: "since / for" },
-        { id: 2, french: "il y a", english: "ago" },
-        { id: 3, french: "ça fait... que", english: "it has been... since" },
-        { id: 4, french: "chaque jour", english: "every day" },
-        { id: 5, french: "tous les deux jours", english: "every other day" },
-        { id: 6, french: "rarement", english: "rarely" },
-        { id: 7, french: "presque toujours", english: "almost always" },
-        { id: 8, french: "de temps en temps", english: "from time to time" },
-        { id: 9, french: "en général", english: "generally" },
-        { id: 10, french: "d'habitude", english: "usually" },
-        { id: 11, french: "pendant", english: "during / for" },
-        { id: 12, french: "en ce moment", english: "at the moment" },
-        { id: 13, french: "avant", english: "before" },
-        { id: 14, french: "aujourd'hui", english: "today" },
-        { id: 15, french: "désormais", english: "from now on" },
-        { id: 16, french: "une fois par semaine", english: "once a week" },
-    ] },
-    { level: 'A2', unit: 2, id: "evenements-etapes-vie", title: "Life Events & Milestones", titleFR: "Événements et étapes de la vie", description: "A2 vocabulary for life events & milestones", descriptionFR: "Vocabulaire A2 : événements et étapes de la vie", icon: '📘', color: '#0891B2', wordCount: 16, words: [
-        { id: 1, french: "une naissance", english: "a birth" },
-        { id: 2, french: "un anniversaire", english: "a birthday" },
-        { id: 3, french: "un mariage", english: "a wedding" },
-        { id: 4, french: "un diplôme", english: "a diploma" },
-        { id: 5, french: "un déménagement", english: "a move" },
-        { id: 6, french: "une rencontre", english: "an encounter" },
-        { id: 7, french: "une expérience", english: "an experience" },
-        { id: 8, french: "un souvenir", english: "a memory" },
-        { id: 9, french: "une étape", english: "a stage" },
-        { id: 10, french: "une décision", english: "a decision" },
-        { id: 11, french: "un départ", english: "a departure" },
-        { id: 12, french: "une arrivée", english: "an arrival" },
-        { id: 13, french: "un événement", english: "an event" },
-        { id: 14, french: "l'année dernière", english: "last year" },
-        { id: 15, french: "le lendemain", english: "the next day" },
-        { id: 16, french: "la veille", english: "the previous day" },
-    ] },
-    { level: 'A2', unit: 2, id: "emotions-reactions", title: "Emotions & Reactions", titleFR: "Émotions et réactions", description: "A2 vocabulary for emotions & reactions", descriptionFR: "Vocabulaire A2 : émotions et réactions", icon: '📘', color: '#0891B2', wordCount: 16, words: [
-        { id: 1, french: "surpris", english: "surprised" },
-        { id: 2, french: "heureux", english: "happy" },
-        { id: 3, french: "déçu", english: "disappointed" },
-        { id: 4, french: "inquiet", english: "worried" },
-        { id: 5, french: "soulagé", english: "relieved" },
-        { id: 6, french: "ému", english: "moved" },
-        { id: 7, french: "fier", english: "proud" },
-        { id: 8, french: "gêné", english: "embarrassed" },
-        { id: 9, french: "impatient", english: "eager" },
-        { id: 10, french: "avoir peur", english: "to be afraid" },
-        { id: 11, french: "se souvenir de", english: "to remember" },
-        { id: 12, french: "oublier", english: "to forget" },
-        { id: 13, french: "se rendre compte de", english: "to realize" },
-        { id: 14, french: "rire", english: "to laugh" },
-        { id: 15, french: "pleurer", english: "to cry" },
-        { id: 16, french: "remercier", english: "to thank" },
-    ] },
-    { level: 'A2', unit: 3, id: "hebergement-reservations", title: "Accommodation & Booking", titleFR: "Hébergement et réservations", description: "A2 vocabulary for accommodation & booking", descriptionFR: "Vocabulaire A2 : hébergement et réservations", icon: '📘', color: '#0891B2', wordCount: 16, words: [
-        { id: 1, french: "un hébergement", english: "accommodation" },
-        { id: 2, french: "une réservation", english: "a booking" },
-        { id: 3, french: "une chambre double", english: "a double room" },
-        { id: 4, french: "une chambre simple", english: "a single room" },
-        { id: 5, french: "une réception", english: "reception" },
-        { id: 6, french: "une nuit", english: "a night" },
-        { id: 7, french: "une clé", english: "a key" },
-        { id: 8, french: "un étage", english: "a floor" },
-        { id: 9, french: "un ascenseur", english: "a lift" },
-        { id: 10, french: "une arrivée", english: "arrival" },
-        { id: 11, french: "un départ", english: "departure" },
-        { id: 12, french: "un petit-déjeuner compris", english: "breakfast included" },
-        { id: 13, french: "annuler", english: "to cancel" },
-        { id: 14, french: "confirmer", english: "to confirm" },
-        { id: 15, french: "disponible", english: "available" },
-        { id: 16, french: "un tarif", english: "a rate" },
-    ] },
-    { level: 'A2', unit: 3, id: "problemes-imprevus-voyage", title: "Travel Problems & Changes", titleFR: "Problèmes et imprévus en voyage", description: "A2 vocabulary for travel problems & changes", descriptionFR: "Vocabulaire A2 : problèmes et imprévus en voyage", icon: '📘', color: '#0891B2', wordCount: 16, words: [
-        { id: 1, french: "un retard", english: "a delay" },
-        { id: 2, french: "une panne", english: "a breakdown" },
-        { id: 3, french: "manquer le train", english: "to miss the train" },
-        { id: 4, french: "un guichet", english: "a ticket counter" },
-        { id: 5, french: "un quai", english: "a platform" },
-        { id: 6, french: "un changement", english: "a change" },
-        { id: 7, french: "une correspondance", english: "a connection" },
-        { id: 8, french: "une annulation", english: "a cancellation" },
-        { id: 9, french: "un bagage", english: "luggage" },
-        { id: 10, french: "se perdre", english: "to get lost" },
-        { id: 11, french: "prévenir", english: "to notify" },
-        { id: 12, french: "rembourser", english: "to refund" },
-        { id: 13, french: "un billet", english: "a ticket" },
-        { id: 14, french: "une solution", english: "a solution" },
-        { id: 15, french: "une assurance", english: "insurance" },
-        { id: 16, french: "une urgence", english: "an emergency" },
-    ] },
-    { level: 'A2', unit: 4, id: "logement-annonces", title: "Housing & Listings", titleFR: "Logement et annonces immobilières", description: "A2 vocabulary for housing & listings", descriptionFR: "Vocabulaire A2 : logement et annonces immobilières", icon: '📘', color: '#0891B2', wordCount: 16, words: [
-        { id: 1, french: "un loyer", english: "rent" },
-        { id: 2, french: "une caution", english: "a security deposit" },
-        { id: 3, french: "une annonce", english: "a listing" },
-        { id: 4, french: "une surface", english: "an area" },
-        { id: 5, french: "une chambre", english: "a bedroom" },
-        { id: 6, french: "un balcon", english: "a balcony" },
-        { id: 7, french: "meublé", english: "furnished" },
-        { id: 8, french: "non meublé", english: "unfurnished" },
-        { id: 9, french: "un propriétaire", english: "a landlord" },
-        { id: 10, french: "un locataire", english: "a tenant" },
-        { id: 11, french: "une visite", english: "a viewing" },
-        { id: 12, french: "un quartier", english: "a neighborhood" },
-        { id: 13, french: "le chauffage", english: "heating" },
-        { id: 14, french: "les charges", english: "utility fees" },
-        { id: 15, french: "lumineux", english: "bright" },
-        { id: 16, french: "spacieux", english: "spacious" },
-    ] },
-    { level: 'A2', unit: 4, id: "achats-services-reclamations", title: "Purchases, Services & Complaints", titleFR: "Achats, services et réclamations", description: "A2 vocabulary for purchases, services & complaints", descriptionFR: "Vocabulaire A2 : achats, services et réclamations", icon: '📘', color: '#0891B2', wordCount: 16, words: [
-        { id: 1, french: "un remboursement", english: "a refund" },
-        { id: 2, french: "un échange", english: "an exchange" },
-        { id: 3, french: "une facture", english: "an invoice" },
-        { id: 4, french: "un ticket de caisse", english: "a receipt" },
-        { id: 5, french: "un service client", english: "customer service" },
-        { id: 6, french: "un colis", english: "a package" },
-        { id: 7, french: "une livraison", english: "a delivery" },
-        { id: 8, french: "une garantie", english: "a warranty" },
-        { id: 9, french: "un défaut", english: "a defect" },
-        { id: 10, french: "une réclamation", english: "a complaint" },
-        { id: 11, french: "un formulaire", english: "a form" },
-        { id: 12, french: "remplir", english: "to fill in" },
-        { id: 13, french: "prendre rendez-vous", english: "to book an appointment" },
-        { id: 14, french: "un justificatif", english: "a supporting document" },
-        { id: 15, french: "un délai", english: "a deadline" },
-        { id: 16, french: "une commande", english: "an order" },
-    ] },
-    { level: 'A2', unit: 5, id: "relations-sentiments", title: "Relationships & Feelings", titleFR: "Relations et sentiments", description: "A2 vocabulary for relationships & feelings", descriptionFR: "Vocabulaire A2 : relations et sentiments", icon: '📘', color: '#0891B2', wordCount: 16, words: [
-        { id: 1, french: "un ami proche", english: "a close friend" },
-        { id: 2, french: "un voisin", english: "a neighbor" },
-        { id: 3, french: "un collègue", english: "a colleague" },
-        { id: 4, french: "une connaissance", english: "an acquaintance" },
-        { id: 5, french: "la confiance", english: "trust" },
-        { id: 6, french: "un malentendu", english: "a misunderstanding" },
-        { id: 7, french: "une dispute", english: "an argument" },
-        { id: 8, french: "une invitation", english: "an invitation" },
-        { id: 9, french: "faire plaisir", english: "to make happy" },
-        { id: 10, french: "se fâcher", english: "to get upset" },
-        { id: 11, french: "s'excuser", english: "to apologize" },
-        { id: 12, french: "pardonner", english: "to forgive" },
-        { id: 13, french: "remercier", english: "to thank" },
-        { id: 14, french: "être ému", english: "to be moved" },
-        { id: 15, french: "être déçu", english: "to be disappointed" },
-        { id: 16, french: "se réconcilier", english: "to make up" },
-    ] },
-    { level: 'A2', unit: 5, id: "sante-bien-etre", title: "Health & Wellbeing", titleFR: "Santé et bien-être", description: "A2 vocabulary for health & wellbeing", descriptionFR: "Vocabulaire A2 : santé et bien-être", icon: '📘', color: '#0891B2', wordCount: 16, words: [
-        { id: 1, french: "un symptôme", english: "a symptom" },
-        { id: 2, french: "la fatigue", english: "tiredness" },
-        { id: 3, french: "la fièvre", english: "fever" },
-        { id: 4, french: "une douleur", english: "pain" },
-        { id: 5, french: "la gorge", english: "throat" },
-        { id: 6, french: "une toux", english: "cough" },
-        { id: 7, french: "un médecin", english: "a doctor" },
-        { id: 8, french: "une ordonnance", english: "a prescription" },
-        { id: 9, french: "un médicament", english: "a medicine" },
-        { id: 10, french: "une pharmacie", english: "a pharmacy" },
-        { id: 11, french: "prendre rendez-vous", english: "to book an appointment" },
-        { id: 12, french: "se reposer", english: "to rest" },
-        { id: 13, french: "aller mieux", english: "to feel better" },
-        { id: 14, french: "être malade", english: "to be ill" },
-        { id: 15, french: "une consultation", english: "a consultation" },
-        { id: 16, french: "faire de l'exercice", english: "to exercise" },
-    ] },
-    { level: 'A2', unit: 6, id: "etudes-formations", title: "Studies & Training", titleFR: "Études et formations", description: "A2 vocabulary for studies & training", descriptionFR: "Vocabulaire A2 : études et formations", icon: '📘', color: '#0891B2', wordCount: 16, words: [
-        { id: 1, french: "une formation", english: "training" },
-        { id: 2, french: "une université", english: "university" },
-        { id: 3, french: "un diplôme", english: "diploma" },
-        { id: 4, french: "un cours du soir", english: "an evening class" },
-        { id: 5, french: "un atelier", english: "workshop" },
-        { id: 6, french: "une inscription", english: "registration" },
-        { id: 7, french: "un examen", english: "exam" },
-        { id: 8, french: "un devoir", english: "homework" },
-        { id: 9, french: "une compétence", english: "a skill" },
-        { id: 10, french: "un objectif", english: "a goal" },
-        { id: 11, french: "une matière", english: "a subject" },
-        { id: 12, french: "un emploi du temps", english: "a timetable" },
-        { id: 13, french: "réussir", english: "to succeed" },
-        { id: 14, french: "échouer", english: "to fail" },
-        { id: 15, french: "suivre un cours", english: "to attend a class" },
-        { id: 16, french: "apprendre", english: "to learn" },
-    ] },
-    { level: 'A2', unit: 6, id: "metiers-recherche-emploi", title: "Jobs & Applications", titleFR: "Métiers et recherche d'emploi", description: "A2 vocabulary for jobs & applications", descriptionFR: "Vocabulaire A2 : métiers et recherche d'emploi", icon: '📘', color: '#0891B2', wordCount: 16, words: [
-        { id: 1, french: "une candidature", english: "an application" },
-        { id: 2, french: "un entretien", english: "an interview" },
-        { id: 3, french: "un CV", english: "a CV" },
-        { id: 4, french: "une offre d'emploi", english: "a job vacancy" },
-        { id: 5, french: "une expérience professionnelle", english: "professional experience" },
-        { id: 6, french: "un contrat", english: "a contract" },
-        { id: 7, french: "un horaire", english: "a schedule" },
-        { id: 8, french: "un salaire", english: "a salary" },
-        { id: 9, french: "une entreprise", english: "a company" },
-        { id: 10, french: "un responsable", english: "a manager" },
-        { id: 11, french: "un collègue", english: "a coworker" },
-        { id: 12, french: "une équipe", english: "a team" },
-        { id: 13, french: "à temps partiel", english: "part-time" },
-        { id: 14, french: "à temps plein", english: "full-time" },
-        { id: 15, french: "disponible", english: "available" },
-        { id: 16, french: "un stage", english: "an internship" },
-    ] },
-    { level: 'A2', unit: 7, id: "culture-medias", title: "Culture & Media", titleFR: "Culture, médias et divertissements", description: "A2 vocabulary for culture & media", descriptionFR: "Vocabulaire A2 : culture, médias et divertissements", icon: '📘', color: '#0891B2', wordCount: 16, words: [
-        { id: 1, french: "une exposition", english: "an exhibition" },
-        { id: 2, french: "un spectacle", english: "a show" },
-        { id: 3, french: "une représentation", english: "a performance" },
-        { id: 4, french: "un concert", english: "a concert" },
-        { id: 5, french: "un festival", english: "a festival" },
-        { id: 6, french: "un acteur", english: "an actor" },
-        { id: 7, french: "un réalisateur", english: "a director" },
-        { id: 8, french: "un personnage", english: "a character" },
-        { id: 9, french: "une critique", english: "a review" },
-        { id: 10, french: "une intrigue", english: "a plot" },
-        { id: 11, french: "une comédie", english: "a comedy" },
-        { id: 12, french: "un documentaire", english: "a documentary" },
-        { id: 13, french: "un article", english: "an article" },
-        { id: 14, french: "une émission", english: "a broadcast" },
-        { id: 15, french: "recommander", english: "to recommend" },
-        { id: 16, french: "divertissant", english: "entertaining" },
-    ] },
-    { level: 'A2', unit: 7, id: "projets-environnement", title: "Plans & Environment", titleFR: "Projets et environnement", description: "A2 vocabulary for plans & environment", descriptionFR: "Vocabulaire A2 : projets et environnement", icon: '📘', color: '#0891B2', wordCount: 16, words: [
-        { id: 1, french: "un projet", english: "a plan" },
-        { id: 2, french: "un objectif", english: "a goal" },
-        { id: 3, french: "un souhait", english: "a wish" },
-        { id: 4, french: "une décision", english: "a decision" },
-        { id: 5, french: "prévoir", english: "to plan" },
-        { id: 6, french: "organiser", english: "to organize" },
-        { id: 7, french: "une piste cyclable", english: "a bike lane" },
-        { id: 8, french: "un espace vert", english: "a green space" },
-        { id: 9, french: "réduire", english: "to reduce" },
-        { id: 10, french: "économiser", english: "to save" },
-        { id: 11, french: "trier les déchets", english: "to sort waste" },
-        { id: 12, french: "un transport en commun", english: "public transport" },
-        { id: 13, french: "une initiative", english: "an initiative" },
-        { id: 14, french: "une réunion", english: "a meeting" },
-        { id: 15, french: "participer", english: "to take part" },
-        { id: 16, french: "améliorer", english: "to improve" },
-    ] },
+  {
+    "level": "A2",
+    "unit": 1,
+    "id": "a2-general-u1-1",
+    "title": "Recent events and changes in personal life",
+    "titleFR": "Vocabulaire : Événements récents et changements personnels",
+    "description": "New A2 vocabulary: recent events and changes in personal life.",
+    "descriptionFR": "Nouveaux mots et expressions A2, unité 1.",
+    "icon": "📘",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "la nouveauté",
+        "english": "something new/a novelty"
+      },
+      {
+        "id": 2,
+        "french": "une étape",
+        "english": "a stage/step"
+      },
+      {
+        "id": 3,
+        "french": "s’installer",
+        "english": "to settle in"
+      },
+      {
+        "id": 4,
+        "french": "un changement",
+        "english": "a change"
+      },
+      {
+        "id": 5,
+        "french": "un projet de vie",
+        "english": "a life plan"
+      },
+      {
+        "id": 6,
+        "french": "une décision",
+        "english": "a decision"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 1,
+    "id": "a2-general-u1-2",
+    "title": "Events, incidents and communication",
+    "titleFR": "Vocabulaire : Incidents et communications",
+    "description": "New A2 vocabulary: events, incidents and communication.",
+    "descriptionFR": "Nouveaux mots et expressions A2, unité 1.",
+    "icon": "📘",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "un incident",
+        "english": "an incident"
+      },
+      {
+        "id": 2,
+        "french": "un contretemps",
+        "english": "an unexpected setback"
+      },
+      {
+        "id": 3,
+        "french": "un rendez-vous manqué",
+        "english": "a missed appointment"
+      },
+      {
+        "id": 4,
+        "french": "la confirmation",
+        "english": "confirmation"
+      },
+      {
+        "id": 5,
+        "french": "un délai",
+        "english": "a timeframe / time allowed"
+      },
+      {
+        "id": 6,
+        "french": "une réclamation",
+        "english": "a complaint"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 1,
+    "id": "a2-general-u1-3",
+    "title": "Sequencing events and practical arrangements",
+    "titleFR": "Vocabulaire : Raconter les événements dans l’ordre",
+    "description": "New A2 vocabulary: sequencing events and practical arrangements.",
+    "descriptionFR": "Nouveaux mots et expressions A2, unité 1.",
+    "icon": "📘",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "d’abord",
+        "english": "first/to begin with"
+      },
+      {
+        "id": 2,
+        "french": "puis",
+        "english": "then"
+      },
+      {
+        "id": 3,
+        "french": "finalement",
+        "english": "eventually/finally"
+      },
+      {
+        "id": 4,
+        "french": "entre-temps",
+        "english": "meanwhile"
+      },
+      {
+        "id": 5,
+        "french": "aussitôt",
+        "english": "immediately"
+      },
+      {
+        "id": 6,
+        "french": "la veille",
+        "english": "the day before"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 2,
+    "id": "a2-general-u2-1",
+    "title": "Travel disruptions, stages and accommodation details",
+    "titleFR": "Vocabulaire : Étapes et difficultés du voyage",
+    "description": "New A2 vocabulary: travel disruptions, stages and accommodation details.",
+    "descriptionFR": "Nouveaux mots et expressions A2, unité 2.",
+    "icon": "📘",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une correspondance",
+        "english": "a connecting service/transfer"
+      },
+      {
+        "id": 2,
+        "french": "un retard",
+        "english": "a delay (transport)"
+      },
+      {
+        "id": 3,
+        "french": "une annulation",
+        "english": "a cancellation"
+      },
+      {
+        "id": 4,
+        "french": "un remboursement",
+        "english": "a refund"
+      },
+      {
+        "id": 5,
+        "french": "une réservation modifiée",
+        "english": "a changed booking"
+      },
+      {
+        "id": 6,
+        "french": "une escale",
+        "english": "a stopover"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 2,
+    "id": "a2-general-u2-2",
+    "title": "Childhood memories and past circumstances",
+    "titleFR": "Vocabulaire : Souvenirs d’enfance",
+    "description": "New A2 vocabulary: childhood memories and past circumstances.",
+    "descriptionFR": "Nouveaux mots et expressions A2, unité 2.",
+    "icon": "📘",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "autrefois",
+        "english": "in the past"
+      },
+      {
+        "id": 2,
+        "french": "un souvenir",
+        "english": "a memory"
+      },
+      {
+        "id": 3,
+        "french": "l’enfance",
+        "english": "childhood"
+      },
+      {
+        "id": 4,
+        "french": "une tradition",
+        "english": "a tradition"
+      },
+      {
+        "id": 5,
+        "french": "un récit",
+        "english": "an account/story"
+      },
+      {
+        "id": 6,
+        "french": "à l’époque",
+        "english": "at that time"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 2,
+    "id": "a2-general-u2-3",
+    "title": "Journeys, weather conditions and telling anecdotes",
+    "titleFR": "Vocabulaire : Météo et récits de voyage",
+    "description": "New A2 vocabulary: journeys, weather conditions and telling anecdotes.",
+    "descriptionFR": "Nouveaux mots et expressions A2, unité 2.",
+    "icon": "📘",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une tempête",
+        "english": "a storm"
+      },
+      {
+        "id": 2,
+        "french": "le ciel couvert",
+        "english": "overcast sky"
+      },
+      {
+        "id": 3,
+        "french": "une traversée",
+        "english": "a crossing"
+      },
+      {
+        "id": 4,
+        "french": "une surprise",
+        "english": "a surprise"
+      },
+      {
+        "id": 5,
+        "french": "une expérience",
+        "english": "an experience"
+      },
+      {
+        "id": 6,
+        "french": "soudain",
+        "english": "suddenly"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 3,
+    "id": "a2-general-u3-1",
+    "title": "Housing contracts, building features and maintenance",
+    "titleFR": "Vocabulaire : Location et caractéristiques du logement",
+    "description": "New A2 vocabulary: housing contracts, building features and maintenance.",
+    "descriptionFR": "Nouveaux mots et expressions A2, unité 3.",
+    "icon": "📘",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "un bail",
+        "english": "a rental agreement"
+      },
+      {
+        "id": 2,
+        "french": "une caution",
+        "english": "a security deposit"
+      },
+      {
+        "id": 3,
+        "french": "un propriétaire",
+        "english": "a landlord/owner"
+      },
+      {
+        "id": 4,
+        "french": "un locataire",
+        "english": "a tenant"
+      },
+      {
+        "id": 5,
+        "french": "une surface",
+        "english": "a floor area"
+      },
+      {
+        "id": 6,
+        "french": "un logement",
+        "english": "accommodation/a dwelling"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 3,
+    "id": "a2-general-u3-2",
+    "title": "Neighbourhood amenities and accessibility",
+    "titleFR": "Vocabulaire : Services et accessibilité du quartier",
+    "description": "New A2 vocabulary: neighbourhood amenities and accessibility.",
+    "descriptionFR": "Nouveaux mots et expressions A2, unité 3.",
+    "icon": "📘",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "les transports en commun",
+        "english": "public transport"
+      },
+      {
+        "id": 2,
+        "french": "accessible",
+        "english": "accessible"
+      },
+      {
+        "id": 3,
+        "french": "une piste cyclable",
+        "english": "a cycle lane"
+      },
+      {
+        "id": 4,
+        "french": "un service de garde",
+        "english": "childcare service"
+      },
+      {
+        "id": 5,
+        "french": "un espace vert",
+        "english": "a green space"
+      },
+      {
+        "id": 6,
+        "french": "un avantage",
+        "english": "an advantage"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 3,
+    "id": "a2-general-u3-3",
+    "title": "Shared facilities, relations and local volunteering",
+    "titleFR": "Vocabulaire : Vie collective et copropriété",
+    "description": "New A2 vocabulary: shared facilities, relations and local volunteering.",
+    "descriptionFR": "Nouveaux mots et expressions A2, unité 3.",
+    "icon": "📘",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une copropriété",
+        "english": "a co-owned building"
+      },
+      {
+        "id": 2,
+        "french": "un syndic",
+        "english": "a property manager"
+      },
+      {
+        "id": 3,
+        "french": "un voisinage",
+        "english": "a neighbourhood community"
+      },
+      {
+        "id": 4,
+        "french": "une assemblée",
+        "english": "a meeting/assembly"
+      },
+      {
+        "id": 5,
+        "french": "un règlement",
+        "english": "a set of rules"
+      },
+      {
+        "id": 6,
+        "french": "l’entretien des parties communes",
+        "english": "maintenance of shared areas"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 4,
+    "id": "a2-general-u4-1",
+    "title": "Symptoms, prevention, treatments and everyday well-being",
+    "titleFR": "Vocabulaire : Symptômes et bien-être",
+    "description": "New A2 vocabulary: symptoms, prevention, treatments and everyday well-being.",
+    "descriptionFR": "Nouveaux mots et expressions A2, unité 4.",
+    "icon": "📘",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une douleur",
+        "english": "pain"
+      },
+      {
+        "id": 2,
+        "french": "un rhume",
+        "english": "a cold"
+      },
+      {
+        "id": 3,
+        "french": "une toux",
+        "english": "a cough"
+      },
+      {
+        "id": 4,
+        "french": "un traitement",
+        "english": "a treatment"
+      },
+      {
+        "id": 5,
+        "french": "la prévention",
+        "english": "prevention"
+      },
+      {
+        "id": 6,
+        "french": "le repos",
+        "english": "rest"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 4,
+    "id": "a2-general-u4-2",
+    "title": "Appointments, documents and formalities",
+    "titleFR": "Vocabulaire : Rendez-vous et démarches administratives",
+    "description": "New A2 vocabulary: appointments, documents and formalities.",
+    "descriptionFR": "Nouveaux mots et expressions A2, unité 4.",
+    "icon": "📘",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une démarche",
+        "english": "an administrative procedure"
+      },
+      {
+        "id": 2,
+        "french": "un justificatif",
+        "english": "supporting proof/document"
+      },
+      {
+        "id": 3,
+        "french": "une échéance",
+        "english": "a deadline"
+      },
+      {
+        "id": 4,
+        "french": "un formulaire signé",
+        "english": "a signed form"
+      },
+      {
+        "id": 5,
+        "french": "un avis de passage",
+        "english": "a failed-delivery notice"
+      },
+      {
+        "id": 6,
+        "french": "une procédure en ligne",
+        "english": "an online procedure"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 4,
+    "id": "a2-general-u4-3",
+    "title": "Consumer or service problems and practical solutions",
+    "titleFR": "Vocabulaire : Problèmes de service et solutions",
+    "description": "New A2 vocabulary: consumer or service problems and practical solutions.",
+    "descriptionFR": "Nouveaux mots et expressions A2, unité 4.",
+    "icon": "📘",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "un dysfonctionnement",
+        "english": "a malfunction"
+      },
+      {
+        "id": 2,
+        "french": "un défaut",
+        "english": "a defect"
+      },
+      {
+        "id": 3,
+        "french": "une solution",
+        "english": "a solution"
+      },
+      {
+        "id": 4,
+        "french": "un service après-vente",
+        "english": "after-sales service"
+      },
+      {
+        "id": 5,
+        "french": "une garantie commerciale",
+        "english": "a commercial warranty"
+      },
+      {
+        "id": 6,
+        "french": "un échange standard",
+        "english": "a replacement with the same model"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 5,
+    "id": "a2-general-u5-1",
+    "title": "Training, qualifications and learning activities",
+    "titleFR": "Vocabulaire : Formations et compétences",
+    "description": "New A2 vocabulary: training, qualifications and learning activities.",
+    "descriptionFR": "Nouveaux mots et expressions A2, unité 5.",
+    "icon": "📘",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une compétence",
+        "english": "a skill"
+      },
+      {
+        "id": 2,
+        "french": "une qualification",
+        "english": "a qualification"
+      },
+      {
+        "id": 3,
+        "french": "un apprentissage",
+        "english": "learning/training"
+      },
+      {
+        "id": 4,
+        "french": "un certificat",
+        "english": "a certificate"
+      },
+      {
+        "id": 5,
+        "french": "un module de formation",
+        "english": "a training module"
+      },
+      {
+        "id": 6,
+        "french": "une candidature",
+        "english": "an application"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 5,
+    "id": "a2-general-u5-2",
+    "title": "Workplace tasks, responsibilities and professional plans",
+    "titleFR": "Vocabulaire : Travail et projets professionnels",
+    "description": "New A2 vocabulary: workplace tasks, responsibilities and professional plans.",
+    "descriptionFR": "Nouveaux mots et expressions A2, unité 5.",
+    "icon": "📘",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une responsabilité",
+        "english": "a responsibility"
+      },
+      {
+        "id": 2,
+        "french": "un horaire flexible",
+        "english": "a flexible schedule"
+      },
+      {
+        "id": 3,
+        "french": "un salaire",
+        "english": "a salary"
+      },
+      {
+        "id": 4,
+        "french": "une équipe",
+        "english": "a team"
+      },
+      {
+        "id": 5,
+        "french": "un objectif",
+        "english": "an objective"
+      },
+      {
+        "id": 6,
+        "french": "une entreprise",
+        "english": "a company"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 6,
+    "id": "a2-general-u6-1",
+    "title": "Repair, reuse and local shopping options",
+    "titleFR": "Vocabulaire : Réemploi et consommation responsable",
+    "description": "New A2 vocabulary: repair, reuse and local shopping options.",
+    "descriptionFR": "Nouveaux mots et expressions A2, unité 6.",
+    "icon": "📘",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "un objet réutilisable",
+        "english": "a reusable item"
+      },
+      {
+        "id": 2,
+        "french": "réparer",
+        "english": "to repair"
+      },
+      {
+        "id": 3,
+        "french": "le recyclage",
+        "english": "recycling"
+      },
+      {
+        "id": 4,
+        "french": "un achat responsable",
+        "english": "a responsible purchase"
+      },
+      {
+        "id": 5,
+        "french": "une ressourcerie",
+        "english": "a reuse centre"
+      },
+      {
+        "id": 6,
+        "french": "la consommation",
+        "english": "consumption"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 6,
+    "id": "a2-general-u6-2",
+    "title": "Information sources and digital services",
+    "titleFR": "Vocabulaire : Sources d’information et services numériques",
+    "description": "New A2 vocabulary: information sources and digital services.",
+    "descriptionFR": "Nouveaux mots et expressions A2, unité 6.",
+    "icon": "📘",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une source",
+        "english": "a source of information"
+      },
+      {
+        "id": 2,
+        "french": "un avis en ligne",
+        "english": "an online review"
+      },
+      {
+        "id": 3,
+        "french": "une annonce détaillée",
+        "english": "a detailed listing"
+      },
+      {
+        "id": 4,
+        "french": "une comparaison",
+        "english": "a comparison"
+      },
+      {
+        "id": 5,
+        "french": "un moteur de recherche",
+        "english": "a search engine"
+      },
+      {
+        "id": 6,
+        "french": "la fiabilité",
+        "english": "reliability"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 7,
+    "id": "a2-general-u7-1",
+    "title": "Associations, volunteering and community events",
+    "titleFR": "Vocabulaire : Associations et événements collectifs",
+    "description": "New A2 vocabulary: associations, volunteering and community events.",
+    "descriptionFR": "Nouveaux mots et expressions A2, unité 7.",
+    "icon": "📘",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "un engagement",
+        "english": "a commitment"
+      },
+      {
+        "id": 2,
+        "french": "un événement",
+        "english": "an event"
+      },
+      {
+        "id": 3,
+        "french": "une collecte",
+        "english": "a collection/fundraiser"
+      },
+      {
+        "id": 4,
+        "french": "une organisation",
+        "english": "an organization"
+      },
+      {
+        "id": 5,
+        "french": "une participation",
+        "english": "participation"
+      },
+      {
+        "id": 6,
+        "french": "une initiative",
+        "english": "an initiative"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 7,
+    "id": "a2-general-u7-2",
+    "title": "Francophone exchanges, participation and social projects",
+    "titleFR": "Vocabulaire : Échanges francophones et projets communs",
+    "description": "New A2 vocabulary: francophone exchanges, participation and social projects.",
+    "descriptionFR": "Nouveaux mots et expressions A2, unité 7.",
+    "icon": "📘",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "la francophonie",
+        "english": "the French-speaking world"
+      },
+      {
+        "id": 2,
+        "french": "un échange culturel",
+        "english": "a cultural exchange"
+      },
+      {
+        "id": 3,
+        "french": "un dialogue",
+        "english": "a dialogue"
+      },
+      {
+        "id": 4,
+        "french": "une collaboration",
+        "english": "a collaboration"
+      },
+      {
+        "id": 5,
+        "french": "une proposition",
+        "english": "a proposal"
+      },
+      {
+        "id": 6,
+        "french": "une rencontre internationale",
+        "english": "an international meeting"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 1,
+    "id": "a2-r01",
+    "title": "Reading vocabulary: Un message après le déménagement",
+    "titleFR": "Vocabulaire de lecture : Un message après le déménagement",
+    "description": "New lexical items grounded in the original reading « Un message après le déménagement ».",
+    "descriptionFR": "Mots nouveaux du texte « Un message après le déménagement ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un déménagement",
+        "english": "a move to a new home"
+      },
+      {
+        "id": 2,
+        "french": "un carton",
+        "english": "a cardboard box"
+      },
+      {
+        "id": 3,
+        "french": "un escalier",
+        "english": "a staircase"
+      },
+      {
+        "id": 4,
+        "french": "une étagère",
+        "english": "a shelf"
+      },
+      {
+        "id": 5,
+        "french": "ranger",
+        "english": "to tidy/put away"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 1,
+    "id": "a2-r02",
+    "title": "Reading vocabulary: Un samedi imprévu",
+    "titleFR": "Vocabulaire de lecture : Un samedi imprévu",
+    "description": "New lexical items grounded in the original reading « Un samedi imprévu ».",
+    "descriptionFR": "Mots nouveaux du texte « Un samedi imprévu ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "une panne",
+        "english": "a breakdown/outage"
+      },
+      {
+        "id": 2,
+        "french": "une affiche",
+        "english": "a poster"
+      },
+      {
+        "id": 3,
+        "french": "un double",
+        "english": "a spare copy (of a key)"
+      },
+      {
+        "id": 4,
+        "french": "un serrurier",
+        "english": "a locksmith"
+      },
+      {
+        "id": 5,
+        "french": "une aventure",
+        "english": "an adventure"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 1,
+    "id": "a2-r03",
+    "title": "Reading vocabulary: Mon colis n’est pas arrivé",
+    "titleFR": "Vocabulaire de lecture : Mon colis n’est pas arrivé",
+    "description": "New lexical items grounded in the original reading « Mon colis n’est pas arrivé ».",
+    "descriptionFR": "Mots nouveaux du texte « Mon colis n’est pas arrivé ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un colis",
+        "english": "a parcel"
+      },
+      {
+        "id": 2,
+        "french": "un suivi",
+        "english": "tracking information"
+      },
+      {
+        "id": 3,
+        "french": "un gardien",
+        "english": "a building caretaker"
+      },
+      {
+        "id": 4,
+        "french": "un transporteur",
+        "english": "a delivery carrier"
+      },
+      {
+        "id": 5,
+        "french": "un point relais",
+        "english": "a parcel pickup point"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 1,
+    "id": "a2-r04",
+    "title": "Reading vocabulary: Un premier mois à Nantes",
+    "titleFR": "Vocabulaire de lecture : Un premier mois à Nantes",
+    "description": "New lexical items grounded in the original reading « Un premier mois à Nantes ».",
+    "descriptionFR": "Mots nouveaux du texte « Un premier mois à Nantes ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "une génération",
+        "english": "a generation"
+      },
+      {
+        "id": 2,
+        "french": "la couture",
+        "english": "sewing"
+      },
+      {
+        "id": 3,
+        "french": "au bord de",
+        "english": "along/on the edge of"
+      },
+      {
+        "id": 4,
+        "french": "une habitude",
+        "english": "a habit"
+      },
+      {
+        "id": 5,
+        "french": "la gentillesse",
+        "english": "kindness"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 2,
+    "id": "a2-r05",
+    "title": "Reading vocabulary: Le trajet de Léna",
+    "titleFR": "Vocabulaire de lecture : Le trajet de Léna",
+    "description": "New lexical items grounded in the original reading « Le trajet de Léna ».",
+    "descriptionFR": "Mots nouveaux du texte « Le trajet de Léna ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "supprimé",
+        "english": "cancelled"
+      },
+      {
+        "id": 2,
+        "french": "un itinéraire",
+        "english": "a route/itinerary"
+      },
+      {
+        "id": 3,
+        "french": "monter dans",
+        "english": "to board/get on"
+      },
+      {
+        "id": 4,
+        "french": "descendre",
+        "english": "to get off/go down"
+      },
+      {
+        "id": 5,
+        "french": "mouvementé",
+        "english": "eventful"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 2,
+    "id": "a2-r06",
+    "title": "Reading vocabulary: Les vacances chez mes grands-parents",
+    "titleFR": "Vocabulaire de lecture : Les vacances chez mes grands-parents",
+    "description": "New lexical items grounded in the original reading « Les vacances chez mes grands-parents ».",
+    "descriptionFR": "Mots nouveaux du texte « Les vacances chez mes grands-parents ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un potager",
+        "english": "a vegetable garden"
+      },
+      {
+        "id": 2,
+        "french": "un puits",
+        "english": "a well"
+      },
+      {
+        "id": 3,
+        "french": "arroser",
+        "english": "to water (plants)"
+      },
+      {
+        "id": 4,
+        "french": "à l’ombre de",
+        "english": "in the shade of"
+      },
+      {
+        "id": 5,
+        "french": "une prune",
+        "english": "a plum"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 2,
+    "id": "a2-r07",
+    "title": "Reading vocabulary: Quand le bateau est arrivé",
+    "titleFR": "Vocabulaire de lecture : Quand le bateau est arrivé",
+    "description": "New lexical items grounded in the original reading « Quand le bateau est arrivé ».",
+    "descriptionFR": "Mots nouveaux du texte « Quand le bateau est arrivé ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "une excursion",
+        "english": "an excursion"
+      },
+      {
+        "id": 2,
+        "french": "un brouillard",
+        "english": "fog"
+      },
+      {
+        "id": 3,
+        "french": "une embarcation",
+        "english": "a small boat/vessel"
+      },
+      {
+        "id": 4,
+        "french": "ralentir",
+        "english": "to slow down"
+      },
+      {
+        "id": 5,
+        "french": "un passager",
+        "english": "a passenger"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 2,
+    "id": "a2-r08",
+    "title": "Reading vocabulary: Un album de Lausanne",
+    "titleFR": "Vocabulaire de lecture : Un album de Lausanne",
+    "description": "New lexical items grounded in the original reading « Un album de Lausanne ».",
+    "descriptionFR": "Mots nouveaux du texte « Un album de Lausanne ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "une légende",
+        "english": "a photo caption"
+      },
+      {
+        "id": 2,
+        "french": "un banc",
+        "english": "a bench"
+      },
+      {
+        "id": 3,
+        "french": "une vue",
+        "english": "a view"
+      },
+      {
+        "id": 4,
+        "french": "ancien",
+        "english": "old/former"
+      },
+      {
+        "id": 5,
+        "french": "pleine de surprises",
+        "english": "full of surprises"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 3,
+    "id": "a2-r09",
+    "title": "Reading vocabulary: Deux annonces, un choix",
+    "titleFR": "Vocabulaire de lecture : Deux annonces, un choix",
+    "description": "New lexical items grounded in the original reading « Deux annonces, un choix ».",
+    "descriptionFR": "Mots nouveaux du texte « Deux annonces, un choix ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "équipé",
+        "english": "equipped"
+      },
+      {
+        "id": 2,
+        "french": "un commerce",
+        "english": "a shop/business"
+      },
+      {
+        "id": 3,
+        "french": "des charges",
+        "english": "additional housing charges"
+      },
+      {
+        "id": 4,
+        "french": "mesurer",
+        "english": "to measure"
+      },
+      {
+        "id": 5,
+        "french": "une visite",
+        "english": "a viewing/visit"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 3,
+    "id": "a2-r10",
+    "title": "Reading vocabulary: Le quartier qui nous convient le mieux",
+    "titleFR": "Vocabulaire de lecture : Le quartier qui nous convient le mieux",
+    "description": "New lexical items grounded in the original reading « Le quartier qui nous convient le mieux ».",
+    "descriptionFR": "Mots nouveaux du texte « Le quartier qui nous convient le mieux ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "pratique pour",
+        "english": "convenient for"
+      },
+      {
+        "id": 2,
+        "french": "dépendre de",
+        "english": "to depend on"
+      },
+      {
+        "id": 3,
+        "french": "un endroit",
+        "english": "a place/location"
+      },
+      {
+        "id": 4,
+        "french": "en revanche",
+        "english": "on the other hand"
+      },
+      {
+        "id": 5,
+        "french": "une crèche",
+        "english": "a nursery/day-care centre"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 3,
+    "id": "a2-r11",
+    "title": "Reading vocabulary: La voisine qui organise les échanges",
+    "titleFR": "Vocabulaire de lecture : La voisine qui organise les échanges",
+    "description": "New lexical items grounded in the original reading « La voisine qui organise les échanges ».",
+    "descriptionFR": "Mots nouveaux du texte « La voisine qui organise les échanges ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un résident",
+        "english": "a resident"
+      },
+      {
+        "id": 2,
+        "french": "un besoin",
+        "english": "a need"
+      },
+      {
+        "id": 3,
+        "french": "repeindre",
+        "english": "to repaint"
+      },
+      {
+        "id": 4,
+        "french": "un local",
+        "english": "a shared storage room/premises"
+      },
+      {
+        "id": 5,
+        "french": "un lien",
+        "english": "a connection/bond"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 3,
+    "id": "a2-r12",
+    "title": "Reading vocabulary: La réunion des habitants",
+    "titleFR": "Vocabulaire de lecture : La réunion des habitants",
+    "description": "New lexical items grounded in the original reading « La réunion des habitants ».",
+    "descriptionFR": "Mots nouveaux du texte « La réunion des habitants ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un compte rendu",
+        "english": "meeting minutes/summary"
+      },
+      {
+        "id": 2,
+        "french": "le chauffage",
+        "english": "heating"
+      },
+      {
+        "id": 3,
+        "french": "un technicien",
+        "english": "a technician"
+      },
+      {
+        "id": 4,
+        "french": "une garantie",
+        "english": "a warranty"
+      },
+      {
+        "id": 5,
+        "french": "une inscription",
+        "english": "registration/sign-up"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 4,
+    "id": "a2-r13",
+    "title": "Reading vocabulary: Conseils à la pharmacie",
+    "titleFR": "Vocabulaire de lecture : Conseils à la pharmacie",
+    "description": "New lexical items grounded in the original reading « Conseils à la pharmacie ».",
+    "descriptionFR": "Mots nouveaux du texte « Conseils à la pharmacie ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un professionnel de santé",
+        "english": "a healthcare professional"
+      },
+      {
+        "id": 2,
+        "french": "régulièrement",
+        "english": "regularly"
+      },
+      {
+        "id": 3,
+        "french": "éviter",
+        "english": "to avoid"
+      },
+      {
+        "id": 4,
+        "french": "consulter",
+        "english": "to consult (a doctor)"
+      },
+      {
+        "id": 5,
+        "french": "un diagnostic",
+        "english": "a diagnosis"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 4,
+    "id": "a2-r14",
+    "title": "Reading vocabulary: Où est mon dossier ?",
+    "titleFR": "Vocabulaire de lecture : Où est mon dossier ?",
+    "description": "New lexical items grounded in the original reading « Où est mon dossier ? ».",
+    "descriptionFR": "Mots nouveaux du texte « Où est mon dossier ? ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un dossier",
+        "english": "an application file"
+      },
+      {
+        "id": 2,
+        "french": "joindre",
+        "english": "to attach"
+      },
+      {
+        "id": 3,
+        "french": "un portail",
+        "english": "an online portal"
+      },
+      {
+        "id": 4,
+        "french": "scanner",
+        "english": "to scan"
+      },
+      {
+        "id": 5,
+        "french": "une copie",
+        "english": "a copy"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 4,
+    "id": "a2-r15",
+    "title": "Reading vocabulary: Un rendez-vous à déplacer",
+    "titleFR": "Vocabulaire de lecture : Un rendez-vous à déplacer",
+    "description": "New lexical items grounded in the original reading « Un rendez-vous à déplacer ».",
+    "descriptionFR": "Mots nouveaux du texte « Un rendez-vous à déplacer ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un cabinet",
+        "english": "a medical practice/office"
+      },
+      {
+        "id": 2,
+        "french": "déplacer",
+        "english": "to reschedule/move"
+      },
+      {
+        "id": 3,
+        "french": "une attestation",
+        "english": "a written confirmation"
+      },
+      {
+        "id": 4,
+        "french": "communiquer",
+        "english": "to provide/share information"
+      },
+      {
+        "id": 5,
+        "french": "transmettre",
+        "english": "to pass on/forward"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 4,
+    "id": "a2-r16",
+    "title": "Reading vocabulary: Au centre de santé",
+    "titleFR": "Vocabulaire de lecture : Au centre de santé",
+    "description": "New lexical items grounded in the original reading « Au centre de santé ».",
+    "descriptionFR": "Mots nouveaux du texte « Au centre de santé ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "une consultation",
+        "english": "a medical consultation"
+      },
+      {
+        "id": 2,
+        "french": "un empêchement",
+        "english": "an inability to attend"
+      },
+      {
+        "id": 3,
+        "french": "prévenir",
+        "english": "to notify/warn"
+      },
+      {
+        "id": 4,
+        "french": "une ordonnance",
+        "english": "a prescription"
+      },
+      {
+        "id": 5,
+        "french": "sécurisé",
+        "english": "secure"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 5,
+    "id": "a2-r17",
+    "title": "Reading vocabulary: Le prochain atelier numérique",
+    "titleFR": "Vocabulaire de lecture : Le prochain atelier numérique",
+    "description": "New lexical items grounded in the original reading « Le prochain atelier numérique ».",
+    "descriptionFR": "Mots nouveaux du texte « Le prochain atelier numérique ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "numérique",
+        "english": "digital"
+      },
+      {
+        "id": 2,
+        "french": "enregistrer",
+        "english": "to save/record"
+      },
+      {
+        "id": 3,
+        "french": "un fichier",
+        "english": "a computer file"
+      },
+      {
+        "id": 4,
+        "french": "un formateur",
+        "english": "a trainer"
+      },
+      {
+        "id": 5,
+        "french": "prêter",
+        "english": "to lend"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 5,
+    "id": "a2-r18",
+    "title": "Reading vocabulary: Si nous terminons à temps",
+    "titleFR": "Vocabulaire de lecture : Si nous terminons à temps",
+    "description": "New lexical items grounded in the original reading « Si nous terminons à temps ».",
+    "descriptionFR": "Mots nouveaux du texte « Si nous terminons à temps ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "une imprimante",
+        "english": "a printer"
+      },
+      {
+        "id": 2,
+        "french": "accrocher",
+        "english": "to hang up"
+      },
+      {
+        "id": 3,
+        "french": "un panneau",
+        "english": "a display board/panel"
+      },
+      {
+        "id": 4,
+        "french": "une répétition",
+        "english": "a rehearsal"
+      },
+      {
+        "id": 5,
+        "french": "une tâche",
+        "english": "a task"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 5,
+    "id": "a2-r19",
+    "title": "Reading vocabulary: Une formation pour changer de métier",
+    "titleFR": "Vocabulaire de lecture : Une formation pour changer de métier",
+    "description": "New lexical items grounded in the original reading « Une formation pour changer de métier ».",
+    "descriptionFR": "Mots nouveaux du texte « Une formation pour changer de métier ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "une motivation",
+        "english": "a reason for applying/motivation"
+      },
+      {
+        "id": 2,
+        "french": "un ouvrage",
+        "english": "a book/work"
+      },
+      {
+        "id": 3,
+        "french": "un tuteur",
+        "english": "a mentor/supervisor"
+      },
+      {
+        "id": 4,
+        "french": "un progrès",
+        "english": "progress/improvement"
+      },
+      {
+        "id": 5,
+        "french": "un entretien",
+        "english": "an interview/meeting"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 5,
+    "id": "a2-r20",
+    "title": "Reading vocabulary: Le parcours de Samira",
+    "titleFR": "Vocabulaire de lecture : Le parcours de Samira",
+    "description": "New lexical items grounded in the original reading « Le parcours de Samira ».",
+    "descriptionFR": "Mots nouveaux du texte « Le parcours de Samira ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un logiciel",
+        "english": "software"
+      },
+      {
+        "id": 2,
+        "french": "nerveuse",
+        "english": "nervous (feminine)"
+      },
+      {
+        "id": 3,
+        "french": "encourager",
+        "english": "to encourage"
+      },
+      {
+        "id": 4,
+        "french": "un stage",
+        "english": "an internship/placement"
+      },
+      {
+        "id": 5,
+        "french": "un contrat",
+        "english": "a contract"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 6,
+    "id": "a2-r21",
+    "title": "Reading vocabulary: Au marché, juste ce qu’il faut",
+    "titleFR": "Vocabulaire de lecture : Au marché, juste ce qu’il faut",
+    "description": "New lexical items grounded in the original reading « Au marché, juste ce qu’il faut ».",
+    "descriptionFR": "Mots nouveaux du texte « Au marché, juste ce qu’il faut ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "une courgette",
+        "english": "a courgette/zucchini"
+      },
+      {
+        "id": 2,
+        "french": "une fraise",
+        "english": "a strawberry"
+      },
+      {
+        "id": 3,
+        "french": "davantage",
+        "english": "more/additional"
+      },
+      {
+        "id": 4,
+        "french": "un emballage",
+        "english": "packaging"
+      },
+      {
+        "id": 5,
+        "french": "inutile",
+        "english": "unnecessary"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 6,
+    "id": "a2-r22",
+    "title": "Reading vocabulary: Rendez-vous au café réparation",
+    "titleFR": "Vocabulaire de lecture : Rendez-vous au café réparation",
+    "description": "New lexical items grounded in the original reading « Rendez-vous au café réparation ».",
+    "descriptionFR": "Mots nouveaux du texte « Rendez-vous au café réparation ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un grille-pain",
+        "english": "a toaster"
+      },
+      {
+        "id": 2,
+        "french": "cassé",
+        "english": "broken"
+      },
+      {
+        "id": 3,
+        "french": "un outil",
+        "english": "a tool"
+      },
+      {
+        "id": 4,
+        "french": "une pièce de rechange",
+        "english": "a replacement part"
+      },
+      {
+        "id": 5,
+        "french": "un tournevis",
+        "english": "a screwdriver"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 6,
+    "id": "a2-r23",
+    "title": "Reading vocabulary: Notre immeuble gaspille moins",
+    "titleFR": "Vocabulaire de lecture : Notre immeuble gaspille moins",
+    "description": "New lexical items grounded in the original reading « Notre immeuble gaspille moins ».",
+    "descriptionFR": "Mots nouveaux du texte « Notre immeuble gaspille moins ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "la nourriture",
+        "english": "food"
+      },
+      {
+        "id": 2,
+        "french": "jeter",
+        "english": "to throw away"
+      },
+      {
+        "id": 3,
+        "french": "un réfrigérateur",
+        "english": "a refrigerator"
+      },
+      {
+        "id": 4,
+        "french": "un déchet",
+        "english": "a waste item"
+      },
+      {
+        "id": 5,
+        "french": "un bilan",
+        "english": "a summary/results review"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 6,
+    "id": "a2-r24",
+    "title": "Reading vocabulary: Un cadeau de seconde main",
+    "titleFR": "Vocabulaire de lecture : Un cadeau de seconde main",
+    "description": "New lexical items grounded in the original reading « Un cadeau de seconde main ».",
+    "descriptionFR": "Mots nouveaux du texte « Un cadeau de seconde main ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "d’occasion",
+        "english": "second-hand/used"
+      },
+      {
+        "id": 2,
+        "french": "un étui",
+        "english": "a protective case"
+      },
+      {
+        "id": 3,
+        "french": "un chargeur",
+        "english": "a charger"
+      },
+      {
+        "id": 4,
+        "french": "une offre",
+        "english": "an offer"
+      },
+      {
+        "id": 5,
+        "french": "essayer",
+        "english": "to try/test"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 7,
+    "id": "a2-r25",
+    "title": "Reading vocabulary: On pourrait organiser une rencontre",
+    "titleFR": "Vocabulaire de lecture : On pourrait organiser une rencontre",
+    "description": "New lexical items grounded in the original reading « On pourrait organiser une rencontre ».",
+    "descriptionFR": "Mots nouveaux du texte « On pourrait organiser une rencontre ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "une spécialité",
+        "english": "a specialty/dish"
+      },
+      {
+        "id": 2,
+        "french": "un budget",
+        "english": "a budget"
+      },
+      {
+        "id": 3,
+        "french": "municipal",
+        "english": "municipal/city-run"
+      },
+      {
+        "id": 4,
+        "french": "une disponibilité",
+        "english": "availability"
+      },
+      {
+        "id": 5,
+        "french": "un sondage",
+        "english": "a poll/survey"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 7,
+    "id": "a2-r26",
+    "title": "Reading vocabulary: Les nouvelles du club",
+    "titleFR": "Vocabulaire de lecture : Les nouvelles du club",
+    "description": "New lexical items grounded in the original reading « Les nouvelles du club ».",
+    "descriptionFR": "Mots nouveaux du texte « Les nouvelles du club ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "une présidente",
+        "english": "a chairwoman/president"
+      },
+      {
+        "id": 2,
+        "french": "un volontaire",
+        "english": "a volunteer"
+      },
+      {
+        "id": 3,
+        "french": "une graine",
+        "english": "a seed"
+      },
+      {
+        "id": 4,
+        "french": "une trésorière",
+        "english": "a treasurer"
+      },
+      {
+        "id": 5,
+        "french": "un adhérent",
+        "english": "a member of an association"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 7,
+    "id": "a2-r27",
+    "title": "Reading vocabulary: La fête change de lieu",
+    "titleFR": "Vocabulaire de lecture : La fête change de lieu",
+    "description": "New lexical items grounded in the original reading « La fête change de lieu ».",
+    "descriptionFR": "Mots nouveaux du texte « La fête change de lieu ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "une alerte",
+        "english": "an alert"
+      },
+      {
+        "id": 2,
+        "french": "humide",
+        "english": "damp/wet"
+      },
+      {
+        "id": 3,
+        "french": "un gymnase",
+        "english": "a sports hall"
+      },
+      {
+        "id": 4,
+        "french": "une scène",
+        "english": "a stage"
+      },
+      {
+        "id": 5,
+        "french": "un stand",
+        "english": "a stall/booth"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 7,
+    "id": "a2-r28",
+    "title": "Reading vocabulary: Un projet entre Bruxelles et Montréal",
+    "titleFR": "Vocabulaire de lecture : Un projet entre Bruxelles et Montréal",
+    "description": "New lexical items grounded in the original reading « Un projet entre Bruxelles et Montréal ».",
+    "descriptionFR": "Mots nouveaux du texte « Un projet entre Bruxelles et Montréal ».",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un témoignage",
+        "english": "a personal account/testimony"
+      },
+      {
+        "id": 2,
+        "french": "un partenariat",
+        "english": "a partnership"
+      },
+      {
+        "id": 3,
+        "french": "un espace public",
+        "english": "a public space"
+      },
+      {
+        "id": 4,
+        "french": "se ressembler",
+        "english": "to resemble one another"
+      },
+      {
+        "id": 5,
+        "french": "une réunion publique",
+        "english": "a public meeting"
+      }
+    ]
+  }
 ];
 
-// All reading-specific vocabulary is represented by a standalone module above.
 export const readingWordsA2: VocabularyData = {};

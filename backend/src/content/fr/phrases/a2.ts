@@ -1,130 +1,444 @@
 import type { PhraseCategory } from '../../../types/lectures/phrases';
-
 export const phrasesA2: PhraseCategory[] = [
-    {
-        level: 'A2', unit: 1, id: "parler-habitudes-changements", title: "Talking About Habits & Changes", titleFR: "Parler de ses habitudes et de ses changements",
-        description: "Talking About Habits & Changes in everyday communication", descriptionFR: "Parler de ses habitudes et de ses changements dans des situations quotidiennes",
-        icon: '💬', color: '#7C3AED', phrases: [
-            { id: 1, french: "D'habitude, je me lève à sept heures.", english: "Usually, I get up at seven." },
-            { id: 2, french: "Depuis combien de temps travaillez-vous ici ?", english: "How long have you worked here?" },
-            { id: 3, french: "Je travaille ici depuis six mois.", english: "I have worked here for six months." },
-            { id: 4, french: "Ça fait deux ans que j'habite à Rennes.", english: "I've been living in Rennes for two years." },
-            { id: 5, french: "Je fais du sport deux fois par semaine.", english: "I exercise twice a week." },
-            { id: 6, french: "En ce moment, je suis très occupé.", english: "At the moment I am very busy." },
-            { id: 7, french: "Avant, je prenais la voiture.", english: "Before, I used to take the car." },
-            { id: 8, french: "Maintenant, je préfère marcher.", english: "Now, I prefer walking." },
-            { id: 9, french: "Qu'est-ce qui a changé pour vous ?", english: "What has changed for you?" },
-            { id: 10, french: "Je prends plus de temps pour moi.", english: "I take more time for myself." },
-            { id: 11, french: "Je ne travaille plus le samedi.", english: "I no longer work on Saturday." },
-            { id: 12, french: "Le week-end, j'essaie de me reposer.", english: "At weekends I try to rest." },
-        ],
-    },
-    {
-        level: 'A2', unit: 2, id: "raconter-evenement-passe", title: "Recounting a Past Event", titleFR: "Raconter un événement passé",
-        description: "Recounting a Past Event in everyday communication", descriptionFR: "Raconter un événement passé dans des situations quotidiennes",
-        icon: '💬', color: '#7C3AED', phrases: [
-            { id: 1, french: "Qu'est-ce que tu as fait ce week-end ?", english: "What did you do this weekend?" },
-            { id: 2, french: "Samedi, j'ai retrouvé mes amis.", english: "On Saturday I met up with my friends." },
-            { id: 3, french: "D'abord, nous avons pris un café.", english: "First, we had a coffee." },
-            { id: 4, french: "Ensuite, nous sommes allés au cinéma.", english: "Then we went to the cinema." },
-            { id: 5, french: "J'ai oublié mon téléphone chez moi.", english: "I forgot my phone at home." },
-            { id: 6, french: "Heureusement, une amie m'a aidé.", english: "Luckily a friend helped me." },
-            { id: 7, french: "J'ai été très surpris.", english: "I was very surprised." },
-            { id: 8, french: "Comment ça s'est passé ?", english: "How did it go?" },
-            { id: 9, french: "Tout s'est bien passé.", english: "Everything went well." },
-            { id: 10, french: "Nous sommes rentrés tard.", english: "We got home late." },
-            { id: 11, french: "Le lendemain, j'étais fatigué.", english: "The next day I was tired." },
-            { id: 12, french: "C'était un très bon souvenir.", english: "It was a very good memory." },
-        ],
-    },
-    {
-        level: 'A2', unit: 3, id: "a-lhotel-et-en-voyage", title: "At a Hotel and While Travelling", titleFR: "À l’hôtel et pendant un voyage",
-        description: "At a Hotel and While Travelling in everyday communication", descriptionFR: "À l’hôtel et pendant un voyage dans des situations quotidiennes",
-        icon: '💬', color: '#7C3AED', phrases: [
-            { id: 1, french: "J'ai une réservation au nom de Martin.", english: "I have a booking under the name Martin." },
-            { id: 2, french: "Est-ce que le petit-déjeuner est compris ?", english: "Is breakfast included?" },
-            { id: 3, french: "À quelle heure devons-nous quitter la chambre ?", english: "What time must we check out?" },
-            { id: 4, french: "Je voudrais modifier ma réservation.", english: "I would like to change my reservation." },
-            { id: 5, french: "Le train a du retard.", english: "The train is delayed." },
-            { id: 6, french: "J'ai manqué ma correspondance.", english: "I missed my connection." },
-            { id: 7, french: "Où se trouve le guichet ?", english: "Where is the ticket counter?" },
-            { id: 8, french: "Pourriez-vous m'aider, s'il vous plaît ?", english: "Could you help me, please?" },
-            { id: 9, french: "Mon billet n'est plus valable.", english: "My ticket is no longer valid." },
-            { id: 10, french: "Y a-t-il un autre départ aujourd'hui ?", english: "Is there another departure today?" },
-            { id: 11, french: "Je vais prévenir mon ami.", english: "I'm going to let my friend know." },
-            { id: 12, french: "Merci pour votre aide.", english: "Thank you for your help." },
-        ],
-    },
-    {
-        level: 'A2', unit: 4, id: "demande-signaler-probleme", title: "Requests & Explaining Problems", titleFR: "Faire une demande et signaler un problème",
-        description: "Requests & Explaining Problems in everyday communication", descriptionFR: "Faire une demande et signaler un problème dans des situations quotidiennes",
-        icon: '💬', color: '#7C3AED', phrases: [
-            { id: 1, french: "Je voudrais obtenir un renseignement.", english: "I'd like some information." },
-            { id: 2, french: "Pourriez-vous vérifier ma commande ?", english: "Could you check my order?" },
-            { id: 3, french: "J'ai reçu le mauvais article.", english: "I received the wrong item." },
-            { id: 4, french: "Il manque une pièce.", english: "A piece is missing." },
-            { id: 5, french: "Le colis n'est pas arrivé.", english: "The parcel hasn't arrived." },
-            { id: 6, french: "Est-ce possible de l'échanger ?", english: "Is it possible to exchange it?" },
-            { id: 7, french: "Je souhaiterais un remboursement.", english: "I would like a refund." },
-            { id: 8, french: "Avez-vous gardé le ticket de caisse ?", english: "Have you kept the receipt?" },
-            { id: 9, french: "Je l'ai acheté hier.", english: "I bought it yesterday." },
-            { id: 10, french: "Il m'en faudrait deux, s'il vous plaît.", english: "I would need two of them, please." },
-            { id: 11, french: "Quel est le délai de livraison ?", english: "What is the delivery timeframe?" },
-            { id: 12, french: "Merci de votre compréhension.", english: "Thank you for your understanding." },
-        ],
-    },
-    {
-        level: 'A2', unit: 5, id: "inviter-accepter-refuser-conseiller", title: "Inviting, Replying & Advising", titleFR: "Inviter, accepter, refuser et conseiller",
-        description: "Inviting, Replying & Advising in everyday communication", descriptionFR: "Inviter, accepter, refuser et conseiller dans des situations quotidiennes",
-        icon: '💬', color: '#7C3AED', phrases: [
-            { id: 1, french: "Tu es libre samedi soir ?", english: "Are you free on Saturday evening?" },
-            { id: 2, french: "Ça te dirait de venir dîner ?", english: "Would you like to come for dinner?" },
-            { id: 3, french: "Avec plaisir, merci !", english: "With pleasure, thank you!" },
-            { id: 4, french: "Je suis désolé, je ne peux pas.", english: "I'm sorry, I can't." },
-            { id: 5, french: "Une autre fois, peut-être ?", english: "Another time, maybe?" },
-            { id: 6, french: "On peut se retrouver à dix-neuf heures.", english: "We can meet at seven in the evening." },
-            { id: 7, french: "Je te conseille de te reposer.", english: "I advise you to rest." },
-            { id: 8, french: "Tu devrais appeler le médecin.", english: "You should call the doctor." },
-            { id: 9, french: "Ne t'inquiète pas.", english: "Don't worry." },
-            { id: 10, french: "Prends soin de toi !", english: "Take care of yourself!" },
-            { id: 11, french: "Merci pour ton invitation.", english: "Thank you for inviting me." },
-            { id: 12, french: "Je vous souhaite une bonne soirée.", english: "I wish you a pleasant evening." },
-        ],
-    },
-    {
-        level: 'A2', unit: 6, id: "competences-renseignements", title: "Skills & Asking for Information", titleFR: "Parler de ses compétences et demander des renseignements",
-        description: "Skills & Asking for Information in everyday communication", descriptionFR: "Parler de ses compétences et demander des renseignements dans des situations quotidiennes",
-        icon: '💬', color: '#7C3AED', phrases: [
-            { id: 1, french: "J'ai travaillé deux ans dans la vente.", english: "I worked in sales for two years." },
-            { id: 2, french: "Je sais utiliser ce logiciel.", english: "I know how to use this software." },
-            { id: 3, french: "Je connais bien ce domaine.", english: "I know this field well." },
-            { id: 4, french: "Je cherche une formation à temps partiel.", english: "I'm looking for part-time training." },
-            { id: 5, french: "Quand commencent les cours ?", english: "When do the lessons start?" },
-            { id: 6, french: "Combien coûte l'inscription ?", english: "How much does registration cost?" },
-            { id: 7, french: "Est-ce qu'une expérience est nécessaire ?", english: "Is experience required?" },
-            { id: 8, french: "Je suis disponible dès septembre.", english: "I'm available from September." },
-            { id: 9, french: "Je vous joins mon CV.", english: "I'm attaching my CV." },
-            { id: 10, french: "Pourriez-vous me donner plus d'informations ?", english: "Could you give me more information?" },
-            { id: 11, french: "Je voudrais prendre rendez-vous.", english: "I would like to arrange an appointment." },
-            { id: 12, french: "Merci d'avance pour votre réponse.", english: "Thank you in advance for your reply." },
-        ],
-    },
-    {
-        level: 'A2', unit: 7, id: "donner-avis-presenter-projets", title: "Opinions & Future Projects", titleFR: "Donner son avis et présenter ses projets",
-        description: "Opinions & Future Projects in everyday communication", descriptionFR: "Donner son avis et présenter ses projets dans des situations quotidiennes",
-        icon: '💬', color: '#7C3AED', phrases: [
-            { id: 1, french: "À mon avis, c'est une bonne idée.", english: "In my opinion, it's a good idea." },
-            { id: 2, french: "Je trouve ce film très touchant.", english: "I find this film very moving." },
-            { id: 3, french: "Je préfère les petits concerts.", english: "I prefer small concerts." },
-            { id: 4, french: "Je ne suis pas tout à fait d'accord.", english: "I don't entirely agree." },
-            { id: 5, french: "Pourquoi pas ?", english: "Why not?" },
-            { id: 6, french: "Le mois prochain, nous irons au festival.", english: "Next month we'll go to the festival." },
-            { id: 7, french: "Nous allons réserver nos billets.", english: "We're going to book our tickets." },
-            { id: 8, french: "J'aimerais découvrir cette région.", english: "I'd like to discover this region." },
-            { id: 9, french: "Si le temps est beau, nous sortirons.", english: "If the weather is good, we'll go out." },
-            { id: 10, french: "Je pense que ce projet sera utile.", english: "I think this project will be useful." },
-            { id: 11, french: "Qu'est-ce que tu prévois pour l'été ?", english: "What are you planning for the summer?" },
-            { id: 12, french: "Nous en reparlerons demain.", english: "We'll talk about it again tomorrow." },
-        ],
-    },
+  {
+    "level": "A2",
+    "unit": 1,
+    "id": "a2-phrases-u1",
+    "title": "Exchanging news; apologizing and explaining a changed plan",
+    "titleFR": "Donner des nouvelles",
+    "description": "Functional French for recent experiences, changes of plans, and unexpected events.",
+    "descriptionFR": "Expressions utiles, unité 1.",
+    "icon": "💬",
+    "color": "#0F766E",
+    "phrases": [
+      {
+        "id": 1,
+        "french": "Tu as des nouvelles ?",
+        "english": "Do you have any news?"
+      },
+      {
+        "id": 2,
+        "french": "Qu’est-ce qui s’est passé ?",
+        "english": "What happened?"
+      },
+      {
+        "id": 3,
+        "french": "J’ai changé de logement.",
+        "english": "I moved home."
+      },
+      {
+        "id": 4,
+        "french": "J’ai eu un empêchement.",
+        "english": "Something prevented me from coming."
+      },
+      {
+        "id": 5,
+        "french": "Je suis désolé(e) pour ce contretemps.",
+        "english": "I’m sorry about the inconvenience."
+      },
+      {
+        "id": 6,
+        "french": "On a dû changer le programme.",
+        "english": "We had to change the plan."
+      },
+      {
+        "id": 7,
+        "french": "Est-ce que tu as reçu mon message ?",
+        "english": "Did you receive my message?"
+      },
+      {
+        "id": 8,
+        "french": "Je t’expliquerai demain.",
+        "english": "I will explain tomorrow."
+      },
+      {
+        "id": 9,
+        "french": "Heureusement, tout va bien.",
+        "english": "Fortunately, everything is fine."
+      },
+      {
+        "id": 10,
+        "french": "Merci de m’avoir prévenu(e).",
+        "english": "Thanks for letting me know."
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 2,
+    "id": "a2-phrases-u2",
+    "title": "Telling a travel story, checking what happened and expressing surprise",
+    "titleFR": "Raconter un voyage",
+    "description": "Functional French for travel, past experiences and the contrast between completed events and background.",
+    "descriptionFR": "Expressions utiles, unité 2.",
+    "icon": "💬",
+    "color": "#0F766E",
+    "phrases": [
+      {
+        "id": 1,
+        "french": "Comment s’est passé ton voyage ?",
+        "english": "How did your trip go?"
+      },
+      {
+        "id": 2,
+        "french": "Le train a été supprimé.",
+        "english": "The train was cancelled."
+      },
+      {
+        "id": 3,
+        "french": "Nous sommes arrivés en retard.",
+        "english": "We arrived late."
+      },
+      {
+        "id": 4,
+        "french": "Quand j’étais petit(e), j’allais souvent…",
+        "english": "When I was little, I often used to go…"
+      },
+      {
+        "id": 5,
+        "french": "Il faisait très beau.",
+        "english": "The weather was lovely."
+      },
+      {
+        "id": 6,
+        "french": "Tout à coup, le vent s’est levé.",
+        "english": "All of a sudden, the wind picked up."
+      },
+      {
+        "id": 7,
+        "french": "Pendant que nous attendions…",
+        "english": "While we were waiting…"
+      },
+      {
+        "id": 8,
+        "french": "Heureusement, nous avons trouvé une solution.",
+        "english": "Luckily, we found a solution."
+      },
+      {
+        "id": 9,
+        "french": "Qu’est-ce que tu as préféré ?",
+        "english": "What did you like best?"
+      },
+      {
+        "id": 10,
+        "french": "J’en garde un bon souvenir.",
+        "english": "I have fond memories of it."
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 3,
+    "id": "a2-phrases-u3",
+    "title": "Comparing homes and politely negotiating an arrangement with neighbours",
+    "titleFR": "Comparer des logements",
+    "description": "Functional French for housing decisions, neighbourhood services and shared living.",
+    "descriptionFR": "Expressions utiles, unité 3.",
+    "icon": "💬",
+    "color": "#0F766E",
+    "phrases": [
+      {
+        "id": 1,
+        "french": "Ce logement est plus lumineux.",
+        "english": "This place is brighter."
+      },
+      {
+        "id": 2,
+        "french": "Les charges sont-elles comprises ?",
+        "english": "Are the additional charges included?"
+      },
+      {
+        "id": 3,
+        "french": "Peut-on visiter mercredi ?",
+        "english": "Can we view it on Wednesday?"
+      },
+      {
+        "id": 4,
+        "french": "Quel quartier vous convient le mieux ?",
+        "english": "Which neighbourhood suits you best?"
+      },
+      {
+        "id": 5,
+        "french": "C’est trop loin du travail.",
+        "english": "It is too far from work."
+      },
+      {
+        "id": 6,
+        "french": "Nous cherchons un endroit plus calme.",
+        "english": "We are looking for somewhere quieter."
+      },
+      {
+        "id": 7,
+        "french": "Qui s’occupe de la réparation ?",
+        "english": "Who is responsible for the repair?"
+      },
+      {
+        "id": 8,
+        "french": "Je propose de partager les frais.",
+        "english": "I propose splitting the costs."
+      },
+      {
+        "id": 9,
+        "french": "Nous pourrions en parler à la réunion.",
+        "english": "We could discuss it at the meeting."
+      },
+      {
+        "id": 10,
+        "french": "Cette solution me semble raisonnable.",
+        "english": "This solution seems reasonable to me."
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 4,
+    "id": "a2-phrases-u4",
+    "title": "Explaining a difficulty, following advice and asking for clarification",
+    "titleFR": "Résoudre un problème",
+    "description": "Functional French for health, appointments, administrative services and assistance.",
+    "descriptionFR": "Expressions utiles, unité 4.",
+    "icon": "💬",
+    "color": "#0F766E",
+    "phrases": [
+      {
+        "id": 1,
+        "french": "Depuis quand avez-vous mal ?",
+        "english": "How long have you been in pain?"
+      },
+      {
+        "id": 2,
+        "french": "Je me sens un peu mieux.",
+        "english": "I feel a little better."
+      },
+      {
+        "id": 3,
+        "french": "Reposez-vous et buvez de l’eau.",
+        "english": "Rest and drink some water."
+      },
+      {
+        "id": 4,
+        "french": "Je voudrais déplacer mon rendez-vous.",
+        "english": "I would like to reschedule my appointment."
+      },
+      {
+        "id": 5,
+        "french": "Il me manque une pièce justificative.",
+        "english": "I am missing a supporting document."
+      },
+      {
+        "id": 6,
+        "french": "Je vous l’envoie aujourd’hui.",
+        "english": "I am sending it to you today."
+      },
+      {
+        "id": 7,
+        "french": "Pourriez-vous le vérifier ?",
+        "english": "Could you check it?"
+      },
+      {
+        "id": 8,
+        "french": "Je lui ai répondu hier.",
+        "english": "I replied to them yesterday."
+      },
+      {
+        "id": 9,
+        "french": "Quand recevrai-je une confirmation ?",
+        "english": "When will I get confirmation?"
+      },
+      {
+        "id": 10,
+        "french": "Merci de votre aide.",
+        "english": "Thank you for your help."
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 5,
+    "id": "a2-phrases-u5",
+    "title": "Discussing goals, agreeing on plans and asking about a training opportunity",
+    "titleFR": "Préparer l’avenir",
+    "description": "Functional French for training, entry-level professional life, schedules and future projects.",
+    "descriptionFR": "Expressions utiles, unité 5.",
+    "icon": "💬",
+    "color": "#0F766E",
+    "phrases": [
+      {
+        "id": 1,
+        "french": "Quel est l’objectif de cette formation ?",
+        "english": "What is the goal of this course?"
+      },
+      {
+        "id": 2,
+        "french": "Je souhaite développer mes compétences.",
+        "english": "I want to develop my skills."
+      },
+      {
+        "id": 3,
+        "french": "Il faut remplir le formulaire.",
+        "english": "You have to fill in the form."
+      },
+      {
+        "id": 4,
+        "french": "Je dois envoyer ma candidature.",
+        "english": "I must send my application."
+      },
+      {
+        "id": 5,
+        "french": "Si je suis libre, je participerai.",
+        "english": "If I am free, I will take part."
+      },
+      {
+        "id": 6,
+        "french": "La séance commencera à neuf heures.",
+        "english": "The session will begin at nine."
+      },
+      {
+        "id": 7,
+        "french": "J’aimerais recevoir des renseignements.",
+        "english": "I would like some information."
+      },
+      {
+        "id": 8,
+        "french": "Pour apprendre ce métier…",
+        "english": "To learn this trade…"
+      },
+      {
+        "id": 9,
+        "french": "Je suis disponible le mardi.",
+        "english": "I am available on Tuesdays."
+      },
+      {
+        "id": 10,
+        "french": "Merci de confirmer les horaires.",
+        "english": "Please confirm the timetable."
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 6,
+    "id": "a2-phrases-u6",
+    "title": "Buying carefully, comparing products and discussing everyday habits",
+    "titleFR": "Consommer de manière réfléchie",
+    "description": "Functional French for purchases, responsible consumption, local repair initiatives and practical information.",
+    "descriptionFR": "Expressions utiles, unité 6.",
+    "icon": "💬",
+    "color": "#0F766E",
+    "phrases": [
+      {
+        "id": 1,
+        "french": "J’en prends deux, s’il vous plaît.",
+        "english": "I will take two, please."
+      },
+      {
+        "id": 2,
+        "french": "Vous en avez encore ?",
+        "english": "Do you have any left?"
+      },
+      {
+        "id": 3,
+        "french": "Je n’en veux pas autant.",
+        "english": "I do not want that many."
+      },
+      {
+        "id": 4,
+        "french": "J’y vais samedi.",
+        "english": "I am going there on Saturday."
+      },
+      {
+        "id": 5,
+        "french": "Est-ce qu’on peut le réparer ?",
+        "english": "Can we repair it?"
+      },
+      {
+        "id": 6,
+        "french": "Il ne fonctionne plus.",
+        "english": "It no longer works."
+      },
+      {
+        "id": 7,
+        "french": "Je ne jette jamais cet objet.",
+        "english": "I never throw this item away."
+      },
+      {
+        "id": 8,
+        "french": "Ce produit est d’occasion.",
+        "english": "This product is second-hand."
+      },
+      {
+        "id": 9,
+        "french": "Quel est votre avis ?",
+        "english": "What is your opinion?"
+      },
+      {
+        "id": 10,
+        "french": "Je préfère une solution réutilisable.",
+        "english": "I prefer a reusable solution."
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 7,
+    "id": "a2-phrases-u7",
+    "title": "Offering suggestions, relaying information and resolving a simple disagreement",
+    "titleFR": "Participer à un projet",
+    "description": "Functional French for organising events, collaborating with others and communicating across contexts.",
+    "descriptionFR": "Expressions utiles, unité 7.",
+    "icon": "💬",
+    "color": "#0F766E",
+    "phrases": [
+      {
+        "id": 1,
+        "french": "On pourrait organiser une rencontre.",
+        "english": "We could organize a meeting."
+      },
+      {
+        "id": 2,
+        "french": "Je voudrais proposer une activité.",
+        "english": "I would like to suggest an activity."
+      },
+      {
+        "id": 3,
+        "french": "Pourriez-vous réserver la salle ?",
+        "english": "Could you book the room?"
+      },
+      {
+        "id": 4,
+        "french": "La responsable dit que…",
+        "english": "The coordinator says that…"
+      },
+      {
+        "id": 5,
+        "french": "Elle demande si vous êtes disponibles.",
+        "english": "She asks whether you are available."
+      },
+      {
+        "id": 6,
+        "french": "Le lieu a changé parce que…",
+        "english": "The venue changed because…"
+      },
+      {
+        "id": 7,
+        "french": "Donc, nous commencerons plus tard.",
+        "english": "So we will start later."
+      },
+      {
+        "id": 8,
+        "french": "Pourtant, les ateliers sont maintenus.",
+        "english": "Nevertheless, the workshops are still taking place."
+      },
+      {
+        "id": 9,
+        "french": "D’abord, nous installons les tables.",
+        "english": "First, we set up the tables."
+      },
+      {
+        "id": 10,
+        "french": "Enfin, merci à tous les participants.",
+        "english": "Finally, thank you to all participants."
+      }
+    ]
+  }
 ];

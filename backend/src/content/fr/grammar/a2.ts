@@ -1,404 +1,1557 @@
 import type { GrammarLesson } from '../../../types/lectures/grammar';
-
 export const grammarA2: GrammarLesson[] = [
-    {
-        level: 'A2', unit: 1, id: "pronominal-verbs-present", title: "Pronominal Verbs in the Present", description: "Use reflexive verbs for routines and personal habits", icon: '📖', color: '#2563EB',
-        sections: [
-            { title: "Form and agreement", explanation: "Place me, te, se, nous, vous, se before the conjugated verb. The verb agrees with the subject.", examples: [
-                { french: "Je me lève à sept heures.", english: "I get up at seven." },
-                { french: "Nous nous préparons rapidement.", english: "We get ready quickly." },
-                { french: "Ils se couchent tard.", english: "They go to bed late." },
-            ] },
-            { title: "Negation and two verbs", explanation: "In simple tenses, ne comes before the reflexive pronoun and pas follows the conjugated verb; before an infinitive, the reflexive pronoun agrees with its logical subject.", examples: [
-                { french: "Elle ne se repose pas assez.", english: "She does not rest enough." },
-                { french: "Je vais me coucher.", english: "I am going to bed." },
-                { french: "Tu veux te détendre ?", english: "Do you want to relax?" },
-            ] },
-        ],
-        exercises: [
-            { sentence: "Nous ___ levons tôt.", answer: "nous", hint: "use the nous reflexive pronoun" },
-            { sentence: "Je ___ prépare avant de sortir.", answer: "me", hint: "use the je reflexive pronoun" },
-            { sentence: "Ils ne ___ couchent pas tard.", answer: "se", hint: "reflexive with ils" },
-            { sentence: "Vous allez ___ reposer ?", answer: "vous", hint: "reflexive infinitive with vous" },
-        ],
-    },
-    {
-        level: 'A2', unit: 1, id: "depuis-il-y-a-ca-fait", title: "Since, Ago & Duration", description: "Distinguish ongoing duration from a completed past event", icon: '📖', color: '#2563EB',
-        sections: [
-            { title: "Depuis and ça fait… que", explanation: "Use depuis + time expression or ça fait + duration + que with the present for a situation that began in the past and continues.", examples: [
-                { french: "Je travaille ici depuis trois mois.", english: "I have been working here for three months." },
-                { french: "Ça fait deux ans que nous habitons à Lyon.", english: "We have lived in Lyon for two years." },
-                { french: "Depuis quand apprends-tu le français ?", english: "Since when have you been learning French?" },
-            ] },
-            { title: "Il y a and pendant", explanation: "Use il y a with a completed event to say how long ago; use pendant to indicate the duration of a completed activity.", examples: [
-                { french: "J’ai déménagé il y a six mois.", english: "I moved six months ago." },
-                { french: "Nous avons voyagé pendant deux semaines.", english: "We traveled for two weeks." },
-                { french: "Il est arrivé il y a une heure.", english: "He arrived an hour ago." },
-            ] },
-        ],
-        exercises: [
-            { sentence: "Je vis ici ___ 2024.", answer: "depuis", hint: "ongoing period" },
-            { sentence: "J’ai commencé le cours il ___ deux semaines.", answer: "y a", hint: "ago" },
-            { sentence: "Nous sommes restés ___ cinq jours.", answer: "pendant", hint: "finished duration" },
-            { sentence: "Ça ___ un an que je travaille ici.", answer: "fait", hint: "duration construction" },
-        ],
-    },
-    {
-        level: 'A2', unit: 2, id: "passe-compose-avoir", title: "Passé composé with Avoir", description: "Describe completed past actions using avoir and a past participle", icon: '📖', color: '#2563EB',
-        sections: [
-            { title: "Formation", explanation: "Conjugate avoir in the present and add a past participle: -er → -é, regular -ir → -i, regular -re → -u.", examples: [
-                { french: "J’ai organisé une fête.", english: "I organized a party." },
-                { french: "Nous avons choisi un film.", english: "We chose a film." },
-                { french: "Elle a vendu son vélo.", english: "She sold her bicycle." },
-            ] },
-            { title: "Negation and time markers", explanation: "Place ne and pas around the auxiliary; use hierarchical markers to recount events.", examples: [
-                { french: "Je n’ai pas oublié le cadeau.", english: "I did not forget the gift." },
-                { french: "Hier, ils ont travaillé tard.", english: "Yesterday, they worked late." },
-                { french: "D’abord, nous avons dîné, puis nous avons dansé.", english: "First we dined, then we danced." },
-            ] },
-        ],
-        exercises: [
-            { sentence: "Hier, j’___ préparé un repas.", answer: "ai", hint: "avoir with je" },
-            { sentence: "Nous avons ___ un dessert. (choisir)", answer: "choisi", hint: "past participle of choisir" },
-            { sentence: "Il ___ pas appelé.", answer: "n’a", hint: "negative before the auxiliary" },
-            { sentence: "Vous avez ___ un vélo. (vendre)", answer: "vendu", hint: "past participle of vendre" },
-        ],
-    },
-    {
-        level: 'A2', unit: 2, id: "participes-passes-irreguliers", title: "Common Irregular Past Participles", description: "Recognize and use frequent irregular past participles", icon: '📖', color: '#2563EB',
-        sections: [
-            { title: "High-frequency forms", explanation: "Many common verbs have irregular participles that must be learned as vocabulary.", examples: [
-                { french: "Elle a fait un gâteau.", english: "She made a cake." },
-                { french: "Nous avons pris le train.", english: "We took the train." },
-                { french: "J’ai vu mes amis.", english: "I saw my friends." },
-                { french: "Il a dit bonjour.", english: "He said hello." },
-            ] },
-            { title: "Other essential forms", explanation: "The auxiliary remains in the present tense even when the participle is irregular.", examples: [
-                { french: "Tu as écrit à ta sœur.", english: "You wrote to your sister." },
-                { french: "Ils ont reçu une invitation.", english: "They received an invitation." },
-                { french: "J’ai eu une surprise.", english: "I had a surprise." },
-            ] },
-        ],
-        exercises: [
-            { sentence: "J’ai ___ un billet. (prendre)", answer: "pris", hint: "prendre → pris" },
-            { sentence: "Tu as ___ un courriel. (écrire)", answer: "écrit", hint: "écrire → écrit" },
-            { sentence: "Elle a ___ une surprise. (avoir)", answer: "eu", hint: "avoir → eu" },
-            { sentence: "Nous avons ___ un film. (voir)", answer: "vu", hint: "voir → vu" },
-        ],
-    },
-    {
-        level: 'A2', unit: 2, id: "passe-compose-etre", title: "Passé composé with Être", description: "Use être with motion verbs and basic reflexive verbs", icon: '📖', color: '#2563EB',
-        sections: [
-            { title: "Movement and change-of-state verbs", explanation: "Certain intransitive verbs form the passé composé with être, including aller, venir, partir and arriver; the participle agrees with the subject.", examples: [
-                { french: "Elle est partie hier.", english: "She left yesterday." },
-                { french: "Ils sont arrivés à midi.", english: "They arrived at noon." },
-                { french: "Nous sommes revenus dimanche.", english: "We returned on Sunday." },
-            ] },
-            { title: "Reflexive verbs", explanation: "Pronominal verbs normally take être. Subject agreement is common at this level, but some reflexive constructions require special agreement rules.", examples: [
-                { french: "Je me suis levé tôt.", english: "I got up early (male speaker)." },
-                { french: "Elle s’est préparée rapidement.", english: "She got ready quickly." },
-                { french: "Ils se sont rencontrés à Nantes.", english: "They met in Nantes." },
-            ] },
-        ],
-        exercises: [
-            { sentence: "Marie ___ arrivée à dix heures.", answer: "est", hint: "être with arriver" },
-            { sentence: "Ils sont ___ tôt. (partir)", answer: "partis", hint: "masculine plural agreement" },
-            { sentence: "Nous ___ revenus hier.", answer: "sommes", hint: "être with revenir" },
-            { sentence: "Elle s’___ levée à sept heures.", answer: "est", hint: "reflexive passé composé" },
-        ],
-    },
-    {
-        level: 'A2', unit: 3, id: "a2-imparfait", title: "The Imperfect Tense", description: "Describe repeated past habits, situations and background conditions", icon: '📖', color: '#2563EB',
-        sections: [
-            { title: "Formation", explanation: "Use the nous-present stem without -ons and add -ais, -ais, -ait, -ions, -iez, -aient. Être is irregular: ét-.", examples: [
-                { french: "Quand j’étais enfant, je jouais dehors.", english: "When I was a child, I played outside." },
-                { french: "Nous habitions près de la mer.", english: "We used to live near the sea." },
-                { french: "Il faisait froid.", english: "It was cold." },
-            ] },
-            { title: "Uses", explanation: "Use imparfait for descriptions, ongoing situations and repeated actions in the past.", examples: [
-                { french: "Chaque été, ils voyageaient en train.", english: "Every summer, they traveled by train." },
-                { french: "La maison était tranquille.", english: "The house was quiet." },
-                { french: "Elle lisait quand je suis arrivé.", english: "She was reading when I arrived." },
-            ] },
-        ],
-        exercises: [
-            { sentence: "Quand j’étais petit, je ___ au parc. (jouer)", answer: "jouais", hint: "imparfait with je" },
-            { sentence: "Il ___ froid ce matin-là. (faire)", answer: "faisait", hint: "imparfait of faire" },
-            { sentence: "Nous ___ à Nantes. (habiter)", answer: "habitions", hint: "nous stem + ions" },
-            { sentence: "Ils ___ souvent à vélo. (aller)", answer: "allaient", hint: "imparfait of aller" },
-        ],
-    },
-    {
-        level: 'A2', unit: 3, id: "a2-passe-compose-vs-imparfait", title: "Passé Composé vs Imparfait", description: "Distinguish completed events from background descriptions", icon: '📖', color: '#2563EB',
-        sections: [
-            { title: "Event versus background", explanation: "Passé composé moves a story forward; imparfait sets a scene or gives habitual/background information.", examples: [
-                { french: "Il pleuvait quand nous sommes sortis.", english: "It was raining when we went out." },
-                { french: "La chambre était petite, mais nous avons bien dormi.", english: "The room was small, but we slept well." },
-                { french: "Je lisais quand le téléphone a sonné.", english: "I was reading when the telephone rang." },
-            ] },
-            { title: "Repeated versus single events", explanation: "Use imparfait for recurring routines in the past and passé composé for one finished occurrence.", examples: [
-                { french: "Avant, je prenais toujours le bus.", english: "I used to take the bus." },
-                { french: "Hier, j’ai pris le train.", english: "Yesterday, I took the train." },
-                { french: "Tous les étés, elle allait en Bretagne.", english: "Every summer she went to Brittany." },
-            ] },
-        ],
-        exercises: [
-            { sentence: "Il ___ quand le train est arrivé. (pleuvoir)", answer: "pleuvait", hint: "background situation" },
-            { sentence: "Soudain, le téléphone a ___. (sonner)", answer: "sonné", hint: "completed event" },
-            { sentence: "Chaque dimanche, nous ___ au marché. (aller)", answer: "allions", hint: "habitual past" },
-            { sentence: "Hier, nous ___ le musée. (visiter)", answer: "avons visité", hint: "completed one-time action" },
-        ],
-    },
-    {
-        level: 'A2', unit: 3, id: "pronom-y-lieu", title: "The Pronoun Y for Places", description: "Replace a previously mentioned place with y", icon: '📖', color: '#2563EB',
-        sections: [
-            { title: "Place replacement", explanation: "Y generally replaces à + place or another locative phrase; it precedes the conjugated verb.", examples: [
-                { french: "Je vais à Lyon. J’y vais demain.", english: "I am going to Lyon. I am going there tomorrow." },
-                { french: "Elle habite à Paris et elle y travaille.", english: "She lives in Paris and works there." },
-                { french: "Vous allez au guichet ? Oui, j’y vais.", english: "Are you going to the counter? Yes, I am." },
-            ] },
-            { title: "Tenses and negation", explanation: "Place y before the auxiliary in the passé composé, or before the infinitive in a two-verb construction.", examples: [
-                { french: "Nous y sommes allés hier.", english: "We went there yesterday." },
-                { french: "Je ne veux pas y retourner.", english: "I do not want to go back there." },
-                { french: "Il n’y est pas resté longtemps.", english: "He did not stay there long." },
-            ] },
-        ],
-        exercises: [
-            { sentence: "Tu vas à l’hôtel ? Oui, j’___ vais.", answer: "y", hint: "replace à l’hôtel" },
-            { sentence: "Nous ___ sommes allés dimanche.", answer: "y", hint: "before the auxiliary" },
-            { sentence: "Elle veut ___ retourner.", answer: "y", hint: "before infinitive" },
-            { sentence: "Ils n’___ habitent plus.", answer: "y", hint: "place pronoun" },
-        ],
-    },
-    {
-        level: 'A2', unit: 4, id: "comparatif-superlatif", title: "Comparatives & Superlatives", description: "Compare objects, places and prices using French comparison structures", icon: '📖', color: '#2563EB',
-        sections: [
-            { title: "Comparative", explanation: "Use plus/moins/aussi + adjective + que, with agreement. More with nouns is plus de + noun.", examples: [
-                { french: "Ce logement est plus calme que l’autre.", english: "This home is quieter than the other." },
-                { french: "Elle est aussi grande que sa sœur.", english: "She is as tall as her sister." },
-                { french: "Cet appartement coûte moins cher.", english: "This apartment costs less." },
-            ] },
-            { title: "Superlative and irregular forms", explanation: "Use le/la/les plus or moins; bon → meilleur in comparisons.", examples: [
-                { french: "C’est le quartier le plus calme.", english: "It is the quietest neighborhood." },
-                { french: "Elle a la meilleure offre.", english: "She has the best offer." },
-                { french: "C’est l’appartement le moins cher.", english: "This is the least expensive apartment." },
-            ] },
-        ],
-        exercises: [
-            { sentence: "Ce quartier est ___ calme que l’autre. (more)", answer: "plus", hint: "comparative superiority" },
-            { sentence: "Cet hôtel est le ___ cher. (least)", answer: "moins", hint: "superlative inferiority" },
-            { sentence: "Ce gâteau est ___ que l’autre. (better)", answer: "meilleur", hint: "bon → meilleur" },
-            { sentence: "Julie est aussi grande ___ Marie.", answer: "que", hint: "comparison with aussi" },
-        ],
-    },
-    {
-        level: 'A2', unit: 4, id: "pronoms-cod", title: "Direct Object Pronouns", description: "Replace direct objects with le, la, l’ and les", icon: '📖', color: '#2563EB',
-        sections: [
-            { title: "Position", explanation: "Place a direct object pronoun before the conjugated verb; le and la become l’ before vowels.", examples: [
-                { french: "Tu connais ce magasin ? Je le connais.", english: "Do you know this shop? I know it." },
-                { french: "Elle a la veste ? Elle l’a.", english: "Does she have the jacket? She has it." },
-                { french: "Ces articles ? Je les préfère.", english: "These items? I prefer them." },
-            ] },
-            { title: "With compound tense and infinitives", explanation: "In passé composé, the pronoun goes before the auxiliary; with a modal it usually goes before the infinitive. A preceding COD can trigger participle agreement.", examples: [
-                { french: "Je l’ai achetée hier.", english: "I bought it yesterday (feminine item)." },
-                { french: "Je vais le prendre.", english: "I am going to take it." },
-                { french: "Tu peux les essayer.", english: "You can try them on." },
-            ] },
-        ],
-        exercises: [
-            { sentence: "Ce livre ? Je ___ lis souvent.", answer: "le", hint: "masculine singular" },
-            { sentence: "Cette veste ? Je ___ porte demain.", answer: "la", hint: "feminine singular" },
-            { sentence: "Ces billets ? Nous ___ avons achetés.", answer: "les", hint: "plural direct object" },
-            { sentence: "Je vais ___ acheter. (the bag, masculine)", answer: "l’", hint: "before vowel" },
-        ],
-    },
-    {
-        level: 'A2', unit: 4, id: "pronom-en-quantites", title: "The Pronoun En and Quantities", description: "Replace de + noun and quantities using en", icon: '📖', color: '#2563EB',
-        sections: [
-            { title: "Quantities", explanation: "En replaces noun phrases introduced by de or an indefinite/partitive article; quantity markers remain.", examples: [
-                { french: "Vous avez des pommes ? Oui, j’en ai.", english: "Do you have apples? Yes, I do." },
-                { french: "Tu veux du thé ? J’en voudrais.", english: "Do you want tea? I would like some." },
-                { french: "Elle a trois stylos ? Elle en a trois.", english: "Does she have three pens? She has three." },
-            ] },
-            { title: "With negation and compound tenses", explanation: "En precedes the conjugated verb or auxiliary, and follows ne in negation.", examples: [
-                { french: "Je n’en ai plus.", english: "I do not have any left." },
-                { french: "Nous en avons acheté deux.", english: "We bought two of them." },
-                { french: "Je vais en commander.", english: "I am going to order some." },
-            ] },
-        ],
-        exercises: [
-            { sentence: "Tu veux du pain ? Oui, j’___ veux.", answer: "en", hint: "partitive replacement" },
-            { sentence: "Il a acheté quatre pommes : il ___ a acheté quatre.", answer: "en", hint: "quantity replacement" },
-            { sentence: "Nous n’___ avons plus.", answer: "en", hint: "negative" },
-            { sentence: "Je vais ___ prendre deux.", answer: "en", hint: "before infinitive" },
-        ],
-    },
-    {
-        level: 'A2', unit: 4, id: "conditionnel-poli", title: "Polite Conditional Requests", description: "Make polite requests using common conditional forms", icon: '📖', color: '#2563EB',
-        sections: [
-            { title: "Useful forms", explanation: "Je voudrais, j’aimerais and pourriez-vous are courteous forms to request information and services.", examples: [
-                { french: "Je voudrais un rendez-vous.", english: "I would like an appointment." },
-                { french: "Pourriez-vous vérifier mon dossier ?", english: "Could you check my file?" },
-                { french: "J’aimerais échanger cette veste.", english: "I would like to exchange this jacket." },
-            ] },
-            { title: "Politeness in context", explanation: "Conditional expressions soften requests; pair them with s’il vous plaît and a clear explanation.", examples: [
-                { french: "Est-ce que ce serait possible demain ?", english: "Would tomorrow be possible?" },
-                { french: "Je souhaiterais une confirmation par courriel.", english: "I would like an email confirmation." },
-                { french: "Vous pourriez m’aider, s’il vous plaît ?", english: "Could you help me, please?" },
-            ] },
-        ],
-        exercises: [
-            { sentence: "Je ___ un renseignement, s’il vous plaît. (want, polite)", answer: "voudrais", hint: "conditional of vouloir" },
-            { sentence: "___-vous m’aider ? (could)", answer: "Pourriez", hint: "conditional of pouvoir" },
-            { sentence: "J’___ prendre rendez-vous. (would like)", answer: "aimerais", hint: "conditional of aimer" },
-            { sentence: "Est-ce que ce ___ possible ?", answer: "serait", hint: "conditional of être" },
-        ],
-    },
-    {
-        level: 'A2', unit: 5, id: "pronoms-coi", title: "Indirect Object Pronouns", description: "Use lui and leur with verbs constructed with à + person", icon: '📖', color: '#2563EB',
-        sections: [
-            { title: "Replacing a person", explanation: "Lui replaces à lui/elle; leur replaces à eux/elles. They precede the conjugated verb.", examples: [
-                { french: "Je téléphone à Julie. Je lui téléphone.", english: "I call Julie. I call her." },
-                { french: "Elle parle aux voisins. Elle leur parle.", english: "She speaks to the neighbors. She speaks to them." },
-                { french: "Nous lui offrons un cadeau.", english: "We give him/her a gift." },
-            ] },
-            { title: "At other positions", explanation: "In passé composé place the pronoun before the auxiliary; with an infinitive it normally precedes the infinitive.", examples: [
-                { french: "Je lui ai envoyé un message.", english: "I sent him/her a message." },
-                { french: "Elle va leur répondre.", english: "She is going to reply to them." },
-                { french: "Tu ne lui téléphones pas ?", english: "Are you not calling him/her?" },
-            ] },
-        ],
-        exercises: [
-            { sentence: "Je parle à Léa : je ___ parle.", answer: "lui", hint: "one indirect object" },
-            { sentence: "Nous écrivons à nos amis : nous ___ écrivons.", answer: "leur", hint: "plural indirect object" },
-            { sentence: "Elle ___ a offert un livre. (to him)", answer: "lui", hint: "before auxiliary" },
-            { sentence: "Je vais ___ répondre. (to them)", answer: "leur", hint: "before infinitive" },
-        ],
-    },
-    {
-        level: 'A2', unit: 5, id: "imperatif-positif-negatif", title: "The Affirmative & Negative Imperative", description: "Give simple instructions, suggestions and advice", icon: '📖', color: '#2563EB',
-        sections: [
-            { title: "Affirmative forms", explanation: "Use tu, nous or vous present forms without subject; regular -er verbs lose final -s in tu affirmative.", examples: [
-                { french: "Prends ce médicament.", english: "Take this medicine." },
-                { french: "Repose-toi !", english: "Rest!" },
-                { french: "Allons au parc.", english: "Let’s go to the park." },
-            ] },
-            { title: "Negative forms", explanation: "Surround the verb or reflexive pronoun with ne… pas. A reflexive pronoun moves before the verb in negative commands.", examples: [
-                { french: "Ne t’inquiète pas.", english: "Do not worry." },
-                { french: "Ne sortez pas ce soir.", english: "Do not go out tonight." },
-                { french: "Ne te couche pas trop tard.", english: "Do not go to bed too late." },
-            ] },
-        ],
-        exercises: [
-            { sentence: "___ ce médicament après le repas. (prendre, tu)", answer: "Prends", hint: "irregular imperative" },
-            { sentence: "Ne ___ pas en retard ! (être, tu)", answer: "sois", hint: "être imperative" },
-            { sentence: "___-toi bien ! (reposer, tu)", answer: "Repose", hint: "-er imperative" },
-            { sentence: "Ne ___ inquiète pas. (tu)", answer: "t’", hint: "negative reflexive imperative" },
-        ],
-    },
-    {
-        level: 'A2', unit: 6, id: "pronoms-relatifs-qui-que-ou", title: "Relative Pronouns: Qui, Que & Où", description: "Join simple sentences to describe people, things and places", icon: '📖', color: '#2563EB',
-        sections: [
-            { title: "Qui and que", explanation: "Qui is the subject of the relative clause; que is the direct object and becomes qu’ before vowels.", examples: [
-                { french: "Voici le professeur qui dirige le cours.", english: "Here is the teacher who leads the class." },
-                { french: "C’est le stage que je cherche.", english: "It is the internship I am looking for." },
-                { french: "Le livre qu’elle recommande est intéressant.", english: "The book she recommends is interesting." },
-            ] },
-            { title: "Où", explanation: "Où links a place or time expression with a description.", examples: [
-                { french: "Voici la ville où j’ai étudié.", english: "Here is the town where I studied." },
-                { french: "C’est le jour où nous avons commencé.", english: "It is the day when we started." },
-                { french: "J’aime le bureau où je travaille.", english: "I like the office where I work." },
-            ] },
-        ],
-        exercises: [
-            { sentence: "Voici la personne ___ travaille avec moi.", answer: "qui", hint: "subject of relative" },
-            { sentence: "C’est le cours ___ j’ai choisi.", answer: "que", hint: "direct object" },
-            { sentence: "La ville ___ j’habite est jolie.", answer: "où", hint: "place" },
-            { sentence: "Le livre ___ elle lit est nouveau.", answer: "qu’", hint: "que before vowel" },
-        ],
-    },
-    {
-        level: 'A2', unit: 6, id: "negation-extended", title: "Extended Negation", description: "Use ne… plus, ne… jamais, ne… rien and ne… personne", icon: '📖', color: '#2563EB',
-        sections: [
-            { title: "Common patterns", explanation: "Choose the negative word that matches the meaning. Ne and the second negative element normally surround a conjugated simple verb.", examples: [
-                { french: "Je ne travaille plus ici.", english: "I no longer work here." },
-                { french: "Il ne voyage jamais en avion.", english: "He never travels by plane." },
-                { french: "Nous ne comprenons rien.", english: "We understand nothing." },
-            ] },
-            { title: "Compound tenses and personne", explanation: "In compound tenses, plus, jamais and rien typically go after the auxiliary; personne often follows the past participle.", examples: [
-                { french: "Je n’ai jamais fait ce stage.", english: "I have never done this internship." },
-                { french: "Elle n’a rien trouvé.", english: "She did not find anything." },
-                { french: "Je n’ai rencontré personne.", english: "I did not meet anyone." },
-            ] },
-        ],
-        exercises: [
-            { sentence: "Je ne travaille ___ le dimanche. (no longer)", answer: "plus", hint: "ne… plus" },
-            { sentence: "Il n’a ___ voyagé en Italie. (never)", answer: "jamais", hint: "ne… jamais" },
-            { sentence: "Nous n’avons ___ compris. (nothing)", answer: "rien", hint: "ne… rien" },
-            { sentence: "Elle n’a rencontré ___. (nobody)", answer: "personne", hint: "ne… personne" },
-        ],
-    },
-    {
-        level: 'A2', unit: 7, id: "futur-simple", title: "The Simple Future", description: "Make predictions, promises and statements about future actions", icon: '📖', color: '#2563EB',
-        sections: [
-            { title: "Formation", explanation: "Add -ai, -as, -a, -ons, -ez, -ont to the infinitive for -er/-ir verbs, or to a -re infinitive without final e.", examples: [
-                { french: "Demain, je travaillerai.", english: "Tomorrow I will work." },
-                { french: "Nous choisirons un film.", english: "We will choose a film." },
-                { french: "Ils attendront le bus.", english: "They will wait for the bus." },
-            ] },
-            { title: "Irregular stems", explanation: "Common verbs have irregular stems, but the endings stay the same.", examples: [
-                { french: "Je serai libre samedi.", english: "I will be free on Saturday." },
-                { french: "Nous aurons plus de temps.", english: "We will have more time." },
-                { french: "Elle ira au festival.", english: "She will go to the festival." },
-            ] },
-        ],
-        exercises: [
-            { sentence: "Demain, je ___ au musée. (aller)", answer: "irai", hint: "future of aller" },
-            { sentence: "Nous ___ des billets. (acheter)", answer: "achèterons", hint: "spelling change in future" },
-            { sentence: "Vous ___ bientôt. (venir)", answer: "viendrez", hint: "future of venir" },
-            { sentence: "Ils ___ un concert. (organiser)", answer: "organiseront", hint: "future ending with ils" },
-        ],
-    },
-    {
-        level: 'A2', unit: 7, id: "futur-proche-vs-simple", title: "Futur Proche vs Futur Simple", description: "Choose between immediate arrangements and future statements", icon: '📖', color: '#2563EB',
-        sections: [
-            { title: "Two valid perspectives", explanation: "Futur proche often signals an intention or near plan; futur simple expresses later events, forecasts and promises. Context matters more than a fixed time boundary.", examples: [
-                { french: "Je vais réserver les billets ce soir.", english: "I am going to book the tickets tonight." },
-                { french: "Le festival commencera à dix-neuf heures.", english: "The festival will start at seven." },
-                { french: "Je pense qu’il fera beau.", english: "I think the weather will be good." },
-            ] },
-            { title: "Plans and schedules", explanation: "Both forms can refer to planned future actions. Choose based on how you present the action.", examples: [
-                { french: "Nous allons partir samedi.", english: "We are going to leave Saturday." },
-                { french: "Nous partirons samedi matin.", english: "We will leave Saturday morning." },
-                { french: "Je te téléphonerai demain.", english: "I will call you tomorrow." },
-            ] },
-        ],
-        exercises: [
-            { sentence: "Ce soir, je ___ regarder un film. (near future)", answer: "vais", hint: "aller + infinitive" },
-            { sentence: "Demain, elle ___ à Lille. (aller, simple future)", answer: "ira", hint: "simple future" },
-            { sentence: "Nous allons ___ nos places. (réserver)", answer: "réserver", hint: "infinitive after aller" },
-            { sentence: "Je te ___ plus tard. (appeler, future)", answer: "appellerai", hint: "future of appeler" },
-        ],
-    },
-    {
-        level: 'A2', unit: 7, id: "si-present-futur", title: "If + Present → Future", description: "Express realistic future possibilities and their outcomes", icon: '📖', color: '#2563EB',
-        sections: [
-            { title: "Structure", explanation: "Use si + present for a real future condition, and simple future or imperative in the result. Do not put future tense directly after si in this pattern.", examples: [
-                { french: "S’il fait beau, nous sortirons.", english: "If the weather is nice, we will go out." },
-                { french: "Si tu viens, apporte ton billet.", english: "If you come, bring your ticket." },
-                { french: "Si j’ai le temps, je passerai.", english: "If I have time, I will stop by." },
-            ] },
-            { title: "Useful links", explanation: "Put the si-clause first or second; the meaning does not change.", examples: [
-                { french: "Nous resterons chez nous s’il pleut.", english: "We will stay home if it rains." },
-                { french: "Si le projet réussit, le quartier sera plus calme.", english: "If the project succeeds, the area will be quieter." },
-                { french: "J’irai au festival si je suis libre.", english: "I will go to the festival if I am free." },
-            ] },
-        ],
-        exercises: [
-            { sentence: "Si tu ___ libre, viens avec nous. (être)", answer: "es", hint: "present after si" },
-            { sentence: "S’il fait beau, nous ___. (sortir, future)", answer: "sortirons", hint: "future in main clause" },
-            { sentence: "Si nous ___ le temps, nous irons au parc. (avoir)", answer: "avons", hint: "present after si" },
-            { sentence: "Elle viendra si elle ___ terminer tôt. (pouvoir)", answer: "peut", hint: "present of pouvoir" },
-        ],
-    },
+  {
+    "level": "A2",
+    "unit": 1,
+    "id": "a2-g01",
+    "title": "Passé composé with avoir: regular -er, -ir and -re participles",
+    "description": "English-language explanation and French contextual practice: Passé composé with avoir: regular -er, -ir and -re participles.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Building the compound past",
+        "explanation": "Use the present tense of avoir plus a past participle for many completed events: j'ai téléphoné, nous avons choisi. The subject changes the auxiliary; the participle normally stays unchanged with avoir when no preceding direct object is involved. English often uses the simple past where French uses this compound tense. Don't translate ‘I have’ literally in every case.",
+        "examples": [
+          {
+            "french": "J'ai porté les cartons.",
+            "english": "I carried the boxes."
+          },
+          {
+            "french": "Nous avons choisi une place.",
+            "english": "We chose a place."
+          },
+          {
+            "french": "Vous avez vendu votre vélo.",
+            "english": "You sold your bicycle."
+          }
+        ]
+      },
+      {
+        "title": "Forming regular participles",
+        "explanation": "Regular -er verbs change -er to -é (ranger → rangé), regular -ir verbs like finir change -ir to -i (fini), and regular -re verbs such as attendre change -re to -u (attendu). This is a pattern for regular verbs, not a rule for every verb ending in these letters. Most ordinary A2 narration focuses on the completed action and its time.",
+        "examples": [
+          {
+            "french": "Elle a rangé sa chambre.",
+            "english": "She tidied her room."
+          },
+          {
+            "french": "Ils ont fini le travail.",
+            "english": "They finished the work."
+          },
+          {
+            "french": "J'ai attendu trente minutes.",
+            "english": "I waited thirty minutes."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Hier, nous ___ visité le musée.",
+        "answer": "avons",
+        "hint": "Auxiliary avoir with nous"
+      },
+      {
+        "sentence": "Elle a ___ ses affaires. (ranger)",
+        "answer": "rangé",
+        "hint": "Regular -er participle"
+      },
+      {
+        "sentence": "Ils ont ___ leurs devoirs. (finir)",
+        "answer": "fini",
+        "hint": "Regular -ir participle"
+      },
+      {
+        "sentence": "Tu ___ attendu longtemps.",
+        "answer": "as",
+        "hint": "Auxiliary avoir with tu"
+      },
+      {
+        "sentence": "Nous avons ___ un vieux vélo. (vendre)",
+        "answer": "vendu",
+        "hint": "Regular -re participle"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 1,
+    "id": "a2-g02",
+    "title": "Common irregular past participles with avoir (fait, dit, pris, mis, vu, eu, etc.)",
+    "description": "English-language explanation and French contextual practice: Common irregular past participles with avoir (fait, dit, pris, mis, vu, eu, etc.).",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Recognize common irregular participles",
+        "explanation": "Some frequent verbs have irregular past participles that must be learned individually: faire → fait, dire → dit, prendre → pris, mettre → mis, voir → vu, avoir → eu, lire → lu, écrire → écrit, boire → bu, recevoir → reçu. With these verbs, the ordinary passé composé uses the present of avoir plus the participle.",
+        "examples": [
+          {
+            "french": "J'ai eu une surprise.",
+            "english": "I had a surprise."
+          },
+          {
+            "french": "Nous avons pris le bus.",
+            "english": "We took the bus."
+          },
+          {
+            "french": "Elle a écrit un message.",
+            "english": "She wrote a message."
+          }
+        ]
+      },
+      {
+        "title": "Meaning and order",
+        "explanation": "The auxiliary comes before the participle, even with adverbs such as déjà or beaucoup, which often fit between the two: j'ai déjà vu ce film; il a beaucoup lu. Do not write *j'ai prend* or *nous avons fais*. At this level, practise a small group of high-frequency verbs in meaningful situations, not a list of unusual participles.",
+        "examples": [
+          {
+            "french": "J'ai mis mon sac sur la table.",
+            "english": "I put my bag on the table."
+          },
+          {
+            "french": "Il a déjà fait les courses.",
+            "english": "He has already done the shopping."
+          },
+          {
+            "french": "Elles ont reçu une réponse.",
+            "english": "They received a reply."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "J'ai ___ mes clés dans ma poche. (mettre)",
+        "answer": "mis",
+        "hint": "Irregular past participle"
+      },
+      {
+        "sentence": "Nous avons ___ une bonne idée. (avoir)",
+        "answer": "eu",
+        "hint": "avoir → eu"
+      },
+      {
+        "sentence": "Vous avez ___ un taxi ? (prendre)",
+        "answer": "pris",
+        "hint": "prendre → pris"
+      },
+      {
+        "sentence": "Elle a ___ la vérité. (dire)",
+        "answer": "dit",
+        "hint": "dire → dit"
+      },
+      {
+        "sentence": "Ils ont ___ la mer. (voir)",
+        "answer": "vu",
+        "hint": "voir → vu"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 1,
+    "id": "a2-g03",
+    "title": "Questions and ne…pas around the auxiliary in the passé composé",
+    "description": "English-language explanation and French contextual practice: Questions and ne…pas around the auxiliary in the passé composé.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Negating a completed event",
+        "explanation": "Standard written French places ne (n' before a vowel) immediately before the auxiliary and pas immediately after it, not around the participle: je n'ai pas reçu le colis. In informal speech ne is frequently omitted, but write both parts in the course's formal exercises. With a reflexive verb, the pronoun remains before the auxiliary.",
+        "examples": [
+          {
+            "french": "Je n'ai pas compris.",
+            "english": "I didn't understand."
+          },
+          {
+            "french": "Nous n'avons pas commandé de dessert.",
+            "english": "We didn't order dessert."
+          },
+          {
+            "french": "Elle ne s'est pas réveillée à temps.",
+            "english": "She didn't wake up in time."
+          }
+        ]
+      },
+      {
+        "title": "Asking about completed events",
+        "explanation": "For accessible everyday exchanges, use rising intonation or est-ce que with a passé composé clause. Inversion is possible but less central at A2. A yes/no question can ask whether something occurred; où, quand and pourquoi can request detail. In inversion, the subject pronoun follows the auxiliary: Avez-vous reçu le colis ?",
+        "examples": [
+          {
+            "french": "Vous avez vérifié le suivi ?",
+            "english": "Did you check the tracking?"
+          },
+          {
+            "french": "Est-ce que tu as reçu ma lettre ?",
+            "english": "Did you receive my letter?"
+          },
+          {
+            "french": "Quand avez-vous envoyé le dossier ?",
+            "english": "When did you send the file?"
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Je n'___ pas vu le facteur.",
+        "answer": "ai",
+        "hint": "Negation surrounds the auxiliary"
+      },
+      {
+        "sentence": "Ils ___ pas reçu la facture.",
+        "answer": "n'ont",
+        "hint": "Standard French: n' + ont"
+      },
+      {
+        "sentence": "Est-ce que vous ___ envoyé le document ?",
+        "answer": "avez",
+        "hint": "Auxiliary with vous"
+      },
+      {
+        "sentence": "Tu ___ compris mon message ?",
+        "answer": "as",
+        "hint": "Yes/no question with tu"
+      },
+      {
+        "sentence": "Elle n'a pas ___ son courrier. (ouvrir)",
+        "answer": "ouvert",
+        "hint": "Irregular ouvrir participle"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 2,
+    "id": "a2-g04",
+    "title": "Passé composé with être: main intransitive movement/change-of-state verbs and agreement",
+    "description": "English-language explanation and French contextual practice: Passé composé with être: main intransitive movement/change-of-state verbs and agreement.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Être as the auxiliary",
+        "explanation": "A familiar group of intransitive movement and change-of-state verbs uses être in the passé composé: aller, venir, partir, arriver, entrer, sortir, monter, descendre, retourner, tomber, naître, mourir, rester and passer in some uses. Not every movement verb does: marcher and voyager take avoir. Auxiliary choice can change with meaning: je suis sorti, but j'ai sorti la poubelle.",
+        "examples": [
+          {
+            "french": "Elle est partie à six heures.",
+            "english": "She left at six."
+          },
+          {
+            "french": "Nous sommes revenus dimanche.",
+            "english": "We came back on Sunday."
+          },
+          {
+            "french": "J'ai sorti la poubelle.",
+            "english": "I took out the bin."
+          }
+        ]
+      },
+      {
+        "title": "Agreeing the participle",
+        "explanation": "With être, the past participle agrees with the subject in written French: add -e for feminine singular, -s for masculine plural, -es for feminine plural where the base form permits it. The auxiliary also changes for person. The agreement often has no distinct audible ending, so read carefully.",
+        "examples": [
+          {
+            "french": "Léna est arrivée en retard.",
+            "english": "Léna arrived late."
+          },
+          {
+            "french": "Paul et Hugo sont partis.",
+            "english": "Paul and Hugo left."
+          },
+          {
+            "french": "Les deux amies sont descendues.",
+            "english": "The two friends got off/went down."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Elles sont ___ à Nice. (arriver)",
+        "answer": "arrivées",
+        "hint": "Feminine plural agreement"
+      },
+      {
+        "sentence": "Paul ___ parti tôt.",
+        "answer": "est",
+        "hint": "Être with Paul"
+      },
+      {
+        "sentence": "Nous ___ restés chez nous.",
+        "answer": "sommes",
+        "hint": "Être with nous"
+      },
+      {
+        "sentence": "Je (woman) suis ___ après minuit. (rentrer)",
+        "answer": "rentrée",
+        "hint": "Feminine singular agreement"
+      },
+      {
+        "sentence": "Ils sont ___ du train. (descendre)",
+        "answer": "descendus",
+        "hint": "Masculine/mixed plural"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 2,
+    "id": "a2-g05",
+    "title": "Imparfait: formation, past habits and scene-setting",
+    "description": "English-language explanation and French contextual practice: Imparfait: formation, past habits and scene-setting.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Form and common endings",
+        "explanation": "The imparfait describes how things used to be, what regularly happened and what was in progress in a past setting. Start from the present nous form, remove -ons and add -ais, -ais, -ait, -ions, -iez, -aient. The main exception to this stem rule is être → ét-: j'étais, nous étions. Most -ais, -ait and -aient endings sound alike.",
+        "examples": [
+          {
+            "french": "Nous avions un jardin.",
+            "english": "We had a garden."
+          },
+          {
+            "french": "Je jouais dehors après l'école.",
+            "english": "I used to play outside after school."
+          },
+          {
+            "french": "Ils travaillaient le samedi.",
+            "english": "They used to work on Saturdays."
+          }
+        ]
+      },
+      {
+        "title": "Past habits and scene-setting",
+        "explanation": "The imparfait does not automatically tell us an activity ended at a particular moment. It gives a habitual or descriptive background. Use it with expressions such as autrefois, quand j'étais petit(e), souvent and tous les étés. A verb such as aller is regular in this tense: j'allais, nous allions.",
+        "examples": [
+          {
+            "french": "Il faisait très chaud.",
+            "english": "It was very hot."
+          },
+          {
+            "french": "Quand j'étais enfant, je lisais beaucoup.",
+            "english": "When I was a child, I read a lot."
+          },
+          {
+            "french": "Nous allions chez Mamie chaque été.",
+            "english": "We used to go to Grandma's every summer."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Quand j'étais petite, je ___ au parc. (jouer)",
+        "answer": "jouais",
+        "hint": "Imparfait, je"
+      },
+      {
+        "sentence": "Nous ___ dans ce village. (habiter)",
+        "answer": "habitions",
+        "hint": "Imparfait, nous"
+      },
+      {
+        "sentence": "Ils ___ des histoires. (raconter)",
+        "answer": "racontaient",
+        "hint": "Imparfait, ils"
+      },
+      {
+        "sentence": "Le ciel ___ gris. (être)",
+        "answer": "était",
+        "hint": "être has ét- stem"
+      },
+      {
+        "sentence": "Vous ___ toujours tôt. (venir)",
+        "answer": "veniez",
+        "hint": "Imparfait, vous"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 2,
+    "id": "a2-g06",
+    "title": "Passé composé versus imparfait: completed events against background and habitual past",
+    "description": "English-language explanation and French contextual practice: Passé composé versus imparfait: completed events against background and habitual past.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Background versus completed event",
+        "explanation": "In a simple narrative, the imparfait can describe the setting, a continuing activity or a repeated habit; the passé composé marks a completed event that advances the story. These are meanings, not just lengths of actions. An event can be short or long and still be presented as complete with passé composé.",
+        "examples": [
+          {
+            "french": "Il pleuvait quand le train est arrivé.",
+            "english": "It was raining when the train arrived."
+          },
+          {
+            "french": "Je regardais la mer ; soudain, j'ai entendu un bruit.",
+            "english": "I was looking at the sea; suddenly I heard a noise."
+          },
+          {
+            "french": "Chaque été, nous visitions nos cousins.",
+            "english": "Every summer we used to visit our cousins."
+          }
+        ]
+      },
+      {
+        "title": "Choosing with time expressions",
+        "explanation": "Soudain and tout à coup commonly introduce a new event; pendant que often introduces a background activity. Hier can be used with either tense depending on the meaning. Compare j'ai travaillé hier (finished action) and hier, je travaillais quand tu as appelé (activity in progress). Resist an automatic one-tense-per-time-word rule.",
+        "examples": [
+          {
+            "french": "Hier, elle a terminé son projet.",
+            "english": "Yesterday she finished her project."
+          },
+          {
+            "french": "Pendant que j'étudiais, mon ami a appelé.",
+            "english": "While I was studying, my friend called."
+          },
+          {
+            "french": "Nous étions fatigués, alors nous sommes rentrés.",
+            "english": "We were tired, so we went home."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Je ___ quand le téléphone a sonné. (dormir)",
+        "answer": "dormais",
+        "hint": "Background action"
+      },
+      {
+        "sentence": "Soudain, le bateau ___ au port. (arriver)",
+        "answer": "est arrivé",
+        "hint": "Completed event, masculine singular"
+      },
+      {
+        "sentence": "Il ___ beau ce matin-là. (faire)",
+        "answer": "faisait",
+        "hint": "Weather/background"
+      },
+      {
+        "sentence": "Nous ___ souvent à la piscine. (aller)",
+        "answer": "allions",
+        "hint": "Past habit"
+      },
+      {
+        "sentence": "Léna ___ sa valise et elle est partie. (prendre)",
+        "answer": "a pris",
+        "hint": "Completed event"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 3,
+    "id": "a2-g07",
+    "title": "Comparing with plus/moins/aussi…que and plus/moins/autant de…que",
+    "description": "English-language explanation and French contextual practice: Comparing with plus/moins/aussi…que and plus/moins/autant de…que.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Comparing qualities and actions",
+        "explanation": "Use plus, moins or aussi before an adjective or adverb and que before the comparison point: plus grand que, moins cher que, aussi vite que. The adjective still agrees with the noun it describes. To compare nouns and quantities, use plus de, moins de or autant de before the noun, followed by que where needed.",
+        "examples": [
+          {
+            "french": "Ce studio est plus lumineux que l'autre.",
+            "english": "This studio is brighter than the other."
+          },
+          {
+            "french": "Elle habite aussi loin que moi.",
+            "english": "She lives as far away as I do."
+          },
+          {
+            "french": "Nous avons moins de fenêtres qu'eux.",
+            "english": "We have fewer windows than they do."
+          }
+        ]
+      },
+      {
+        "title": "Natural comparison and common traps",
+        "explanation": "French says aussi + adjective for equal qualities, but autant de + noun for equal amounts: aussi grand, autant de chambres. Use d’ before a vowel or mute h: plus d’espace. Keep the noun singular or plural according to what it describes. Avoid writing *plus des pièces* when you mean 'more rooms': plus de pièces.",
+        "examples": [
+          {
+            "french": "Les deux logements ont autant de pièces.",
+            "english": "Both dwellings have the same number of rooms."
+          },
+          {
+            "french": "Le quartier est moins bruyant le soir.",
+            "english": "The area is less noisy in the evening."
+          },
+          {
+            "french": "Cette chambre est aussi calme que l'autre.",
+            "english": "This room is as quiet as the other."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Ce train est plus ___ que le bus. (rapide)",
+        "answer": "rapide",
+        "hint": "Adjective after plus"
+      },
+      {
+        "sentence": "Nous avons autant ___ chambres qu'eux.",
+        "answer": "de",
+        "hint": "Quantity comparison"
+      },
+      {
+        "sentence": "Ce studio est ___ cher que l'autre. (less)",
+        "answer": "moins",
+        "hint": "Less = moins"
+      },
+      {
+        "sentence": "Elle travaille aussi vite ___ moi.",
+        "answer": "que",
+        "hint": "Comparison marker"
+      },
+      {
+        "sentence": "Il y a plus ___ fenêtres dans ce logement.",
+        "answer": "de",
+        "hint": "Quantity + noun"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 3,
+    "id": "a2-g08",
+    "title": "Superlatives and common irregular comparison: meilleur versus mieux",
+    "description": "English-language explanation and French contextual practice: Superlatives and common irregular comparison: meilleur versus mieux.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Forming the superlative",
+        "explanation": "The superlative names the highest or lowest within a group: le/la/les plus + adjective, or le/la/les moins + adjective. The definite article reflects the noun's gender and number. A following de can identify the group. With adverbs, le is normally unchanged: elle parle le plus clairement.",
+        "examples": [
+          {
+            "french": "C'est la pièce la plus lumineuse.",
+            "english": "It's the brightest room."
+          },
+          {
+            "french": "Ce sont les quartiers les moins chers.",
+            "english": "These are the least expensive areas."
+          },
+          {
+            "french": "Il travaille le plus rapidement.",
+            "english": "He works the fastest."
+          }
+        ]
+      },
+      {
+        "title": "Meilleur and mieux",
+        "explanation": "Bon becomes meilleur when comparing the quality of a noun: un meilleur appartement. Bien becomes mieux when describing how something is done or a state: je travaille mieux ici. These forms are not interchangeable. 'The best' can be le meilleur/la meilleure or le mieux according to the noun/adverb context.",
+        "examples": [
+          {
+            "french": "C'est la meilleure solution.",
+            "english": "It's the best solution."
+          },
+          {
+            "french": "Je dors mieux dans cette chambre.",
+            "english": "I sleep better in this room."
+          },
+          {
+            "french": "Cette option est moins pratique.",
+            "english": "This option is less convenient."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "C'est ___ meilleure idée. (the, feminine)",
+        "answer": "la",
+        "hint": "Superlative with feminine noun"
+      },
+      {
+        "sentence": "Il parle français ___ que moi. (better)",
+        "answer": "mieux",
+        "hint": "Adverb of manner"
+      },
+      {
+        "sentence": "Ce sont les ___ grands appartements. (least)",
+        "answer": "moins",
+        "hint": "Least superlative"
+      },
+      {
+        "sentence": "Cette option est ___ que l'autre. (better, adjective)",
+        "answer": "meilleure",
+        "hint": "Feminine adjective"
+      },
+      {
+        "sentence": "C'est le quartier le ___ calme. (most)",
+        "answer": "plus",
+        "hint": "Superlative"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 3,
+    "id": "a2-g09",
+    "title": "Simple defining relative clauses with qui, que/qu’ and où",
+    "description": "English-language explanation and French contextual practice: Simple defining relative clauses with qui, que/qu’ and où.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Using qui, que and où",
+        "explanation": "Relative pronouns add identifying information about a noun. Qui is the subject of the following verb: la personne qui aide. Que (qu' before a vowel) is the direct object of the following verb: la personne que je connais. Où introduces a place (or sometimes a time) connected to a following clause: le quartier où j'habite.",
+        "examples": [
+          {
+            "french": "Voici la voisine qui aide les autres.",
+            "english": "Here is the neighbour who helps others."
+          },
+          {
+            "french": "C'est le livre que tu cherches.",
+            "english": "It's the book you're looking for."
+          },
+          {
+            "french": "Voici l'endroit où nous travaillons.",
+            "english": "Here is the place where we work."
+          }
+        ]
+      },
+      {
+        "title": "Identify the role in the clause",
+        "explanation": "To choose, inspect the words after the relative pronoun. If a conjugated verb directly needs a subject and the antecedent performs the action, use qui. If another subject follows and acts on the antecedent, use que. Unlike English, French normally keeps the relative pronoun in this kind of defining clause rather than dropping it.",
+        "examples": [
+          {
+            "french": "J'aime les gens qui écoutent.",
+            "english": "I like people who listen."
+          },
+          {
+            "french": "Le vélo que j'ai acheté est bleu.",
+            "english": "The bicycle I bought is blue."
+          },
+          {
+            "french": "La rue où elle travaille est calme.",
+            "english": "The street where she works is quiet."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "C'est la collègue ___ organise la fête.",
+        "answer": "qui",
+        "hint": "Subject of organise"
+      },
+      {
+        "sentence": "Voici la maison ___ j'ai visitée.",
+        "answer": "que",
+        "hint": "Object of visitée"
+      },
+      {
+        "sentence": "C'est le quartier ___ nous habitons.",
+        "answer": "où",
+        "hint": "Location"
+      },
+      {
+        "sentence": "Le film ___’il regarde est intéressant.",
+        "answer": "qu",
+        "hint": "Before a vowel, que → qu'"
+      },
+      {
+        "sentence": "Les personnes ___ arrivent sont les organisateurs.",
+        "answer": "qui",
+        "hint": "Subject of arrivent"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 4,
+    "id": "a2-g10",
+    "title": "Extending imperative forms: positive/negative instructions and pronominal commands",
+    "description": "English-language explanation and French contextual practice: Extending imperative forms: positive/negative instructions and pronominal commands.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Positive and negative instructions",
+        "explanation": "For familiar commands, use the imperative tu, nous or vous forms without subject pronouns: regarde, regardons, regardez. The tu form of regular -er verbs usually drops its final -s: écoute ! The negative surrounds the imperative: ne parle pas ! The written form retains ne even though spoken French may drop it.",
+        "examples": [
+          {
+            "french": "Attendez ici, s'il vous plaît.",
+            "english": "Wait here, please."
+          },
+          {
+            "french": "Ne traversez pas maintenant.",
+            "english": "Don't cross now."
+          },
+          {
+            "french": "Écoutons les instructions.",
+            "english": "Let's listen to the instructions."
+          }
+        ]
+      },
+      {
+        "title": "Pronominal commands and pronouns",
+        "explanation": "With reflexive commands, the positive form uses a stressed pronoun after the verb with a hyphen: repose-toi, levez-vous. In negative commands the unstressed pronoun comes before the verb: ne te repose pas, ne vous levez pas. Avoid confusing repose-toi with the non-reflexive *repose*.",
+        "examples": [
+          {
+            "french": "Repose-toi aujourd'hui.",
+            "english": "Rest today."
+          },
+          {
+            "french": "Levez-vous doucement.",
+            "english": "Get up slowly."
+          },
+          {
+            "french": "Ne vous inquiétez pas.",
+            "english": "Don't worry."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "___ ici ! (attendre, vous)",
+        "answer": "Attendez",
+        "hint": "Affirmative vous command"
+      },
+      {
+        "sentence": "Ne ___ pas le médicament. (prendre, vous)",
+        "answer": "prenez",
+        "hint": "Negative command"
+      },
+      {
+        "sentence": "___-toi un peu ! (reposer)",
+        "answer": "Repose",
+        "hint": "Affirmative reflexive command"
+      },
+      {
+        "sentence": "Ne ___ couchez pas trop tard. (vous)",
+        "answer": "vous",
+        "hint": "Reflexive pronoun before verb"
+      },
+      {
+        "sentence": "___ la porte ! (fermer, tu)",
+        "answer": "Ferme",
+        "hint": "Regular -er tu imperative has no -s"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 4,
+    "id": "a2-g11",
+    "title": "Direct object pronouns and their position before finite verbs and infinitives",
+    "description": "English-language explanation and French contextual practice: Direct object pronouns and their position before finite verbs and infinitives.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Replacing a direct object",
+        "explanation": "Le, la, l' and les replace a previously identified direct object (what or whom, without the preposition à). Place the pronoun before a conjugated verb: je le prends. In the compound past with avoir, it is placed before the auxiliary: je l'ai envoyé. Its antecedent must be clear. French may also require written participle agreement when a direct object comes before avoir: je l'ai envoyée (la lettre).",
+        "examples": [
+          {
+            "french": "Tu as le dossier ? Oui, je l'ai.",
+            "english": "Do you have the file? Yes, I have it."
+          },
+          {
+            "french": "Je vois les documents et je les garde.",
+            "english": "I see the documents and I keep them."
+          },
+          {
+            "french": "La lettre ? Je l'ai envoyée.",
+            "english": "The letter? I sent it."
+          }
+        ]
+      },
+      {
+        "title": "Before an infinitive",
+        "explanation": "With a conjugated verb followed by an infinitive, place the pronoun just before the infinitive when it belongs to that infinitive: je vais le lire, je peux la montrer. In a simple negative finite clause, ne comes before the object pronoun and pas after the conjugated verb: je ne le sais pas.",
+        "examples": [
+          {
+            "french": "Je vais les appeler.",
+            "english": "I'm going to call them."
+          },
+          {
+            "french": "Elle peut la retrouver.",
+            "english": "She can find it."
+          },
+          {
+            "french": "Je ne le connais pas.",
+            "english": "I don't know him/it."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Le dossier ? Je ___ retrouve.",
+        "answer": "le",
+        "hint": "Masculine singular direct object"
+      },
+      {
+        "sentence": "Les formulaires ? Elle ___ remplit.",
+        "answer": "les",
+        "hint": "Plural direct object"
+      },
+      {
+        "sentence": "La lettre ? Je vais ___ envoyer.",
+        "answer": "l'",
+        "hint": "Before vowel infinitive"
+      },
+      {
+        "sentence": "Ce message ? Je ne ___ comprends pas.",
+        "answer": "le",
+        "hint": "Clitic before verb"
+      },
+      {
+        "sentence": "La photo ? Nous ___ avons regardée.",
+        "answer": "l'",
+        "hint": "Before auxiliary beginning with vowel"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 4,
+    "id": "a2-g12",
+    "title": "Indirect object pronouns lui/leur; recognizing verbs with à versus direct objects",
+    "description": "English-language explanation and French contextual practice: Indirect object pronouns lui/leur; recognizing verbs with à versus direct objects.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Lui and leur for recipients",
+        "explanation": "Lui and leur replace a person introduced by à when that person is the indirect object of verbs such as parler à, répondre à, téléphoner à and donner quelque chose à. Lui can mean to him or to her; leur means to them. These pronouns stand before the conjugated verb: je lui parle; nous leur répondons.",
+        "examples": [
+          {
+            "french": "Je téléphone à Léa. Je lui téléphone.",
+            "english": "I phone Léa. I phone her."
+          },
+          {
+            "french": "Elle répond aux clients. Elle leur répond.",
+            "english": "She replies to the customers. She replies to them."
+          },
+          {
+            "french": "Nous lui avons envoyé un courriel.",
+            "english": "We sent him/her an email."
+          }
+        ]
+      },
+      {
+        "title": "Distinguish direct and indirect objects",
+        "explanation": "Ask whether the verb normally takes à before the person. French does not use lui with every English 'to'; for instance, écouter quelqu'un takes a direct object: je l'écoute. With two verbs, the indirect pronoun may go before an infinitive: je vais lui répondre. In the negative, ne precedes the pronoun.",
+        "examples": [
+          {
+            "french": "Je la regarde.",
+            "english": "I look at her."
+          },
+          {
+            "french": "Je lui écris.",
+            "english": "I'm writing to her."
+          },
+          {
+            "french": "Je ne leur téléphone pas.",
+            "english": "I don't call them."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Je parle à Marie : je ___ parle.",
+        "answer": "lui",
+        "hint": "Indirect singular"
+      },
+      {
+        "sentence": "Tu réponds aux voisins : tu ___ réponds.",
+        "answer": "leur",
+        "hint": "Indirect plural"
+      },
+      {
+        "sentence": "Nous allons ___ écrire. (to him)",
+        "answer": "lui",
+        "hint": "Before infinitive"
+      },
+      {
+        "sentence": "Elle écoute ses amis : elle ___ écoute.",
+        "answer": "les",
+        "hint": "écouter takes a direct object"
+      },
+      {
+        "sentence": "Je ne ___ envoie pas de message. (to them)",
+        "answer": "leur",
+        "hint": "Pronoun after ne"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 5,
+    "id": "a2-g13",
+    "title": "Futur simple: common regular endings, key irregular stems and contrast with futur proche",
+    "description": "English-language explanation and French contextual practice: Futur simple: common regular endings, key irregular stems and contrast with futur proche.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Building the simple future",
+        "explanation": "The futur simple describes future events and plans, often in programmes, announcements and predictions. For most -er and -ir verbs use the infinitive + -ai, -as, -a, -ons, -ez, -ont. With regular -re verbs, drop final -e: répondre → je répondrai. Common irregular bases include être → ser-, avoir → aur-, aller → ir-, faire → fer-, pouvoir → pourr-, vouloir → voudr-, venir → viendr-.",
+        "examples": [
+          {
+            "french": "L'atelier commencera lundi.",
+            "english": "The workshop will start Monday."
+          },
+          {
+            "french": "Nous finirons demain.",
+            "english": "We will finish tomorrow."
+          },
+          {
+            "french": "Tu pourras participer.",
+            "english": "You will be able to take part."
+          }
+        ]
+      },
+      {
+        "title": "Futur simple versus futur proche",
+        "explanation": "Futur proche (aller + infinitive) is common for immediate or decided plans: je vais appeler. Futur simple often suits a future statement or programme: j'appellerai demain. Both can express future meaning; the difference is contextual, not a universal rule that near future only means very soon.",
+        "examples": [
+          {
+            "french": "Je vais commencer tout de suite.",
+            "english": "I'm about to start now."
+          },
+          {
+            "french": "Le formateur répondra aux questions.",
+            "english": "The trainer will answer questions."
+          },
+          {
+            "french": "Nous serons prêts vendredi.",
+            "english": "We will be ready on Friday."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Demain, je ___ le dossier. (terminer)",
+        "answer": "terminerai",
+        "hint": "je + futur simple"
+      },
+      {
+        "sentence": "Nous ___ prêts lundi. (être)",
+        "answer": "serons",
+        "hint": "être → ser-"
+      },
+      {
+        "sentence": "Vous ___ venir. (pouvoir)",
+        "answer": "pourrez",
+        "hint": "pouvoir → pourr-"
+      },
+      {
+        "sentence": "Elle ___ la réponse. (attendre)",
+        "answer": "attendra",
+        "hint": "Drop -e from -re infinitive"
+      },
+      {
+        "sentence": "Ils ___ l'activité. (faire)",
+        "answer": "feront",
+        "hint": "faire → fer-"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 5,
+    "id": "a2-g14",
+    "title": "Realistic first conditional: si + présent, (then) future/present; never future directly after si",
+    "description": "English-language explanation and French contextual practice: Realistic first conditional: si + présent, (then) future/present; never future directly after si.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Real conditions with si",
+        "explanation": "For a realistic future possibility, use si + present in the condition and usually futur simple in the result: si tu viens, nous commencerons. You can reverse clause order without changing meaning. Never use futur simple immediately after conditional si in this pattern: not *si tu viendras*. It is not the hypothetical si + imparfait construction taught later.",
+        "examples": [
+          {
+            "french": "Si nous finissons tôt, nous irons au cinéma.",
+            "english": "If we finish early, we'll go to the cinema."
+          },
+          {
+            "french": "Je t'appellerai si j'ai du temps.",
+            "english": "I'll call you if I have time."
+          },
+          {
+            "french": "Si le bus est en retard, nous marcherons.",
+            "english": "If the bus is late, we'll walk."
+          }
+        ]
+      },
+      {
+        "title": "A present result is also possible",
+        "explanation": "Sometimes the result expresses a general truth or current instruction and uses present, especially with simple practical advice: si tu es malade, tu restes chez toi. With an imperative result, the main clause can tell someone what to do. Choose the form that best matches the situation instead of applying one rigid formula.",
+        "examples": [
+          {
+            "french": "Si tu as une question, demande au professeur.",
+            "english": "If you have a question, ask the teacher."
+          },
+          {
+            "french": "Si la porte est fermée, on attend dehors.",
+            "english": "If the door is shut, we wait outside."
+          },
+          {
+            "french": "Nous partirons si la météo le permet.",
+            "english": "We'll leave if the weather allows it."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Si tu ___ demain, je t'aiderai. (venir)",
+        "answer": "viens",
+        "hint": "Present after si"
+      },
+      {
+        "sentence": "Nous ___ les panneaux si nous avons le temps. (installer)",
+        "answer": "installerons",
+        "hint": "Future result"
+      },
+      {
+        "sentence": "Si le magasin ___ fermé, nous reviendrons. (être)",
+        "answer": "est",
+        "hint": "Present in condition"
+      },
+      {
+        "sentence": "Je ___ si j'ai une réponse. (téléphoner)",
+        "answer": "téléphonerai",
+        "hint": "Future result"
+      },
+      {
+        "sentence": "Si vous avez un souci, ___-moi. (appeler, vous)",
+        "answer": "appelez",
+        "hint": "Imperative result"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 5,
+    "id": "a2-g15",
+    "title": "Obligation and purpose: il faut/devoir + infinitive and pour + infinitive",
+    "description": "English-language explanation and French contextual practice: Obligation and purpose: il faut/devoir + infinitive and pour + infinitive.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "General and personal obligation",
+        "explanation": "Il faut + infinitive expresses a general need or rule: il faut arriver à l'heure. Devoir agrees with a subject and expresses personal obligation: je dois envoyer le formulaire; nous devons partir. Both can be appropriate but have different grammatical subjects. With an object, say il faut un billet (a ticket is necessary), not *il faut de billet*.",
+        "examples": [
+          {
+            "french": "Il faut remplir ce document.",
+            "english": "You need to fill in this document."
+          },
+          {
+            "french": "Je dois partir avant midi.",
+            "english": "I have to leave before noon."
+          },
+          {
+            "french": "Nous devons préparer la salle.",
+            "english": "We must prepare the room."
+          }
+        ]
+      },
+      {
+        "title": "Explaining purpose with pour",
+        "explanation": "Use pour + infinitive when the subject of the purpose is the same as the subject of the main verb: j'étudie pour trouver un emploi. At A2 this is a useful way to say why you take an action. Pour + noun can also express 'for', but it does not automatically introduce a full finite clause with its own subject.",
+        "examples": [
+          {
+            "french": "Je travaille pour payer mes études.",
+            "english": "I work to pay for my studies."
+          },
+          {
+            "french": "Elle écrit pour demander des renseignements.",
+            "english": "She's writing to ask for information."
+          },
+          {
+            "french": "Il faut réserver pour participer.",
+            "english": "You need to book to take part."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Il ___ arriver avant neuf heures. (form an impersonal rule)",
+        "answer": "faut",
+        "hint": "Impersonal obligation"
+      },
+      {
+        "sentence": "Nous ___ envoyer le formulaire. (devoir)",
+        "answer": "devons",
+        "hint": "devoir with nous"
+      },
+      {
+        "sentence": "Elle étudie ___ devenir infirmière. (in order to)",
+        "answer": "pour",
+        "hint": "Purpose + infinitive"
+      },
+      {
+        "sentence": "Vous ___ respecter les horaires. (devoir)",
+        "answer": "devez",
+        "hint": "devoir with vous"
+      },
+      {
+        "sentence": "Je viens ___ poser une question.",
+        "answer": "pour",
+        "hint": "Purpose"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 6,
+    "id": "a2-g16",
+    "title": "Pronoun en for amounts and partitive complements; clear quantity retained",
+    "description": "English-language explanation and French contextual practice: Pronoun en for amounts and partitive complements; clear quantity retained.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Replacing de + a quantity or partitive noun",
+        "explanation": "En commonly replaces a noun phrase introduced by de, du, de la, de l' or des in quantity/partitive contexts: je veux du café → j'en veux. When a number or exact quantity is important, keep it after the verb: j'en prends deux, j'en veux un kilo. Do not confuse en with a direct-object pronoun for a specific definite item: ce café, je le prends.",
+        "examples": [
+          {
+            "french": "Vous avez des fraises ? Oui, j'en ai.",
+            "english": "Do you have strawberries? Yes, I have some."
+          },
+          {
+            "french": "J'en voudrais deux.",
+            "english": "I would like two (of them)."
+          },
+          {
+            "french": "Elle achète du pain ; elle en achète chaque jour.",
+            "english": "She buys bread; she buys some every day."
+          }
+        ]
+      },
+      {
+        "title": "Placement and negation",
+        "explanation": "En usually comes before a conjugated verb and before an infinitive it belongs to: je vais en acheter. In compound tenses it stands before the auxiliary: j'en ai pris. In standard negation: je n'en prends pas. After a negative quantity, French often uses de, but en remains useful for referring back to what was discussed.",
+        "examples": [
+          {
+            "french": "Je n'en veux pas.",
+            "english": "I don't want any."
+          },
+          {
+            "french": "Nous allons en prendre trois.",
+            "english": "We're going to take three."
+          },
+          {
+            "french": "J'en ai mangé un morceau.",
+            "english": "I ate a piece of it."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Des fraises ? J'___ prends deux.",
+        "answer": "en",
+        "hint": "Quantity reference"
+      },
+      {
+        "sentence": "Je vais ___ acheter un kilo.",
+        "answer": "en",
+        "hint": "Before infinitive"
+      },
+      {
+        "sentence": "Nous n'___ voulons pas.",
+        "answer": "en",
+        "hint": "Negative form"
+      },
+      {
+        "sentence": "Il a du pain ; il ___ a acheté.",
+        "answer": "en",
+        "hint": "Before auxiliary"
+      },
+      {
+        "sentence": "Des pommes ? Vous ___ voulez combien ?",
+        "answer": "en",
+        "hint": "Quantity question"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 6,
+    "id": "a2-g17",
+    "title": "Pronoun y for places and destinations; distinguish from en",
+    "description": "English-language explanation and French contextual practice: Pronoun y for places and destinations; distinguish from en.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Replacing a place with y",
+        "explanation": "Y commonly replaces a place introduced by à, chez, dans, sur or other location phrases: je vais à la médiathèque → j'y vais. It normally stands before the conjugated verb or the infinitive it belongs to. It can also refer to abstract complements of à, but place reference is the main A2 goal.",
+        "examples": [
+          {
+            "french": "Tu vas au café ? Oui, j'y vais.",
+            "english": "Are you going to the café? Yes, I'm going there."
+          },
+          {
+            "french": "Nous y travaillons chaque mardi.",
+            "english": "We work there every Tuesday."
+          },
+          {
+            "french": "Je vais y retourner demain.",
+            "english": "I'm going to go back there tomorrow."
+          }
+        ]
+      },
+      {
+        "title": "Y versus en",
+        "explanation": "Use y for an answer to 'where/to where?' and en for 'some/any/how many?' or certain de-complements. Do not use y to replace an ordinary person after à in a friendly discussion: je lui téléphone, not *j'y téléphone*. Compare j'y vais (I go there) and j'en viens (I come from there).",
+        "examples": [
+          {
+            "french": "J'y reste une heure.",
+            "english": "I stay there an hour."
+          },
+          {
+            "french": "Il y a des livres ? Oui, il y en a.",
+            "english": "Are there books? Yes, there are some."
+          },
+          {
+            "french": "Elle revient du marché ; elle en revient.",
+            "english": "She's coming back from the market; she's coming back from there."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Tu vas à la bibliothèque ? Oui, j'___ vais.",
+        "answer": "y",
+        "hint": "Place = y"
+      },
+      {
+        "sentence": "La médiathèque est ouverte. Nous allons ___ passer l’après-midi.",
+        "answer": "y",
+        "hint": "Before infinitive"
+      },
+      {
+        "sentence": "Ils ont quitté le centre. Ils n’___ travaillent plus.",
+        "answer": "y",
+        "hint": "Place in a negative sentence"
+      },
+      {
+        "sentence": "Vous êtes au musée ? Oui, nous ___ sommes.",
+        "answer": "y",
+        "hint": "Place after pronoun"
+      },
+      {
+        "sentence": "Il va au club ; il ___ retourne demain.",
+        "answer": "y",
+        "hint": "Place/destination"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 6,
+    "id": "a2-g18",
+    "title": "Extended negation ne…plus/jamais/rien in present and familiar compound tenses",
+    "description": "English-language explanation and French contextual practice: Extended negation ne…plus/jamais/rien in present and familiar compound tenses.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "More precise negatives",
+        "explanation": "Standard written French combines ne/n' with plus (no longer/not anymore), jamais (never), or rien (nothing). Put the second element after a simple conjugated verb: je ne travaille plus; je ne vois rien. In the passé composé, it normally follows the auxiliary: je n'ai jamais vu cela; je n'ai rien acheté. The negative word changes the meaning substantially; it is not just a substitute for pas.",
+        "examples": [
+          {
+            "french": "Je n'achète plus ce produit.",
+            "english": "I no longer buy this product."
+          },
+          {
+            "french": "Il ne mange jamais ici.",
+            "english": "He never eats here."
+          },
+          {
+            "french": "Nous n'avons rien trouvé.",
+            "english": "We found nothing."
+          }
+        ]
+      },
+      {
+        "title": "Different placements and natural usage",
+        "explanation": "Rien can act as a subject: rien ne fonctionne. Rien can also appear before an infinitive: Je préfère ne rien dire. Informal speech often drops ne, but formal writing retains it. Avoid adding pas beside plus/jamais/rien in the same basic negative pattern.",
+        "examples": [
+          {
+            "french": "Rien ne change.",
+            "english": "Nothing changes."
+          },
+          {
+            "french": "Elle n'a plus de vélo.",
+            "english": "She no longer has a bicycle."
+          },
+          {
+            "french": "Je n'ai jamais pris ce train.",
+            "english": "I've never taken this train."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Je ne mange ___ de viande. (never)",
+        "answer": "jamais",
+        "hint": "Negative frequency"
+      },
+      {
+        "sentence": "Ils n'ont ___ acheté. (nothing)",
+        "answer": "rien",
+        "hint": "Compound past negative"
+      },
+      {
+        "sentence": "Elle ne travaille ___ ici. (anymore)",
+        "answer": "plus",
+        "hint": "Changed habit"
+      },
+      {
+        "sentence": "___ ne marche dans cette machine. (nothing)",
+        "answer": "Rien",
+        "hint": "Subject negative"
+      },
+      {
+        "sentence": "Je n'ai ___ vu ce film. (never)",
+        "answer": "jamais",
+        "hint": "Before participle"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 7,
+    "id": "a2-g19",
+    "title": "Conditionnel présent for frequent polite requests, offers and wishes (controlled scope)",
+    "description": "English-language explanation and French contextual practice: Conditionnel présent for frequent polite requests, offers and wishes (controlled scope).",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Polite requests and suggestions",
+        "explanation": "For frequent polite phrases, the present conditional softens a request or suggestion: je voudrais, pourrais-tu, nous pourrions, ce serait. Regular verbs use future-type stems with imparfait endings (-ais, -ais, -ait, -ions, -iez, -aient). At A2 the priority is recognizing and using a small set of everyday forms, not discussing elaborate unreal hypotheses.",
+        "examples": [
+          {
+            "french": "Je voudrais réserver une salle.",
+            "english": "I would like to book a room."
+          },
+          {
+            "french": "Nous pourrions commencer samedi.",
+            "english": "We could start on Saturday."
+          },
+          {
+            "french": "Ce serait une bonne idée.",
+            "english": "That would be a good idea."
+          }
+        ]
+      },
+      {
+        "title": "Polite register and agreement",
+        "explanation": "The conditional is not automatically more polite than every present form, but it is valuable in requests. Use Pourriez-vous… ? when making a polite request to someone you do not know well. Je voudrais is a set phrase with vouloir. A suggestion can be framed with on pourrait plus an infinitive; don't confuse pourrait (conditional) with pourra (future).",
+        "examples": [
+          {
+            "french": "Pourriez-vous m'aider ?",
+            "english": "Could you help me?"
+          },
+          {
+            "french": "On pourrait se retrouver à midi.",
+            "english": "We could meet at noon."
+          },
+          {
+            "french": "J'aimerais participer.",
+            "english": "I'd like to take part."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Je ___ réserver une place. (vouloir, polite)",
+        "answer": "voudrais",
+        "hint": "Conditional je"
+      },
+      {
+        "sentence": "On ___ demander la salle. (pouvoir, suggestion)",
+        "answer": "pourrait",
+        "hint": "Conditional on"
+      },
+      {
+        "sentence": "Ce ___ plus simple. (être, conditional)",
+        "answer": "serait",
+        "hint": "Conditional être"
+      },
+      {
+        "sentence": "Vous ___ venir plus tôt ? (pouvoir, polite)",
+        "answer": "pourriez",
+        "hint": "Conditional vous"
+      },
+      {
+        "sentence": "Nous ___ organiser une réunion. (pouvoir)",
+        "answer": "pourrions",
+        "hint": "Conditional nous"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 7,
+    "id": "a2-g20",
+    "title": "Reporting simple information in the present: dire que, expliquer que, demander si",
+    "description": "English-language explanation and French contextual practice: Reporting simple information in the present: dire que, expliquer que, demander si.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Reporting what somebody says",
+        "explanation": "Use dire que and expliquer que to pass on a statement without quoting it word for word. At this level the reporting verb is often in the present, so the tense of the reported statement usually stays simple: elle dit que le club ouvre mardi. This is not a full lesson on backshifting reported speech after a past reporting verb.",
+        "examples": [
+          {
+            "french": "Elle dit que le cours commence à neuf heures.",
+            "english": "She says the class starts at nine."
+          },
+          {
+            "french": "Ils expliquent que la salle est fermée.",
+            "english": "They explain that the room is closed."
+          },
+          {
+            "french": "Le responsable annonce que l'atelier sera gratuit.",
+            "english": "The coordinator announces the workshop will be free."
+          }
+        ]
+      },
+      {
+        "title": "Reporting a yes/no question with si",
+        "explanation": "To report whether someone asked a yes/no question, use demander si + normal clause order: elle demande si tu viens. Do not use est-ce que after this reporting si. Unlike conditional si, this si means 'whether'; a future tense can appear after it: il demande si tu viendras demain. The meaning determines the construction.",
+        "examples": [
+          {
+            "french": "Elle demande si vous êtes disponibles.",
+            "english": "She asks whether you are available."
+          },
+          {
+            "french": "Il veut savoir si le club ouvrira samedi.",
+            "english": "He wants to know whether the club will open Saturday."
+          },
+          {
+            "french": "Le message précise que la réunion est annulée.",
+            "english": "The message specifies that the meeting is cancelled."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Elle dit ___ la réunion commence à dix heures.",
+        "answer": "que",
+        "hint": "Report statement"
+      },
+      {
+        "sentence": "Il demande ___ tu viens demain.",
+        "answer": "si",
+        "hint": "Report yes/no question"
+      },
+      {
+        "sentence": "Ils expliquent ___ le musée est fermé.",
+        "answer": "que",
+        "hint": "Report statement"
+      },
+      {
+        "sentence": "On demande ___ les bénévoles sont disponibles.",
+        "answer": "si",
+        "hint": "Whether"
+      },
+      {
+        "sentence": "Le journal annonce ___ l'atelier sera gratuit.",
+        "answer": "que",
+        "hint": "Statement"
+      }
+    ]
+  },
+  {
+    "level": "A2",
+    "unit": 7,
+    "id": "a2-g21",
+    "title": "Linking short narratives: parce que, donc, alors, mais, pourtant, d’abord, ensuite, enfin",
+    "description": "English-language explanation and French contextual practice: Linking short narratives: parce que, donc, alors, mais, pourtant, d’abord, ensuite, enfin.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Build a clear short account",
+        "explanation": "Use d'abord, ensuite, puis and enfin to show order; parce que to give a cause; donc or alors to show a consequence; and mais or pourtant to contrast two ideas. At A2, a clear short narrative with a few well-chosen connectors is better than an overlong list. Cause and consequence are not interchangeable: il pleut, donc nous restons; nous restons parce qu'il pleut.",
+        "examples": [
+          {
+            "french": "D'abord, nous avons appelé l'équipe.",
+            "english": "First, we called the team."
+          },
+          {
+            "french": "La salle était fermée, donc nous sommes partis.",
+            "english": "The room was closed, so we left."
+          },
+          {
+            "french": "Nous sommes restés parce qu'il pleuvait.",
+            "english": "We stayed because it was raining."
+          }
+        ]
+      },
+      {
+        "title": "Contrast and punctuation",
+        "explanation": "Mais introduces a straightforward contrast; pourtant emphasizes that something happens despite expectations. Alors can be temporal or consequential depending on context. Connect short independent clauses rather than mechanically putting one connector before every sentence. In writing, commas can help the reader follow sequencing, especially with introductory expressions.",
+        "examples": [
+          {
+            "french": "Il faisait froid, pourtant nous sommes sortis.",
+            "english": "It was cold, yet we went out."
+          },
+          {
+            "french": "Ensuite, nous avons préparé les tables.",
+            "english": "Next, we prepared the tables."
+          },
+          {
+            "french": "Le bus était en retard ; alors nous avons marché.",
+            "english": "The bus was late, so we walked."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Il pleut, ___ la fête est à l’intérieur. (therefore)",
+        "answer": "donc / alors",
+        "hint": "Result"
+      },
+      {
+        "sentence": "Nous restons ___ le train est annulé. (cause)",
+        "answer": "parce que",
+        "hint": "Reason"
+      },
+      {
+        "sentence": "___, nous avons installé les tables. (first)",
+        "answer": "D'abord",
+        "hint": "Beginning of sequence"
+      },
+      {
+        "sentence": "La salle est petite, ___ elle est pratique. (but)",
+        "answer": "mais / pourtant",
+        "hint": "Simple contrast"
+      },
+      {
+        "sentence": "Il est tard ; ___, nous devons partir. (then)",
+        "answer": "alors",
+        "hint": "Consequence in the given context"
+      }
+    ]
+  }
 ];

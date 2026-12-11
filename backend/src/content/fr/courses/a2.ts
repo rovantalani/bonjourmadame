@@ -1,143 +1,1149 @@
 import type { Course } from '../../../types/courses';
-
 export const courseA2: Course = {
-    level: 'A2',
-    title: 'Everyday Independence',
-    description: 'Develop confidence in everyday conversations, past experiences and future plans.',
-    color: 'var(--course-a2)',
-    textColor: 'var(--level-a2-text)',
-    units: [
-        { number: 1, title: "La vie quotidienne" },
-        { number: 2, title: "Expériences et souvenirs" },
-        { number: 3, title: "Voyages et découvertes" },
-        { number: 4, title: "La vie pratique" },
-        { number: 5, title: "Relations et société" },
-        { number: 6, title: "Études et travail" },
-        { number: 7, title: "Culture et projets" },
-        { number: 8, title: 'FINAL EXAM', kind: 'final-exam' },
-    ],
-    steps: [
-        // Unit 1 — La vie quotidienne
-        { id: "a2-vocabulary-habitudes-modes-de-vie", title: "Habits & Lifestyles", module: "vocabulary", type: "vocabulary", contentId: "habitudes-modes-de-vie", path: "/vocabulary/habitudes-modes-de-vie", unit: 1 },
-        { id: "a2-reading-une-semaine-bien-remplie", title: "Reading: Une semaine bien remplie", module: "lectures", type: "reading", contentId: "a2-une-semaine-bien-remplie", path: "/lectures/reading/a2-une-semaine-bien-remplie", unit: 1 },
-        { id: "a2-reading-vocab-une-semaine-bien-remplie", title: "Vocabulary: Une semaine bien remplie", module: "vocabulary", type: "vocabulary", contentId: "a2-une-semaine-bien-remplie", path: "/vocabulary/a2-une-semaine-bien-remplie", unit: 1 },
-        { id: "a2-grammar-pronominal-verbs-present", title: "Pronominal Verbs in the Present", module: "lectures", type: "grammar", contentId: "pronominal-verbs-present", path: "/lectures/grammar/pronominal-verbs-present", unit: 1 },
-        { id: "a2-reading-le-teletravail-de-clara", title: "Reading: Le télétravail de Clara", module: "lectures", type: "reading", contentId: "a2-le-teletravail-de-clara", path: "/lectures/reading/a2-le-teletravail-de-clara", unit: 1 },
-        { id: "a2-reading-vocab-le-teletravail-de-clara", title: "Vocabulary: Le télétravail de Clara", module: "vocabulary", type: "vocabulary", contentId: "a2-le-teletravail-de-clara", path: "/vocabulary/a2-le-teletravail-de-clara", unit: 1 },
-        { id: "a2-grammar-depuis-il-y-a-ca-fait", title: "Since, Ago & Duration", module: "lectures", type: "grammar", contentId: "depuis-il-y-a-ca-fait", path: "/lectures/grammar/depuis-il-y-a-ca-fait", unit: 1 },
-        { id: "a2-verbs-se-lever", title: "Verb: se lever", module: "verbs", type: "verbs", contentId: "se-lever", path: "/verbs/se-lever/table", unit: 1 },
-        { id: "a2-vocabulary-temps-frequence-duree", title: "Time, Frequency & Duration", module: "vocabulary", type: "vocabulary", contentId: "temps-frequence-duree", path: "/vocabulary/temps-frequence-duree", unit: 1 },
-        { id: "a2-reading-la-vie-en-colocation", title: "Reading: La vie en colocation", module: "lectures", type: "reading", contentId: "a2-la-vie-en-colocation", path: "/lectures/reading/a2-la-vie-en-colocation", unit: 1 },
-        { id: "a2-reading-vocab-la-vie-en-colocation", title: "Vocabulary: La vie en colocation", module: "vocabulary", type: "vocabulary", contentId: "a2-la-vie-en-colocation", path: "/vocabulary/a2-la-vie-en-colocation", unit: 1 },
-        { id: "a2-phrases-parler-habitudes-changements", title: "Talking About Habits & Changes", module: "lectures", type: "phrases", contentId: "parler-habitudes-changements", path: "/lectures/phrases/parler-habitudes-changements", unit: 1 },
-        { id: "a2-reading-de-nouvelles-habitudes", title: "Reading: De nouvelles habitudes", module: "lectures", type: "reading", contentId: "a2-de-nouvelles-habitudes", path: "/lectures/reading/a2-de-nouvelles-habitudes", unit: 1 },
-        { id: "a2-reading-vocab-de-nouvelles-habitudes", title: "Vocabulary: De nouvelles habitudes", module: "vocabulary", type: "vocabulary", contentId: "a2-de-nouvelles-habitudes", path: "/vocabulary/a2-de-nouvelles-habitudes", unit: 1 },
-        { id: "a2-exam-1", title: "Unit 1 exam", module: "exams", type: "exams", contentId: "a2-exam-1", path: "/exams/1", unit: 1, available: true, isDemo: false },
-        // Unit 2 — Expériences et souvenirs
-        { id: "a2-vocabulary-evenements-etapes-vie", title: "Life Events & Milestones", module: "vocabulary", type: "vocabulary", contentId: "evenements-etapes-vie", path: "/vocabulary/evenements-etapes-vie", unit: 2 },
-        { id: "a2-reading-un-anniversaire-inattendu", title: "Reading: Un anniversaire inattendu", module: "lectures", type: "reading", contentId: "a2-un-anniversaire-inattendu", path: "/lectures/reading/a2-un-anniversaire-inattendu", unit: 2 },
-        { id: "a2-reading-vocab-un-anniversaire-inattendu", title: "Vocabulary: Un anniversaire inattendu", module: "vocabulary", type: "vocabulary", contentId: "a2-un-anniversaire-inattendu", path: "/vocabulary/a2-un-anniversaire-inattendu", unit: 2 },
-        { id: "a2-grammar-passe-compose-avoir", title: "Passé composé with Avoir", module: "lectures", type: "grammar", contentId: "passe-compose-avoir", path: "/lectures/grammar/passe-compose-avoir", unit: 2 },
-        { id: "a2-reading-mon-premier-jour-a-lyon", title: "Reading: Mon premier jour à Lyon", module: "lectures", type: "reading", contentId: "a2-mon-premier-jour-a-lyon", path: "/lectures/reading/a2-mon-premier-jour-a-lyon", unit: 2 },
-        { id: "a2-reading-vocab-mon-premier-jour-a-lyon", title: "Vocabulary: Mon premier jour à Lyon", module: "vocabulary", type: "vocabulary", contentId: "a2-mon-premier-jour-a-lyon", path: "/vocabulary/a2-mon-premier-jour-a-lyon", unit: 2 },
-        { id: "a2-grammar-participes-passes-irreguliers", title: "Common Irregular Past Participles", module: "lectures", type: "grammar", contentId: "participes-passes-irreguliers", path: "/lectures/grammar/participes-passes-irreguliers", unit: 2 },
-        { id: "a2-verbs-voir", title: "Verb: voir", module: "verbs", type: "verbs", contentId: "voir", path: "/verbs/voir/table", unit: 2 },
-        { id: "a2-vocabulary-emotions-reactions", title: "Emotions & Reactions", module: "vocabulary", type: "vocabulary", contentId: "emotions-reactions", path: "/vocabulary/emotions-reactions", unit: 2 },
-        { id: "a2-reading-une-rencontre-dans-le-train", title: "Reading: Une rencontre dans le train", module: "lectures", type: "reading", contentId: "a2-une-rencontre-dans-le-train", path: "/lectures/reading/a2-une-rencontre-dans-le-train", unit: 2 },
-        { id: "a2-reading-vocab-une-rencontre-dans-le-train", title: "Vocabulary: Une rencontre dans le train", module: "vocabulary", type: "vocabulary", contentId: "a2-une-rencontre-dans-le-train", path: "/vocabulary/a2-une-rencontre-dans-le-train", unit: 2 },
-        { id: "a2-grammar-passe-compose-etre", title: "Passé composé with Être", module: "lectures", type: "grammar", contentId: "passe-compose-etre", path: "/lectures/grammar/passe-compose-etre", unit: 2 },
-        { id: "a2-verbs-dire", title: "Verb: dire", module: "verbs", type: "verbs", contentId: "dire", path: "/verbs/dire/table", unit: 2 },
-        { id: "a2-phrases-raconter-evenement-passe", title: "Recounting a Past Event", module: "lectures", type: "phrases", contentId: "raconter-evenement-passe", path: "/lectures/phrases/raconter-evenement-passe", unit: 2 },
-        { id: "a2-reading-une-journee-pleine-de-surprises", title: "Reading: Une journée pleine de surprises", module: "lectures", type: "reading", contentId: "a2-une-journee-pleine-de-surprises", path: "/lectures/reading/a2-une-journee-pleine-de-surprises", unit: 2 },
-        { id: "a2-reading-vocab-une-journee-pleine-de-surprises", title: "Vocabulary: Une journée pleine de surprises", module: "vocabulary", type: "vocabulary", contentId: "a2-une-journee-pleine-de-surprises", path: "/vocabulary/a2-une-journee-pleine-de-surprises", unit: 2 },
-        { id: "a2-exam-2", title: "Unit 2 exam", module: "exams", type: "exams", contentId: "a2-exam-2", path: "/exams/2", unit: 2, available: true, isDemo: false },
-        // Unit 3 — Voyages et découvertes
-        { id: "a2-vocabulary-hebergement-reservations", title: "Accommodation & Booking", module: "vocabulary", type: "vocabulary", contentId: "hebergement-reservations", path: "/vocabulary/hebergement-reservations", unit: 3 },
-        { id: "a2-reading-un-week-end-a-strasbourg", title: "Reading: Un week-end à Strasbourg", module: "lectures", type: "reading", contentId: "a2-un-week-end-a-strasbourg", path: "/lectures/reading/a2-un-week-end-a-strasbourg", unit: 3 },
-        { id: "a2-reading-vocab-un-week-end-a-strasbourg", title: "Vocabulary: Un week-end à Strasbourg", module: "vocabulary", type: "vocabulary", contentId: "a2-un-week-end-a-strasbourg", path: "/vocabulary/a2-un-week-end-a-strasbourg", unit: 3 },
-        { id: "a2-grammar-imparfait", title: "The Imperfect Tense", module: "lectures", type: "grammar", contentId: "a2-imparfait", path: "/lectures/grammar/a2-imparfait", unit: 3 },
-        { id: "a2-reading-des-vacances-sous-la-pluie", title: "Reading: Des vacances sous la pluie", module: "lectures", type: "reading", contentId: "a2-des-vacances-sous-la-pluie", path: "/lectures/reading/a2-des-vacances-sous-la-pluie", unit: 3 },
-        { id: "a2-reading-vocab-des-vacances-sous-la-pluie", title: "Vocabulary: Des vacances sous la pluie", module: "vocabulary", type: "vocabulary", contentId: "a2-des-vacances-sous-la-pluie", path: "/vocabulary/a2-des-vacances-sous-la-pluie", unit: 3 },
-        { id: "a2-grammar-passe-compose-vs-imparfait", title: "Passé Composé vs Imparfait", module: "lectures", type: "grammar", contentId: "a2-passe-compose-vs-imparfait", path: "/lectures/grammar/a2-passe-compose-vs-imparfait", unit: 3 },
-        { id: "a2-verbs-partir", title: "Verb: partir", module: "verbs", type: "verbs", contentId: "partir", path: "/verbs/partir/table", unit: 3 },
-        { id: "a2-vocabulary-problemes-imprevus-voyage", title: "Travel Problems & Changes", module: "vocabulary", type: "vocabulary", contentId: "problemes-imprevus-voyage", path: "/vocabulary/problemes-imprevus-voyage", unit: 3 },
-        { id: "a2-reading-un-train-manque", title: "Reading: Un train manqué", module: "lectures", type: "reading", contentId: "a2-un-train-manque", path: "/lectures/reading/a2-un-train-manque", unit: 3 },
-        { id: "a2-reading-vocab-un-train-manque", title: "Vocabulary: Un train manqué", module: "vocabulary", type: "vocabulary", contentId: "a2-un-train-manque", path: "/vocabulary/a2-un-train-manque", unit: 3 },
-        { id: "a2-grammar-pronom-y-lieu", title: "The Pronoun Y for Places", module: "lectures", type: "grammar", contentId: "pronom-y-lieu", path: "/lectures/grammar/pronom-y-lieu", unit: 3 },
-        { id: "a2-verbs-revenir", title: "Verb: revenir", module: "verbs", type: "verbs", contentId: "revenir", path: "/verbs/revenir/table", unit: 3 },
-        { id: "a2-phrases-a-lhotel-et-en-voyage", title: "At a Hotel and While Travelling", module: "lectures", type: "phrases", contentId: "a-lhotel-et-en-voyage", path: "/lectures/phrases/a-lhotel-et-en-voyage", unit: 3 },
-        { id: "a2-reading-un-sejour-en-famille", title: "Reading: Un séjour en famille", module: "lectures", type: "reading", contentId: "a2-un-sejour-en-famille", path: "/lectures/reading/a2-un-sejour-en-famille", unit: 3 },
-        { id: "a2-reading-vocab-un-sejour-en-famille", title: "Vocabulary: Un séjour en famille", module: "vocabulary", type: "vocabulary", contentId: "a2-un-sejour-en-famille", path: "/vocabulary/a2-un-sejour-en-famille", unit: 3 },
-        { id: "a2-exam-3", title: "Unit 3 exam", module: "exams", type: "exams", contentId: "a2-exam-3", path: "/exams/3", unit: 3, available: true, isDemo: false },
-        // Unit 4 — La vie pratique
-        { id: "a2-vocabulary-logement-annonces", title: "Housing & Listings", module: "vocabulary", type: "vocabulary", contentId: "logement-annonces", path: "/vocabulary/logement-annonces", unit: 4 },
-        { id: "a2-reading-deux-appartements-un-choix", title: "Reading: Deux appartements, un choix", module: "lectures", type: "reading", contentId: "a2-deux-appartements-un-choix", path: "/lectures/reading/a2-deux-appartements-un-choix", unit: 4 },
-        { id: "a2-reading-vocab-deux-appartements-un-choix", title: "Vocabulary: Deux appartements, un choix", module: "vocabulary", type: "vocabulary", contentId: "a2-deux-appartements-un-choix", path: "/vocabulary/a2-deux-appartements-un-choix", unit: 4 },
-        { id: "a2-grammar-comparatif-superlatif", title: "Comparatives & Superlatives", module: "lectures", type: "grammar", contentId: "comparatif-superlatif", path: "/lectures/grammar/comparatif-superlatif", unit: 4 },
-        { id: "a2-reading-un-colis-en-retard", title: "Reading: Un colis en retard", module: "lectures", type: "reading", contentId: "a2-un-colis-en-retard", path: "/lectures/reading/a2-un-colis-en-retard", unit: 4 },
-        { id: "a2-reading-vocab-un-colis-en-retard", title: "Vocabulary: Un colis en retard", module: "vocabulary", type: "vocabulary", contentId: "a2-un-colis-en-retard", path: "/vocabulary/a2-un-colis-en-retard", unit: 4 },
-        { id: "a2-grammar-pronoms-cod", title: "Direct Object Pronouns", module: "lectures", type: "grammar", contentId: "pronoms-cod", path: "/lectures/grammar/pronoms-cod", unit: 4 },
-        { id: "a2-verbs-acheter", title: "Verb: acheter", module: "verbs", type: "verbs", contentId: "acheter", path: "/verbs/acheter/table", unit: 4 },
-        { id: "a2-vocabulary-achats-services-reclamations", title: "Purchases, Services & Complaints", module: "vocabulary", type: "vocabulary", contentId: "achats-services-reclamations", path: "/vocabulary/achats-services-reclamations", unit: 4 },
-        { id: "a2-reading-un-vetement-a-echanger", title: "Reading: Un vêtement à échanger", module: "lectures", type: "reading", contentId: "a2-un-vetement-a-echanger", path: "/lectures/reading/a2-un-vetement-a-echanger", unit: 4 },
-        { id: "a2-reading-vocab-un-vetement-a-echanger", title: "Vocabulary: Un vêtement à échanger", module: "vocabulary", type: "vocabulary", contentId: "a2-un-vetement-a-echanger", path: "/vocabulary/a2-un-vetement-a-echanger", unit: 4 },
-        { id: "a2-grammar-pronom-en-quantites", title: "The Pronoun En and Quantities", module: "lectures", type: "grammar", contentId: "pronom-en-quantites", path: "/lectures/grammar/pronom-en-quantites", unit: 4 },
-        { id: "a2-phrases-demande-signaler-probleme", title: "Requests & Explaining Problems", module: "lectures", type: "phrases", contentId: "demande-signaler-probleme", path: "/lectures/phrases/demande-signaler-probleme", unit: 4 },
-        { id: "a2-reading-un-rendez-vous-a-la-mairie", title: "Reading: Un rendez-vous à la mairie", module: "lectures", type: "reading", contentId: "a2-un-rendez-vous-a-la-mairie", path: "/lectures/reading/a2-un-rendez-vous-a-la-mairie", unit: 4 },
-        { id: "a2-reading-vocab-un-rendez-vous-a-la-mairie", title: "Vocabulary: Un rendez-vous à la mairie", module: "vocabulary", type: "vocabulary", contentId: "a2-un-rendez-vous-a-la-mairie", path: "/vocabulary/a2-un-rendez-vous-a-la-mairie", unit: 4 },
-        { id: "a2-grammar-conditionnel-poli", title: "Polite Conditional Requests", module: "lectures", type: "grammar", contentId: "conditionnel-poli", path: "/lectures/grammar/conditionnel-poli", unit: 4 },
-        { id: "a2-exam-4", title: "Unit 4 exam", module: "exams", type: "exams", contentId: "a2-exam-4", path: "/exams/4", unit: 4, available: true, isDemo: false },
-        // Unit 5 — Relations et société
-        { id: "a2-vocabulary-relations-sentiments", title: "Relationships & Feelings", module: "vocabulary", type: "vocabulary", contentId: "relations-sentiments", path: "/vocabulary/relations-sentiments", unit: 5 },
-        { id: "a2-reading-une-fete-surprise", title: "Reading: Une fête surprise", module: "lectures", type: "reading", contentId: "a2-une-fete-surprise", path: "/lectures/reading/a2-une-fete-surprise", unit: 5 },
-        { id: "a2-reading-vocab-une-fete-surprise", title: "Vocabulary: Une fête surprise", module: "vocabulary", type: "vocabulary", contentId: "a2-une-fete-surprise", path: "/vocabulary/a2-une-fete-surprise", unit: 5 },
-        { id: "a2-grammar-pronoms-coi", title: "Indirect Object Pronouns", module: "lectures", type: "grammar", contentId: "pronoms-coi", path: "/lectures/grammar/pronoms-coi", unit: 5 },
-        { id: "a2-reading-un-malentendu-entre-amis", title: "Reading: Un malentendu entre amis", module: "lectures", type: "reading", contentId: "a2-un-malentendu-entre-amis", path: "/lectures/reading/a2-un-malentendu-entre-amis", unit: 5 },
-        { id: "a2-reading-vocab-un-malentendu-entre-amis", title: "Vocabulary: Un malentendu entre amis", module: "vocabulary", type: "vocabulary", contentId: "a2-un-malentendu-entre-amis", path: "/vocabulary/a2-un-malentendu-entre-amis", unit: 5 },
-        { id: "a2-grammar-imperatif-positif-negatif", title: "The Affirmative & Negative Imperative", module: "lectures", type: "grammar", contentId: "imperatif-positif-negatif", path: "/lectures/grammar/imperatif-positif-negatif", unit: 5 },
-        { id: "a2-verbs-offrir", title: "Verb: offrir", module: "verbs", type: "verbs", contentId: "a2-offrir", path: "/verbs/a2-offrir/table", unit: 5 },
-        { id: "a2-vocabulary-sante-bien-etre", title: "Health & Wellbeing", module: "vocabulary", type: "vocabulary", contentId: "sante-bien-etre", path: "/vocabulary/sante-bien-etre", unit: 5 },
-        { id: "a2-reading-un-rendez-vous-chez-le-medecin", title: "Reading: Un rendez-vous chez le médecin", module: "lectures", type: "reading", contentId: "a2-un-rendez-vous-chez-le-medecin", path: "/lectures/reading/a2-un-rendez-vous-chez-le-medecin", unit: 5 },
-        { id: "a2-reading-vocab-un-rendez-vous-chez-le-medecin", title: "Vocabulary: Un rendez-vous chez le médecin", module: "vocabulary", type: "vocabulary", contentId: "a2-un-rendez-vous-chez-le-medecin", path: "/vocabulary/a2-un-rendez-vous-chez-le-medecin", unit: 5 },
-        { id: "a2-phrases-inviter-accepter-refuser-conseiller", title: "Inviting, Replying & Advising", module: "lectures", type: "phrases", contentId: "inviter-accepter-refuser-conseiller", path: "/lectures/phrases/inviter-accepter-refuser-conseiller", unit: 5 },
-        { id: "a2-reading-la-fete-du-quartier", title: "Reading: La fête du quartier", module: "lectures", type: "reading", contentId: "a2-la-fete-du-quartier", path: "/lectures/reading/a2-la-fete-du-quartier", unit: 5 },
-        { id: "a2-reading-vocab-la-fete-du-quartier", title: "Vocabulary: La fête du quartier", module: "vocabulary", type: "vocabulary", contentId: "a2-la-fete-du-quartier", path: "/vocabulary/a2-la-fete-du-quartier", unit: 5 },
-        { id: "a2-exam-5", title: "Unit 5 exam", module: "exams", type: "exams", contentId: "a2-exam-5", path: "/exams/5", unit: 5, available: true, isDemo: false },
-        // Unit 6 — Études et travail
-        { id: "a2-vocabulary-etudes-formations", title: "Studies & Training", module: "vocabulary", type: "vocabulary", contentId: "etudes-formations", path: "/vocabulary/etudes-formations", unit: 6 },
-        { id: "a2-reading-une-nouvelle-formation", title: "Reading: Une nouvelle formation", module: "lectures", type: "reading", contentId: "a2-une-nouvelle-formation", path: "/lectures/reading/a2-une-nouvelle-formation", unit: 6 },
-        { id: "a2-reading-vocab-une-nouvelle-formation", title: "Vocabulary: Une nouvelle formation", module: "vocabulary", type: "vocabulary", contentId: "a2-une-nouvelle-formation", path: "/vocabulary/a2-une-nouvelle-formation", unit: 6 },
-        { id: "a2-grammar-pronoms-relatifs-qui-que-ou", title: "Relative Pronouns: Qui, Que & Où", module: "lectures", type: "grammar", contentId: "pronoms-relatifs-qui-que-ou", path: "/lectures/grammar/pronoms-relatifs-qui-que-ou", unit: 6 },
-        { id: "a2-reading-une-offre-demploi", title: "Reading: Une offre d'emploi", module: "lectures", type: "reading", contentId: "a2-une-offre-demploi", path: "/lectures/reading/a2-une-offre-demploi", unit: 6 },
-        { id: "a2-reading-vocab-une-offre-demploi", title: "Vocabulary: Une offre d'emploi", module: "vocabulary", type: "vocabulary", contentId: "a2-une-offre-demploi", path: "/vocabulary/a2-une-offre-demploi", unit: 6 },
-        { id: "a2-grammar-negation-extended", title: "Extended Negation", module: "lectures", type: "grammar", contentId: "negation-extended", path: "/lectures/grammar/negation-extended", unit: 6 },
-        { id: "a2-verbs-apprendre", title: "Verb: apprendre", module: "verbs", type: "verbs", contentId: "apprendre", path: "/verbs/apprendre/table", unit: 6 },
-        { id: "a2-vocabulary-metiers-recherche-emploi", title: "Jobs & Applications", module: "vocabulary", type: "vocabulary", contentId: "metiers-recherche-emploi", path: "/vocabulary/metiers-recherche-emploi", unit: 6 },
-        { id: "a2-reading-mon-premier-stage", title: "Reading: Mon premier stage", module: "lectures", type: "reading", contentId: "a2-mon-premier-stage", path: "/lectures/reading/a2-mon-premier-stage", unit: 6 },
-        { id: "a2-reading-vocab-mon-premier-stage", title: "Vocabulary: Mon premier stage", module: "vocabulary", type: "vocabulary", contentId: "a2-mon-premier-stage", path: "/vocabulary/a2-mon-premier-stage", unit: 6 },
-        { id: "a2-verbs-savoir", title: "Verb: savoir", module: "verbs", type: "verbs", contentId: "a2-savoir", path: "/verbs/a2-savoir/table", unit: 6 },
-        { id: "a2-phrases-competences-renseignements", title: "Skills & Asking for Information", module: "lectures", type: "phrases", contentId: "competences-renseignements", path: "/lectures/phrases/competences-renseignements", unit: 6 },
-        { id: "a2-reading-changer-de-metier", title: "Reading: Changer de métier", module: "lectures", type: "reading", contentId: "a2-changer-de-metier", path: "/lectures/reading/a2-changer-de-metier", unit: 6 },
-        { id: "a2-reading-vocab-changer-de-metier", title: "Vocabulary: Changer de métier", module: "vocabulary", type: "vocabulary", contentId: "a2-changer-de-metier", path: "/vocabulary/a2-changer-de-metier", unit: 6 },
-        { id: "a2-exam-6", title: "Unit 6 exam", module: "exams", type: "exams", contentId: "a2-exam-6", path: "/exams/6", unit: 6, available: true, isDemo: false },
-        // Unit 7 — Culture et projets
-        { id: "a2-vocabulary-culture-medias", title: "Culture & Media", module: "vocabulary", type: "vocabulary", contentId: "culture-medias", path: "/vocabulary/culture-medias", unit: 7 },
-        { id: "a2-reading-le-festival-de-mon-quartier", title: "Reading: Le festival de mon quartier", module: "lectures", type: "reading", contentId: "a2-le-festival-de-mon-quartier", path: "/lectures/reading/a2-le-festival-de-mon-quartier", unit: 7 },
-        { id: "a2-reading-vocab-le-festival-de-mon-quartier", title: "Vocabulary: Le festival de mon quartier", module: "vocabulary", type: "vocabulary", contentId: "a2-le-festival-de-mon-quartier", path: "/vocabulary/a2-le-festival-de-mon-quartier", unit: 7 },
-        { id: "a2-grammar-futur-simple", title: "The Simple Future", module: "lectures", type: "grammar", contentId: "futur-simple", path: "/lectures/grammar/futur-simple", unit: 7 },
-        { id: "a2-reading-un-film-a-recommander", title: "Reading: Un film à recommander", module: "lectures", type: "reading", contentId: "a2-un-film-a-recommander", path: "/lectures/reading/a2-un-film-a-recommander", unit: 7 },
-        { id: "a2-reading-vocab-un-film-a-recommander", title: "Vocabulary: Un film à recommander", module: "vocabulary", type: "vocabulary", contentId: "a2-un-film-a-recommander", path: "/vocabulary/a2-un-film-a-recommander", unit: 7 },
-        { id: "a2-grammar-futur-proche-vs-simple", title: "Futur Proche vs Futur Simple", module: "lectures", type: "grammar", contentId: "futur-proche-vs-simple", path: "/lectures/grammar/futur-proche-vs-simple", unit: 7 },
-        { id: "a2-verbs-prevoir", title: "Verb: prévoir", module: "verbs", type: "verbs", contentId: "prevoir", path: "/verbs/prevoir/table", unit: 7 },
-        { id: "a2-vocabulary-projets-environnement", title: "Plans & Environment", module: "vocabulary", type: "vocabulary", contentId: "projets-environnement", path: "/vocabulary/projets-environnement", unit: 7 },
-        { id: "a2-reading-nos-projets-pour-lete", title: "Reading: Nos projets pour l’été", module: "lectures", type: "reading", contentId: "a2-nos-projets-pour-lete", path: "/lectures/reading/a2-nos-projets-pour-lete", unit: 7 },
-        { id: "a2-reading-vocab-nos-projets-pour-lete", title: "Vocabulary: Nos projets pour l’été", module: "vocabulary", type: "vocabulary", contentId: "a2-nos-projets-pour-lete", path: "/vocabulary/a2-nos-projets-pour-lete", unit: 7 },
-        { id: "a2-grammar-si-present-futur", title: "If + Present → Future", module: "lectures", type: "grammar", contentId: "si-present-futur", path: "/lectures/grammar/si-present-futur", unit: 7 },
-        { id: "a2-phrases-donner-avis-presenter-projets", title: "Opinions & Future Projects", module: "lectures", type: "phrases", contentId: "donner-avis-presenter-projets", path: "/lectures/phrases/donner-avis-presenter-projets", unit: 7 },
-        { id: "a2-reading-une-ville-plus-verte-demain", title: "Reading: Une ville plus verte demain", module: "lectures", type: "reading", contentId: "a2-une-ville-plus-verte-demain", path: "/lectures/reading/a2-une-ville-plus-verte-demain", unit: 7 },
-        { id: "a2-reading-vocab-une-ville-plus-verte-demain", title: "Vocabulary: Une ville plus verte demain", module: "vocabulary", type: "vocabulary", contentId: "a2-une-ville-plus-verte-demain", path: "/vocabulary/a2-une-ville-plus-verte-demain", unit: 7 },
-        { id: "a2-exam-7", title: "Unit 7 exam", module: "exams", type: "exams", contentId: "a2-exam-7", path: "/exams/7", unit: 7, available: true, isDemo: false },
-        // Unit 8 — FINAL EXAM
-        { id: "a2-exam-final", title: "A2 final exam", module: "exams", type: "exams", contentId: "a2-exam-final", path: "/exams/final", unit: 8, available: true, isDemo: false },
-    ],
+  "level": "A2",
+  "title": "French A2 — Everyday Independence",
+  "description": "Seven connected A2 units with reading-first grammar, practical production and independent assessments.",
+  "color": "var(--course-a2)",
+  "textColor": "var(--level-a2-text)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Des nouvelles et des changements"
+    },
+    {
+      "number": 2,
+      "title": "Voyages, souvenirs et expériences"
+    },
+    {
+      "number": 3,
+      "title": "Choisir son logement et son quartier"
+    },
+    {
+      "number": 4,
+      "title": "Prendre soin de soi et régler un problème"
+    },
+    {
+      "number": 5,
+      "title": "Apprendre, travailler et préparer l’avenir"
+    },
+    {
+      "number": 6,
+      "title": "Consommer, s’informer et agir au quotidien"
+    },
+    {
+      "number": 7,
+      "title": "Participer à la vie sociale et francophone"
+    },
+    {
+      "number": 8,
+      "title": "FINAL EXAM",
+      "kind": "final-exam"
+    }
+  ],
+  "steps": [
+    {
+      "unit": 1,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-vocab-a2-general-u1-1",
+      "contentId": "a2-general-u1-1",
+      "title": "Recent events and changes in personal life",
+      "path": "/vocabulary/a2-general-u1-1"
+    },
+    {
+      "unit": 1,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r01",
+      "contentId": "a2-r01",
+      "title": "Un message après le déménagement",
+      "path": "/lectures/reading/a2-r01"
+    },
+    {
+      "unit": 1,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r01",
+      "contentId": "a2-r01",
+      "title": "Reading vocabulary: Un message après le déménagement",
+      "path": "/vocabulary/a2-r01"
+    },
+    {
+      "unit": 1,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "a2-grammar-a2-g01",
+      "contentId": "a2-g01",
+      "title": "G01 — Passé composé with avoir: regular -er, -ir and -re participles",
+      "path": "/lectures/grammar/a2-g01"
+    },
+    {
+      "unit": 1,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "a2-verb-dire",
+      "contentId": "a2-dire",
+      "title": "Complete paradigms: dire",
+      "path": "/verbs/a2-dire/learn"
+    },
+    {
+      "unit": 1,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-vocab-a2-general-u1-2",
+      "contentId": "a2-general-u1-2",
+      "title": "Events, incidents and communication",
+      "path": "/vocabulary/a2-general-u1-2"
+    },
+    {
+      "unit": 1,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r02",
+      "contentId": "a2-r02",
+      "title": "Un samedi imprévu",
+      "path": "/lectures/reading/a2-r02"
+    },
+    {
+      "unit": 1,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r02",
+      "contentId": "a2-r02",
+      "title": "Reading vocabulary: Un samedi imprévu",
+      "path": "/vocabulary/a2-r02"
+    },
+    {
+      "unit": 1,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "a2-grammar-a2-g02",
+      "contentId": "a2-g02",
+      "title": "G02 — Common irregular past participles with avoir (fait, dit, pris, mis, vu, eu, etc.)",
+      "path": "/lectures/grammar/a2-g02"
+    },
+    {
+      "unit": 1,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "a2-verb-mettre",
+      "contentId": "a2-mettre",
+      "title": "Complete paradigms: mettre",
+      "path": "/verbs/a2-mettre/learn"
+    },
+    {
+      "unit": 1,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-vocab-a2-general-u1-3",
+      "contentId": "a2-general-u1-3",
+      "title": "Sequencing events and practical arrangements",
+      "path": "/vocabulary/a2-general-u1-3"
+    },
+    {
+      "unit": 1,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r03",
+      "contentId": "a2-r03",
+      "title": "Mon colis n’est pas arrivé",
+      "path": "/lectures/reading/a2-r03"
+    },
+    {
+      "unit": 1,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r03",
+      "contentId": "a2-r03",
+      "title": "Reading vocabulary: Mon colis n’est pas arrivé",
+      "path": "/vocabulary/a2-r03"
+    },
+    {
+      "unit": 1,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "a2-grammar-a2-g03",
+      "contentId": "a2-g03",
+      "title": "G03 — Questions and ne…pas around the auxiliary in the passé composé",
+      "path": "/lectures/grammar/a2-g03"
+    },
+    {
+      "unit": 1,
+      "module": "lectures",
+      "type": "phrases",
+      "id": "a2-phrases-a2-phrases-u1",
+      "contentId": "a2-phrases-u1",
+      "title": "Exchanging news; apologizing and explaining a changed plan",
+      "path": "/lectures/phrases/a2-phrases-u1"
+    },
+    {
+      "unit": 1,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r04",
+      "contentId": "a2-r04",
+      "title": "Un premier mois à Nantes",
+      "path": "/lectures/reading/a2-r04"
+    },
+    {
+      "unit": 1,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r04",
+      "contentId": "a2-r04",
+      "title": "Reading vocabulary: Un premier mois à Nantes",
+      "path": "/vocabulary/a2-r04"
+    },
+    {
+      "unit": 1,
+      "module": "exams",
+      "type": "exams",
+      "id": "fr-a2-exam-1",
+      "contentId": "a2-exam-1",
+      "title": "Unit 1 examination",
+      "path": "/exams/1",
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "unit": 2,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-vocab-a2-general-u2-1",
+      "contentId": "a2-general-u2-1",
+      "title": "Travel disruptions, stages and accommodation details",
+      "path": "/vocabulary/a2-general-u2-1"
+    },
+    {
+      "unit": 2,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r05",
+      "contentId": "a2-r05",
+      "title": "Le trajet de Léna",
+      "path": "/lectures/reading/a2-r05"
+    },
+    {
+      "unit": 2,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r05",
+      "contentId": "a2-r05",
+      "title": "Reading vocabulary: Le trajet de Léna",
+      "path": "/vocabulary/a2-r05"
+    },
+    {
+      "unit": 2,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "a2-grammar-a2-g04",
+      "contentId": "a2-g04",
+      "title": "G04 — Passé composé with être: main intransitive movement/change-of-state verbs and agreement",
+      "path": "/lectures/grammar/a2-g04"
+    },
+    {
+      "unit": 2,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "a2-verb-sortir",
+      "contentId": "a2-sortir",
+      "title": "Complete paradigms: sortir",
+      "path": "/verbs/a2-sortir/learn"
+    },
+    {
+      "unit": 2,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-vocab-a2-general-u2-2",
+      "contentId": "a2-general-u2-2",
+      "title": "Childhood memories and past circumstances",
+      "path": "/vocabulary/a2-general-u2-2"
+    },
+    {
+      "unit": 2,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r06",
+      "contentId": "a2-r06",
+      "title": "Les vacances chez mes grands-parents",
+      "path": "/lectures/reading/a2-r06"
+    },
+    {
+      "unit": 2,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r06",
+      "contentId": "a2-r06",
+      "title": "Reading vocabulary: Les vacances chez mes grands-parents",
+      "path": "/vocabulary/a2-r06"
+    },
+    {
+      "unit": 2,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "a2-grammar-a2-g05",
+      "contentId": "a2-g05",
+      "title": "G05 — Imparfait: formation, past habits and scene-setting",
+      "path": "/lectures/grammar/a2-g05"
+    },
+    {
+      "unit": 2,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "a2-verb-revenir",
+      "contentId": "a2-revenir",
+      "title": "Complete paradigms: revenir",
+      "path": "/verbs/a2-revenir/learn"
+    },
+    {
+      "unit": 2,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-vocab-a2-general-u2-3",
+      "contentId": "a2-general-u2-3",
+      "title": "Journeys, weather conditions and telling anecdotes",
+      "path": "/vocabulary/a2-general-u2-3"
+    },
+    {
+      "unit": 2,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r07",
+      "contentId": "a2-r07",
+      "title": "Quand le bateau est arrivé",
+      "path": "/lectures/reading/a2-r07"
+    },
+    {
+      "unit": 2,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r07",
+      "contentId": "a2-r07",
+      "title": "Reading vocabulary: Quand le bateau est arrivé",
+      "path": "/vocabulary/a2-r07"
+    },
+    {
+      "unit": 2,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "a2-grammar-a2-g06",
+      "contentId": "a2-g06",
+      "title": "G06 — Passé composé versus imparfait: completed events against background and habitual past",
+      "path": "/lectures/grammar/a2-g06"
+    },
+    {
+      "unit": 2,
+      "module": "lectures",
+      "type": "phrases",
+      "id": "a2-phrases-a2-phrases-u2",
+      "contentId": "a2-phrases-u2",
+      "title": "Telling a travel story, checking what happened and expressing surprise",
+      "path": "/lectures/phrases/a2-phrases-u2"
+    },
+    {
+      "unit": 2,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r08",
+      "contentId": "a2-r08",
+      "title": "Un album de Lausanne",
+      "path": "/lectures/reading/a2-r08"
+    },
+    {
+      "unit": 2,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r08",
+      "contentId": "a2-r08",
+      "title": "Reading vocabulary: Un album de Lausanne",
+      "path": "/vocabulary/a2-r08"
+    },
+    {
+      "unit": 2,
+      "module": "exams",
+      "type": "exams",
+      "id": "fr-a2-exam-2",
+      "contentId": "a2-exam-2",
+      "title": "Unit 2 examination",
+      "path": "/exams/2",
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "unit": 3,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-vocab-a2-general-u3-1",
+      "contentId": "a2-general-u3-1",
+      "title": "Housing contracts, building features and maintenance",
+      "path": "/vocabulary/a2-general-u3-1"
+    },
+    {
+      "unit": 3,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r09",
+      "contentId": "a2-r09",
+      "title": "Deux annonces, un choix",
+      "path": "/lectures/reading/a2-r09"
+    },
+    {
+      "unit": 3,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r09",
+      "contentId": "a2-r09",
+      "title": "Reading vocabulary: Deux annonces, un choix",
+      "path": "/vocabulary/a2-r09"
+    },
+    {
+      "unit": 3,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "a2-grammar-a2-g07",
+      "contentId": "a2-g07",
+      "title": "G07 — Comparing with plus/moins/aussi…que and plus/moins/autant de…que",
+      "path": "/lectures/grammar/a2-g07"
+    },
+    {
+      "unit": 3,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "a2-verb-savoir",
+      "contentId": "a2-savoir",
+      "title": "Complete paradigms: savoir",
+      "path": "/verbs/a2-savoir/learn"
+    },
+    {
+      "unit": 3,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-vocab-a2-general-u3-2",
+      "contentId": "a2-general-u3-2",
+      "title": "Neighbourhood amenities and accessibility",
+      "path": "/vocabulary/a2-general-u3-2"
+    },
+    {
+      "unit": 3,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r10",
+      "contentId": "a2-r10",
+      "title": "Le quartier qui nous convient le mieux",
+      "path": "/lectures/reading/a2-r10"
+    },
+    {
+      "unit": 3,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r10",
+      "contentId": "a2-r10",
+      "title": "Reading vocabulary: Le quartier qui nous convient le mieux",
+      "path": "/vocabulary/a2-r10"
+    },
+    {
+      "unit": 3,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "a2-grammar-a2-g08",
+      "contentId": "a2-g08",
+      "title": "G08 — Superlatives and common irregular comparison: meilleur versus mieux",
+      "path": "/lectures/grammar/a2-g08"
+    },
+    {
+      "unit": 3,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "a2-verb-connaître",
+      "contentId": "a2-connaitre",
+      "title": "Complete paradigms: connaître",
+      "path": "/verbs/a2-connaitre/learn"
+    },
+    {
+      "unit": 3,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-vocab-a2-general-u3-3",
+      "contentId": "a2-general-u3-3",
+      "title": "Shared facilities, relations and local volunteering",
+      "path": "/vocabulary/a2-general-u3-3"
+    },
+    {
+      "unit": 3,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r11",
+      "contentId": "a2-r11",
+      "title": "La voisine qui organise les échanges",
+      "path": "/lectures/reading/a2-r11"
+    },
+    {
+      "unit": 3,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r11",
+      "contentId": "a2-r11",
+      "title": "Reading vocabulary: La voisine qui organise les échanges",
+      "path": "/vocabulary/a2-r11"
+    },
+    {
+      "unit": 3,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "a2-grammar-a2-g09",
+      "contentId": "a2-g09",
+      "title": "G09 — Simple defining relative clauses with qui, que/qu’ and où",
+      "path": "/lectures/grammar/a2-g09"
+    },
+    {
+      "unit": 3,
+      "module": "lectures",
+      "type": "phrases",
+      "id": "a2-phrases-a2-phrases-u3",
+      "contentId": "a2-phrases-u3",
+      "title": "Comparing homes and politely negotiating an arrangement with neighbours",
+      "path": "/lectures/phrases/a2-phrases-u3"
+    },
+    {
+      "unit": 3,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r12",
+      "contentId": "a2-r12",
+      "title": "La réunion des habitants",
+      "path": "/lectures/reading/a2-r12"
+    },
+    {
+      "unit": 3,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r12",
+      "contentId": "a2-r12",
+      "title": "Reading vocabulary: La réunion des habitants",
+      "path": "/vocabulary/a2-r12"
+    },
+    {
+      "unit": 3,
+      "module": "exams",
+      "type": "exams",
+      "id": "fr-a2-exam-3",
+      "contentId": "a2-exam-3",
+      "title": "Unit 3 examination",
+      "path": "/exams/3",
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "unit": 4,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-vocab-a2-general-u4-1",
+      "contentId": "a2-general-u4-1",
+      "title": "Symptoms, prevention, treatments and everyday well-being",
+      "path": "/vocabulary/a2-general-u4-1"
+    },
+    {
+      "unit": 4,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r13",
+      "contentId": "a2-r13",
+      "title": "Conseils à la pharmacie",
+      "path": "/lectures/reading/a2-r13"
+    },
+    {
+      "unit": 4,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r13",
+      "contentId": "a2-r13",
+      "title": "Reading vocabulary: Conseils à la pharmacie",
+      "path": "/vocabulary/a2-r13"
+    },
+    {
+      "unit": 4,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "a2-grammar-a2-g10",
+      "contentId": "a2-g10",
+      "title": "G10 — Extending imperative forms: positive/negative instructions and pronominal commands",
+      "path": "/lectures/grammar/a2-g10"
+    },
+    {
+      "unit": 4,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "a2-verb-se sentir",
+      "contentId": "a2-se-sentir",
+      "title": "Complete paradigms: se sentir",
+      "path": "/verbs/a2-se-sentir/learn"
+    },
+    {
+      "unit": 4,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-vocab-a2-general-u4-2",
+      "contentId": "a2-general-u4-2",
+      "title": "Appointments, documents and formalities",
+      "path": "/vocabulary/a2-general-u4-2"
+    },
+    {
+      "unit": 4,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r14",
+      "contentId": "a2-r14",
+      "title": "Où est mon dossier ?",
+      "path": "/lectures/reading/a2-r14"
+    },
+    {
+      "unit": 4,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r14",
+      "contentId": "a2-r14",
+      "title": "Reading vocabulary: Où est mon dossier ?",
+      "path": "/vocabulary/a2-r14"
+    },
+    {
+      "unit": 4,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "a2-grammar-a2-g11",
+      "contentId": "a2-g11",
+      "title": "G11 — Direct object pronouns and their position before finite verbs and infinitives",
+      "path": "/lectures/grammar/a2-g11"
+    },
+    {
+      "unit": 4,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "a2-verb-répondre",
+      "contentId": "a2-repondre",
+      "title": "Complete paradigms: répondre",
+      "path": "/verbs/a2-repondre/learn"
+    },
+    {
+      "unit": 4,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-vocab-a2-general-u4-3",
+      "contentId": "a2-general-u4-3",
+      "title": "Consumer or service problems and practical solutions",
+      "path": "/vocabulary/a2-general-u4-3"
+    },
+    {
+      "unit": 4,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r15",
+      "contentId": "a2-r15",
+      "title": "Un rendez-vous à déplacer",
+      "path": "/lectures/reading/a2-r15"
+    },
+    {
+      "unit": 4,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r15",
+      "contentId": "a2-r15",
+      "title": "Reading vocabulary: Un rendez-vous à déplacer",
+      "path": "/vocabulary/a2-r15"
+    },
+    {
+      "unit": 4,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "a2-grammar-a2-g12",
+      "contentId": "a2-g12",
+      "title": "G12 — Indirect object pronouns lui/leur; recognizing verbs with à versus direct objects",
+      "path": "/lectures/grammar/a2-g12"
+    },
+    {
+      "unit": 4,
+      "module": "lectures",
+      "type": "phrases",
+      "id": "a2-phrases-a2-phrases-u4",
+      "contentId": "a2-phrases-u4",
+      "title": "Explaining a difficulty, following advice and asking for clarification",
+      "path": "/lectures/phrases/a2-phrases-u4"
+    },
+    {
+      "unit": 4,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r16",
+      "contentId": "a2-r16",
+      "title": "Au centre de santé",
+      "path": "/lectures/reading/a2-r16"
+    },
+    {
+      "unit": 4,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r16",
+      "contentId": "a2-r16",
+      "title": "Reading vocabulary: Au centre de santé",
+      "path": "/vocabulary/a2-r16"
+    },
+    {
+      "unit": 4,
+      "module": "exams",
+      "type": "exams",
+      "id": "fr-a2-exam-4",
+      "contentId": "a2-exam-4",
+      "title": "Unit 4 examination",
+      "path": "/exams/4",
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "unit": 5,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-vocab-a2-general-u5-1",
+      "contentId": "a2-general-u5-1",
+      "title": "Training, qualifications and learning activities",
+      "path": "/vocabulary/a2-general-u5-1"
+    },
+    {
+      "unit": 5,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r17",
+      "contentId": "a2-r17",
+      "title": "Le prochain atelier numérique",
+      "path": "/lectures/reading/a2-r17"
+    },
+    {
+      "unit": 5,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r17",
+      "contentId": "a2-r17",
+      "title": "Reading vocabulary: Le prochain atelier numérique",
+      "path": "/vocabulary/a2-r17"
+    },
+    {
+      "unit": 5,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "a2-grammar-a2-g13",
+      "contentId": "a2-g13",
+      "title": "G13 — Futur simple: common regular endings, key irregular stems and contrast with futur proche",
+      "path": "/lectures/grammar/a2-g13"
+    },
+    {
+      "unit": 5,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "a2-verb-écrire",
+      "contentId": "a2-ecrire",
+      "title": "Complete paradigms: écrire",
+      "path": "/verbs/a2-ecrire/learn"
+    },
+    {
+      "unit": 5,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-vocab-a2-general-u5-2",
+      "contentId": "a2-general-u5-2",
+      "title": "Workplace tasks, responsibilities and professional plans",
+      "path": "/vocabulary/a2-general-u5-2"
+    },
+    {
+      "unit": 5,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r18",
+      "contentId": "a2-r18",
+      "title": "Si nous terminons à temps",
+      "path": "/lectures/reading/a2-r18"
+    },
+    {
+      "unit": 5,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r18",
+      "contentId": "a2-r18",
+      "title": "Reading vocabulary: Si nous terminons à temps",
+      "path": "/vocabulary/a2-r18"
+    },
+    {
+      "unit": 5,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "a2-grammar-a2-g14",
+      "contentId": "a2-g14",
+      "title": "G14 — Realistic first conditional: si + présent, (then) future/present; never future directly after si",
+      "path": "/lectures/grammar/a2-g14"
+    },
+    {
+      "unit": 5,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r19",
+      "contentId": "a2-r19",
+      "title": "Une formation pour changer de métier",
+      "path": "/lectures/reading/a2-r19"
+    },
+    {
+      "unit": 5,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r19",
+      "contentId": "a2-r19",
+      "title": "Reading vocabulary: Une formation pour changer de métier",
+      "path": "/vocabulary/a2-r19"
+    },
+    {
+      "unit": 5,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "a2-grammar-a2-g15",
+      "contentId": "a2-g15",
+      "title": "G15 — Obligation and purpose: il faut/devoir + infinitive and pour + infinitive",
+      "path": "/lectures/grammar/a2-g15"
+    },
+    {
+      "unit": 5,
+      "module": "lectures",
+      "type": "phrases",
+      "id": "a2-phrases-a2-phrases-u5",
+      "contentId": "a2-phrases-u5",
+      "title": "Discussing goals, agreeing on plans and asking about a training opportunity",
+      "path": "/lectures/phrases/a2-phrases-u5"
+    },
+    {
+      "unit": 5,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r20",
+      "contentId": "a2-r20",
+      "title": "Le parcours de Samira",
+      "path": "/lectures/reading/a2-r20"
+    },
+    {
+      "unit": 5,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r20",
+      "contentId": "a2-r20",
+      "title": "Reading vocabulary: Le parcours de Samira",
+      "path": "/vocabulary/a2-r20"
+    },
+    {
+      "unit": 5,
+      "module": "exams",
+      "type": "exams",
+      "id": "fr-a2-exam-5",
+      "contentId": "a2-exam-5",
+      "title": "Unit 5 examination",
+      "path": "/exams/5",
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "unit": 6,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-vocab-a2-general-u6-1",
+      "contentId": "a2-general-u6-1",
+      "title": "Repair, reuse and local shopping options",
+      "path": "/vocabulary/a2-general-u6-1"
+    },
+    {
+      "unit": 6,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r21",
+      "contentId": "a2-r21",
+      "title": "Au marché, juste ce qu’il faut",
+      "path": "/lectures/reading/a2-r21"
+    },
+    {
+      "unit": 6,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r21",
+      "contentId": "a2-r21",
+      "title": "Reading vocabulary: Au marché, juste ce qu’il faut",
+      "path": "/vocabulary/a2-r21"
+    },
+    {
+      "unit": 6,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "a2-grammar-a2-g16",
+      "contentId": "a2-g16",
+      "title": "G16 — Pronoun en for amounts and partitive complements; clear quantity retained",
+      "path": "/lectures/grammar/a2-g16"
+    },
+    {
+      "unit": 6,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "a2-verb-choisir",
+      "contentId": "a2-choisir",
+      "title": "Complete paradigms: choisir",
+      "path": "/verbs/a2-choisir/learn"
+    },
+    {
+      "unit": 6,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-vocab-a2-general-u6-2",
+      "contentId": "a2-general-u6-2",
+      "title": "Information sources and digital services",
+      "path": "/vocabulary/a2-general-u6-2"
+    },
+    {
+      "unit": 6,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r22",
+      "contentId": "a2-r22",
+      "title": "Rendez-vous au café réparation",
+      "path": "/lectures/reading/a2-r22"
+    },
+    {
+      "unit": 6,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r22",
+      "contentId": "a2-r22",
+      "title": "Reading vocabulary: Rendez-vous au café réparation",
+      "path": "/vocabulary/a2-r22"
+    },
+    {
+      "unit": 6,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "a2-grammar-a2-g17",
+      "contentId": "a2-g17",
+      "title": "G17 — Pronoun y for places and destinations; distinguish from en",
+      "path": "/lectures/grammar/a2-g17"
+    },
+    {
+      "unit": 6,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r23",
+      "contentId": "a2-r23",
+      "title": "Notre immeuble gaspille moins",
+      "path": "/lectures/reading/a2-r23"
+    },
+    {
+      "unit": 6,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r23",
+      "contentId": "a2-r23",
+      "title": "Reading vocabulary: Notre immeuble gaspille moins",
+      "path": "/vocabulary/a2-r23"
+    },
+    {
+      "unit": 6,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "a2-grammar-a2-g18",
+      "contentId": "a2-g18",
+      "title": "G18 — Extended negation ne…plus/jamais/rien in present and familiar compound tenses",
+      "path": "/lectures/grammar/a2-g18"
+    },
+    {
+      "unit": 6,
+      "module": "lectures",
+      "type": "phrases",
+      "id": "a2-phrases-a2-phrases-u6",
+      "contentId": "a2-phrases-u6",
+      "title": "Buying carefully, comparing products and discussing everyday habits",
+      "path": "/lectures/phrases/a2-phrases-u6"
+    },
+    {
+      "unit": 6,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r24",
+      "contentId": "a2-r24",
+      "title": "Un cadeau de seconde main",
+      "path": "/lectures/reading/a2-r24"
+    },
+    {
+      "unit": 6,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r24",
+      "contentId": "a2-r24",
+      "title": "Reading vocabulary: Un cadeau de seconde main",
+      "path": "/vocabulary/a2-r24"
+    },
+    {
+      "unit": 6,
+      "module": "exams",
+      "type": "exams",
+      "id": "fr-a2-exam-6",
+      "contentId": "a2-exam-6",
+      "title": "Unit 6 examination",
+      "path": "/exams/6",
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "unit": 7,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-vocab-a2-general-u7-1",
+      "contentId": "a2-general-u7-1",
+      "title": "Associations, volunteering and community events",
+      "path": "/vocabulary/a2-general-u7-1"
+    },
+    {
+      "unit": 7,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r25",
+      "contentId": "a2-r25",
+      "title": "On pourrait organiser une rencontre",
+      "path": "/lectures/reading/a2-r25"
+    },
+    {
+      "unit": 7,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r25",
+      "contentId": "a2-r25",
+      "title": "Reading vocabulary: On pourrait organiser une rencontre",
+      "path": "/vocabulary/a2-r25"
+    },
+    {
+      "unit": 7,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "a2-grammar-a2-g19",
+      "contentId": "a2-g19",
+      "title": "G19 — Conditionnel présent for frequent polite requests, offers and wishes (controlled scope)",
+      "path": "/lectures/grammar/a2-g19"
+    },
+    {
+      "unit": 7,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-vocab-a2-general-u7-2",
+      "contentId": "a2-general-u7-2",
+      "title": "Francophone exchanges, participation and social projects",
+      "path": "/vocabulary/a2-general-u7-2"
+    },
+    {
+      "unit": 7,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r26",
+      "contentId": "a2-r26",
+      "title": "Les nouvelles du club",
+      "path": "/lectures/reading/a2-r26"
+    },
+    {
+      "unit": 7,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r26",
+      "contentId": "a2-r26",
+      "title": "Reading vocabulary: Les nouvelles du club",
+      "path": "/vocabulary/a2-r26"
+    },
+    {
+      "unit": 7,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "a2-grammar-a2-g20",
+      "contentId": "a2-g20",
+      "title": "G20 — Reporting simple information in the present: dire que, expliquer que, demander si",
+      "path": "/lectures/grammar/a2-g20"
+    },
+    {
+      "unit": 7,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r27",
+      "contentId": "a2-r27",
+      "title": "La fête change de lieu",
+      "path": "/lectures/reading/a2-r27"
+    },
+    {
+      "unit": 7,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r27",
+      "contentId": "a2-r27",
+      "title": "Reading vocabulary: La fête change de lieu",
+      "path": "/vocabulary/a2-r27"
+    },
+    {
+      "unit": 7,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "a2-grammar-a2-g21",
+      "contentId": "a2-g21",
+      "title": "G21 — Linking short narratives: parce que, donc, alors, mais, pourtant, d’abord, ensuite, enfin",
+      "path": "/lectures/grammar/a2-g21"
+    },
+    {
+      "unit": 7,
+      "module": "lectures",
+      "type": "phrases",
+      "id": "a2-phrases-a2-phrases-u7",
+      "contentId": "a2-phrases-u7",
+      "title": "Offering suggestions, relaying information and resolving a simple disagreement",
+      "path": "/lectures/phrases/a2-phrases-u7"
+    },
+    {
+      "unit": 7,
+      "module": "lectures",
+      "type": "reading",
+      "id": "a2-reading-a2-r28",
+      "contentId": "a2-r28",
+      "title": "Un projet entre Bruxelles et Montréal",
+      "path": "/lectures/reading/a2-r28"
+    },
+    {
+      "unit": 7,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "a2-reading-vocab-a2-r28",
+      "contentId": "a2-r28",
+      "title": "Reading vocabulary: Un projet entre Bruxelles et Montréal",
+      "path": "/vocabulary/a2-r28"
+    },
+    {
+      "unit": 7,
+      "module": "exams",
+      "type": "exams",
+      "id": "fr-a2-exam-7",
+      "contentId": "a2-exam-7",
+      "title": "Unit 7 examination",
+      "path": "/exams/7",
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "unit": 8,
+      "module": "exams",
+      "type": "exams",
+      "id": "fr-a2-exam-final",
+      "contentId": "a2-exam-final",
+      "title": "FINAL EXAM",
+      "path": "/exams/final",
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    }
+  ]
 };

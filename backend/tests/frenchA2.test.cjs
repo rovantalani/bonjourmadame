@@ -22,7 +22,7 @@ test('French A2 readings pair with vocabulary before each unit exam', () => {
             assert.ok(fr.vocabulary[step.contentId].length);
         }
     }
-    assert.equal(fr.exams.filter(exam => exam.level === 'A2').reduce((sum, exam) => sum + exam.questions.length, 0), 122);
+    assert.equal(fr.exams.filter(exam => exam.level === 'A2').reduce((sum, exam) => sum + exam.questions.length, 0), 175);
 });
 
 test('French content IDs remain unique across levels and verb lookups keep their level', () => {
@@ -35,23 +35,44 @@ test('French content IDs remain unique across levels and verb lookups keep their
     assert.equal(new Set(all.map(verb => verb.id)).size, all.length);
     for (const verb of verbsA2) assert.equal(verbById[verb.id].level, 'A2');
     assert.equal(verbById['a2-savoir'].level, 'A2');
-    assert.equal(verbById['a2-offrir'].level, 'A2');
+    assert.equal(verbById['a2-se-sentir'].level, 'A2');
 });
 
 test('French A2 writing and speaking are registered alongside A1 with unique IDs', () => {
     for (const catalog of [writingLessons.fr, speakingLessons.fr]) {
         assert.ok(catalog.some(lesson => lesson.level === 'A1'));
-        const lessons = catalog.filter(lesson => lesson.level === 'A2');
+        const lessons = catalog.filter(lesson => lesson.level === 'A2' && !lesson.listeningQuestions);
         assert.deepEqual(lessons.map(lesson => lesson.unit), [1, 2, 3, 4, 5, 6, 7]);
         assert.equal(new Set(catalog.map(lesson => lesson.id)).size, catalog.length);
     }
 });
 
-test('reflexive conjugations and assessment include the required pronoun and elision', () => {
-    const rows = verbsA2.find(verb => verb.id === 'se-lever').rows;
-    assert.equal(rows[1].passeCompose, 't’es levé(e)');
-    assert.equal(rows[2].passeCompose, 's’est levé(e)');
-    assert.equal(rows[0].plusQueParfait, 'm’étais levé(e)');
-    const question = fr.exams.find(exam => exam.level === 'A2' && exam.unit === 1).questions.find(q => q.id === 'a2-u1-verb-se-lever');
-    assert.deepEqual(question.answers, ['se lève']);
+test('A2 reflexive conjugations elide before vowel-initial auxiliaries', () => {
+    const rows = verbsA2.find(verb => verb.id === 'a2-se-sentir').rows;
+    assert.equal(rows[1].passeCompose, 't’es senti(e)');
+    assert.equal(rows[2].passeCompose, 's’est senti(e)');
+    assert.equal(rows[0].plusQueParfait, 'm’étais senti(e)');
+});
+
+test('French A2 vocabulary introduces distinct entries beyond the rebuilt A1', () => {
+    const key = french => french.normalize('NFC').toLowerCase().replace(/’/g, "'").trim();
+    const wordsAt = level => fr.modules.filter(module => module.level === level)
+        .flatMap(module => fr.vocabulary[module.id].map(word => key(word.french)));
+    const a1 = new Set(wordsAt('A1'));
+    const a2 = wordsAt('A2');
+    assert.equal(a2.length, 248);
+    assert.equal(new Set(a2).size, a2.length);
+    assert.deepEqual(a2.filter(word => a1.has(word)), []);
+});
+
+test('French A2 exam banks use distinct questions and each has a teacher or partner practice task', () => {
+    const exams = fr.exams.filter(exam => exam.level === 'A2');
+    assert.deepEqual(exams.map(exam => exam.questions.length), [17, 17, 17, 17, 17, 17, 17, 56]);
+    const questions = exams.flatMap(exam => exam.questions);
+    const keys = new Set(questions.map(q => JSON.stringify([q.prompt, q.context ?? ''])));
+    assert.equal(keys.size, questions.length);
+    for (const { productivePractice: { speaking, writing } } of exams) {
+        assert.ok(speaking.prompt && speaking.partnerPrompt && speaking.target && speaking.criteria.length);
+        assert.ok(writing.prompt && writing.target && writing.criteria.length);
+    }
 });
