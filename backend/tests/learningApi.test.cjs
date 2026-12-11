@@ -201,3 +201,21 @@ test('French A2 exams expose practice tasks without affecting the quiz bank or o
     const english = await get('/api/learning/en/exams/a2/final');
     assert.equal(english.productivePractice, undefined);
 });
+
+test('French B1 serves verb usage notes and partner practice through the existing routes', async () => {
+    const prefix = '/api/learning/fr';
+    const course = await get(`${prefix}/courses/b1`);
+    const steps = course.steps.filter(step => step.type === 'verbs');
+    assert.equal(steps.length, 9);
+    for (const step of steps) {
+        assert.equal(step.path, `/verbs/${step.contentId}/learn`);
+        const verb = await get(`${prefix}/verbs/conjugation/${step.contentId}`);
+        assert.equal(verb.level, 'B1');
+        assert.equal(verb.rows.length, 6);
+        assert.equal(verb.usageNotes.length, 2);
+    }
+    const final = await get(`${prefix}/exams/b1/final`);
+    assert.equal(final.progressVersion, 2);
+    assert.equal(final.questions.length, 42);
+    assert.ok(final.productivePractice.speaking.partnerPrompt);
+});

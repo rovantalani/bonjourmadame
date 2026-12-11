@@ -1,456 +1,1855 @@
 import type { VocabularyModule, VocabularyData, VocabularyWord } from '../../../types/vocabulary';
 
 export const modulesB1: (VocabularyModule & { words: VocabularyWord[] })[] = [
-    { level: "B1", unit: 1, id: "b1-changer-de-ville-pour-recommencer", title: "Reading Vocabulary: Changer de ville pour recommencer", titleFR: "Vocabulaire de lecture : Changer de ville pour recommencer", description: "Terms found in Changer de ville pour recommencer", descriptionFR: "Lexique du texte Changer de ville pour recommencer", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "s’installer", english: "to settle" },
-        { id: 2, french: "redouter", english: "to dread" },
-        { id: 3, french: "reconstruire", english: "to rebuild" },
-        { id: 4, french: "une association", english: "an association" },
-        { id: 5, french: "familier", english: "familiar" },
-        { id: 6, french: "un effort", english: "an effort" },
-        { id: 7, french: "un déménagement", english: "a move" },
-        { id: 8, french: "une initiative", english: "an initiative" },
-    ] },
-    { level: "B1", unit: 1, id: "b1-un-an-sans-voiture", title: "Reading Vocabulary: Un an sans voiture", titleFR: "Vocabulaire de lecture : Un an sans voiture", description: "Terms found in Un an sans voiture", descriptionFR: "Lexique du texte Un an sans voiture", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "vendre", english: "to sell" },
-        { id: 2, french: "un proche", english: "a relative" },
-        { id: 3, french: "la campagne", english: "the countryside" },
-        { id: 4, french: "se révéler", english: "to turn out" },
-        { id: 5, french: "économiser", english: "to save" },
-        { id: 6, french: "supprimer", english: "to cancel" },
-        { id: 7, french: "envisager", english: "to consider" },
-        { id: 8, french: "l’usage", english: "use" },
-    ] },
-    { level: "B1", unit: 1, id: "b1-le-choix-dune-annee-de-pause", title: "Reading Vocabulary: Le choix d’une année de pause", titleFR: "Vocabulaire de lecture : Le choix d’une année de pause", description: "Terms found in Le choix d’une année de pause", descriptionFR: "Lexique du texte Le choix d’une année de pause", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "interrompre", english: "to interrupt" },
-        { id: 2, french: "une formation", english: "a course of study" },
-        { id: 3, french: "un diplôme", english: "a degree" },
-        { id: 4, french: "une spécialisation", english: "a specialization" },
-        { id: 5, french: "un semis", english: "seed sowing" },
-        { id: 6, french: "tenir les comptes", english: "to keep accounts" },
-        { id: 7, french: "exigeant", english: "demanding" },
-        { id: 8, french: "désormais", english: "from now on" },
-    ] },
-    { level: "B1", unit: 1, id: "b1-faire-du-benevolat-le-samedi", title: "Reading Vocabulary: Faire du bénévolat le samedi", titleFR: "Vocabulaire de lecture : Faire du bénévolat le samedi", description: "Terms found in Faire du bénévolat le samedi", descriptionFR: "Lexique du texte Faire du bénévolat le samedi", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "le bénévolat", english: "volunteering" },
-        { id: 2, french: "une distribution", english: "a distribution" },
-        { id: 3, french: "un panneau", english: "a noticeboard" },
-        { id: 4, french: "craindre", english: "to fear" },
-        { id: 5, french: "accueillir", english: "to welcome" },
-        { id: 6, french: "orienter", english: "to guide" },
-        { id: 7, french: "une demande", english: "a request" },
-        { id: 8, french: "collectif", english: "collective" },
-    ] },
-    { level: "B1", unit: 2, id: "b1-une-fete-de-voisins-reussie", title: "Reading Vocabulary: Une fête de voisins réussie", titleFR: "Vocabulaire de lecture : Une fête de voisins réussie", description: "Terms found in Une fête de voisins réussie", descriptionFR: "Lexique du texte Une fête de voisins réussie", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "un immeuble", english: "an apartment building" },
-        { id: 2, french: "se croiser", english: "to cross paths" },
-        { id: 3, french: "une résidente", english: "a resident" },
-        { id: 4, french: "un lien", english: "a bond" },
-        { id: 5, french: "hésiter", english: "to hesitate" },
-        { id: 6, french: "une affiche", english: "a poster" },
-        { id: 7, french: "un colis", english: "a parcel" },
-        { id: 8, french: "s’entraider", english: "to help each other" },
-    ] },
-    { level: "B1", unit: 2, id: "b1-quand-un-message-est-mal-compris", title: "Reading Vocabulary: Quand un message est mal compris", titleFR: "Vocabulaire de lecture : Quand un message est mal compris", description: "Terms found in Quand un message est mal compris", descriptionFR: "Lexique du texte Quand un message est mal compris", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "une réaction", english: "a reaction" },
-        { id: 2, french: "un refus", english: "a refusal" },
-        { id: 3, french: "consulter", english: "to check" },
-        { id: 4, french: "interpréter", english: "to interpret" },
-        { id: 5, french: "le silence", english: "silence" },
-        { id: 6, french: "les circonstances", english: "circumstances" },
-        { id: 7, french: "une disponibilité", english: "availability" },
-        { id: 8, french: "une dispute", english: "an argument" },
-    ] },
-    { level: "B1", unit: 2, id: "b1-un-club-pour-les-nouveaux-arrivants", title: "Reading Vocabulary: Un club pour les nouveaux arrivants", titleFR: "Vocabulaire de lecture : Un club pour les nouveaux arrivants", description: "Terms found in Un club pour les nouveaux arrivants", descriptionFR: "Lexique du texte Un club pour les nouveaux arrivants", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "une médiathèque", english: "a media library" },
-        { id: 2, french: "destiné à", english: "intended for" },
-        { id: 3, french: "un habitant", english: "a resident" },
-        { id: 4, french: "une enquête", english: "a survey" },
-        { id: 5, french: "isolé", english: "isolated" },
-        { id: 6, french: "une inscription", english: "registration" },
-        { id: 7, french: "fournir", english: "to provide" },
-        { id: 8, french: "une responsable", english: "a manager" },
-    ] },
-    { level: "B1", unit: 2, id: "b1-prendre-soin-dun-parent", title: "Reading Vocabulary: Prendre soin d’un parent", titleFR: "Vocabulaire de lecture : Prendre soin d’un parent", description: "Terms found in Prendre soin d’un parent", descriptionFR: "Lexique du texte Prendre soin d’un parent", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "un accident", english: "an accident" },
-        { id: 2, french: "un geste", english: "a task" },
-        { id: 3, french: "un rendez-vous", english: "an appointment" },
-        { id: 4, french: "s’épuiser", english: "to become exhausted" },
-        { id: 5, french: "répartir", english: "to share out" },
-        { id: 6, french: "accompagner", english: "to support" },
-        { id: 7, french: "à domicile", english: "at home" },
-        { id: 8, french: "préserver", english: "to preserve" },
-    ] },
-    { level: "B1", unit: 3, id: "b1-un-stage-qui-change-les-idees", title: "Reading Vocabulary: Un stage qui change les idées", titleFR: "Vocabulaire de lecture : Un stage qui change les idées", description: "Terms found in Un stage qui change les idées", descriptionFR: "Lexique du texte Un stage qui change les idées", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "valider", english: "to validate" },
-        { id: 2, french: "un stage", english: "an internship" },
-        { id: 3, french: "classer", english: "to file" },
-        { id: 4, french: "un mécanicien", english: "a mechanic" },
-        { id: 5, french: "un atelier", english: "a workshop" },
-        { id: 6, french: "entretenir", english: "to maintain" },
-        { id: 7, french: "une inscription", english: "registration" },
-        { id: 8, french: "une ambition", english: "an ambition" },
-    ] },
-    { level: "B1", unit: 3, id: "b1-reprendre-des-etudes-a-quarante-ans", title: "Reading Vocabulary: Reprendre des études à quarante ans", titleFR: "Vocabulaire de lecture : Reprendre des études à quarante ans", description: "Terms found in Reprendre des études à quarante ans", descriptionFR: "Lexique du texte Reprendre des études à quarante ans", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "la vente", english: "sales" },
-        { id: 2, french: "une comptabilité", english: "accounting" },
-        { id: 3, french: "un horaire", english: "a schedule" },
-        { id: 4, french: "un obstacle", english: "an obstacle" },
-        { id: 5, french: "un logiciel", english: "software" },
-        { id: 6, french: "une note de cours", english: "a class note" },
-        { id: 7, french: "une étape", english: "a step" },
-        { id: 8, french: "progresser", english: "to make progress" },
-    ] },
-    { level: "B1", unit: 3, id: "b1-une-reunion-qui-derape", title: "Reading Vocabulary: Une réunion qui dérape", titleFR: "Vocabulaire de lecture : Une réunion qui dérape", description: "Terms found in Une réunion qui dérape", descriptionFR: "Lexique du texte Une réunion qui dérape", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "une livraison", english: "a delivery" },
-        { id: 2, french: "un planning", english: "a schedule" },
-        { id: 3, french: "conserver", english: "to keep" },
-        { id: 4, french: "un argument", english: "an argument" },
-        { id: 5, french: "opposé", english: "opposing" },
-        { id: 6, french: "exiger", english: "to require" },
-        { id: 7, french: "alterner", english: "to alternate" },
-        { id: 8, french: "être entendu", english: "to be heard" },
-    ] },
-    { level: "B1", unit: 3, id: "b1-une-candidature-bien-preparee", title: "Reading Vocabulary: Une candidature bien préparée", titleFR: "Vocabulaire de lecture : Une candidature bien préparée", description: "Terms found in Une candidature bien préparée", descriptionFR: "Lexique du texte Une candidature bien préparée", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "une candidature", english: "an application" },
-        { id: 2, french: "un poste", english: "a position" },
-        { id: 3, french: "renoncer", english: "to give up" },
-        { id: 4, french: "une compétence", english: "a skill" },
-        { id: 5, french: "acquérir", english: "to acquire" },
-        { id: 6, french: "relire", english: "to proofread" },
-        { id: 7, french: "un entretien", english: "an interview" },
-        { id: 8, french: "une capacité", english: "an ability" },
-    ] },
-    { level: "B1", unit: 4, id: "b1-une-correspondance-manquee", title: "Reading Vocabulary: Une correspondance manquée", titleFR: "Vocabulaire de lecture : Une correspondance manquée", description: "Terms found in Une correspondance manquée", descriptionFR: "Lexique du texte Une correspondance manquée", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "un retard", english: "a delay" },
-        { id: 2, french: "manquer", english: "to miss" },
-        { id: 3, french: "une correspondance", english: "a connection" },
-        { id: 4, french: "un guichet", english: "a ticket counter" },
-        { id: 5, french: "valable", english: "valid" },
-        { id: 6, french: "une compagnie", english: "a company" },
-        { id: 7, french: "ferroviaire", english: "rail-related" },
-        { id: 8, french: "prévenir", english: "to notify" },
-    ] },
-    { level: "B1", unit: 4, id: "b1-chez-une-famille-daccueil", title: "Reading Vocabulary: Chez une famille d’accueil", titleFR: "Vocabulaire de lecture : Chez une famille d’accueil", description: "Terms found in Chez une famille d’accueil", descriptionFR: "Lexique du texte Chez une famille d’accueil", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "un séjour linguistique", english: "a language stay" },
-        { id: 2, french: "une famille d’accueil", english: "a host family" },
-        { id: 3, french: "une occasion", english: "an opportunity" },
-        { id: 4, french: "une expression", english: "an expression" },
-        { id: 5, french: "une fête de village", english: "a village festival" },
-        { id: 6, french: "une coutume", english: "a custom" },
-        { id: 7, french: "marquant", english: "memorable" },
-        { id: 8, french: "un accueil", english: "a welcome" },
-    ] },
-    { level: "B1", unit: 4, id: "b1-un-voyage-organise-autrement", title: "Reading Vocabulary: Un voyage organisé autrement", titleFR: "Vocabulaire de lecture : Un voyage organisé autrement", description: "Terms found in Un voyage organisé autrement", descriptionFR: "Lexique du texte Un voyage organisé autrement", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "un itinéraire", english: "an itinerary" },
-        { id: 2, french: "ferroviaire", english: "rail-based" },
-        { id: 3, french: "un hébergement", english: "accommodation" },
-        { id: 4, french: "un guide", english: "a guide" },
-        { id: 5, french: "un marché couvert", english: "a covered market" },
-        { id: 6, french: "un canal", english: "a canal" },
-        { id: 7, french: "initial", english: "initial" },
-        { id: 8, french: "privilégier", english: "to prioritize" },
-    ] },
-    { level: "B1", unit: 4, id: "b1-la-visite-dun-musee-inattendu", title: "Reading Vocabulary: La visite d’un musée inattendu", titleFR: "Vocabulaire de lecture : La visite d’un musée inattendu", description: "Terms found in La visite d’un musée inattendu", descriptionFR: "Lexique du texte La visite d’un musée inattendu", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "consacré à", english: "devoted to" },
-        { id: 2, french: "une exposition", english: "an exhibition" },
-        { id: 3, french: "une machine à écrire", english: "a typewriter" },
-        { id: 4, french: "un témoignage", english: "a testimony" },
-        { id: 5, french: "un journaliste", english: "a journalist" },
-        { id: 6, french: "un modèle", english: "a model" },
-        { id: 7, french: "banal", english: "ordinary" },
-        { id: 8, french: "une époque", english: "an era" },
-    ] },
-    { level: "B1", unit: 5, id: "b1-une-semaine-sans-reseaux-sociaux", title: "Reading Vocabulary: Une semaine sans réseaux sociaux", titleFR: "Vocabulaire de lecture : Une semaine sans réseaux sociaux", description: "Terms found in Une semaine sans réseaux sociaux", descriptionFR: "Lexique du texte Une semaine sans réseaux sociaux", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "un réveil", english: "a wake-up" },
-        { id: 2, french: "consulter", english: "to check" },
-        { id: 3, french: "un réseau social", english: "a social network" },
-        { id: 4, french: "un défi", english: "a challenge" },
-        { id: 5, french: "indispensable", english: "essential" },
-        { id: 6, french: "se concentrer", english: "to concentrate" },
-        { id: 7, french: "désactiver", english: "to disable" },
-        { id: 8, french: "une notification", english: "a notification" },
-    ] },
-    { level: "B1", unit: 5, id: "b1-une-information-trop-belle-pour-etre-vraie", title: "Reading Vocabulary: Une information trop belle pour être vraie", titleFR: "Vocabulaire de lecture : Une information trop belle pour être vraie", description: "Terms found in Une information trop belle pour être vraie", descriptionFR: "Lexique du texte Une information trop belle pour être vraie", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "partager", english: "to share" },
-        { id: 2, french: "un formulaire", english: "a form" },
-        { id: 3, french: "suspect", english: "suspicious" },
-        { id: 4, french: "vérifier", english: "to verify" },
-        { id: 5, french: "un communiqué", english: "a statement" },
-        { id: 6, french: "confirmer", english: "to confirm" },
-        { id: 7, french: "un renseignement", english: "a detail" },
-        { id: 8, french: "une donnée", english: "a piece of data" },
-    ] },
-    { level: "B1", unit: 5, id: "b1-le-podcast-de-notre-quartier", title: "Reading Vocabulary: Le podcast de notre quartier", titleFR: "Vocabulaire de lecture : Le podcast de notre quartier", description: "Terms found in Le podcast de notre quartier", descriptionFR: "Lexique du texte Le podcast de notre quartier", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "un podcast", english: "a podcast" },
-        { id: 2, french: "une émission", english: "a show" },
-        { id: 3, french: "consacrer", english: "to devote" },
-        { id: 4, french: "un entraîneur", english: "a coach" },
-        { id: 5, french: "un enregistrement", english: "a recording" },
-        { id: 6, french: "un invité", english: "a guest" },
-        { id: 7, french: "un propos", english: "a remark" },
-        { id: 8, french: "déformer", english: "to distort" },
-    ] },
-    { level: "B1", unit: 5, id: "b1-quand-les-ecrans-rapprochent", title: "Reading Vocabulary: Quand les écrans rapprochent", titleFR: "Vocabulaire de lecture : Quand les écrans rapprochent", description: "Terms found in Quand les écrans rapprochent", descriptionFR: "Lexique du texte Quand les écrans rapprochent", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "un appel vidéo", english: "a video call" },
-        { id: 2, french: "manipuler", english: "to handle" },
-        { id: 3, french: "une tablette", english: "a tablet" },
-        { id: 4, french: "prendre confiance", english: "to gain confidence" },
-        { id: 5, french: "collectif", english: "group" },
-        { id: 6, french: "interrompu", english: "interrupted" },
-        { id: 7, french: "une connexion", english: "a connection" },
-        { id: 8, french: "maintenir", english: "to maintain" },
-    ] },
-    { level: "B1", unit: 6, id: "b1-le-marche-des-producteurs", title: "Reading Vocabulary: Le marché des producteurs", titleFR: "Vocabulaire de lecture : Le marché des producteurs", description: "Terms found in Le marché des producteurs", descriptionFR: "Lexique du texte Le marché des producteurs", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "une commune", english: "a municipality" },
-        { id: 2, french: "un producteur", english: "a producer" },
-        { id: 3, french: "une exploitation", english: "a farm" },
-        { id: 4, french: "une saison", english: "a season" },
-        { id: 5, french: "disponible", english: "available" },
-        { id: 6, french: "contrairement à", english: "unlike" },
-        { id: 7, french: "privilégier", english: "to favor" },
-        { id: 8, french: "un budget", english: "a budget" },
-    ] },
-    { level: "B1", unit: 6, id: "b1-reparer-plutot-que-remplacer", title: "Reading Vocabulary: Réparer plutôt que remplacer", titleFR: "Vocabulaire de lecture : Réparer plutôt que remplacer", description: "Terms found in Réparer plutôt que remplacer", descriptionFR: "Lexique du texte Réparer plutôt que remplacer", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "tomber en panne", english: "to break down" },
-        { id: 2, french: "un devis", english: "a quote" },
-        { id: 3, french: "un technicien", english: "a technician" },
-        { id: 4, french: "une pièce", english: "a part" },
-        { id: 5, french: "abîmé", english: "damaged" },
-        { id: 6, french: "prolonger", english: "to extend" },
-        { id: 7, french: "un appareil", english: "an appliance" },
-        { id: 8, french: "un déchet", english: "waste" },
-    ] },
-    { level: "B1", unit: 6, id: "b1-un-jardin-partage-en-ville", title: "Reading Vocabulary: Un jardin partagé en ville", titleFR: "Vocabulaire de lecture : Un jardin partagé en ville", description: "Terms found in Un jardin partagé en ville", descriptionFR: "Lexique du texte Un jardin partagé en ville", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "un terrain", english: "a plot of land" },
-        { id: 2, french: "inutilisé", english: "unused" },
-        { id: 3, french: "cultiver", english: "to grow" },
-        { id: 4, french: "un entretien", english: "maintenance" },
-        { id: 5, french: "un débutant", english: "a beginner" },
-        { id: 6, french: "une croissance", english: "growth" },
-        { id: 7, french: "exigeant", english: "demanding" },
-        { id: 8, french: "une ressource", english: "a resource" },
-    ] },
-    { level: "B1", unit: 6, id: "b1-choisir-un-abonnement-plus-juste", title: "Reading Vocabulary: Choisir un abonnement plus juste", titleFR: "Vocabulaire de lecture : Choisir un abonnement plus juste", description: "Terms found in Choisir un abonnement plus juste", descriptionFR: "Lexique du texte Choisir un abonnement plus juste", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "une dépense", english: "an expense" },
-        { id: 2, french: "un abonnement", english: "a subscription" },
-        { id: 3, french: "une plateforme", english: "a platform" },
-        { id: 4, french: "annuler", english: "to cancel" },
-        { id: 5, french: "résilier", english: "to terminate" },
-        { id: 6, french: "une facture", english: "a bill" },
-        { id: 7, french: "un engagement", english: "a commitment" },
-        { id: 8, french: "une modalité", english: "a condition" },
-    ] },
-    { level: "B1", unit: 7, id: "b1-le-cinema-en-plein-air", title: "Reading Vocabulary: Le cinéma en plein air", titleFR: "Vocabulaire de lecture : Le cinéma en plein air", description: "Terms found in Le cinéma en plein air", descriptionFR: "Lexique du texte Le cinéma en plein air", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "en plein air", english: "outdoors" },
-        { id: 2, french: "une projection", english: "a screening" },
-        { id: 3, french: "une œuvre", english: "a work" },
-        { id: 4, french: "retenir", english: "to select" },
-        { id: 5, french: "une séance", english: "a showing" },
-        { id: 6, french: "un spectateur", english: "a viewer" },
-        { id: 7, french: "un divertissement", english: "entertainment" },
-        { id: 8, french: "municipal", english: "municipal" },
-    ] },
-    { level: "B1", unit: 7, id: "b1-une-exposition-sur-la-memoire-locale", title: "Reading Vocabulary: Une exposition sur la mémoire locale", titleFR: "Vocabulaire de lecture : Une exposition sur la mémoire locale", description: "Terms found in Une exposition sur la mémoire locale", descriptionFR: "Lexique du texte Une exposition sur la mémoire locale", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "une gare", english: "a railway station" },
-        { id: 2, french: "recueillir", english: "to collect" },
-        { id: 3, french: "un témoignage", english: "a testimony" },
-        { id: 4, french: "une usine", english: "a factory" },
-        { id: 5, french: "une époque", english: "a period" },
-        { id: 6, french: "un bâtiment", english: "a building" },
-        { id: 7, french: "conserver", english: "to preserve" },
-        { id: 8, french: "des archives", english: "archives" },
-    ] },
-    { level: "B1", unit: 7, id: "b1-les-jeunes-prennent-la-parole", title: "Reading Vocabulary: Les jeunes prennent la parole", titleFR: "Vocabulaire de lecture : Les jeunes prennent la parole", description: "Terms found in Les jeunes prennent la parole", descriptionFR: "Lexique du texte Les jeunes prennent la parole", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "un conseil municipal", english: "a town council" },
-        { id: 2, french: "un lycéen", english: "a high-school student" },
-        { id: 3, french: "une piste cyclable", english: "a cycle lane" },
-        { id: 4, french: "un élu", english: "an elected official" },
-        { id: 5, french: "bénéficier", english: "to benefit" },
-        { id: 6, french: "réalisable", english: "feasible" },
-        { id: 7, french: "une mesure", english: "a measure" },
-        { id: 8, french: "suivre", english: "to monitor" },
-    ] },
-    { level: "B1", unit: 7, id: "b1-un-festival-aux-cultures-multiples", title: "Reading Vocabulary: Un festival aux cultures multiples", titleFR: "Vocabulaire de lecture : Un festival aux cultures multiples", description: "Terms found in Un festival aux cultures multiples", descriptionFR: "Lexique du texte Un festival aux cultures multiples", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "réunir", english: "to bring together" },
-        { id: 2, french: "un stand", english: "a stall" },
-        { id: 3, french: "une tradition", english: "a tradition" },
-        { id: 4, french: "une origine", english: "an origin" },
-        { id: 5, french: "une danse", english: "a dance" },
-        { id: 6, french: "un ingrédient", english: "an ingredient" },
-        { id: 7, french: "s’adapter", english: "to adapt" },
-        { id: 8, french: "un parcours", english: "a background" },
-    ] },
-    { level: "B1", unit: 1, id: "b1-parcours-et-decisions", title: "Parcours et décisions", titleFR: "Parcours et décisions", description: "Key thematic vocabulary: Parcours et décisions", descriptionFR: "Lexique thématique : Parcours et décisions", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "s’installer", english: "to settle" },
-        { id: 2, french: "redouter", english: "to dread" },
-        { id: 3, french: "reconstruire", english: "to rebuild" },
-        { id: 4, french: "une association", english: "an association" },
-        { id: 5, french: "familier", english: "familiar" },
-        { id: 6, french: "un effort", english: "an effort" },
-        { id: 7, french: "un déménagement", english: "a move" },
-        { id: 8, french: "une initiative", english: "an initiative" },
-        { id: 9, french: "vendre", english: "to sell" },
-        { id: 10, french: "un proche", english: "a relative" },
-    ] },
-    { level: "B1", unit: 1, id: "b1-changements-et-experiences", title: "Changements et expériences", titleFR: "Changements et expériences", description: "Key thematic vocabulary: Changements et expériences", descriptionFR: "Lexique thématique : Changements et expériences", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "la campagne", english: "the countryside" },
-        { id: 2, french: "se révéler", english: "to turn out" },
-        { id: 3, french: "économiser", english: "to save" },
-        { id: 4, french: "supprimer", english: "to cancel" },
-        { id: 5, french: "envisager", english: "to consider" },
-        { id: 6, french: "l’usage", english: "use" },
-        { id: 7, french: "interrompre", english: "to interrupt" },
-        { id: 8, french: "une formation", english: "a course of study" },
-        { id: 9, french: "un diplôme", english: "a degree" },
-        { id: 10, french: "une spécialisation", english: "a specialization" },
-    ] },
-    { level: "B1", unit: 2, id: "b1-vie-collective", title: "Vie collective", titleFR: "Vie collective", description: "Key thematic vocabulary: Vie collective", descriptionFR: "Lexique thématique : Vie collective", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "un immeuble", english: "an apartment building" },
-        { id: 2, french: "se croiser", english: "to cross paths" },
-        { id: 3, french: "une résidente", english: "a resident" },
-        { id: 4, french: "un lien", english: "a bond" },
-        { id: 5, french: "hésiter", english: "to hesitate" },
-        { id: 6, french: "une affiche", english: "a poster" },
-        { id: 7, french: "un colis", english: "a parcel" },
-        { id: 8, french: "s’entraider", english: "to help each other" },
-        { id: 9, french: "une réaction", english: "a reaction" },
-        { id: 10, french: "un refus", english: "a refusal" },
-    ] },
-    { level: "B1", unit: 2, id: "b1-relations-et-entraide", title: "Relations et entraide", titleFR: "Relations et entraide", description: "Key thematic vocabulary: Relations et entraide", descriptionFR: "Lexique thématique : Relations et entraide", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "consulter", english: "to check" },
-        { id: 2, french: "interpréter", english: "to interpret" },
-        { id: 3, french: "le silence", english: "silence" },
-        { id: 4, french: "les circonstances", english: "circumstances" },
-        { id: 5, french: "une disponibilité", english: "availability" },
-        { id: 6, french: "une dispute", english: "an argument" },
-        { id: 7, french: "une médiathèque", english: "a media library" },
-        { id: 8, french: "destiné à", english: "intended for" },
-        { id: 9, french: "un habitant", english: "a resident" },
-        { id: 10, french: "une enquête", english: "a survey" },
-    ] },
-    { level: "B1", unit: 3, id: "b1-vie-professionnelle", title: "Vie professionnelle", titleFR: "Vie professionnelle", description: "Key thematic vocabulary: Vie professionnelle", descriptionFR: "Lexique thématique : Vie professionnelle", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "valider", english: "to validate" },
-        { id: 2, french: "un stage", english: "an internship" },
-        { id: 3, french: "classer", english: "to file" },
-        { id: 4, french: "un mécanicien", english: "a mechanic" },
-        { id: 5, french: "un atelier", english: "a workshop" },
-        { id: 6, french: "entretenir", english: "to maintain" },
-        { id: 7, french: "une inscription", english: "registration" },
-        { id: 8, french: "une ambition", english: "an ambition" },
-        { id: 9, french: "la vente", english: "sales" },
-        { id: 10, french: "une comptabilité", english: "accounting" },
-    ] },
-    { level: "B1", unit: 3, id: "b1-formation-et-competences", title: "Formation et compétences", titleFR: "Formation et compétences", description: "Key thematic vocabulary: Formation et compétences", descriptionFR: "Lexique thématique : Formation et compétences", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "un horaire", english: "a schedule" },
-        { id: 2, french: "un obstacle", english: "an obstacle" },
-        { id: 3, french: "un logiciel", english: "software" },
-        { id: 4, french: "une note de cours", english: "a class note" },
-        { id: 5, french: "une étape", english: "a step" },
-        { id: 6, french: "progresser", english: "to make progress" },
-        { id: 7, french: "une livraison", english: "a delivery" },
-        { id: 8, french: "un planning", english: "a schedule" },
-        { id: 9, french: "conserver", english: "to keep" },
-        { id: 10, french: "un argument", english: "an argument" },
-    ] },
-    { level: "B1", unit: 4, id: "b1-voyages-et-deplacements", title: "Voyages et déplacements", titleFR: "Voyages et déplacements", description: "Key thematic vocabulary: Voyages et déplacements", descriptionFR: "Lexique thématique : Voyages et déplacements", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "un retard", english: "a delay" },
-        { id: 2, french: "manquer", english: "to miss" },
-        { id: 3, french: "une correspondance", english: "a connection" },
-        { id: 4, french: "un guichet", english: "a ticket counter" },
-        { id: 5, french: "valable", english: "valid" },
-        { id: 6, french: "une compagnie", english: "a company" },
-        { id: 7, french: "ferroviaire", english: "rail-related" },
-        { id: 8, french: "prévenir", english: "to notify" },
-        { id: 9, french: "un séjour linguistique", english: "a language stay" },
-        { id: 10, french: "une famille d’accueil", english: "a host family" },
-    ] },
-    { level: "B1", unit: 4, id: "b1-rencontres-interculturelles", title: "Rencontres interculturelles", titleFR: "Rencontres interculturelles", description: "Key thematic vocabulary: Rencontres interculturelles", descriptionFR: "Lexique thématique : Rencontres interculturelles", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "une occasion", english: "an opportunity" },
-        { id: 2, french: "une expression", english: "an expression" },
-        { id: 3, french: "une fête de village", english: "a village festival" },
-        { id: 4, french: "une coutume", english: "a custom" },
-        { id: 5, french: "marquant", english: "memorable" },
-        { id: 6, french: "un accueil", english: "a welcome" },
-        { id: 7, french: "un itinéraire", english: "an itinerary" },
-        { id: 8, french: "un hébergement", english: "accommodation" },
-        { id: 9, french: "un guide", english: "a guide" },
-        { id: 10, french: "un marché couvert", english: "a covered market" },
-    ] },
-    { level: "B1", unit: 5, id: "b1-medias-et-information", title: "Médias et information", titleFR: "Médias et information", description: "Key thematic vocabulary: Médias et information", descriptionFR: "Lexique thématique : Médias et information", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "un réveil", english: "a wake-up" },
-        { id: 2, french: "consulter", english: "to check" },
-        { id: 3, french: "un réseau social", english: "a social network" },
-        { id: 4, french: "un défi", english: "a challenge" },
-        { id: 5, french: "indispensable", english: "essential" },
-        { id: 6, french: "se concentrer", english: "to concentrate" },
-        { id: 7, french: "désactiver", english: "to disable" },
-        { id: 8, french: "une notification", english: "a notification" },
-        { id: 9, french: "partager", english: "to share" },
-        { id: 10, french: "un formulaire", english: "a form" },
-    ] },
-    { level: "B1", unit: 5, id: "b1-communication-numerique", title: "Communication numérique", titleFR: "Communication numérique", description: "Key thematic vocabulary: Communication numérique", descriptionFR: "Lexique thématique : Communication numérique", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "suspect", english: "suspicious" },
-        { id: 2, french: "vérifier", english: "to verify" },
-        { id: 3, french: "un communiqué", english: "a statement" },
-        { id: 4, french: "confirmer", english: "to confirm" },
-        { id: 5, french: "un renseignement", english: "a detail" },
-        { id: 6, french: "une donnée", english: "a piece of data" },
-        { id: 7, french: "un podcast", english: "a podcast" },
-        { id: 8, french: "une émission", english: "a show" },
-        { id: 9, french: "consacrer", english: "to devote" },
-        { id: 10, french: "un entraîneur", english: "a coach" },
-    ] },
-    { level: "B1", unit: 6, id: "b1-consommation-responsable", title: "Consommation responsable", titleFR: "Consommation responsable", description: "Key thematic vocabulary: Consommation responsable", descriptionFR: "Lexique thématique : Consommation responsable", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "une commune", english: "a municipality" },
-        { id: 2, french: "un producteur", english: "a producer" },
-        { id: 3, french: "une exploitation", english: "a farm" },
-        { id: 4, french: "une saison", english: "a season" },
-        { id: 5, french: "disponible", english: "available" },
-        { id: 6, french: "contrairement à", english: "unlike" },
-        { id: 7, french: "privilégier", english: "to favor" },
-        { id: 8, french: "un budget", english: "a budget" },
-        { id: 9, french: "tomber en panne", english: "to break down" },
-        { id: 10, french: "un devis", english: "a quote" },
-    ] },
-    { level: "B1", unit: 6, id: "b1-environnement-local", title: "Environnement local", titleFR: "Environnement local", description: "Key thematic vocabulary: Environnement local", descriptionFR: "Lexique thématique : Environnement local", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "un technicien", english: "a technician" },
-        { id: 2, french: "une pièce", english: "a part" },
-        { id: 3, french: "abîmé", english: "damaged" },
-        { id: 4, french: "prolonger", english: "to extend" },
-        { id: 5, french: "un appareil", english: "an appliance" },
-        { id: 6, french: "un déchet", english: "waste" },
-        { id: 7, french: "un terrain", english: "a plot of land" },
-        { id: 8, french: "inutilisé", english: "unused" },
-        { id: 9, french: "cultiver", english: "to grow" },
-        { id: 10, french: "un entretien", english: "maintenance" },
-    ] },
-    { level: "B1", unit: 7, id: "b1-culture-et-loisirs", title: "Culture et loisirs", titleFR: "Culture et loisirs", description: "Key thematic vocabulary: Culture et loisirs", descriptionFR: "Lexique thématique : Culture et loisirs", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "en plein air", english: "outdoors" },
-        { id: 2, french: "une projection", english: "a screening" },
-        { id: 3, french: "une œuvre", english: "a work" },
-        { id: 4, french: "retenir", english: "to select" },
-        { id: 5, french: "une séance", english: "a showing" },
-        { id: 6, french: "un spectateur", english: "a viewer" },
-        { id: 7, french: "un divertissement", english: "entertainment" },
-        { id: 8, french: "municipal", english: "municipal" },
-        { id: 9, french: "une gare", english: "a railway station" },
-        { id: 10, french: "recueillir", english: "to collect" },
-    ] },
-    { level: "B1", unit: 7, id: "b1-vie-citoyenne", title: "Vie citoyenne", titleFR: "Vie citoyenne", description: "Key thematic vocabulary: Vie citoyenne", descriptionFR: "Lexique thématique : Vie citoyenne", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "un témoignage", english: "a testimony" },
-        { id: 2, french: "une usine", english: "a factory" },
-        { id: 3, french: "une époque", english: "a period" },
-        { id: 4, french: "un bâtiment", english: "a building" },
-        { id: 5, french: "conserver", english: "to preserve" },
-        { id: 6, french: "des archives", english: "archives" },
-        { id: 7, french: "un conseil municipal", english: "a town council" },
-        { id: 8, french: "un lycéen", english: "a high-school student" },
-        { id: 9, french: "une piste cyclable", english: "a cycle lane" },
-        { id: 10, french: "un élu", english: "an elected official" },
-    ] },
+  {
+    "level": "B1",
+    "unit": 1,
+    "id": "b1-general-u1-1",
+    "title": "Personal turning points",
+    "titleFR": "Vocabulaire : Personal turning points",
+    "description": "New B1 thematic vocabulary for contextual use.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "un tournant",
+        "english": "a turning point"
+      },
+      {
+        "id": 2,
+        "french": "une décision difficile",
+        "english": "a difficult decision"
+      },
+      {
+        "id": 3,
+        "french": "faire le point",
+        "english": "to take stock"
+      },
+      {
+        "id": 4,
+        "french": "se remettre de",
+        "english": "to recover from"
+      },
+      {
+        "id": 5,
+        "french": "changer de cap",
+        "english": "to change course"
+      },
+      {
+        "id": 6,
+        "french": "un souvenir marquant",
+        "english": "a memorable event"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 1,
+    "id": "b1-r01",
+    "title": "Reading vocabulary: La clé de l’atelier",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: La clé de l’atelier",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un établi",
+        "english": "a workbench"
+      },
+      {
+        "id": 2,
+        "french": "une armoire",
+        "english": "a cupboard"
+      },
+      {
+        "id": 3,
+        "french": "un tiroir",
+        "english": "a drawer"
+      },
+      {
+        "id": 4,
+        "french": "un carnet",
+        "english": "a notebook"
+      },
+      {
+        "id": 5,
+        "french": "une lettre de remerciement",
+        "english": "a thank-you letter"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 1,
+    "id": "b1-general-u1-2",
+    "title": "Emotions and recollection",
+    "titleFR": "Vocabulaire : Emotions and recollection",
+    "description": "New B1 thematic vocabulary for contextual use.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "la fierté",
+        "english": "pride"
+      },
+      {
+        "id": 2,
+        "french": "la déception",
+        "english": "disappointment"
+      },
+      {
+        "id": 3,
+        "french": "la nostalgie",
+        "english": "nostalgia"
+      },
+      {
+        "id": 4,
+        "french": "être bouleversé",
+        "english": "to be deeply moved"
+      },
+      {
+        "id": 5,
+        "french": "avec du recul",
+        "english": "with hindsight"
+      },
+      {
+        "id": 6,
+        "french": "se souvenir de",
+        "english": "to remember"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 1,
+    "id": "b1-r02",
+    "title": "Reading vocabulary: La nuit du spectacle",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: La nuit du spectacle",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "soulagé",
+        "english": "relieved"
+      },
+      {
+        "id": 2,
+        "french": "une lampe de secours",
+        "english": "an emergency lamp"
+      },
+      {
+        "id": 3,
+        "french": "un câble",
+        "english": "a cable"
+      },
+      {
+        "id": 4,
+        "french": "abîmé",
+        "english": "damaged"
+      },
+      {
+        "id": 5,
+        "french": "un imprévu",
+        "english": "an unforeseen event"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 1,
+    "id": "b1-general-u1-3",
+    "title": "Heritage and transmission",
+    "titleFR": "Vocabulaire : Heritage and transmission",
+    "description": "New B1 thematic vocabulary for contextual use.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "le patrimoine",
+        "english": "heritage"
+      },
+      {
+        "id": 2,
+        "french": "une archive",
+        "english": "an archive"
+      },
+      {
+        "id": 3,
+        "french": "préserver",
+        "english": "to preserve"
+      },
+      {
+        "id": 4,
+        "french": "la mémoire collective",
+        "english": "collective memory"
+      },
+      {
+        "id": 5,
+        "french": "un héritage",
+        "english": "a legacy"
+      },
+      {
+        "id": 6,
+        "french": "une génération future",
+        "english": "a future generation"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 1,
+    "id": "b1-r03",
+    "title": "Reading vocabulary: Les photos que j’ai retrouvées",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Les photos que j’ai retrouvées",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un grenier",
+        "english": "an attic"
+      },
+      {
+        "id": 2,
+        "french": "une enveloppe",
+        "english": "an envelope"
+      },
+      {
+        "id": 3,
+        "french": "numériser",
+        "english": "to digitize"
+      },
+      {
+        "id": 4,
+        "french": "précieux",
+        "english": "valuable"
+      },
+      {
+        "id": 5,
+        "french": "une image",
+        "english": "an image"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 1,
+    "id": "b1-r04",
+    "title": "Reading vocabulary: Le carnet des souvenirs",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Le carnet des souvenirs",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 4,
+    "words": [
+      {
+        "id": 1,
+        "french": "un musicien",
+        "english": "a musician"
+      },
+      {
+        "id": 2,
+        "french": "une ancienne infirmière",
+        "english": "a former nurse"
+      },
+      {
+        "id": 3,
+        "french": "un organisateur",
+        "english": "an organiser"
+      },
+      {
+        "id": 4,
+        "french": "une publication",
+        "english": "a publication"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 2,
+    "id": "b1-general-u2-1",
+    "title": "Employment conditions",
+    "titleFR": "Vocabulaire : Employment conditions",
+    "description": "New B1 thematic vocabulary for contextual use.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "un contrat à durée déterminée",
+        "english": "a fixed-term contract"
+      },
+      {
+        "id": 2,
+        "french": "une période d’essai",
+        "english": "a probation period"
+      },
+      {
+        "id": 3,
+        "french": "un poste vacant",
+        "english": "a vacancy"
+      },
+      {
+        "id": 4,
+        "french": "des horaires variables",
+        "english": "varying work hours"
+      },
+      {
+        "id": 5,
+        "french": "les congés payés",
+        "english": "paid leave"
+      },
+      {
+        "id": 6,
+        "french": "une convention collective",
+        "english": "a collective agreement"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 2,
+    "id": "b1-r05",
+    "title": "Reading vocabulary: Le métier dont je rêvais",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Le métier dont je rêvais",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un ébéniste",
+        "english": "a cabinetmaker"
+      },
+      {
+        "id": 2,
+        "french": "sur mesure",
+        "english": "made to measure"
+      },
+      {
+        "id": 3,
+        "french": "un stagiaire",
+        "english": "a trainee"
+      },
+      {
+        "id": 4,
+        "french": "exigeant",
+        "english": "demanding"
+      },
+      {
+        "id": 5,
+        "french": "une machine",
+        "english": "a machine"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 2,
+    "id": "b1-general-u2-2",
+    "title": "Skills and job search",
+    "titleFR": "Vocabulaire : Skills and job search",
+    "description": "New B1 thematic vocabulary for contextual use.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "mettre en valeur",
+        "english": "to highlight"
+      },
+      {
+        "id": 2,
+        "french": "un savoir-faire",
+        "english": "practical know-how"
+      },
+      {
+        "id": 3,
+        "french": "la polyvalence",
+        "english": "versatility"
+      },
+      {
+        "id": 4,
+        "french": "une référence professionnelle",
+        "english": "a professional reference"
+      },
+      {
+        "id": 5,
+        "french": "un portfolio",
+        "english": "a portfolio"
+      },
+      {
+        "id": 6,
+        "french": "une lettre de motivation",
+        "english": "a cover letter"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 2,
+    "id": "b1-r06",
+    "title": "Reading vocabulary: Ce qui compte dans un entretien",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Ce qui compte dans un entretien",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un recruteur",
+        "english": "a recruiter"
+      },
+      {
+        "id": 2,
+        "french": "un entretien d’embauche",
+        "english": "a job interview"
+      },
+      {
+        "id": 3,
+        "french": "un salarié",
+        "english": "an employee"
+      },
+      {
+        "id": 4,
+        "french": "reformuler",
+        "english": "to rephrase"
+      },
+      {
+        "id": 5,
+        "french": "accomplir",
+        "english": "to accomplish"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 2,
+    "id": "b1-general-u2-3",
+    "title": "Learning strategies",
+    "titleFR": "Vocabulaire : Learning strategies",
+    "description": "New B1 thematic vocabulary for contextual use.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "prendre des notes",
+        "english": "to take notes"
+      },
+      {
+        "id": 2,
+        "french": "s’autoévaluer",
+        "english": "to self-assess"
+      },
+      {
+        "id": 3,
+        "french": "un objectif mesurable",
+        "english": "a measurable objective"
+      },
+      {
+        "id": 4,
+        "french": "un travail en binôme",
+        "english": "pair work"
+      },
+      {
+        "id": 5,
+        "french": "un exercice de mise en situation",
+        "english": "a role-play exercise"
+      },
+      {
+        "id": 6,
+        "french": "se perfectionner",
+        "english": "to improve one’s skills"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 2,
+    "id": "b1-r07",
+    "title": "Reading vocabulary: Apprendre en travaillant",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Apprendre en travaillant",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "une coopérative",
+        "english": "a cooperative"
+      },
+      {
+        "id": 2,
+        "french": "la précision",
+        "english": "precision"
+      },
+      {
+        "id": 3,
+        "french": "une opération",
+        "english": "an operation/task"
+      },
+      {
+        "id": 4,
+        "french": "une approche",
+        "english": "an approach"
+      },
+      {
+        "id": 5,
+        "french": "oser",
+        "english": "to dare"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 2,
+    "id": "b1-r08",
+    "title": "Reading vocabulary: Une candidature expliquée",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Une candidature expliquée",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 4,
+    "words": [
+      {
+        "id": 1,
+        "french": "un parcours professionnel",
+        "english": "a career path"
+      },
+      {
+        "id": 2,
+        "french": "une structure culturelle",
+        "english": "a cultural organisation"
+      },
+      {
+        "id": 3,
+        "french": "un créneau",
+        "english": "a time slot"
+      },
+      {
+        "id": 4,
+        "french": "coordonner",
+        "english": "to coordinate"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 3,
+    "id": "b1-general-u3-1",
+    "title": "Administrative vocabulary",
+    "titleFR": "Vocabulaire : Administrative vocabulary",
+    "description": "New B1 thematic vocabulary for contextual use.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "la pièce manquante",
+        "english": "the missing document"
+      },
+      {
+        "id": 2,
+        "french": "un délai de traitement",
+        "english": "processing time"
+      },
+      {
+        "id": 3,
+        "french": "une démarche urgente",
+        "english": "an urgent administrative step"
+      },
+      {
+        "id": 4,
+        "french": "la date limite",
+        "english": "the deadline"
+      },
+      {
+        "id": 5,
+        "french": "un service compétent",
+        "english": "the appropriate office"
+      },
+      {
+        "id": 6,
+        "french": "un accusé de réception",
+        "english": "an acknowledgement of receipt"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 3,
+    "id": "b1-r09",
+    "title": "Reading vocabulary: Pourquoi le dossier est-il incomplet ?",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Pourquoi le dossier est-il incomplet ?",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "une demande de carte",
+        "english": "a card application"
+      },
+      {
+        "id": 2,
+        "french": "une preuve de domicile",
+        "english": "proof of address"
+      },
+      {
+        "id": 3,
+        "french": "une facture d’électricité",
+        "english": "an electricity bill"
+      },
+      {
+        "id": 4,
+        "french": "un numéro de suivi",
+        "english": "a tracking number"
+      },
+      {
+        "id": 5,
+        "french": "vérifier une information",
+        "english": "to verify information"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 3,
+    "id": "b1-general-u3-2",
+    "title": "Health and well-being",
+    "titleFR": "Vocabulaire : Health and well-being",
+    "description": "New B1 thematic vocabulary for contextual use.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "la fatigue persistante",
+        "english": "persistent fatigue"
+      },
+      {
+        "id": 2,
+        "french": "un effet secondaire",
+        "english": "a side effect"
+      },
+      {
+        "id": 3,
+        "french": "un bilan de santé",
+        "english": "a health check-up"
+      },
+      {
+        "id": 4,
+        "french": "une ordonnance renouvelable",
+        "english": "a repeat prescription"
+      },
+      {
+        "id": 5,
+        "french": "un sommeil réparateur",
+        "english": "restful sleep"
+      },
+      {
+        "id": 6,
+        "french": "un examen médical",
+        "english": "a medical examination"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 3,
+    "id": "b1-r10",
+    "title": "Reading vocabulary: Ce que le médecin me conseillerait",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Ce que le médecin me conseillerait",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un auditeur",
+        "english": "a radio listener"
+      },
+      {
+        "id": 2,
+        "french": "un rythme de vie",
+        "english": "a daily rhythm"
+      },
+      {
+        "id": 3,
+        "french": "limiter",
+        "english": "to limit"
+      },
+      {
+        "id": 4,
+        "french": "une activité douce",
+        "english": "gentle activity"
+      },
+      {
+        "id": 5,
+        "french": "un animateur",
+        "english": "a radio host"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 3,
+    "id": "b1-general-u3-3",
+    "title": "Resolving problems",
+    "titleFR": "Vocabulaire : Resolving problems",
+    "description": "New B1 thematic vocabulary for contextual use.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une solution provisoire",
+        "english": "a temporary solution"
+      },
+      {
+        "id": 2,
+        "french": "une erreur de saisie",
+        "english": "a data-entry error"
+      },
+      {
+        "id": 3,
+        "french": "le service concerné",
+        "english": "the relevant department"
+      },
+      {
+        "id": 4,
+        "french": "signaler un problème",
+        "english": "to report a problem"
+      },
+      {
+        "id": 5,
+        "french": "faire une relance",
+        "english": "to follow up"
+      },
+      {
+        "id": 6,
+        "french": "un désaccord",
+        "english": "a disagreement"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 3,
+    "id": "b1-r11",
+    "title": "Reading vocabulary: Envoyez-le-nous avant vendredi",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Envoyez-le-nous avant vendredi",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "finaliser",
+        "english": "to finalise"
+      },
+      {
+        "id": 2,
+        "french": "un espace personnel",
+        "english": "a personal online account"
+      },
+      {
+        "id": 3,
+        "french": "un numéro de référence",
+        "english": "a reference number"
+      },
+      {
+        "id": 4,
+        "french": "une notification",
+        "english": "a notification"
+      },
+      {
+        "id": 5,
+        "french": "un usager",
+        "english": "a service user"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 3,
+    "id": "b1-r12",
+    "title": "Reading vocabulary: Un problème de livraison résolu",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Un problème de livraison résolu",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 4,
+    "words": [
+      {
+        "id": 1,
+        "french": "une loge d’immeuble",
+        "english": "a concierge’s office"
+      },
+      {
+        "id": 2,
+        "french": "une nouvelle livraison",
+        "english": "a new delivery attempt"
+      },
+      {
+        "id": 3,
+        "french": "procéder au remboursement",
+        "english": "to issue a refund"
+      },
+      {
+        "id": 4,
+        "french": "une réponse détaillée",
+        "english": "a detailed reply"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 4,
+    "id": "b1-general-u4-1",
+    "title": "Media literacy",
+    "titleFR": "Vocabulaire : Media literacy",
+    "description": "New B1 thematic vocabulary for contextual use.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "la désinformation",
+        "english": "misinformation"
+      },
+      {
+        "id": 2,
+        "french": "une source indépendante",
+        "english": "an independent source"
+      },
+      {
+        "id": 3,
+        "french": "une vérification des faits",
+        "english": "fact-checking"
+      },
+      {
+        "id": 4,
+        "french": "une publicité déguisée",
+        "english": "disguised advertising"
+      },
+      {
+        "id": 5,
+        "french": "la crédibilité",
+        "english": "credibility"
+      },
+      {
+        "id": 6,
+        "french": "diffuser une information",
+        "english": "to disseminate information"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 4,
+    "id": "b1-r13",
+    "title": "Reading vocabulary: Un festival qui change la ville",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Un festival qui change la ville",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un court métrage",
+        "english": "a short film"
+      },
+      {
+        "id": 2,
+        "french": "une projection",
+        "english": "a screening"
+      },
+      {
+        "id": 3,
+        "french": "un réalisateur",
+        "english": "a film director"
+      },
+      {
+        "id": 4,
+        "french": "soulever une question",
+        "english": "to raise a question"
+      },
+      {
+        "id": 5,
+        "french": "un festival",
+        "english": "a festival"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 4,
+    "id": "b1-general-u4-2",
+    "title": "Culture and artistic expression",
+    "titleFR": "Vocabulaire : Culture and artistic expression",
+    "description": "New B1 thematic vocabulary for contextual use.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une mise en scène",
+        "english": "stage direction/staging"
+      },
+      {
+        "id": 2,
+        "french": "une œuvre",
+        "english": "a work of art"
+      },
+      {
+        "id": 3,
+        "french": "un public varié",
+        "english": "a varied audience"
+      },
+      {
+        "id": 4,
+        "french": "une interprétation personnelle",
+        "english": "a personal interpretation"
+      },
+      {
+        "id": 5,
+        "french": "un billet de spectacle",
+        "english": "an event ticket"
+      },
+      {
+        "id": 6,
+        "french": "un débat après la séance",
+        "english": "a post-screening discussion"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 4,
+    "id": "b1-r14",
+    "title": "Reading vocabulary: Faut-il toujours lire les avis ?",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Faut-il toujours lire les avis ?",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "exagérer",
+        "english": "to exaggerate"
+      },
+      {
+        "id": 2,
+        "french": "une diversité de sources",
+        "english": "a diversity of sources"
+      },
+      {
+        "id": 3,
+        "french": "une étoile",
+        "english": "a star (in a rating)"
+      },
+      {
+        "id": 4,
+        "french": "en conclusion",
+        "english": "in conclusion"
+      },
+      {
+        "id": 5,
+        "french": "interpréter",
+        "english": "to interpret"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 4,
+    "id": "b1-r15",
+    "title": "Reading vocabulary: Il faut que la culture soit ouverte",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Il faut que la culture soit ouverte",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un équipement culturel",
+        "english": "a cultural facility"
+      },
+      {
+        "id": 2,
+        "french": "une personne âgée",
+        "english": "an older person"
+      },
+      {
+        "id": 3,
+        "french": "un directeur du centre culturel",
+        "english": "a cultural-centre director"
+      },
+      {
+        "id": 4,
+        "french": "une représentante",
+        "english": "a representative"
+      },
+      {
+        "id": 5,
+        "french": "une salle de travail",
+        "english": "a study room"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 4,
+    "id": "b1-r16",
+    "title": "Reading vocabulary: Le livre qui a divisé notre groupe",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Le livre qui a divisé notre groupe",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 4,
+    "words": [
+      {
+        "id": 1,
+        "french": "un roman",
+        "english": "a novel"
+      },
+      {
+        "id": 2,
+        "french": "un personnage",
+        "english": "a character"
+      },
+      {
+        "id": 3,
+        "french": "un point de vue",
+        "english": "a point of view"
+      },
+      {
+        "id": 4,
+        "french": "une contradiction",
+        "english": "a contradiction"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 5,
+    "id": "b1-general-u5-1",
+    "title": "Environment and climate",
+    "titleFR": "Vocabulaire : Environment and climate",
+    "description": "New B1 thematic vocabulary for contextual use.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "la biodiversité",
+        "english": "biodiversity"
+      },
+      {
+        "id": 2,
+        "french": "une ressource limitée",
+        "english": "a limited resource"
+      },
+      {
+        "id": 3,
+        "french": "une émission de gaz",
+        "english": "a gas emission"
+      },
+      {
+        "id": 4,
+        "french": "une énergie renouvelable",
+        "english": "renewable energy"
+      },
+      {
+        "id": 5,
+        "french": "réduire son empreinte",
+        "english": "to reduce one’s footprint"
+      },
+      {
+        "id": 6,
+        "french": "la sécheresse",
+        "english": "drought"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 5,
+    "id": "b1-r17",
+    "title": "Reading vocabulary: Si notre rue devenait plus verte",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Si notre rue devenait plus verte",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un passant",
+        "english": "a passer-by"
+      },
+      {
+        "id": 2,
+        "french": "un trottoir",
+        "english": "a pavement/sidewalk"
+      },
+      {
+        "id": 3,
+        "french": "la circulation",
+        "english": "traffic"
+      },
+      {
+        "id": 4,
+        "french": "financer",
+        "english": "to fund"
+      },
+      {
+        "id": 5,
+        "french": "un conseil de quartier",
+        "english": "a neighbourhood council"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 5,
+    "id": "b1-general-u5-2",
+    "title": "Collective action",
+    "titleFR": "Vocabulaire : Collective action",
+    "description": "New B1 thematic vocabulary for contextual use.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une pétition",
+        "english": "a petition"
+      },
+      {
+        "id": 2,
+        "french": "une concertation",
+        "english": "a consultation process"
+      },
+      {
+        "id": 3,
+        "french": "une subvention",
+        "english": "a grant/subsidy"
+      },
+      {
+        "id": 4,
+        "french": "la mobilisation",
+        "english": "mobilisation"
+      },
+      {
+        "id": 5,
+        "french": "une action bénévole",
+        "english": "voluntary action"
+      },
+      {
+        "id": 6,
+        "french": "un projet pilote",
+        "english": "a pilot project"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 5,
+    "id": "b1-r18",
+    "title": "Reading vocabulary: Les vélos seront réparés ici",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Les vélos seront réparés ici",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "une permanence",
+        "english": "a drop-in session"
+      },
+      {
+        "id": 2,
+        "french": "une pièce usagée",
+        "english": "a used part"
+      },
+      {
+        "id": 3,
+        "french": "une démonstration",
+        "english": "a demonstration"
+      },
+      {
+        "id": 4,
+        "french": "l’entraide",
+        "english": "mutual help"
+      },
+      {
+        "id": 5,
+        "french": "un prix d’achat",
+        "english": "a purchase price"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 5,
+    "id": "b1-r19",
+    "title": "Reading vocabulary: Pour que chacun puisse participer",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Pour que chacun puisse participer",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "le nettoyage",
+        "english": "cleaning/clean-up"
+      },
+      {
+        "id": 2,
+        "french": "une tâche d’accueil",
+        "english": "a reception task"
+      },
+      {
+        "id": 3,
+        "french": "une charge lourde",
+        "english": "a heavy load"
+      },
+      {
+        "id": 4,
+        "french": "la sensibilisation",
+        "english": "awareness-raising"
+      },
+      {
+        "id": 5,
+        "french": "un déchet dangereux",
+        "english": "hazardous waste"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 5,
+    "id": "b1-r20",
+    "title": "Reading vocabulary: Bilan d’un jardin partagé",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Bilan d’un jardin partagé",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 4,
+    "words": [
+      {
+        "id": 1,
+        "french": "le compostage",
+        "english": "composting"
+      },
+      {
+        "id": 2,
+        "french": "un rapport annuel",
+        "english": "an annual report"
+      },
+      {
+        "id": 3,
+        "french": "récupérer l’eau de pluie",
+        "english": "to collect rainwater"
+      },
+      {
+        "id": 4,
+        "french": "un comité",
+        "english": "a committee"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 6,
+    "id": "b1-general-u6-1",
+    "title": "Intercultural communication",
+    "titleFR": "Vocabulaire : Intercultural communication",
+    "description": "New B1 thematic vocabulary for contextual use.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "un malentendu",
+        "english": "a misunderstanding"
+      },
+      {
+        "id": 2,
+        "french": "une convention sociale",
+        "english": "a social convention"
+      },
+      {
+        "id": 3,
+        "french": "un usage",
+        "english": "a customary practice"
+      },
+      {
+        "id": 4,
+        "french": "un geste de politesse",
+        "english": "a polite gesture"
+      },
+      {
+        "id": 5,
+        "french": "la diversité linguistique",
+        "english": "linguistic diversity"
+      },
+      {
+        "id": 6,
+        "french": "un accent régional",
+        "english": "a regional accent"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 6,
+    "id": "b1-r21",
+    "title": "Reading vocabulary: Depuis six mois à Lausanne",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Depuis six mois à Lausanne",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "se sentir isolé",
+        "english": "to feel isolated"
+      },
+      {
+        "id": 2,
+        "french": "un atelier de conversation",
+        "english": "a conversation workshop"
+      },
+      {
+        "id": 3,
+        "french": "une reformulation",
+        "english": "a rephrasing"
+      },
+      {
+        "id": 4,
+        "french": "un lac",
+        "english": "a lake"
+      },
+      {
+        "id": 5,
+        "french": "une région francophone",
+        "english": "a French-speaking region"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 6,
+    "id": "b1-general-u6-2",
+    "title": "Travel and mobility",
+    "titleFR": "Vocabulaire : Travel and mobility",
+    "description": "New B1 thematic vocabulary for contextual use.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une assurance voyage",
+        "english": "travel insurance"
+      },
+      {
+        "id": 2,
+        "french": "un billet échangeable",
+        "english": "an exchangeable ticket"
+      },
+      {
+        "id": 3,
+        "french": "une restriction de bagages",
+        "english": "a luggage restriction"
+      },
+      {
+        "id": 4,
+        "french": "une interruption du service",
+        "english": "a service disruption"
+      },
+      {
+        "id": 5,
+        "french": "un guichet d’information",
+        "english": "an information desk"
+      },
+      {
+        "id": 6,
+        "french": "un hébergement temporaire",
+        "english": "temporary accommodation"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 6,
+    "id": "b1-r22",
+    "title": "Reading vocabulary: Après avoir raté la correspondance",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Après avoir raté la correspondance",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un changement de quai",
+        "english": "a platform change"
+      },
+      {
+        "id": 2,
+        "french": "prévoir une marge",
+        "english": "to allow extra time"
+      },
+      {
+        "id": 3,
+        "french": "une mésaventure",
+        "english": "an unfortunate incident"
+      },
+      {
+        "id": 4,
+        "french": "prévenir les personnes",
+        "english": "to notify people"
+      },
+      {
+        "id": 5,
+        "french": "la dernière partie du voyage",
+        "english": "the last leg of the trip"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 6,
+    "id": "b1-general-u6-3",
+    "title": "Accommodation and events",
+    "titleFR": "Vocabulaire : Accommodation and events",
+    "description": "New B1 thematic vocabulary for contextual use.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une chambre chez l’habitant",
+        "english": "a room with a host family"
+      },
+      {
+        "id": 2,
+        "french": "une soirée d’accueil",
+        "english": "a welcome event"
+      },
+      {
+        "id": 3,
+        "french": "un carnet de voyage",
+        "english": "a travel diary"
+      },
+      {
+        "id": 4,
+        "french": "une inscription anticipée",
+        "english": "advance registration"
+      },
+      {
+        "id": 5,
+        "french": "un repas convivial",
+        "english": "a convivial meal"
+      },
+      {
+        "id": 6,
+        "french": "une visite guidée",
+        "english": "a guided tour"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 6,
+    "id": "b1-r23",
+    "title": "Reading vocabulary: Je le lui ai expliqué",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Je le lui ai expliqué",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un colocataire",
+        "english": "a flatmate"
+      },
+      {
+        "id": 2,
+        "french": "un milieu",
+        "english": "a social setting"
+      },
+      {
+        "id": 3,
+        "french": "généraliser",
+        "english": "to generalise"
+      },
+      {
+        "id": 4,
+        "french": "une hésitation",
+        "english": "a hesitation"
+      },
+      {
+        "id": 5,
+        "french": "une préférence",
+        "english": "a preference"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 6,
+    "id": "b1-r24",
+    "title": "Reading vocabulary: Carnet d’un séjour linguistique",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Carnet d’un séjour linguistique",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 4,
+    "words": [
+      {
+        "id": 1,
+        "french": "une consigne",
+        "english": "an instruction"
+      },
+      {
+        "id": 2,
+        "french": "un accompagnement",
+        "english": "support/mentoring"
+      },
+      {
+        "id": 3,
+        "french": "une radio associative",
+        "english": "a community radio station"
+      },
+      {
+        "id": 4,
+        "french": "à plusieurs voix",
+        "english": "with several people speaking"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 7,
+    "id": "b1-general-u7-1",
+    "title": "Discussion and decision-making",
+    "titleFR": "Vocabulaire : Discussion and decision-making",
+    "description": "New B1 thematic vocabulary for contextual use.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "un compromis",
+        "english": "a compromise"
+      },
+      {
+        "id": 2,
+        "french": "un consensus",
+        "english": "a consensus"
+      },
+      {
+        "id": 3,
+        "french": "une objection",
+        "english": "an objection"
+      },
+      {
+        "id": 4,
+        "french": "une priorité partagée",
+        "english": "a shared priority"
+      },
+      {
+        "id": 5,
+        "french": "un désaccord constructif",
+        "english": "a constructive disagreement"
+      },
+      {
+        "id": 6,
+        "french": "un argument fondé",
+        "english": "a well-founded argument"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 7,
+    "id": "b1-r25",
+    "title": "Reading vocabulary: Ce que j’aurais changé",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Ce que j’aurais changé",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un intervenant",
+        "english": "a guest speaker"
+      },
+      {
+        "id": 2,
+        "french": "approfondi",
+        "english": "in-depth"
+      },
+      {
+        "id": 3,
+        "french": "une intervention",
+        "english": "a presentation"
+      },
+      {
+        "id": 4,
+        "french": "participatif",
+        "english": "participatory"
+      },
+      {
+        "id": 5,
+        "french": "une remarque recueillie",
+        "english": "feedback that was collected"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 7,
+    "id": "b1-general-u7-2",
+    "title": "Reasoning and evaluation",
+    "titleFR": "Vocabulaire : Reasoning and evaluation",
+    "description": "New B1 thematic vocabulary for contextual use.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une conséquence inattendue",
+        "english": "an unexpected consequence"
+      },
+      {
+        "id": 2,
+        "french": "une limite du projet",
+        "english": "a project limitation"
+      },
+      {
+        "id": 3,
+        "french": "une mesure concrète",
+        "english": "a concrete measure"
+      },
+      {
+        "id": 4,
+        "french": "une hypothèse",
+        "english": "a hypothesis"
+      },
+      {
+        "id": 5,
+        "french": "un critère d’évaluation",
+        "english": "an evaluation criterion"
+      },
+      {
+        "id": 6,
+        "french": "un bénéfice collectif",
+        "english": "a collective benefit"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 7,
+    "id": "b1-r26",
+    "title": "Reading vocabulary: La proposition de chacun",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: La proposition de chacun",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "une transformation",
+        "english": "a conversion"
+      },
+      {
+        "id": 2,
+        "french": "une place de stationnement",
+        "english": "a parking space"
+      },
+      {
+        "id": 3,
+        "french": "un président de séance",
+        "english": "a meeting chair"
+      },
+      {
+        "id": 4,
+        "french": "une étude de circulation",
+        "english": "a traffic study"
+      },
+      {
+        "id": 5,
+        "french": "un vote",
+        "english": "a vote"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 7,
+    "id": "b1-r27",
+    "title": "Reading vocabulary: Ce n’est qu’un début",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Ce n’est qu’un début",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un observateur",
+        "english": "an observer"
+      },
+      {
+        "id": 2,
+        "french": "se constituer",
+        "english": "to form"
+      },
+      {
+        "id": 3,
+        "french": "la réussite",
+        "english": "success"
+      },
+      {
+        "id": 4,
+        "french": "un chiffre",
+        "english": "a figure"
+      },
+      {
+        "id": 5,
+        "french": "garantir",
+        "english": "to guarantee"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 7,
+    "id": "b1-r28",
+    "title": "Reading vocabulary: Trois voix sur un même projet",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Trois voix sur un même projet",
+    "description": "Lexical items explicitly grounded in the paired reading.",
+    "descriptionFR": "Vocabulaire nouveau du niveau B1.",
+    "icon": "📚",
+    "color": "#2563EB",
+    "wordCount": 4,
+    "words": [
+      {
+        "id": 1,
+        "french": "un médiateur",
+        "english": "a mediator"
+      },
+      {
+        "id": 2,
+        "french": "se dégrader",
+        "english": "to deteriorate"
+      },
+      {
+        "id": 3,
+        "french": "un enjeu",
+        "english": "an issue/stake"
+      },
+      {
+        "id": 4,
+        "french": "une évaluation publique",
+        "english": "a public evaluation"
+      }
+    ]
+  }
 ];
 
-// Reading vocabulary is authored as standalone modules above.
-// Keep the companion mapping present for index-file compatibility.
 export const readingWordsB1: VocabularyData = {};

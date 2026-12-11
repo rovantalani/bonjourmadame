@@ -1,143 +1,1141 @@
 import type { Course } from '../../../types/courses';
 
 export const courseB1: Course = {
-    level: "B1",
-    title: "Independent Communication",
-    description: "Narrate experiences, justify opinions and manage familiar complex situations.",
-    color: "var(--course-b1)",
-    textColor: "var(--level-b1-text)",
-    units: [
-        { number: 1, title: "Parcours et choix de vie" },
-        { number: 2, title: "Relations et vie collective" },
-        { number: 3, title: "Travail et apprentissage" },
-        { number: 4, title: "Voyages et rencontres" },
-        { number: 5, title: "Médias et monde numérique" },
-        { number: 6, title: "Environnement et consommation" },
-        { number: 7, title: "Culture et citoyenneté" },
-        { number: 8, title: 'FINAL EXAM', kind: 'final-exam' },
-    ],
-    steps: [
-        // Unit 1 — Parcours et choix de vie
-        { id: "b1-vocabulary-parcours-et-decisions", title: "Parcours et décisions", module: "vocabulary", type: "vocabulary", contentId: "b1-parcours-et-decisions", path: "/vocabulary/b1-parcours-et-decisions", unit: 1 },
-        { id: "b1-reading-changer-de-ville-pour-recommencer", title: "Reading: Changer de ville pour recommencer", module: "lectures", type: "reading", contentId: "b1-changer-de-ville-pour-recommencer", path: "/lectures/reading/b1-changer-de-ville-pour-recommencer", unit: 1 },
-        { id: "b1-reading-vocab-changer-de-ville-pour-recommencer", title: "Vocabulary: Changer de ville pour recommencer", module: "vocabulary", type: "vocabulary", contentId: "b1-changer-de-ville-pour-recommencer", path: "/vocabulary/b1-changer-de-ville-pour-recommencer", unit: 1 },
-        { id: "b1-grammar-passe-compose-et-imparfait-raconter", title: "Passé composé et imparfait : raconter", module: "lectures", type: "grammar", contentId: "b1-passe-compose-et-imparfait-raconter", path: "/lectures/grammar/b1-passe-compose-et-imparfait-raconter", unit: 1 },
-        { id: "b1-reading-un-an-sans-voiture", title: "Reading: Un an sans voiture", module: "lectures", type: "reading", contentId: "b1-un-an-sans-voiture", path: "/lectures/reading/b1-un-an-sans-voiture", unit: 1 },
-        { id: "b1-reading-vocab-un-an-sans-voiture", title: "Vocabulary: Un an sans voiture", module: "vocabulary", type: "vocabulary", contentId: "b1-un-an-sans-voiture", path: "/vocabulary/b1-un-an-sans-voiture", unit: 1 },
-        { id: "b1-grammar-le-plus-que-parfait", title: "Le plus-que-parfait", module: "lectures", type: "grammar", contentId: "b1-le-plus-que-parfait", path: "/lectures/grammar/b1-le-plus-que-parfait", unit: 1 },
-        { id: "b1-verbs-preparer", title: "Verb: préparer", module: "verbs", type: "verbs", contentId: "b1-preparer", path: "/verbs/b1-preparer/table", unit: 1 },
-        { id: "b1-vocabulary-changements-et-experiences", title: "Changements et expériences", module: "vocabulary", type: "vocabulary", contentId: "b1-changements-et-experiences", path: "/vocabulary/b1-changements-et-experiences", unit: 1 },
-        { id: "b1-reading-le-choix-dune-annee-de-pause", title: "Reading: Le choix d’une année de pause", module: "lectures", type: "reading", contentId: "b1-le-choix-dune-annee-de-pause", path: "/lectures/reading/b1-le-choix-dune-annee-de-pause", unit: 1 },
-        { id: "b1-reading-vocab-le-choix-dune-annee-de-pause", title: "Vocabulary: Le choix d’une année de pause", module: "vocabulary", type: "vocabulary", contentId: "b1-le-choix-dune-annee-de-pause", path: "/vocabulary/b1-le-choix-dune-annee-de-pause", unit: 1 },
-        { id: "b1-grammar-exprimer-cause-et-consequence", title: "Exprimer cause et conséquence", module: "lectures", type: "grammar", contentId: "b1-exprimer-cause-et-consequence", path: "/lectures/grammar/b1-exprimer-cause-et-consequence", unit: 1 },
-        { id: "b1-phrases-expliquer-un-choix-de-vie", title: "Expliquer un choix de vie", module: "lectures", type: "phrases", contentId: "b1-expliquer-un-choix-de-vie", path: "/lectures/phrases/b1-expliquer-un-choix-de-vie", unit: 1 },
-        { id: "b1-reading-faire-du-benevolat-le-samedi", title: "Reading: Faire du bénévolat le samedi", module: "lectures", type: "reading", contentId: "b1-faire-du-benevolat-le-samedi", path: "/lectures/reading/b1-faire-du-benevolat-le-samedi", unit: 1 },
-        { id: "b1-reading-vocab-faire-du-benevolat-le-samedi", title: "Vocabulary: Faire du bénévolat le samedi", module: "vocabulary", type: "vocabulary", contentId: "b1-faire-du-benevolat-le-samedi", path: "/vocabulary/b1-faire-du-benevolat-le-samedi", unit: 1 },
-        { id: "b1-exam-1", title: "Unit 1 exam", module: "exams", type: "exams", contentId: "b1-exam-1", path: "/exams/1", unit: 1, available: true, isDemo: false },
-        // Unit 2 — Relations et vie collective
-        { id: "b1-vocabulary-vie-collective", title: "Vie collective", module: "vocabulary", type: "vocabulary", contentId: "b1-vie-collective", path: "/vocabulary/b1-vie-collective", unit: 2 },
-        { id: "b1-reading-une-fete-de-voisins-reussie", title: "Reading: Une fête de voisins réussie", module: "lectures", type: "reading", contentId: "b1-une-fete-de-voisins-reussie", path: "/lectures/reading/b1-une-fete-de-voisins-reussie", unit: 2 },
-        { id: "b1-reading-vocab-une-fete-de-voisins-reussie", title: "Vocabulary: Une fête de voisins réussie", module: "vocabulary", type: "vocabulary", contentId: "b1-une-fete-de-voisins-reussie", path: "/vocabulary/b1-une-fete-de-voisins-reussie", unit: 2 },
-        { id: "b1-grammar-les-relatifs-qui-que-et-ou", title: "Les relatifs qui, que et où", module: "lectures", type: "grammar", contentId: "b1-les-relatifs-qui-que-et-ou", path: "/lectures/grammar/b1-les-relatifs-qui-que-et-ou", unit: 2 },
-        { id: "b1-reading-quand-un-message-est-mal-compris", title: "Reading: Quand un message est mal compris", module: "lectures", type: "reading", contentId: "b1-quand-un-message-est-mal-compris", path: "/lectures/reading/b1-quand-un-message-est-mal-compris", unit: 2 },
-        { id: "b1-reading-vocab-quand-un-message-est-mal-compris", title: "Vocabulary: Quand un message est mal compris", module: "vocabulary", type: "vocabulary", contentId: "b1-quand-un-message-est-mal-compris", path: "/vocabulary/b1-quand-un-message-est-mal-compris", unit: 2 },
-        { id: "b1-grammar-les-pronoms-complements-cod-et-coi", title: "Les pronoms compléments : COD et COI", module: "lectures", type: "grammar", contentId: "b1-les-pronoms-complements-cod-et-coi", path: "/lectures/grammar/b1-les-pronoms-complements-cod-et-coi", unit: 2 },
-        { id: "b1-verbs-reussir", title: "Verb: réussir", module: "verbs", type: "verbs", contentId: "b1-reussir", path: "/verbs/b1-reussir/table", unit: 2 },
-        { id: "b1-vocabulary-relations-et-entraide", title: "Relations et entraide", module: "vocabulary", type: "vocabulary", contentId: "b1-relations-et-entraide", path: "/vocabulary/b1-relations-et-entraide", unit: 2 },
-        { id: "b1-reading-un-club-pour-les-nouveaux-arrivants", title: "Reading: Un club pour les nouveaux arrivants", module: "lectures", type: "reading", contentId: "b1-un-club-pour-les-nouveaux-arrivants", path: "/lectures/reading/b1-un-club-pour-les-nouveaux-arrivants", unit: 2 },
-        { id: "b1-reading-vocab-un-club-pour-les-nouveaux-arrivants", title: "Vocabulary: Un club pour les nouveaux arrivants", module: "vocabulary", type: "vocabulary", contentId: "b1-un-club-pour-les-nouveaux-arrivants", path: "/vocabulary/b1-un-club-pour-les-nouveaux-arrivants", unit: 2 },
-        { id: "b1-grammar-exprimer-le-but-et-lobligation", title: "Exprimer le but et l’obligation", module: "lectures", type: "grammar", contentId: "b1-exprimer-le-but-et-lobligation", path: "/lectures/grammar/b1-exprimer-le-but-et-lobligation", unit: 2 },
-        { id: "b1-verbs-respecter", title: "Verb: respecter", module: "verbs", type: "verbs", contentId: "b1-respecter", path: "/verbs/b1-respecter/table", unit: 2 },
-        { id: "b1-phrases-gerer-les-relations-et-les-malentendus", title: "Gérer les relations et les malentendus", module: "lectures", type: "phrases", contentId: "b1-gerer-les-relations-et-les-malentendus", path: "/lectures/phrases/b1-gerer-les-relations-et-les-malentendus", unit: 2 },
-        { id: "b1-reading-prendre-soin-dun-parent", title: "Reading: Prendre soin d’un parent", module: "lectures", type: "reading", contentId: "b1-prendre-soin-dun-parent", path: "/lectures/reading/b1-prendre-soin-dun-parent", unit: 2 },
-        { id: "b1-reading-vocab-prendre-soin-dun-parent", title: "Vocabulary: Prendre soin d’un parent", module: "vocabulary", type: "vocabulary", contentId: "b1-prendre-soin-dun-parent", path: "/vocabulary/b1-prendre-soin-dun-parent", unit: 2 },
-        { id: "b1-exam-2", title: "Unit 2 exam", module: "exams", type: "exams", contentId: "b1-exam-2", path: "/exams/2", unit: 2, available: true, isDemo: false },
-        // Unit 3 — Travail et apprentissage
-        { id: "b1-vocabulary-vie-professionnelle", title: "Vie professionnelle", module: "vocabulary", type: "vocabulary", contentId: "b1-vie-professionnelle", path: "/vocabulary/b1-vie-professionnelle", unit: 3 },
-        { id: "b1-reading-un-stage-qui-change-les-idees", title: "Reading: Un stage qui change les idées", module: "lectures", type: "reading", contentId: "b1-un-stage-qui-change-les-idees", path: "/lectures/reading/b1-un-stage-qui-change-les-idees", unit: 3 },
-        { id: "b1-reading-vocab-un-stage-qui-change-les-idees", title: "Vocabulary: Un stage qui change les idées", module: "vocabulary", type: "vocabulary", contentId: "b1-un-stage-qui-change-les-idees", path: "/vocabulary/b1-un-stage-qui-change-les-idees", unit: 3 },
-        { id: "b1-grammar-le-discours-rapporte-au-present", title: "Le discours rapporté au présent", module: "lectures", type: "grammar", contentId: "b1-le-discours-rapporte-au-present", path: "/lectures/grammar/b1-le-discours-rapporte-au-present", unit: 3 },
-        { id: "b1-reading-reprendre-des-etudes-a-quarante-ans", title: "Reading: Reprendre des études à quarante ans", module: "lectures", type: "reading", contentId: "b1-reprendre-des-etudes-a-quarante-ans", path: "/lectures/reading/b1-reprendre-des-etudes-a-quarante-ans", unit: 3 },
-        { id: "b1-reading-vocab-reprendre-des-etudes-a-quarante-ans", title: "Vocabulary: Reprendre des études à quarante ans", module: "vocabulary", type: "vocabulary", contentId: "b1-reprendre-des-etudes-a-quarante-ans", path: "/vocabulary/b1-reprendre-des-etudes-a-quarante-ans", unit: 3 },
-        { id: "b1-grammar-le-gerondif-en-participe-present", title: "Le gérondif : en + participe présent", module: "lectures", type: "grammar", contentId: "b1-le-gerondif-en-participe-present", path: "/lectures/grammar/b1-le-gerondif-en-participe-present", unit: 3 },
-        { id: "b1-verbs-participer", title: "Verb: participer", module: "verbs", type: "verbs", contentId: "b1-participer", path: "/verbs/b1-participer/table", unit: 3 },
-        { id: "b1-vocabulary-formation-et-competences", title: "Formation et compétences", module: "vocabulary", type: "vocabulary", contentId: "b1-formation-et-competences", path: "/vocabulary/b1-formation-et-competences", unit: 3 },
-        { id: "b1-reading-une-reunion-qui-derape", title: "Reading: Une réunion qui dérape", module: "lectures", type: "reading", contentId: "b1-une-reunion-qui-derape", path: "/lectures/reading/b1-une-reunion-qui-derape", unit: 3 },
-        { id: "b1-reading-vocab-une-reunion-qui-derape", title: "Vocabulary: Une réunion qui dérape", module: "vocabulary", type: "vocabulary", contentId: "b1-une-reunion-qui-derape", path: "/vocabulary/b1-une-reunion-qui-derape", unit: 3 },
-        { id: "b1-grammar-le-conditionnel-pour-proposer-et-demander", title: "Le conditionnel pour proposer et demander", module: "lectures", type: "grammar", contentId: "b1-le-conditionnel-pour-proposer-et-demander", path: "/lectures/grammar/b1-le-conditionnel-pour-proposer-et-demander", unit: 3 },
-        { id: "b1-verbs-developper", title: "Verb: développer", module: "verbs", type: "verbs", contentId: "b1-developper", path: "/verbs/b1-developper/table", unit: 3 },
-        { id: "b1-phrases-presenter-son-experience-professionnelle", title: "Présenter son expérience professionnelle", module: "lectures", type: "phrases", contentId: "b1-presenter-son-experience-professionnelle", path: "/lectures/phrases/b1-presenter-son-experience-professionnelle", unit: 3 },
-        { id: "b1-reading-une-candidature-bien-preparee", title: "Reading: Une candidature bien préparée", module: "lectures", type: "reading", contentId: "b1-une-candidature-bien-preparee", path: "/lectures/reading/b1-une-candidature-bien-preparee", unit: 3 },
-        { id: "b1-reading-vocab-une-candidature-bien-preparee", title: "Vocabulary: Une candidature bien préparée", module: "vocabulary", type: "vocabulary", contentId: "b1-une-candidature-bien-preparee", path: "/vocabulary/b1-une-candidature-bien-preparee", unit: 3 },
-        { id: "b1-exam-3", title: "Unit 3 exam", module: "exams", type: "exams", contentId: "b1-exam-3", path: "/exams/3", unit: 3, available: true, isDemo: false },
-        // Unit 4 — Voyages et rencontres
-        { id: "b1-vocabulary-voyages-et-deplacements", title: "Voyages et déplacements", module: "vocabulary", type: "vocabulary", contentId: "b1-voyages-et-deplacements", path: "/vocabulary/b1-voyages-et-deplacements", unit: 4 },
-        { id: "b1-reading-une-correspondance-manquee", title: "Reading: Une correspondance manquée", module: "lectures", type: "reading", contentId: "b1-une-correspondance-manquee", path: "/lectures/reading/b1-une-correspondance-manquee", unit: 4 },
-        { id: "b1-reading-vocab-une-correspondance-manquee", title: "Vocabulary: Une correspondance manquée", module: "vocabulary", type: "vocabulary", contentId: "b1-une-correspondance-manquee", path: "/vocabulary/b1-une-correspondance-manquee", unit: 4 },
-        { id: "b1-grammar-si-present-et-futur", title: "Si + présent et futur", module: "lectures", type: "grammar", contentId: "b1-si-present-et-futur", path: "/lectures/grammar/b1-si-present-et-futur", unit: 4 },
-        { id: "b1-reading-chez-une-famille-daccueil", title: "Reading: Chez une famille d’accueil", module: "lectures", type: "reading", contentId: "b1-chez-une-famille-daccueil", path: "/lectures/reading/b1-chez-une-famille-daccueil", unit: 4 },
-        { id: "b1-reading-vocab-chez-une-famille-daccueil", title: "Vocabulary: Chez une famille d’accueil", module: "vocabulary", type: "vocabulary", contentId: "b1-chez-une-famille-daccueil", path: "/vocabulary/b1-chez-une-famille-daccueil", unit: 4 },
-        { id: "b1-grammar-le-subjonctif-apres-la-necessite", title: "Le subjonctif après la nécessité", module: "lectures", type: "grammar", contentId: "b1-le-subjonctif-apres-la-necessite", path: "/lectures/grammar/b1-le-subjonctif-apres-la-necessite", unit: 4 },
-        { id: "b1-verbs-organiser", title: "Verb: organiser", module: "verbs", type: "verbs", contentId: "b1-organiser", path: "/verbs/b1-organiser/table", unit: 4 },
-        { id: "b1-vocabulary-rencontres-interculturelles", title: "Rencontres interculturelles", module: "vocabulary", type: "vocabulary", contentId: "b1-rencontres-interculturelles", path: "/vocabulary/b1-rencontres-interculturelles", unit: 4 },
-        { id: "b1-reading-un-voyage-organise-autrement", title: "Reading: Un voyage organisé autrement", module: "lectures", type: "reading", contentId: "b1-un-voyage-organise-autrement", path: "/lectures/reading/b1-un-voyage-organise-autrement", unit: 4 },
-        { id: "b1-reading-vocab-un-voyage-organise-autrement", title: "Vocabulary: Un voyage organisé autrement", module: "vocabulary", type: "vocabulary", contentId: "b1-un-voyage-organise-autrement", path: "/vocabulary/b1-un-voyage-organise-autrement", unit: 4 },
-        { id: "b1-grammar-les-temps-dans-le-discours-rapporte-au-passe", title: "Les temps dans le discours rapporté au passé", module: "lectures", type: "grammar", contentId: "b1-les-temps-dans-le-discours-rapporte-au-passe", path: "/lectures/grammar/b1-les-temps-dans-le-discours-rapporte-au-passe", unit: 4 },
-        { id: "b1-phrases-faire-face-a-un-imprevu-en-voyage", title: "Faire face à un imprévu en voyage", module: "lectures", type: "phrases", contentId: "b1-faire-face-a-un-imprevu-en-voyage", path: "/lectures/phrases/b1-faire-face-a-un-imprevu-en-voyage", unit: 4 },
-        { id: "b1-reading-la-visite-dun-musee-inattendu", title: "Reading: La visite d’un musée inattendu", module: "lectures", type: "reading", contentId: "b1-la-visite-dun-musee-inattendu", path: "/lectures/reading/b1-la-visite-dun-musee-inattendu", unit: 4 },
-        { id: "b1-reading-vocab-la-visite-dun-musee-inattendu", title: "Vocabulary: La visite d’un musée inattendu", module: "vocabulary", type: "vocabulary", contentId: "b1-la-visite-dun-musee-inattendu", path: "/vocabulary/b1-la-visite-dun-musee-inattendu", unit: 4 },
-        { id: "b1-exam-4", title: "Unit 4 exam", module: "exams", type: "exams", contentId: "b1-exam-4", path: "/exams/4", unit: 4, available: true, isDemo: false },
-        // Unit 5 — Médias et monde numérique
-        { id: "b1-vocabulary-medias-et-information", title: "Médias et information", module: "vocabulary", type: "vocabulary", contentId: "b1-medias-et-information", path: "/vocabulary/b1-medias-et-information", unit: 5 },
-        { id: "b1-reading-une-semaine-sans-reseaux-sociaux", title: "Reading: Une semaine sans réseaux sociaux", module: "lectures", type: "reading", contentId: "b1-une-semaine-sans-reseaux-sociaux", path: "/lectures/reading/b1-une-semaine-sans-reseaux-sociaux", unit: 5 },
-        { id: "b1-reading-vocab-une-semaine-sans-reseaux-sociaux", title: "Vocabulary: Une semaine sans réseaux sociaux", module: "vocabulary", type: "vocabulary", contentId: "b1-une-semaine-sans-reseaux-sociaux", path: "/vocabulary/b1-une-semaine-sans-reseaux-sociaux", unit: 5 },
-        { id: "b1-grammar-opposition-et-concession", title: "Opposition et concession", module: "lectures", type: "grammar", contentId: "b1-opposition-et-concession", path: "/lectures/grammar/b1-opposition-et-concession", unit: 5 },
-        { id: "b1-reading-une-information-trop-belle-pour-etre-vraie", title: "Reading: Une information trop belle pour être vraie", module: "lectures", type: "reading", contentId: "b1-une-information-trop-belle-pour-etre-vraie", path: "/lectures/reading/b1-une-information-trop-belle-pour-etre-vraie", unit: 5 },
-        { id: "b1-reading-vocab-une-information-trop-belle-pour-etre-vraie", title: "Vocabulary: Une information trop belle pour être vraie", module: "vocabulary", type: "vocabulary", contentId: "b1-une-information-trop-belle-pour-etre-vraie", path: "/vocabulary/b1-une-information-trop-belle-pour-etre-vraie", unit: 5 },
-        { id: "b1-grammar-la-voix-passive-introduction", title: "La voix passive : introduction", module: "lectures", type: "grammar", contentId: "b1-la-voix-passive-introduction", path: "/lectures/grammar/b1-la-voix-passive-introduction", unit: 5 },
-        { id: "b1-verbs-expliquer", title: "Verb: expliquer", module: "verbs", type: "verbs", contentId: "b1-expliquer", path: "/verbs/b1-expliquer/table", unit: 5 },
-        { id: "b1-vocabulary-communication-numerique", title: "Communication numérique", module: "vocabulary", type: "vocabulary", contentId: "b1-communication-numerique", path: "/vocabulary/b1-communication-numerique", unit: 5 },
-        { id: "b1-reading-le-podcast-de-notre-quartier", title: "Reading: Le podcast de notre quartier", module: "lectures", type: "reading", contentId: "b1-le-podcast-de-notre-quartier", path: "/lectures/reading/b1-le-podcast-de-notre-quartier", unit: 5 },
-        { id: "b1-reading-vocab-le-podcast-de-notre-quartier", title: "Vocabulary: Le podcast de notre quartier", module: "vocabulary", type: "vocabulary", contentId: "b1-le-podcast-de-notre-quartier", path: "/vocabulary/b1-le-podcast-de-notre-quartier", unit: 5 },
-        { id: "b1-grammar-negation-et-restriction", title: "Négation et restriction", module: "lectures", type: "grammar", contentId: "b1-negation-et-restriction", path: "/lectures/grammar/b1-negation-et-restriction", unit: 5 },
-        { id: "b1-phrases-verifier-et-partager-une-information", title: "Vérifier et partager une information", module: "lectures", type: "phrases", contentId: "b1-verifier-et-partager-une-information", path: "/lectures/phrases/b1-verifier-et-partager-une-information", unit: 5 },
-        { id: "b1-reading-quand-les-ecrans-rapprochent", title: "Reading: Quand les écrans rapprochent", module: "lectures", type: "reading", contentId: "b1-quand-les-ecrans-rapprochent", path: "/lectures/reading/b1-quand-les-ecrans-rapprochent", unit: 5 },
-        { id: "b1-reading-vocab-quand-les-ecrans-rapprochent", title: "Vocabulary: Quand les écrans rapprochent", module: "vocabulary", type: "vocabulary", contentId: "b1-quand-les-ecrans-rapprochent", path: "/vocabulary/b1-quand-les-ecrans-rapprochent", unit: 5 },
-        { id: "b1-exam-5", title: "Unit 5 exam", module: "exams", type: "exams", contentId: "b1-exam-5", path: "/exams/5", unit: 5, available: true, isDemo: false },
-        // Unit 6 — Environnement et consommation
-        { id: "b1-vocabulary-consommation-responsable", title: "Consommation responsable", module: "vocabulary", type: "vocabulary", contentId: "b1-consommation-responsable", path: "/vocabulary/b1-consommation-responsable", unit: 6 },
-        { id: "b1-reading-le-marche-des-producteurs", title: "Reading: Le marché des producteurs", module: "lectures", type: "reading", contentId: "b1-le-marche-des-producteurs", path: "/lectures/reading/b1-le-marche-des-producteurs", unit: 6 },
-        { id: "b1-reading-vocab-le-marche-des-producteurs", title: "Vocabulary: Le marché des producteurs", module: "vocabulary", type: "vocabulary", contentId: "b1-le-marche-des-producteurs", path: "/vocabulary/b1-le-marche-des-producteurs", unit: 6 },
-        { id: "b1-grammar-reprendre-avec-y-et-en", title: "Reprendre avec y et en", module: "lectures", type: "grammar", contentId: "b1-reprendre-avec-y-et-en", path: "/lectures/grammar/b1-reprendre-avec-y-et-en", unit: 6 },
-        { id: "b1-reading-reparer-plutot-que-remplacer", title: "Reading: Réparer plutôt que remplacer", module: "lectures", type: "reading", contentId: "b1-reparer-plutot-que-remplacer", path: "/lectures/reading/b1-reparer-plutot-que-remplacer", unit: 6 },
-        { id: "b1-reading-vocab-reparer-plutot-que-remplacer", title: "Vocabulary: Réparer plutôt que remplacer", module: "vocabulary", type: "vocabulary", contentId: "b1-reparer-plutot-que-remplacer", path: "/vocabulary/b1-reparer-plutot-que-remplacer", unit: 6 },
-        { id: "b1-grammar-si-imparfait-et-conditionnel", title: "Si + imparfait et conditionnel", module: "lectures", type: "grammar", contentId: "b1-si-imparfait-et-conditionnel", path: "/lectures/grammar/b1-si-imparfait-et-conditionnel", unit: 6 },
-        { id: "b1-verbs-reagir", title: "Verb: réagir", module: "verbs", type: "verbs", contentId: "b1-reagir", path: "/verbs/b1-reagir/table", unit: 6 },
-        { id: "b1-vocabulary-environnement-local", title: "Environnement local", module: "vocabulary", type: "vocabulary", contentId: "b1-environnement-local", path: "/vocabulary/b1-environnement-local", unit: 6 },
-        { id: "b1-reading-un-jardin-partage-en-ville", title: "Reading: Un jardin partagé en ville", module: "lectures", type: "reading", contentId: "b1-un-jardin-partage-en-ville", path: "/lectures/reading/b1-un-jardin-partage-en-ville", unit: 6 },
-        { id: "b1-reading-vocab-un-jardin-partage-en-ville", title: "Vocabulary: Un jardin partagé en ville", module: "vocabulary", type: "vocabulary", contentId: "b1-un-jardin-partage-en-ville", path: "/vocabulary/b1-un-jardin-partage-en-ville", unit: 6 },
-        { id: "b1-verbs-recommander", title: "Verb: recommander", module: "verbs", type: "verbs", contentId: "b1-recommander", path: "/verbs/b1-recommander/table", unit: 6 },
-        { id: "b1-phrases-proposer-des-gestes-plus-durables", title: "Proposer des gestes plus durables", module: "lectures", type: "phrases", contentId: "b1-proposer-des-gestes-plus-durables", path: "/lectures/phrases/b1-proposer-des-gestes-plus-durables", unit: 6 },
-        { id: "b1-reading-choisir-un-abonnement-plus-juste", title: "Reading: Choisir un abonnement plus juste", module: "lectures", type: "reading", contentId: "b1-choisir-un-abonnement-plus-juste", path: "/lectures/reading/b1-choisir-un-abonnement-plus-juste", unit: 6 },
-        { id: "b1-reading-vocab-choisir-un-abonnement-plus-juste", title: "Vocabulary: Choisir un abonnement plus juste", module: "vocabulary", type: "vocabulary", contentId: "b1-choisir-un-abonnement-plus-juste", path: "/vocabulary/b1-choisir-un-abonnement-plus-juste", unit: 6 },
-        { id: "b1-exam-6", title: "Unit 6 exam", module: "exams", type: "exams", contentId: "b1-exam-6", path: "/exams/6", unit: 6, available: true, isDemo: false },
-        // Unit 7 — Culture et citoyenneté
-        { id: "b1-vocabulary-culture-et-loisirs", title: "Culture et loisirs", module: "vocabulary", type: "vocabulary", contentId: "b1-culture-et-loisirs", path: "/vocabulary/b1-culture-et-loisirs", unit: 7 },
-        { id: "b1-reading-le-cinema-en-plein-air", title: "Reading: Le cinéma en plein air", module: "lectures", type: "reading", contentId: "b1-le-cinema-en-plein-air", path: "/lectures/reading/b1-le-cinema-en-plein-air", unit: 7 },
-        { id: "b1-reading-vocab-le-cinema-en-plein-air", title: "Vocabulary: Le cinéma en plein air", module: "vocabulary", type: "vocabulary", contentId: "b1-le-cinema-en-plein-air", path: "/vocabulary/b1-le-cinema-en-plein-air", unit: 7 },
-        { id: "b1-grammar-exprimer-lopinion-et-le-doute", title: "Exprimer l’opinion et le doute", module: "lectures", type: "grammar", contentId: "b1-exprimer-lopinion-et-le-doute", path: "/lectures/grammar/b1-exprimer-lopinion-et-le-doute", unit: 7 },
-        { id: "b1-reading-une-exposition-sur-la-memoire-locale", title: "Reading: Une exposition sur la mémoire locale", module: "lectures", type: "reading", contentId: "b1-une-exposition-sur-la-memoire-locale", path: "/lectures/reading/b1-une-exposition-sur-la-memoire-locale", unit: 7 },
-        { id: "b1-reading-vocab-une-exposition-sur-la-memoire-locale", title: "Vocabulary: Une exposition sur la mémoire locale", module: "vocabulary", type: "vocabulary", contentId: "b1-une-exposition-sur-la-memoire-locale", path: "/vocabulary/b1-une-exposition-sur-la-memoire-locale", unit: 7 },
-        { id: "b1-grammar-organiser-un-argument-simple", title: "Organiser un argument simple", module: "lectures", type: "grammar", contentId: "b1-organiser-un-argument-simple", path: "/lectures/grammar/b1-organiser-un-argument-simple", unit: 7 },
-        { id: "b1-verbs-discuter", title: "Verb: discuter", module: "verbs", type: "verbs", contentId: "b1-discuter", path: "/verbs/b1-discuter/table", unit: 7 },
-        { id: "b1-vocabulary-vie-citoyenne", title: "Vie citoyenne", module: "vocabulary", type: "vocabulary", contentId: "b1-vie-citoyenne", path: "/vocabulary/b1-vie-citoyenne", unit: 7 },
-        { id: "b1-reading-les-jeunes-prennent-la-parole", title: "Reading: Les jeunes prennent la parole", module: "lectures", type: "reading", contentId: "b1-les-jeunes-prennent-la-parole", path: "/lectures/reading/b1-les-jeunes-prennent-la-parole", unit: 7 },
-        { id: "b1-reading-vocab-les-jeunes-prennent-la-parole", title: "Vocabulary: Les jeunes prennent la parole", module: "vocabulary", type: "vocabulary", contentId: "b1-les-jeunes-prennent-la-parole", path: "/vocabulary/b1-les-jeunes-prennent-la-parole", unit: 7 },
-        { id: "b1-phrases-donner-et-justifier-son-opinion", title: "Donner et justifier son opinion", module: "lectures", type: "phrases", contentId: "b1-donner-et-justifier-son-opinion", path: "/lectures/phrases/b1-donner-et-justifier-son-opinion", unit: 7 },
-        { id: "b1-reading-un-festival-aux-cultures-multiples", title: "Reading: Un festival aux cultures multiples", module: "lectures", type: "reading", contentId: "b1-un-festival-aux-cultures-multiples", path: "/lectures/reading/b1-un-festival-aux-cultures-multiples", unit: 7 },
-        { id: "b1-reading-vocab-un-festival-aux-cultures-multiples", title: "Vocabulary: Un festival aux cultures multiples", module: "vocabulary", type: "vocabulary", contentId: "b1-un-festival-aux-cultures-multiples", path: "/vocabulary/b1-un-festival-aux-cultures-multiples", unit: 7 },
-        { id: "b1-exam-7", title: "Unit 7 exam", module: "exams", type: "exams", contentId: "b1-exam-7", path: "/exams/7", unit: 7, available: true, isDemo: false },
-        // Unit 8 — FINAL EXAM
-        { id: "b1-exam-final", title: "B1 final exam", module: "exams", type: "exams", contentId: "b1-exam-final", path: "/exams/final", unit: 8, available: true, isDemo: false },
-    ],
+  "level": "B1",
+  "title": "French B1 — Connected Communication",
+  "description": "Seven connected B1 units with reading-first grammar, original comprehensible texts, productive tasks and independent practice exams.",
+  "color": "var(--course-b1)",
+  "textColor": "var(--level-b1-text)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Raconter ce qui nous a marqués"
+    },
+    {
+      "number": 2,
+      "title": "Études, travail et parcours"
+    },
+    {
+      "number": 3,
+      "title": "Services, santé et démarches"
+    },
+    {
+      "number": 4,
+      "title": "Médias, culture et opinions"
+    },
+    {
+      "number": 5,
+      "title": "Environnement et vie collective"
+    },
+    {
+      "number": 6,
+      "title": "Voyager et rencontrer d’autres cultures"
+    },
+    {
+      "number": 7,
+      "title": "Débattre, décider et aller plus loin"
+    },
+    {
+      "number": 8,
+      "title": "FINAL EXAM",
+      "kind": "final-exam"
+    }
+  ],
+  "steps": [
+    {
+      "unit": 1,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-general-u1-1",
+      "contentId": "b1-general-u1-1",
+      "title": "Personal turning points",
+      "path": "/vocabulary/b1-general-u1-1"
+    },
+    {
+      "unit": 1,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r01",
+      "contentId": "b1-r01",
+      "title": "La clé de l’atelier",
+      "path": "/lectures/reading/b1-r01"
+    },
+    {
+      "unit": 1,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r01",
+      "contentId": "b1-r01",
+      "title": "Reading vocabulary: La clé de l’atelier",
+      "path": "/vocabulary/b1-r01"
+    },
+    {
+      "unit": 1,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b1-grammar-b1-g01",
+      "contentId": "b1-g01",
+      "title": "The plus-que-parfait: an event before another past event",
+      "path": "/lectures/grammar/b1-g01"
+    },
+    {
+      "unit": 1,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-general-u1-2",
+      "contentId": "b1-general-u1-2",
+      "title": "Emotions and recollection",
+      "path": "/vocabulary/b1-general-u1-2"
+    },
+    {
+      "unit": 1,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r02",
+      "contentId": "b1-r02",
+      "title": "La nuit du spectacle",
+      "path": "/lectures/reading/b1-r02"
+    },
+    {
+      "unit": 1,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r02",
+      "contentId": "b1-r02",
+      "title": "Reading vocabulary: La nuit du spectacle",
+      "path": "/vocabulary/b1-r02"
+    },
+    {
+      "unit": 1,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b1-grammar-b1-g02",
+      "contentId": "b1-g02",
+      "title": "Connecting past events and simultaneous actions",
+      "path": "/lectures/grammar/b1-g02"
+    },
+    {
+      "unit": 1,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-general-u1-3",
+      "contentId": "b1-general-u1-3",
+      "title": "Heritage and transmission",
+      "path": "/vocabulary/b1-general-u1-3"
+    },
+    {
+      "unit": 1,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "b1-verb-croire",
+      "contentId": "b1-croire",
+      "title": "Conjugation and usage: croire",
+      "path": "/verbs/b1-croire/learn"
+    },
+    {
+      "unit": 1,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "b1-verb-recevoir",
+      "contentId": "b1-recevoir",
+      "title": "Conjugation and usage: recevoir",
+      "path": "/verbs/b1-recevoir/learn"
+    },
+    {
+      "unit": 1,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r03",
+      "contentId": "b1-r03",
+      "title": "Les photos que j’ai retrouvées",
+      "path": "/lectures/reading/b1-r03"
+    },
+    {
+      "unit": 1,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r03",
+      "contentId": "b1-r03",
+      "title": "Reading vocabulary: Les photos que j’ai retrouvées",
+      "path": "/vocabulary/b1-r03"
+    },
+    {
+      "unit": 1,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b1-grammar-b1-g03",
+      "contentId": "b1-g03",
+      "title": "Past-participle agreement with a preceding direct object",
+      "path": "/lectures/grammar/b1-g03"
+    },
+    {
+      "unit": 1,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r04",
+      "contentId": "b1-r04",
+      "title": "Le carnet des souvenirs",
+      "path": "/lectures/reading/b1-r04"
+    },
+    {
+      "unit": 1,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r04",
+      "contentId": "b1-r04",
+      "title": "Reading vocabulary: Le carnet des souvenirs",
+      "path": "/vocabulary/b1-r04"
+    },
+    {
+      "unit": 1,
+      "module": "lectures",
+      "type": "phrases",
+      "id": "b1-phrases-b1-phrases-u1",
+      "contentId": "b1-phrases-u1",
+      "title": "Tell a story, react to unexpected news and ask for details",
+      "path": "/lectures/phrases/b1-phrases-u1"
+    },
+    {
+      "unit": 1,
+      "module": "exams",
+      "type": "exams",
+      "id": "fr-b1-exam-1",
+      "contentId": "b1-exam-1",
+      "title": "B1 Unit 1 exam",
+      "path": "/exams/1",
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "unit": 2,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-general-u2-1",
+      "contentId": "b1-general-u2-1",
+      "title": "Employment conditions",
+      "path": "/vocabulary/b1-general-u2-1"
+    },
+    {
+      "unit": 2,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r05",
+      "contentId": "b1-r05",
+      "title": "Le métier dont je rêvais",
+      "path": "/lectures/reading/b1-r05"
+    },
+    {
+      "unit": 2,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r05",
+      "contentId": "b1-r05",
+      "title": "Reading vocabulary: Le métier dont je rêvais",
+      "path": "/vocabulary/b1-r05"
+    },
+    {
+      "unit": 2,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b1-grammar-b1-g04",
+      "contentId": "b1-g04",
+      "title": "The relative pronoun dont",
+      "path": "/lectures/grammar/b1-g04"
+    },
+    {
+      "unit": 2,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-general-u2-2",
+      "contentId": "b1-general-u2-2",
+      "title": "Skills and job search",
+      "path": "/vocabulary/b1-general-u2-2"
+    },
+    {
+      "unit": 2,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r06",
+      "contentId": "b1-r06",
+      "title": "Ce qui compte dans un entretien",
+      "path": "/lectures/reading/b1-r06"
+    },
+    {
+      "unit": 2,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r06",
+      "contentId": "b1-r06",
+      "title": "Reading vocabulary: Ce qui compte dans un entretien",
+      "path": "/vocabulary/b1-r06"
+    },
+    {
+      "unit": 2,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b1-grammar-b1-g05",
+      "contentId": "b1-g05",
+      "title": "Nominal relatives ce qui and ce que",
+      "path": "/lectures/grammar/b1-g05"
+    },
+    {
+      "unit": 2,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-general-u2-3",
+      "contentId": "b1-general-u2-3",
+      "title": "Learning strategies",
+      "path": "/vocabulary/b1-general-u2-3"
+    },
+    {
+      "unit": 2,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "b1-verb-suivre",
+      "contentId": "b1-suivre",
+      "title": "Conjugation and usage: suivre",
+      "path": "/verbs/b1-suivre/learn"
+    },
+    {
+      "unit": 2,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r07",
+      "contentId": "b1-r07",
+      "title": "Apprendre en travaillant",
+      "path": "/lectures/reading/b1-r07"
+    },
+    {
+      "unit": 2,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r07",
+      "contentId": "b1-r07",
+      "title": "Reading vocabulary: Apprendre en travaillant",
+      "path": "/vocabulary/b1-r07"
+    },
+    {
+      "unit": 2,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b1-grammar-b1-g06",
+      "contentId": "b1-g06",
+      "title": "The gerund en + present participle",
+      "path": "/lectures/grammar/b1-g06"
+    },
+    {
+      "unit": 2,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r08",
+      "contentId": "b1-r08",
+      "title": "Une candidature expliquée",
+      "path": "/lectures/reading/b1-r08"
+    },
+    {
+      "unit": 2,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r08",
+      "contentId": "b1-r08",
+      "title": "Reading vocabulary: Une candidature expliquée",
+      "path": "/vocabulary/b1-r08"
+    },
+    {
+      "unit": 2,
+      "module": "lectures",
+      "type": "phrases",
+      "id": "b1-phrases-b1-phrases-u2",
+      "contentId": "b1-phrases-u2",
+      "title": "Ask for clarification in a job interview and give constructive feedback",
+      "path": "/lectures/phrases/b1-phrases-u2"
+    },
+    {
+      "unit": 2,
+      "module": "exams",
+      "type": "exams",
+      "id": "fr-b1-exam-2",
+      "contentId": "b1-exam-2",
+      "title": "B1 Unit 2 exam",
+      "path": "/exams/2",
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "unit": 3,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-general-u3-1",
+      "contentId": "b1-general-u3-1",
+      "title": "Administrative vocabulary",
+      "path": "/vocabulary/b1-general-u3-1"
+    },
+    {
+      "unit": 3,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r09",
+      "contentId": "b1-r09",
+      "title": "Pourquoi le dossier est-il incomplet ?",
+      "path": "/lectures/reading/b1-r09"
+    },
+    {
+      "unit": 3,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r09",
+      "contentId": "b1-r09",
+      "title": "Reading vocabulary: Pourquoi le dossier est-il incomplet ?",
+      "path": "/vocabulary/b1-r09"
+    },
+    {
+      "unit": 3,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b1-grammar-b1-g07",
+      "contentId": "b1-g07",
+      "title": "Indirect questions and information requests",
+      "path": "/lectures/grammar/b1-g07"
+    },
+    {
+      "unit": 3,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-general-u3-2",
+      "contentId": "b1-general-u3-2",
+      "title": "Health and well-being",
+      "path": "/vocabulary/b1-general-u3-2"
+    },
+    {
+      "unit": 3,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r10",
+      "contentId": "b1-r10",
+      "title": "Ce que le médecin me conseillerait",
+      "path": "/lectures/reading/b1-r10"
+    },
+    {
+      "unit": 3,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r10",
+      "contentId": "b1-r10",
+      "title": "Reading vocabulary: Ce que le médecin me conseillerait",
+      "path": "/vocabulary/b1-r10"
+    },
+    {
+      "unit": 3,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b1-grammar-b1-g08",
+      "contentId": "b1-g08",
+      "title": "Conditional present for advice and tact",
+      "path": "/lectures/grammar/b1-g08"
+    },
+    {
+      "unit": 3,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-general-u3-3",
+      "contentId": "b1-general-u3-3",
+      "title": "Resolving problems",
+      "path": "/vocabulary/b1-general-u3-3"
+    },
+    {
+      "unit": 3,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "b1-verb-permettre",
+      "contentId": "b1-permettre",
+      "title": "Conjugation and usage: permettre",
+      "path": "/verbs/b1-permettre/learn"
+    },
+    {
+      "unit": 3,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r11",
+      "contentId": "b1-r11",
+      "title": "Envoyez-le-nous avant vendredi",
+      "path": "/lectures/reading/b1-r11"
+    },
+    {
+      "unit": 3,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r11",
+      "contentId": "b1-r11",
+      "title": "Reading vocabulary: Envoyez-le-nous avant vendredi",
+      "path": "/vocabulary/b1-r11"
+    },
+    {
+      "unit": 3,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b1-grammar-b1-g09",
+      "contentId": "b1-g09",
+      "title": "Imperatives with direct and indirect object pronouns",
+      "path": "/lectures/grammar/b1-g09"
+    },
+    {
+      "unit": 3,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r12",
+      "contentId": "b1-r12",
+      "title": "Un problème de livraison résolu",
+      "path": "/lectures/reading/b1-r12"
+    },
+    {
+      "unit": 3,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r12",
+      "contentId": "b1-r12",
+      "title": "Reading vocabulary: Un problème de livraison résolu",
+      "path": "/vocabulary/b1-r12"
+    },
+    {
+      "unit": 3,
+      "module": "lectures",
+      "type": "phrases",
+      "id": "b1-phrases-b1-phrases-u3",
+      "contentId": "b1-phrases-u3",
+      "title": "Clarify a problem, make a polite complaint and reformulate a response",
+      "path": "/lectures/phrases/b1-phrases-u3"
+    },
+    {
+      "unit": 3,
+      "module": "exams",
+      "type": "exams",
+      "id": "fr-b1-exam-3",
+      "contentId": "b1-exam-3",
+      "title": "B1 Unit 3 exam",
+      "path": "/exams/3",
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "unit": 4,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-general-u4-1",
+      "contentId": "b1-general-u4-1",
+      "title": "Media literacy",
+      "path": "/vocabulary/b1-general-u4-1"
+    },
+    {
+      "unit": 4,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r13",
+      "contentId": "b1-r13",
+      "title": "Un festival qui change la ville",
+      "path": "/lectures/reading/b1-r13"
+    },
+    {
+      "unit": 4,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r13",
+      "contentId": "b1-r13",
+      "title": "Reading vocabulary: Un festival qui change la ville",
+      "path": "/vocabulary/b1-r13"
+    },
+    {
+      "unit": 4,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b1-grammar-b1-g10",
+      "contentId": "b1-g10",
+      "title": "Reported statements: dire que, affirmer que, annoncer que",
+      "path": "/lectures/grammar/b1-g10"
+    },
+    {
+      "unit": 4,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-general-u4-2",
+      "contentId": "b1-general-u4-2",
+      "title": "Culture and artistic expression",
+      "path": "/vocabulary/b1-general-u4-2"
+    },
+    {
+      "unit": 4,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r14",
+      "contentId": "b1-r14",
+      "title": "Faut-il toujours lire les avis ?",
+      "path": "/lectures/reading/b1-r14"
+    },
+    {
+      "unit": 4,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r14",
+      "contentId": "b1-r14",
+      "title": "Reading vocabulary: Faut-il toujours lire les avis ?",
+      "path": "/vocabulary/b1-r14"
+    },
+    {
+      "unit": 4,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b1-grammar-b1-g11",
+      "contentId": "b1-g11",
+      "title": "Building an opinion: cause, consequence and concession",
+      "path": "/lectures/grammar/b1-g11"
+    },
+    {
+      "unit": 4,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "b1-verb-convaincre",
+      "contentId": "b1-convaincre",
+      "title": "Conjugation and usage: convaincre",
+      "path": "/verbs/b1-convaincre/learn"
+    },
+    {
+      "unit": 4,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r15",
+      "contentId": "b1-r15",
+      "title": "Il faut que la culture soit ouverte",
+      "path": "/lectures/reading/b1-r15"
+    },
+    {
+      "unit": 4,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r15",
+      "contentId": "b1-r15",
+      "title": "Reading vocabulary: Il faut que la culture soit ouverte",
+      "path": "/vocabulary/b1-r15"
+    },
+    {
+      "unit": 4,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b1-grammar-b1-g12",
+      "contentId": "b1-g12",
+      "title": "Present subjunctive after necessity and wishes",
+      "path": "/lectures/grammar/b1-g12"
+    },
+    {
+      "unit": 4,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r16",
+      "contentId": "b1-r16",
+      "title": "Le livre qui a divisé notre groupe",
+      "path": "/lectures/reading/b1-r16"
+    },
+    {
+      "unit": 4,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r16",
+      "contentId": "b1-r16",
+      "title": "Reading vocabulary: Le livre qui a divisé notre groupe",
+      "path": "/vocabulary/b1-r16"
+    },
+    {
+      "unit": 4,
+      "module": "lectures",
+      "type": "phrases",
+      "id": "b1-phrases-b1-phrases-u4",
+      "contentId": "b1-phrases-u4",
+      "title": "Present an opinion, concede a point and cite another speaker fairly",
+      "path": "/lectures/phrases/b1-phrases-u4"
+    },
+    {
+      "unit": 4,
+      "module": "exams",
+      "type": "exams",
+      "id": "fr-b1-exam-4",
+      "contentId": "b1-exam-4",
+      "title": "B1 Unit 4 exam",
+      "path": "/exams/4",
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "unit": 5,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-general-u5-1",
+      "contentId": "b1-general-u5-1",
+      "title": "Environment and climate",
+      "path": "/vocabulary/b1-general-u5-1"
+    },
+    {
+      "unit": 5,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r17",
+      "contentId": "b1-r17",
+      "title": "Si notre rue devenait plus verte",
+      "path": "/lectures/reading/b1-r17"
+    },
+    {
+      "unit": 5,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r17",
+      "contentId": "b1-r17",
+      "title": "Reading vocabulary: Si notre rue devenait plus verte",
+      "path": "/vocabulary/b1-r17"
+    },
+    {
+      "unit": 5,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b1-grammar-b1-g13",
+      "contentId": "b1-g13",
+      "title": "Hypothetical situations: si + imperfect, conditional present",
+      "path": "/lectures/grammar/b1-g13"
+    },
+    {
+      "unit": 5,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-general-u5-2",
+      "contentId": "b1-general-u5-2",
+      "title": "Collective action",
+      "path": "/vocabulary/b1-general-u5-2"
+    },
+    {
+      "unit": 5,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r18",
+      "contentId": "b1-r18",
+      "title": "Les vélos seront réparés ici",
+      "path": "/lectures/reading/b1-r18"
+    },
+    {
+      "unit": 5,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r18",
+      "contentId": "b1-r18",
+      "title": "Reading vocabulary: Les vélos seront réparés ici",
+      "path": "/vocabulary/b1-r18"
+    },
+    {
+      "unit": 5,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b1-grammar-b1-g14",
+      "contentId": "b1-g14",
+      "title": "Passive voice with être and past participle",
+      "path": "/lectures/grammar/b1-g14"
+    },
+    {
+      "unit": 5,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "b1-verb-tenir",
+      "contentId": "b1-tenir",
+      "title": "Conjugation and usage: tenir",
+      "path": "/verbs/b1-tenir/learn"
+    },
+    {
+      "unit": 5,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r19",
+      "contentId": "b1-r19",
+      "title": "Pour que chacun puisse participer",
+      "path": "/lectures/reading/b1-r19"
+    },
+    {
+      "unit": 5,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r19",
+      "contentId": "b1-r19",
+      "title": "Reading vocabulary: Pour que chacun puisse participer",
+      "path": "/vocabulary/b1-r19"
+    },
+    {
+      "unit": 5,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b1-grammar-b1-g15",
+      "contentId": "b1-g15",
+      "title": "Expressing purpose: pour que + subjunctive",
+      "path": "/lectures/grammar/b1-g15"
+    },
+    {
+      "unit": 5,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r20",
+      "contentId": "b1-r20",
+      "title": "Bilan d’un jardin partagé",
+      "path": "/lectures/reading/b1-r20"
+    },
+    {
+      "unit": 5,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r20",
+      "contentId": "b1-r20",
+      "title": "Reading vocabulary: Bilan d’un jardin partagé",
+      "path": "/vocabulary/b1-r20"
+    },
+    {
+      "unit": 5,
+      "module": "lectures",
+      "type": "phrases",
+      "id": "b1-phrases-b1-phrases-u5",
+      "contentId": "b1-phrases-u5",
+      "title": "Propose a community project and negotiate realistic compromises",
+      "path": "/lectures/phrases/b1-phrases-u5"
+    },
+    {
+      "unit": 5,
+      "module": "exams",
+      "type": "exams",
+      "id": "fr-b1-exam-5",
+      "contentId": "b1-exam-5",
+      "title": "B1 Unit 5 exam",
+      "path": "/exams/5",
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "unit": 6,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-general-u6-1",
+      "contentId": "b1-general-u6-1",
+      "title": "Intercultural communication",
+      "path": "/vocabulary/b1-general-u6-1"
+    },
+    {
+      "unit": 6,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r21",
+      "contentId": "b1-r21",
+      "title": "Depuis six mois à Lausanne",
+      "path": "/lectures/reading/b1-r21"
+    },
+    {
+      "unit": 6,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r21",
+      "contentId": "b1-r21",
+      "title": "Reading vocabulary: Depuis six mois à Lausanne",
+      "path": "/vocabulary/b1-r21"
+    },
+    {
+      "unit": 6,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b1-grammar-b1-g16",
+      "contentId": "b1-g16",
+      "title": "Duration in time: depuis, pendant, il y a, ça fait… que",
+      "path": "/lectures/grammar/b1-g16"
+    },
+    {
+      "unit": 6,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-general-u6-2",
+      "contentId": "b1-general-u6-2",
+      "title": "Travel and mobility",
+      "path": "/vocabulary/b1-general-u6-2"
+    },
+    {
+      "unit": 6,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r22",
+      "contentId": "b1-r22",
+      "title": "Après avoir raté la correspondance",
+      "path": "/lectures/reading/b1-r22"
+    },
+    {
+      "unit": 6,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r22",
+      "contentId": "b1-r22",
+      "title": "Reading vocabulary: Après avoir raté la correspondance",
+      "path": "/vocabulary/b1-r22"
+    },
+    {
+      "unit": 6,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b1-grammar-b1-g17",
+      "contentId": "b1-g17",
+      "title": "Before and after: avant de, après avoir/être + participle",
+      "path": "/lectures/grammar/b1-g17"
+    },
+    {
+      "unit": 6,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-general-u6-3",
+      "contentId": "b1-general-u6-3",
+      "title": "Accommodation and events",
+      "path": "/vocabulary/b1-general-u6-3"
+    },
+    {
+      "unit": 6,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "b1-verb-envoyer",
+      "contentId": "b1-envoyer",
+      "title": "Conjugation and usage: envoyer",
+      "path": "/verbs/b1-envoyer/learn"
+    },
+    {
+      "unit": 6,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r23",
+      "contentId": "b1-r23",
+      "title": "Je le lui ai expliqué",
+      "path": "/lectures/reading/b1-r23"
+    },
+    {
+      "unit": 6,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r23",
+      "contentId": "b1-r23",
+      "title": "Reading vocabulary: Je le lui ai expliqué",
+      "path": "/vocabulary/b1-r23"
+    },
+    {
+      "unit": 6,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b1-grammar-b1-g18",
+      "contentId": "b1-g18",
+      "title": "Order of two object pronouns",
+      "path": "/lectures/grammar/b1-g18"
+    },
+    {
+      "unit": 6,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r24",
+      "contentId": "b1-r24",
+      "title": "Carnet d’un séjour linguistique",
+      "path": "/lectures/reading/b1-r24"
+    },
+    {
+      "unit": 6,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r24",
+      "contentId": "b1-r24",
+      "title": "Reading vocabulary: Carnet d’un séjour linguistique",
+      "path": "/vocabulary/b1-r24"
+    },
+    {
+      "unit": 6,
+      "module": "lectures",
+      "type": "phrases",
+      "id": "b1-phrases-b1-phrases-u6",
+      "contentId": "b1-phrases-u6",
+      "title": "Clarify cultural differences, avoid generalisations and request a reformulation",
+      "path": "/lectures/phrases/b1-phrases-u6"
+    },
+    {
+      "unit": 6,
+      "module": "exams",
+      "type": "exams",
+      "id": "fr-b1-exam-6",
+      "contentId": "b1-exam-6",
+      "title": "B1 Unit 6 exam",
+      "path": "/exams/6",
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "unit": 7,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-general-u7-1",
+      "contentId": "b1-general-u7-1",
+      "title": "Discussion and decision-making",
+      "path": "/vocabulary/b1-general-u7-1"
+    },
+    {
+      "unit": 7,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r25",
+      "contentId": "b1-r25",
+      "title": "Ce que j’aurais changé",
+      "path": "/lectures/reading/b1-r25"
+    },
+    {
+      "unit": 7,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r25",
+      "contentId": "b1-r25",
+      "title": "Reading vocabulary: Ce que j’aurais changé",
+      "path": "/vocabulary/b1-r25"
+    },
+    {
+      "unit": 7,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b1-grammar-b1-g19",
+      "contentId": "b1-g19",
+      "title": "Conditional past to imagine a different outcome",
+      "path": "/lectures/grammar/b1-g19"
+    },
+    {
+      "unit": 7,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-general-u7-2",
+      "contentId": "b1-general-u7-2",
+      "title": "Reasoning and evaluation",
+      "path": "/vocabulary/b1-general-u7-2"
+    },
+    {
+      "unit": 7,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r26",
+      "contentId": "b1-r26",
+      "title": "La proposition de chacun",
+      "path": "/lectures/reading/b1-r26"
+    },
+    {
+      "unit": 7,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r26",
+      "contentId": "b1-r26",
+      "title": "Reading vocabulary: La proposition de chacun",
+      "path": "/vocabulary/b1-r26"
+    },
+    {
+      "unit": 7,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b1-grammar-b1-g20",
+      "contentId": "b1-g20",
+      "title": "Subjunctive after requests and judgement",
+      "path": "/lectures/grammar/b1-g20"
+    },
+    {
+      "unit": 7,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "b1-verb-devenir",
+      "contentId": "b1-devenir",
+      "title": "Conjugation and usage: devenir",
+      "path": "/verbs/b1-devenir/learn"
+    },
+    {
+      "unit": 7,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "b1-verb-conduire",
+      "contentId": "b1-conduire",
+      "title": "Conjugation and usage: conduire",
+      "path": "/verbs/b1-conduire/learn"
+    },
+    {
+      "unit": 7,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r27",
+      "contentId": "b1-r27",
+      "title": "Ce n’est qu’un début",
+      "path": "/lectures/reading/b1-r27"
+    },
+    {
+      "unit": 7,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r27",
+      "contentId": "b1-r27",
+      "title": "Reading vocabulary: Ce n’est qu’un début",
+      "path": "/vocabulary/b1-r27"
+    },
+    {
+      "unit": 7,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b1-grammar-b1-g21",
+      "contentId": "b1-g21",
+      "title": "Restriction ne…que and argumentative synthesis",
+      "path": "/lectures/grammar/b1-g21"
+    },
+    {
+      "unit": 7,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b1-reading-b1-r28",
+      "contentId": "b1-r28",
+      "title": "Trois voix sur un même projet",
+      "path": "/lectures/reading/b1-r28"
+    },
+    {
+      "unit": 7,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b1-vocab-b1-r28",
+      "contentId": "b1-r28",
+      "title": "Reading vocabulary: Trois voix sur un même projet",
+      "path": "/vocabulary/b1-r28"
+    },
+    {
+      "unit": 7,
+      "module": "lectures",
+      "type": "phrases",
+      "id": "b1-phrases-b1-phrases-u7",
+      "contentId": "b1-phrases-u7",
+      "title": "Structure a balanced argument, disagree politely and summarise points of agreement",
+      "path": "/lectures/phrases/b1-phrases-u7"
+    },
+    {
+      "unit": 7,
+      "module": "exams",
+      "type": "exams",
+      "id": "fr-b1-exam-7",
+      "contentId": "b1-exam-7",
+      "title": "B1 Unit 7 exam",
+      "path": "/exams/7",
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "unit": 8,
+      "module": "exams",
+      "type": "exams",
+      "id": "fr-b1-exam-final",
+      "contentId": "b1-exam-final",
+      "title": "B1 final exam",
+      "path": "/exams/final",
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    }
+  ]
 };

@@ -1,95 +1,375 @@
 import type { PhraseCategory } from '../../../types/lectures/phrases';
 
 export const phrasesB1: PhraseCategory[] = [
-    {
-        level: "B1", unit: 1, id: "b1-expliquer-un-choix-de-vie", title: "Expliquer un choix de vie", titleFR: "Expliquer un choix de vie", description: "Functional expressions for expliquer un choix de vie", descriptionFR: "Expressions pour expliquer un choix de vie", icon: "💬", color: "#7C3AED",
-        phrases: [
-            { id: 1, french: "J'ai décidé de changer de ville.", english: "I decided to move cities" },
-            { id: 2, french: "Au début, ce n'était pas facile.", english: "At first it was not easy" },
-            { id: 3, french: "Je me suis rendu compte que...", english: "I realized that..." },
-            { id: 4, french: "Si c'était à refaire, je...", english: "If I had to do it again, I would..." },
-            { id: 5, french: "J'avais déjà réfléchi à cette possibilité.", english: "I had already considered this possibility" },
-            { id: 6, french: "Ce changement m'a permis de...", english: "This change allowed me to..." },
-            { id: 7, french: "Ce qui me plaît, c'est...", english: "What I like is..." },
-            { id: 8, french: "Je ne regrette pas ma décision.", english: "I do not regret my decision" },
-        ],
-    },
-    {
-        level: "B1", unit: 2, id: "b1-gerer-les-relations-et-les-malentendus", title: "Gérer les relations et les malentendus", titleFR: "Gérer les relations et les malentendus", description: "Functional expressions for gérer les relations et les malentendus", descriptionFR: "Expressions pour gérer les relations et les malentendus", icon: "💬", color: "#7C3AED",
-        phrases: [
-            { id: 1, french: "Je crois qu'il y a un malentendu.", english: "I think there is a misunderstanding" },
-            { id: 2, french: "Ce n'était pas mon intention.", english: "That was not my intention" },
-            { id: 3, french: "Pourrais-tu m'expliquer ce qui s'est passé ?", english: "Could you explain what happened?" },
-            { id: 4, french: "Je comprends ton point de vue.", english: "I understand your point of view" },
-            { id: 5, french: "Nous pourrions trouver un compromis.", english: "We could find a compromise" },
-            { id: 6, french: "Je suis désolé de t'avoir blessé.", english: "I am sorry I hurt you" },
-            { id: 7, french: "La prochaine fois, prévenons-nous plus tôt.", english: "Next time let us notify each other sooner" },
-            { id: 8, french: "Je te remercie de ton aide.", english: "Thank you for your help" },
-        ],
-    },
-    {
-        level: "B1", unit: 3, id: "b1-presenter-son-experience-professionnelle", title: "Présenter son expérience professionnelle", titleFR: "Présenter son expérience professionnelle", description: "Functional expressions for présenter son expérience professionnelle", descriptionFR: "Expressions pour présenter son expérience professionnelle", icon: "💬", color: "#7C3AED",
-        phrases: [
-            { id: 1, french: "J'ai effectué un stage dans...", english: "I completed an internship at..." },
-            { id: 2, french: "Mes principales missions étaient...", english: "My main tasks were..." },
-            { id: 3, french: "Cette expérience m'a appris à...", english: "This experience taught me to..." },
-            { id: 4, french: "Je souhaiterais développer mes compétences.", english: "I would like to develop my skills" },
-            { id: 5, french: "Serait-il possible de prendre rendez-vous ?", english: "Would it be possible to make an appointment?" },
-            { id: 6, french: "Je suis disponible à partir de lundi.", english: "I am available from Monday" },
-            { id: 7, french: "Je pense correspondre au poste.", english: "I think I am a match for the role" },
-            { id: 8, french: "Merci d'avoir étudié ma candidature.", english: "Thank you for considering my application" },
-        ],
-    },
-    {
-        level: "B1", unit: 4, id: "b1-faire-face-a-un-imprevu-en-voyage", title: "Faire face à un imprévu en voyage", titleFR: "Faire face à un imprévu en voyage", description: "Functional expressions for faire face à un imprévu en voyage", descriptionFR: "Expressions pour faire face à un imprévu en voyage", icon: "💬", color: "#7C3AED",
-        phrases: [
-            { id: 1, french: "J'ai manqué ma correspondance.", english: "I missed my connection" },
-            { id: 2, french: "Le train a été annulé.", english: "The train was cancelled" },
-            { id: 3, french: "Mon billet est-il toujours valable ?", english: "Is my ticket still valid?" },
-            { id: 4, french: "Pourriez-vous m'indiquer une solution ?", english: "Could you suggest a solution?" },
-            { id: 5, french: "Je vais arriver plus tard que prévu.", english: "I will arrive later than planned" },
-            { id: 6, french: "Il faut que je prévienne mes amis.", english: "I must inform my friends" },
-            { id: 7, french: "Y a-t-il des frais supplémentaires ?", english: "Are there additional fees?" },
-            { id: 8, french: "Merci de m'avoir renseigné.", english: "Thank you for giving me the information" },
-        ],
-    },
-    {
-        level: "B1", unit: 5, id: "b1-verifier-et-partager-une-information", title: "Vérifier et partager une information", titleFR: "Vérifier et partager une information", description: "Functional expressions for vérifier et partager une information", descriptionFR: "Expressions pour vérifier et partager une information", icon: "💬", color: "#7C3AED",
-        phrases: [
-            { id: 1, french: "D'où vient cette information ?", english: "Where does this information come from?" },
-            { id: 2, french: "As-tu vérifié la source ?", english: "Did you verify the source?" },
-            { id: 3, french: "Je préfère attendre une confirmation.", english: "I prefer to wait for confirmation" },
-            { id: 4, french: "Cette annonce me paraît suspecte.", english: "This announcement seems suspicious" },
-            { id: 5, french: "Il ne faut pas partager ses données personnelles.", english: "You must not share personal data" },
-            { id: 6, french: "Selon l'article, ...", english: "According to the article, ..." },
-            { id: 7, french: "Je ne suis pas certain que ce soit vrai.", english: "I am not certain this is true" },
-            { id: 8, french: "On devrait comparer plusieurs sources.", english: "We should compare several sources" },
-        ],
-    },
-    {
-        level: "B1", unit: 6, id: "b1-proposer-des-gestes-plus-durables", title: "Proposer des gestes plus durables", titleFR: "Proposer des gestes plus durables", description: "Functional expressions for proposer des gestes plus durables", descriptionFR: "Expressions pour proposer des gestes plus durables", icon: "💬", color: "#7C3AED",
-        phrases: [
-            { id: 1, french: "Nous pourrions réparer cet appareil.", english: "We could repair this appliance" },
-            { id: 2, french: "Cela coûterait moins cher.", english: "That would cost less" },
-            { id: 3, french: "Si nous partagions les outils, nous économiserions.", english: "If we shared tools, we would save money" },
-            { id: 4, french: "Je fais attention à mon budget.", english: "I watch my budget" },
-            { id: 5, french: "Il vaut mieux éviter le gaspillage.", english: "It is better to avoid waste" },
-            { id: 6, french: "Ce produit vient d'une ferme locale.", english: "This product comes from a local farm" },
-            { id: 7, french: "Ce choix a des avantages et des limites.", english: "This choice has benefits and drawbacks" },
-            { id: 8, french: "À mon avis, il faut commencer progressivement.", english: "In my opinion, we should start gradually" },
-        ],
-    },
-    {
-        level: "B1", unit: 7, id: "b1-donner-et-justifier-son-opinion", title: "Donner et justifier son opinion", titleFR: "Donner et justifier son opinion", description: "Functional expressions for donner et justifier son opinion", descriptionFR: "Expressions pour donner et justifier son opinion", icon: "💬", color: "#7C3AED",
-        phrases: [
-            { id: 1, french: "À mon avis, cette idée est utile.", english: "In my view this idea is useful" },
-            { id: 2, french: "Je suis d'accord sur ce point.", english: "I agree on that point" },
-            { id: 3, french: "Je ne partage pas entièrement cet avis.", english: "I do not fully share that view" },
-            { id: 4, french: "D'abord, il faut examiner les besoins.", english: "First, we must examine the needs" },
-            { id: 5, french: "Par exemple, on pourrait...", english: "For example, we could..." },
-            { id: 6, french: "Cependant, le budget est limité.", english: "However, the budget is limited" },
-            { id: 7, french: "C'est pourquoi je propose de...", english: "That is why I propose to..." },
-            { id: 8, french: "Pour conclure, notre priorité devrait être...", english: "To conclude our priority should be..." },
-        ],
-    },
+  {
+    "level": "B1",
+    "unit": 1,
+    "id": "b1-phrases-u1",
+    "title": "Tell a story, react to unexpected news and ask for details",
+    "titleFR": "Raconter ce qui nous a marqués",
+    "description": "Functional interaction for intermediate B1 communication, including natural register and discourse markers.",
+    "descriptionFR": "Expressions utiles pour communiquer au niveau B1.",
+    "icon": "💬",
+    "color": "#0F766E",
+    "phrases": [
+      {
+        "id": 1,
+        "french": "Je vais vous raconter ce qui s’est passé.",
+        "english": "I am going to tell you what happened."
+      },
+      {
+        "id": 2,
+        "french": "Au départ, je pensais que…",
+        "english": "At first, I thought that…"
+      },
+      {
+        "id": 3,
+        "french": "Entre-temps, la situation avait changé.",
+        "english": "In the meantime, the situation had changed."
+      },
+      {
+        "id": 4,
+        "french": "Ce qui m’a le plus marqué, c’est…",
+        "english": "What struck me most was…"
+      },
+      {
+        "id": 5,
+        "french": "Je ne m’y attendais pas.",
+        "english": "I did not expect it."
+      },
+      {
+        "id": 6,
+        "french": "Comment as-tu réagi ?",
+        "english": "How did you react?"
+      },
+      {
+        "id": 7,
+        "french": "Avec du recul, je comprends mieux.",
+        "english": "With hindsight, I understand better."
+      },
+      {
+        "id": 8,
+        "french": "Pour finir, cette expérience m’a appris…",
+        "english": "In the end, this experience taught me…"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 2,
+    "id": "b1-phrases-u2",
+    "title": "Ask for clarification in a job interview and give constructive feedback",
+    "titleFR": "Études, travail et parcours",
+    "description": "Functional interaction for intermediate B1 communication, including natural register and discourse markers.",
+    "descriptionFR": "Expressions utiles pour communiquer au niveau B1.",
+    "icon": "💬",
+    "color": "#0F766E",
+    "phrases": [
+      {
+        "id": 1,
+        "french": "Pourriez-vous préciser les missions du poste ?",
+        "english": "Could you clarify the duties of the position?"
+      },
+      {
+        "id": 2,
+        "french": "J’ai acquis cette compétence en travaillant avec…",
+        "english": "I developed this skill by working with…"
+      },
+      {
+        "id": 3,
+        "french": "Je suis particulièrement motivé(e) par…",
+        "english": "I am especially motivated by…"
+      },
+      {
+        "id": 4,
+        "french": "Voici un exemple concret.",
+        "english": "Here is a concrete example."
+      },
+      {
+        "id": 5,
+        "french": "Qu’attendez-vous de la personne recrutée ?",
+        "english": "What do you expect of the person hired?"
+      },
+      {
+        "id": 6,
+        "french": "Si je comprends bien, il s’agit de…",
+        "english": "If I understand correctly, this involves…"
+      },
+      {
+        "id": 7,
+        "french": "Je souhaiterais améliorer…",
+        "english": "I would like to improve…"
+      },
+      {
+        "id": 8,
+        "french": "Merci pour cet échange.",
+        "english": "Thank you for this conversation."
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 3,
+    "id": "b1-phrases-u3",
+    "title": "Clarify a problem, make a polite complaint and reformulate a response",
+    "titleFR": "Services, santé et démarches",
+    "description": "Functional interaction for intermediate B1 communication, including natural register and discourse markers.",
+    "descriptionFR": "Expressions utiles pour communiquer au niveau B1.",
+    "icon": "💬",
+    "color": "#0F766E",
+    "phrases": [
+      {
+        "id": 1,
+        "french": "Je me permets de vous contacter au sujet de…",
+        "english": "I am contacting you regarding…"
+      },
+      {
+        "id": 2,
+        "french": "Pourriez-vous m’indiquer la marche à suivre ?",
+        "english": "Could you tell me what steps to take?"
+      },
+      {
+        "id": 3,
+        "french": "Je n’ai toujours pas reçu de réponse.",
+        "english": "I still have not received a reply."
+      },
+      {
+        "id": 4,
+        "french": "Si je comprends bien, je dois…",
+        "english": "If I understand correctly, I must…"
+      },
+      {
+        "id": 5,
+        "french": "J’aimerais trouver une solution.",
+        "english": "I would like to find a solution."
+      },
+      {
+        "id": 6,
+        "french": "Serait-il possible de modifier la date ?",
+        "english": "Would it be possible to change the date?"
+      },
+      {
+        "id": 7,
+        "french": "Je vous remercie par avance.",
+        "english": "Thank you in advance."
+      },
+      {
+        "id": 8,
+        "french": "Je reste à votre disposition.",
+        "english": "I remain available if needed."
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 4,
+    "id": "b1-phrases-u4",
+    "title": "Present an opinion, concede a point and cite another speaker fairly",
+    "titleFR": "Médias, culture et opinions",
+    "description": "Functional interaction for intermediate B1 communication, including natural register and discourse markers.",
+    "descriptionFR": "Expressions utiles pour communiquer au niveau B1.",
+    "icon": "💬",
+    "color": "#0F766E",
+    "phrases": [
+      {
+        "id": 1,
+        "french": "À mon avis, cette initiative est utile.",
+        "english": "In my view, this initiative is useful."
+      },
+      {
+        "id": 2,
+        "french": "Selon l’article, le projet…",
+        "english": "According to the article, the project…"
+      },
+      {
+        "id": 3,
+        "french": "Je partage en partie cet avis.",
+        "english": "I partly agree with this view."
+      },
+      {
+        "id": 4,
+        "french": "Je comprends cet argument, cependant…",
+        "english": "I understand this argument; however…"
+      },
+      {
+        "id": 5,
+        "french": "D’une part…, d’autre part…",
+        "english": "On the one hand…, on the other…"
+      },
+      {
+        "id": 6,
+        "french": "Ce qui me semble important, c’est…",
+        "english": "What seems important to me is…"
+      },
+      {
+        "id": 7,
+        "french": "L’auteur affirme que…",
+        "english": "The author states that…"
+      },
+      {
+        "id": 8,
+        "french": "Pour conclure, je dirais que…",
+        "english": "To conclude, I would say that…"
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 5,
+    "id": "b1-phrases-u5",
+    "title": "Propose a community project and negotiate realistic compromises",
+    "titleFR": "Environnement et vie collective",
+    "description": "Functional interaction for intermediate B1 communication, including natural register and discourse markers.",
+    "descriptionFR": "Expressions utiles pour communiquer au niveau B1.",
+    "icon": "💬",
+    "color": "#0F766E",
+    "phrases": [
+      {
+        "id": 1,
+        "french": "Si nous avions les moyens, nous pourrions…",
+        "english": "If we had the resources, we could…"
+      },
+      {
+        "id": 2,
+        "french": "Je propose de commencer par…",
+        "english": "I propose starting with…"
+      },
+      {
+        "id": 3,
+        "french": "Ce serait bénéfique pour…",
+        "english": "This would benefit…"
+      },
+      {
+        "id": 4,
+        "french": "Nous devons tenir compte de…",
+        "english": "We must take account of…"
+      },
+      {
+        "id": 5,
+        "french": "Il faudrait aussi prévoir…",
+        "english": "We should also plan for…"
+      },
+      {
+        "id": 6,
+        "french": "Je reconnais que cette solution a des limites.",
+        "english": "I recognise that this solution has limits."
+      },
+      {
+        "id": 7,
+        "french": "Pour que chacun puisse participer…",
+        "english": "So that everyone can take part…"
+      },
+      {
+        "id": 8,
+        "french": "Nous pourrions chercher un compromis.",
+        "english": "We could seek a compromise."
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 6,
+    "id": "b1-phrases-u6",
+    "title": "Clarify cultural differences, avoid generalisations and request a reformulation",
+    "titleFR": "Voyager et rencontrer d’autres cultures",
+    "description": "Functional interaction for intermediate B1 communication, including natural register and discourse markers.",
+    "descriptionFR": "Expressions utiles pour communiquer au niveau B1.",
+    "icon": "💬",
+    "color": "#0F766E",
+    "phrases": [
+      {
+        "id": 1,
+        "french": "Je ne connais pas bien cette habitude.",
+        "english": "I do not know this custom well."
+      },
+      {
+        "id": 2,
+        "french": "Est-ce que cela se fait partout ?",
+        "english": "Is this done everywhere?"
+      },
+      {
+        "id": 3,
+        "french": "Je préfère ne pas généraliser.",
+        "english": "I prefer not to generalise."
+      },
+      {
+        "id": 4,
+        "french": "Pourriez-vous reformuler ce point ?",
+        "english": "Could you rephrase that point?"
+      },
+      {
+        "id": 5,
+        "french": "Je l’ai vécu différemment.",
+        "english": "I experienced it differently."
+      },
+      {
+        "id": 6,
+        "french": "Dans mon expérience, cela dépend du contexte.",
+        "english": "In my experience, it depends on the context."
+      },
+      {
+        "id": 7,
+        "french": "C’est une différence intéressante, pas forcément un problème.",
+        "english": "This is an interesting difference, not necessarily a problem."
+      },
+      {
+        "id": 8,
+        "french": "Merci de m’avoir expliqué cela.",
+        "english": "Thank you for explaining that to me."
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 7,
+    "id": "b1-phrases-u7",
+    "title": "Structure a balanced argument, disagree politely and summarise points of agreement",
+    "titleFR": "Débattre, décider et aller plus loin",
+    "description": "Functional interaction for intermediate B1 communication, including natural register and discourse markers.",
+    "descriptionFR": "Expressions utiles pour communiquer au niveau B1.",
+    "icon": "💬",
+    "color": "#0F766E",
+    "phrases": [
+      {
+        "id": 1,
+        "french": "Je voudrais défendre cette proposition.",
+        "english": "I would like to defend this proposal."
+      },
+      {
+        "id": 2,
+        "french": "Le principal avantage serait…",
+        "english": "The main benefit would be…"
+      },
+      {
+        "id": 3,
+        "french": "Il faut également considérer…",
+        "english": "We also need to consider…"
+      },
+      {
+        "id": 4,
+        "french": "Je reconnais ce problème, néanmoins…",
+        "english": "I recognise this problem, nevertheless…"
+      },
+      {
+        "id": 5,
+        "french": "Si nous avions prévu cela, nous aurions…",
+        "english": "If we had planned for that, we would have…"
+      },
+      {
+        "id": 6,
+        "french": "Pourriez-vous expliquer votre objection ?",
+        "english": "Could you explain your objection?"
+      },
+      {
+        "id": 7,
+        "french": "Nous sommes d’accord sur un point essentiel.",
+        "english": "We agree on one essential point."
+      },
+      {
+        "id": 8,
+        "french": "En somme, nous pourrions…",
+        "english": "In short, we could…"
+      }
+    ]
+  }
 ];
