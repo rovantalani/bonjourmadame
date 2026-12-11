@@ -219,3 +219,24 @@ test('French B1 serves verb usage notes and partner practice through the existin
     assert.equal(final.questions.length, 42);
     assert.ok(final.productivePractice.speaking.partnerPrompt);
 });
+
+test('French B2 verb lessons and exam practice resolve through the live content API', async () => {
+    const prefix = '/api/learning/fr';
+    const course = await get(`${prefix}/courses/b2`);
+    const steps = course.steps.filter(step => step.type === 'verbs');
+    assert.equal(steps.length, 9);
+    for (const step of steps) {
+        assert.equal(step.path, `/verbs/${step.contentId}/learn`);
+        const verb = await get(`${prefix}/verbs/conjugation/${step.contentId}`);
+        assert.equal(verb.level, 'B2');
+        assert.equal(verb.rows.length, 6);
+        assert.equal(verb.usageNotes.length, 2);
+    }
+    const exiger = await get(`${prefix}/verbs/conjugation/b2-exiger`);
+    assert.equal(exiger.rows[3].present, 'exigeons');
+    assert.equal(exiger.rows[0].sujet, 'j’');
+    const final = await get(`${prefix}/exams/b2/final`);
+    assert.equal(final.progressVersion, 2);
+    assert.equal(final.questions.length, 42);
+    assert.ok(final.productivePractice.speaking.partnerPrompt);
+});

@@ -1,200 +1,395 @@
 import type { ReadingPassage } from '../../../types/lectures/reading';
 
 export const readingB2: ReadingPassage[] = [
-    {
-        level: 'B2', unit: 1, moduleId: "b2-la-diversite-dans-lespace-public", title: "La diversité dans l’espace public", source: "Texte original — niveau B2",
-        paragraphs: [
-            "Dans plusieurs villes, des associations plaident pour que les espaces publics reflètent davantage la diversité de leurs habitants. Elles évoquent notamment la signalétique, les événements culturels et l'accès aux équipements pour les personnes en situation de handicap. À leurs yeux, l'égalité ne consiste pas seulement à offrir les mêmes services, mais aussi à identifier les obstacles qui empêchent certains groupes d'en profiter.",
-            "Des élus soulignent cependant que chaque aménagement représente un coût et qu'il faut déterminer les priorités de façon transparente. Un débat public a donc été organisé pour recueillir les propositions des habitants. Plutôt que d'opposer inclusion et contraintes budgétaires, la ville souhaite évaluer les mesures selon leur utilité réelle et leur faisabilité.",
-        ],
-    },
-    {
-        level: 'B2', unit: 1, moduleId: "b2-habiter-ensemble-sans-se-ressembler", title: "Habiter ensemble sans se ressembler", source: "Texte original — niveau B2",
-        paragraphs: [
-            "Dans une résidence intergénérationnelle, étudiants et retraités partagent certains espaces, tout en disposant de logements indépendants. Le projet repose sur une idée simple : favoriser des rencontres qui ne se produiraient pas spontanément. Des activités sont proposées, sans jamais devenir obligatoires.",
-            "Pourtant, l'expérience montre que la proximité géographique ne suffit pas à créer du lien. Des tensions surgissent autour du bruit, des horaires ou de l'usage des pièces communes. Les responsables privilégient alors la médiation : chaque partie expose ses besoins avant de rechercher un compromis. Cette méthode demande du temps, mais elle évite de réduire les désaccords à une opposition caricaturale entre générations.",
-        ],
-    },
-    {
-        level: 'B2', unit: 1, moduleId: "b2-la-ville-et-ses-frontieres-invisibles", title: "La ville et ses frontières invisibles", source: "Texte original — niveau B2",
-        paragraphs: [
-            "La carte d'une agglomération donne l'impression que tous ses quartiers appartiennent au même ensemble. Pourtant, les différences de revenus, d'accès aux transports et de qualité des espaces verts peuvent produire de véritables frontières sociales. Les habitants n'en ont pas forcément conscience tant que leurs trajets quotidiens restent limités à quelques lieux.",
-            "Une enquête menée par des étudiants révèle que certaines familles renoncent à des activités culturelles en raison de la durée du déplacement, plutôt qu'à cause du prix d'entrée. L'étude invite ainsi les décideurs à regarder au-delà des chiffres de fréquentation. Pour comprendre les inégalités, il faut aussi mesurer le temps nécessaire pour accéder aux services.",
-        ],
-    },
-    {
-        level: 'B2', unit: 1, moduleId: "b2-le-sentiment-dappartenance", title: "Le sentiment d’appartenance", source: "Texte original — niveau B2",
-        paragraphs: [
-            "Une personne peut se sentir attachée à plusieurs lieux sans considérer ces appartenances comme contradictoires. C'est ce qu'illustre le parcours de Nadia, née au Maroc, élevée à Toulouse et installée depuis dix ans en Belgique. Elle parle de ces trois espaces comme de références qui se complètent plutôt que comme des identités concurrentes.",
-            "Le débat public demande souvent aux citoyens de choisir une seule définition d'eux-mêmes. Or les expériences personnelles montrent que l'identité évolue en fonction des rencontres, des langues et des étapes de la vie. Reconnaître cette complexité ne signifie pas supprimer les différences ; cela consiste à éviter qu'elles deviennent des catégories rigides dans lesquelles chacun serait enfermé.",
-        ],
-    },
-    {
-        level: 'B2', unit: 2, moduleId: "b2-la-semaine-de-quatre-jours-en-debat", title: "La semaine de quatre jours en débat", source: "Texte original — niveau B2",
-        paragraphs: [
-            "Une entreprise de conseil expérimente une semaine de quatre jours sans réduction de salaire. La direction espère attirer des candidats et limiter l'épuisement des équipes. Pour maintenir le service client, les salariés ne prennent toutefois pas tous leur jour de repos au même moment.",
-            "Les premiers résultats semblent encourageants : plusieurs employés déclarent mieux se concentrer et consacrer davantage de temps à leur famille. Néanmoins, certains responsables craignent une intensification du travail sur les journées restantes. Avant de généraliser la mesure, l'entreprise prévoit d'examiner non seulement la productivité, mais aussi les absences, la qualité du service et le ressenti des équipes.",
-        ],
-    },
-    {
-        level: 'B2', unit: 2, moduleId: "b2-lintelligence-artificielle-au-bureau", title: "L’intelligence artificielle au bureau", source: "Texte original — niveau B2",
-        paragraphs: [
-            "Les outils d'intelligence artificielle permettent de rédiger des comptes rendus, de résumer des documents et de classer des informations. Dans une agence de communication, leur adoption a libéré du temps pour certaines tâches créatives. Mais elle a également soulevé des questions concernant la confidentialité des données et la vérification des résultats.",
-            "Le directeur refuse de présenter la technologie comme une solution automatique à tous les problèmes. Chaque document généré doit être relu par une personne responsable, et les salariés sont formés à repérer les erreurs plausibles. L'entreprise considère désormais que la compétence principale ne consiste pas à produire plus rapidement du texte, mais à savoir juger sa pertinence.",
-        ],
-    },
-    {
-        level: 'B2', unit: 2, moduleId: "b2-former-sans-exclure", title: "Former sans exclure", source: "Texte original — niveau B2",
-        paragraphs: [
-            "Lorsque les logiciels changent, les entreprises doivent former leurs équipes. Or une formation identique pour tous peut renforcer les écarts entre salariés expérimentés et débutants. Certains ont besoin d'exercices de base, tandis que d'autres souhaitent explorer les fonctionnalités avancées.",
-            "Une entreprise industrielle a choisi de proposer un diagnostic initial suivi de parcours différenciés. Les employés peuvent ensuite travailler en binômes et demander un accompagnement individuel. La direction souligne que ce dispositif coûte davantage qu'une présentation unique, mais elle estime que la formation n'a de sens que si chacun peut réellement mettre les nouvelles connaissances en pratique.",
-        ],
-    },
-    {
-        level: 'B2', unit: 2, moduleId: "b2-quand-le-metier-evolue-plus-vite-que-le-diplome", title: "Quand le métier évolue plus vite que le diplôme", source: "Texte original — niveau B2",
-        paragraphs: [
-            "Dans certains secteurs, les techniques se renouvellent si vite qu'un diplôme obtenu dix ans auparavant ne garantit plus la maîtrise des outils actuels. Pour autant, les compétences acquises au fil de l'expérience ne deviennent pas inutiles. Un réparateur d'équipements électroniques explique que son sens du diagnostic reste précieux, même lorsqu'il doit apprendre à intervenir sur de nouveaux appareils.",
-            "Ce constat relance le débat sur la formation continue. Faut-il multiplier les certificats courts ou renforcer les apprentissages de longue durée ? Les spécialistes consultés soulignent que les deux approches peuvent se compléter, à condition de reconnaître également les compétences développées en dehors des salles de classe.",
-        ],
-    },
-    {
-        level: 'B2', unit: 3, moduleId: "b2-limage-qui-change-le-sens-dun-article", title: "L’image qui change le sens d’un article", source: "Texte original — niveau B2",
-        paragraphs: [
-            "Un même article peut susciter des réactions différentes selon la photographie qui l'accompagne. Une étude menée en classe a montré que les lecteurs jugeaient une manifestation plus inquiétante lorsque l'image choisie représentait une altercation plutôt qu'une foule calme, alors que le texte restait strictement identique.",
-            "Les élèves ont ensuite comparé les légendes et les cadrages de plusieurs journaux. Ils ont constaté qu'une photographie n'est pas forcément fausse pour orienter l'interprétation. Choisir un instant, un angle ou un détail revient déjà à privilégier certains aspects de la réalité. L'exercice ne visait pas à discréditer les médias, mais à apprendre à distinguer document et mise en scène éditoriale.",
-        ],
-    },
-    {
-        level: 'B2', unit: 3, moduleId: "b2-les-limites-dun-chiffre-spectaculaire", title: "Les limites d’un chiffre spectaculaire", source: "Texte original — niveau B2",
-        paragraphs: [
-            "Une entreprise annonce que « 90 % des clients sont satisfaits » de son nouveau service. Le chiffre paraît impressionnant, mais il soulève plusieurs questions. Combien de personnes ont répondu ? Les clients interrogés ont-ils été choisis au hasard ? Le questionnaire permettait-il d'exprimer un avis mitigé ?",
-            "Un journaliste a demandé la méthode utilisée et découvert que l'enquête reposait sur les réponses d'un petit groupe de volontaires. Il n'a pas conclu que le service était mauvais. En revanche, il a expliqué pourquoi ce pourcentage ne permettait pas de décrire avec certitude l'opinion de l'ensemble des utilisateurs. Présenter la méthode, c'est donner au lecteur les moyens de juger l'information.",
-        ],
-    },
-    {
-        level: 'B2', unit: 3, moduleId: "b2-le-debat-public-a-lere-des-plateformes", title: "Le débat public à l’ère des plateformes", source: "Texte original — niveau B2",
-        paragraphs: [
-            "Les plateformes numériques facilitent l'accès à des opinions variées, mais leurs systèmes de recommandation peuvent aussi enfermer les utilisateurs dans des sujets qui confirment leurs préférences. Il serait pourtant simpliste d'affirmer que les algorithmes décident seuls de nos convictions : chacun choisit également les contenus auxquels il accorde son attention.",
-            "Des chercheurs proposent de développer des outils permettant de comprendre pourquoi certaines publications apparaissent. D'autres insistent sur l'éducation aux médias, estimant qu'une interface transparente ne suffit pas sans esprit critique. Les deux démarches partagent un objectif : rendre les citoyens moins dépendants des choix invisibles qui structurent leur expérience de l'information.",
-        ],
-    },
-    {
-        level: 'B2', unit: 3, moduleId: "b2-entendre-toutes-les-voix", title: "Entendre toutes les voix", source: "Texte original — niveau B2",
-        paragraphs: [
-            "Dans une émission consacrée au logement, les invités représentaient surtout des propriétaires et des spécialistes du marché. Une association de locataires a regretté que ceux qui rencontrent les difficultés quotidiennes soient si peu entendus. La rédaction a alors consacré un second programme aux témoignages de familles et de travailleurs sociaux.",
-            "Cette modification a enrichi le débat sans résoudre toutes les questions. Elle rappelle qu'un sujet peut être présenté avec des données exactes tout en laissant de côté certaines expériences. L'équilibre journalistique ne consiste donc pas seulement à opposer deux opinions, mais à se demander qui a la possibilité de décrire la réalité et quelles perspectives demeurent absentes.",
-        ],
-    },
-    {
-        level: 'B2', unit: 4, moduleId: "b2-des-arbres-contre-la-chaleur", title: "Des arbres contre la chaleur", source: "Texte original — niveau B2",
-        paragraphs: [
-            "À la suite d'étés particulièrement chauds, une ville a entrepris de planter des arbres dans plusieurs rues. Les habitants accueillent favorablement ce projet, mais certains commerçants s'inquiètent de la suppression temporaire de places de stationnement pendant les travaux.",
-            "Les urbanistes expliquent que l'ombre des arbres peut atténuer la chaleur ressentie, à condition de choisir des espèces adaptées au climat et de prévoir suffisamment d'eau pendant les premières années. La municipalité propose donc un calendrier progressif et des réunions par quartier. Le projet illustre la difficulté de concilier une amélioration environnementale de long terme avec des contraintes immédiates pour les riverains.",
-        ],
-    },
-    {
-        level: 'B2', unit: 4, moduleId: "b2-peut-on-vraiment-voyager-responsable", title: "Peut-on vraiment voyager responsable ?", source: "Texte original — niveau B2",
-        paragraphs: [
-            "Les offres de tourisme « responsable » se multiplient, mais l'expression recouvre des pratiques très diverses. Certains voyagistes réduisent les distances parcourues, d'autres financent des projets locaux, tandis que d'autres encore se contentent d'un argument publicitaire. Le consommateur dispose donc d'informations difficiles à comparer.",
-            "Une association recommande de vérifier la rémunération des salariés, les conséquences des activités sur les habitants et la transparence des engagements annoncés. Elle reconnaît aussi qu'aucun voyage n'est totalement dépourvu d'impact. Plutôt que de promettre une expérience parfaite, elle invite les voyageurs à faire des choix cohérents avec leurs contraintes et à examiner les preuves fournies par les organisateurs.",
-        ],
-    },
-    {
-        level: 'B2', unit: 4, moduleId: "b2-les-habitudes-alimentaires-en-transition", title: "Les habitudes alimentaires en transition", source: "Texte original — niveau B2",
-        paragraphs: [
-            "Une cantine universitaire propose désormais plusieurs repas végétariens chaque semaine. L'équipe de cuisine souhaite réduire son empreinte environnementale sans imposer un régime particulier. Elle a donc organisé des dégustations et demandé aux étudiants de préciser leurs attentes.",
-            "Certains apprécient la variété nouvelle, tandis que d'autres regrettent la disparition de leurs plats habituels. La responsable rappelle que le changement ne dépend pas seulement du contenu des assiettes : le prix, le goût et la disponibilité des produits comptent aussi. Une évaluation sera réalisée à la fin du semestre. Le projet montre que les transformations durables exigent souvent une discussion concrète plutôt qu'un simple slogan.",
-        ],
-    },
-    {
-        level: 'B2', unit: 4, moduleId: "b2-la-seconde-vie-des-objets", title: "La seconde vie des objets", source: "Texte original — niveau B2",
-        paragraphs: [
-            "Les plateformes de seconde main présentent la revente d'objets comme une solution écologique. Pourtant, des chercheurs soulignent un phénomène paradoxal : l'argent récupéré grâce à une vente peut parfois servir à acheter davantage de produits neufs. Le bénéfice environnemental dépend donc aussi du comportement global des consommateurs.",
-            "Une ressourcerie locale tente de dépasser cette logique en proposant des réparations, des ateliers et des prêts d'outils. Son équipe considère que le meilleur déchet est souvent celui qu'on évite de produire. Sans condamner les achats d'occasion, elle encourage surtout à réfléchir au besoin réel avant toute nouvelle acquisition.",
-        ],
-    },
-    {
-        level: 'B2', unit: 5, moduleId: "b2-lecole-face-aux-nouvelles-evaluations", title: "L’école face aux nouvelles évaluations", source: "Texte original — niveau B2",
-        paragraphs: [
-            "Dans un lycée, certains enseignants expérimentent des évaluations sans notes chiffrées. Ils espèrent que les élèves se concentreront davantage sur leurs progrès que sur leur classement. Les familles ont cependant demandé comment comparer les résultats et préparer les examens nationaux.",
-            "L'équipe pédagogique a décidé de conserver des bilans détaillés indiquant les compétences acquises et celles à renforcer. Elle affirme qu'une évaluation doit être compréhensible pour ceux qui la reçoivent, sans pour autant réduire les apprentissages à un seul chiffre. Après une année, une consultation permettra d'ajuster le dispositif selon les difficultés constatées et les retours des élèves.",
-        ],
-    },
-    {
-        level: 'B2', unit: 5, moduleId: "b2-les-bibliotheques-deviennent-des-lieux-de-creation", title: "Les bibliothèques deviennent des lieux de création", source: "Texte original — niveau B2",
-        paragraphs: [
-            "Une bibliothèque municipale a ouvert un espace équipé d'imprimantes 3D et de matériel audio. Le projet ne vise pas à remplacer la lecture, mais à élargir les usages du lieu. Des ateliers permettent aux habitants de fabriquer de petits objets, d'enregistrer des histoires ou de comprendre le fonctionnement d'outils numériques.",
-            "Certains lecteurs craignent une perte de calme et de concentration. La direction leur répond que les activités sont organisées dans des salles séparées. Elle souhaite surtout éviter que les nouvelles technologies ne restent réservées à ceux qui disposent d'un équipement coûteux chez eux. La bibliothèque devient ainsi un espace de création autant que d'accès au savoir.",
-        ],
-    },
-    {
-        level: 'B2', unit: 5, moduleId: "b2-faut-il-separer-lartiste-de-son-uvre", title: "Faut-il séparer l’artiste de son œuvre ?", source: "Texte original — niveau B2",
-        paragraphs: [
-            "Une exposition consacrée à un écrivain controversé a provoqué des réactions opposées. Pour certains visiteurs, présenter ses livres sans évoquer ses prises de position serait une forme d'effacement historique. D'autres estiment au contraire que sa présence dans un musée risque de lui donner une légitimité excessive.",
-            "Les commissaires ont choisi de contextualiser les œuvres en présentant des documents d'époque et des critiques contemporaines. Ils ne demandent pas au public d'adopter un jugement unique. Leur intention est de permettre une lecture informée, capable de reconnaître à la fois la portée artistique des textes et les problèmes qu'ils peuvent soulever.",
-        ],
-    },
-    {
-        level: 'B2', unit: 5, moduleId: "b2-creer-a-plusieurs-voix", title: "Créer à plusieurs voix", source: "Texte original — niveau B2",
-        paragraphs: [
-            "Un collectif de jeunes musiciens compose des spectacles avec des habitants qui n'ont jamais suivi de formation artistique. Les professionnels assurent la direction musicale, mais les participants choisissent les thèmes et proposent des textes inspirés de leur quotidien.",
-            "Le travail collectif peut ralentir la création, car les idées sont discutées avant d'être retenues. Toutefois, les organisateurs considèrent que cette étape fait partie du projet : l'objectif n'est pas seulement de produire un concert, mais de permettre à des personnes différentes de s'exprimer. Le résultat final est parfois moins prévisible qu'un spectacle traditionnel, mais il reflète davantage la diversité du groupe.",
-        ],
-    },
-    {
-        level: 'B2', unit: 6, moduleId: "b2-les-applications-de-sante-et-la-vie-privee", title: "Les applications de santé et la vie privée", source: "Texte original — niveau B2",
-        paragraphs: [
-            "Les applications de suivi de santé promettent d'aider chacun à mieux connaître son activité physique et ses habitudes de sommeil. Pour fonctionner, elles collectent souvent des informations très personnelles. Les utilisateurs savent-ils réellement à quoi ils consentent lorsqu'ils acceptent de longues conditions d'utilisation ?",
-            "Une association de consommateurs demande des explications plus claires sur la conservation des données et leur éventuel partage avec des partenaires commerciaux. Les concepteurs répondent que certaines informations sont nécessaires pour personnaliser les conseils. La question n'est donc pas simplement de choisir entre technologie et vie privée, mais de définir les limites d'une utilisation proportionnée et contrôlable.",
-        ],
-    },
-    {
-        level: 'B2', unit: 6, moduleId: "b2-un-debat-autour-du-depistage", title: "Un débat autour du dépistage", source: "Texte original — niveau B2",
-        paragraphs: [
-            "Une campagne de dépistage gratuit a été lancée dans plusieurs communes rurales. Les autorités sanitaires espèrent détecter certaines maladies plus tôt, mais elles doivent éviter de donner l'impression qu'un test constitue à lui seul un diagnostic définitif.",
-            "Des médecins expliquent donc aux participants la signification des résultats, les possibilités d'erreur et les démarches à suivre en cas de doute. Ils soulignent qu'une décision éclairée nécessite une information accessible, y compris pour les personnes peu habituées au vocabulaire médical. La réussite de la campagne ne dépend pas uniquement du nombre de tests réalisés, mais aussi de la qualité de l'accompagnement proposé.",
-        ],
-    },
-    {
-        level: 'B2', unit: 6, moduleId: "b2-la-recherche-et-ses-incertitudes", title: "La recherche et ses incertitudes", source: "Texte original — niveau B2",
-        paragraphs: [
-            "Lorsqu'une nouvelle étude scientifique paraît, les titres de presse annoncent parfois une découverte révolutionnaire. Pourtant, les chercheurs rappellent qu'un résultat isolé ne suffit pas à établir une conclusion solide. Il faut examiner la méthode, la taille de l'échantillon et les travaux publiés auparavant.",
-            "Une équipe universitaire a organisé des rencontres pour expliquer cette démarche au grand public. Les participants ont découvert qu'exprimer une incertitude ne signifie pas ignorer les faits, mais reconnaître les limites des connaissances disponibles. Selon les organisateurs, la confiance dans la science repose précisément sur cette capacité à corriger les résultats lorsque de nouvelles preuves apparaissent.",
-        ],
-    },
-    {
-        level: 'B2', unit: 6, moduleId: "b2-qui-decide-pour-les-technologies-medicales", title: "Qui décide pour les technologies médicales ?", source: "Texte original — niveau B2",
-        paragraphs: [
-            "Un hôpital souhaite expérimenter un logiciel aidant à repérer des anomalies sur certaines images médicales. Les médecins espèrent gagner du temps, mais ils refusent que les décisions soient prises sans contrôle humain. Des représentants des patients souhaitent également savoir comment le dispositif a été évalué.",
-            "Un comité réunissant soignants, spécialistes des données et usagers a donc été créé. Il devra examiner les erreurs possibles, les conditions de sécurité et les procédures permettant de contester un résultat. Cette démarche ne garantit pas l'absence de problème. Elle vise plutôt à rendre les responsabilités visibles avant que la technologie soit utilisée à grande échelle.",
-        ],
-    },
-    {
-        level: 'B2', unit: 7, moduleId: "b2-une-consultation-citoyenne-utile", title: "Une consultation citoyenne utile ?", source: "Texte original — niveau B2",
-        paragraphs: [
-            "Dans une ville moyenne, la municipalité a invité les habitants à proposer des projets financés par un budget participatif. Les idées ont été publiées en ligne, puis examinées par des agents chargés d'en vérifier le coût et la légalité. Enfin, un vote a permis de sélectionner plusieurs initiatives.",
-            "Certains participants saluent cette possibilité d'agir concrètement. D'autres regrettent que les projets les plus visibles sur les réseaux sociaux aient reçu davantage de soutien. Pour améliorer la prochaine édition, la ville prévoit des réunions dans différents quartiers et une présentation simplifiée des contraintes financières. L'enjeu est de rendre la participation accessible au-delà des citoyens déjà très engagés.",
-        ],
-    },
-    {
-        level: 'B2', unit: 7, moduleId: "b2-quand-un-debat-devient-conflictuel", title: "Quand un débat devient conflictuel", source: "Texte original — niveau B2",
-        paragraphs: [
-            "Lors d'une réunion publique sur la circulation, les échanges se sont rapidement tendus. Les commerçants évoquaient leurs livraisons, tandis que les riverains dénonçaient le bruit et la pollution. Chacun interprétait les interventions adverses comme une remise en cause de ses propres difficultés.",
-            "La modératrice a demandé aux participants de distinguer les besoins des solutions proposées. Elle a reformulé les arguments avant d'inviter chacun à préciser ses priorités. Peu à peu, un terrain d'entente est apparu autour des horaires de livraison. Le compromis n'a pas supprimé les divergences, mais il a rendu possible une décision tenant compte de plusieurs intérêts légitimes.",
-        ],
-    },
-    {
-        level: 'B2', unit: 7, moduleId: "b2-une-politique-evaluee-sur-ses-effets", title: "Une politique évaluée sur ses effets", source: "Texte original — niveau B2",
-        paragraphs: [
-            "Une région a subventionné l'achat de vélos électriques afin de réduire l'utilisation de la voiture. Deux ans plus tard, les responsables ont annoncé une hausse du nombre de vélos vendus. Plusieurs chercheurs ont toutefois demandé si ces achats avaient réellement remplacé des trajets motorisés.",
-            "Une enquête complémentaire a montré des situations contrastées : certains bénéficiaires utilisaient moins leur voiture, mais d'autres avaient surtout remplacé un vélo classique. Les élus ont décidé d'ajuster l'aide et d'améliorer les infrastructures cyclables. L'expérience rappelle qu'une politique publique doit être jugée selon les effets recherchés, et non uniquement à partir des activités qu'elle finance.",
-        ],
-    },
-    {
-        level: 'B2', unit: 7, moduleId: "b2-sengager-sans-convaincre-tout-le-monde", title: "S’engager sans convaincre tout le monde", source: "Texte original — niveau B2",
-        paragraphs: [
-            "Élise participe à un collectif qui défend l'accès à la culture pour les jeunes des quartiers éloignés du centre-ville. Elle organise des rencontres avec des élus, prépare des dossiers et cherche des partenaires associatifs. Son équipe a obtenu des horaires de bus plus adaptés à certaines activités.",
-            "Pourtant, tout le monde ne partage pas ses priorités. Certains habitants souhaiteraient consacrer les mêmes moyens à la rénovation des écoles. Élise reconnaît la légitimité de cette demande et refuse de présenter le désaccord comme un manque de solidarité. À ses yeux, l'engagement démocratique consiste aussi à défendre une proposition sans prétendre qu'elle répond à tous les besoins.",
-        ],
-    },
+  {
+    "level": "B2",
+    "unit": 1,
+    "moduleId": "b2-r01",
+    "title": "La note qui a tout changé",
+    "source": "Texte original — niveau B2 · investigative newsroom narrative",
+    "paragraphs": [
+      "À dix heures, la rédaction a reçu une capture d’écran présentée comme une décision municipale. Le document annonçait la fermeture immédiate d’un centre de loisirs. Sur les réseaux, la rumeur circulait déjà. « Nous avons d’abord appelé la mairie, raconte la journaliste Nora Vidal. Son service de presse nous a répondu qu’aucune fermeture n’avait été décidée. » Cette réponse n’était pourtant pas suffisante : la rédaction voulait connaître l’origine de l’image.",
+      "Une source anonyme affirmait avoir découvert la note dans une boîte électronique professionnelle. Nora a expliqué plus tard qu’elle avait demandé le document original, mais que son interlocuteur avait refusé de le fournir. Un démenti officiel a suivi dans l’après-midi. L’équipe a alors publié un rectificatif précisant que l’image provenait d’un ancien projet, jamais adopté.",
+      "Le lendemain, une mise au point a été affichée à l’entrée du centre. Le journal a raconté les étapes de la vérification, au lieu de présenter l’erreur comme un simple incident technique. Selon Nora, la confiance dépend moins de l’absence de fautes que de la manière dont une rédaction les reconnaît.",
+      "Une lectrice a demandé pourquoi la rédaction n'avait pas attendu la confirmation avant de publier. Nora a reconnu que la rapidité avait joué un rôle, puis a expliqué quelles vérifications prendraient désormais obligatoirement place avant toute alerte."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 1,
+    "moduleId": "b2-r02",
+    "title": "Un reportage sous embargo",
+    "source": "Texte original — niveau B2 · editorial production memo",
+    "paragraphs": [
+      "Objet : conditions de publication du dossier sur les transports. Le reportage a été relu par le service juridique avant sa diffusion. Plusieurs chiffres ont été vérifiés auprès de deux organismes indépendants, selon une méthode de vérification croisée. Il faut conserver cette démarche : une information exacte mais sortie de son contexte peut induire les lecteurs en erreur.",
+      "L’entretien avec le directeur a été enregistré mardi. Son témoignage a été comparé aux documents budgétaires, mais il contredit encore les déclarations des agents. Une fuite a permis de connaître le contenu d’un rapport provisoire. Cependant, le service juridique rappelle qu’une fuite n’est pas, à elle seule, une preuve de l’exactitude des données transmises.",
+      "En raison d’un embargo imposé jusqu’à vendredi midi, aucune citation du rapport ne doit être publiée auparavant. La relecture finale sera assurée par une personne qui n’a pas participé à l’enquête. Si des divergences subsistent, elles devront être exposées clairement, sans prétendre résoudre à la place du lecteur un débat encore ouvert.",
+      "Le mémo précise enfin que la protection des personnes citées n'est pas opposée au droit du public à l'information. Elle oblige plutôt à expliquer pourquoi certains noms sont retenus et d'autres rendus anonymes."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 1,
+    "moduleId": "b2-r03",
+    "title": "Ce que les chiffres ne disent pas",
+    "source": "Texte original — niveau B2 · statistics explainer",
+    "paragraphs": [
+      "Un sondage diffusé hier affirme que « huit habitants sur dix » souhaitent davantage d’espaces verts. Cette formule paraît convaincante, mais elle cache une question essentielle : qui a répondu ? L’échantillon ne comprenait que deux cents personnes, recrutées parmi les abonnés d’une seule lettre d’information locale.",
+      "La marge d’erreur annoncée ne corrige pas ce problème de sélection. D’après un article repris sur plusieurs sites, il y aurait une adhésion massive au projet. Ce conditionnel signale pourtant que l’information reste à confirmer. Sans détail sur la méthode, toute extrapolation à l’ensemble de la ville serait fragile.",
+      "Le graphique trompeur publié avec l’enquête accentue encore l’impression d’unanimité : son axe vertical commence à soixante-dix pour cent. Il n’est pas nécessaire de rejeter l’étude pour en critiquer la présentation. On peut reconnaître une tendance intéressante tout en demandant une enquête plus large, des données accessibles et des résultats que chacun puisse discuter.",
+      "Un statisticien interrogé suggère de distinguer la satisfaction des usagers réguliers et celle des personnes qui ne fréquentent jamais ce lieu. Ces groupes n'ont pas les mêmes préoccupations, ce qui change la portée des conclusions."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 1,
+    "moduleId": "b2-r04",
+    "title": "Deux versions, un seul quartier",
+    "source": "Texte original — niveau B2 · podcast transcript",
+    "paragraphs": [
+      "Animatrice — Dans notre première émission, nous avons affirmé que le passage souterrain avait été fermé pour des raisons de sécurité. Plusieurs auditeurs ont contesté cette version. Après avoir écouté la bande sonore d’une réunion publique, nous avons compris pourquoi.",
+      "Élu — La première proposition prévoyait une fermeture. Cependant, la décision finalement votée concernait seulement l’éclairage. Il y a eu une contradiction entre notre communiqué et le compte rendu du conseil. Nous avons envoyé une correction à tous les médias concernés, sans toujours recevoir de réponse.",
+      "Animatrice — Nous avons procédé à un recoupement : consultation des procès-verbaux, visite sur place et discussion avec les commerçants. Cette enquête de terrain montre qu’une erreur ne provient pas nécessairement d’une volonté de tromper. Elle peut aussi résulter d’une chaîne de citations trop rapide. Notre rôle n’est pas de choisir le récit le plus spectaculaire, mais de rendre visible la manière dont nous établissons les faits.",
+      "À la fin de l'émission, l'animatrice invite les auditeurs à consulter les documents mentionnés. Elle promet aussi de répondre aux critiques précises, même lorsque celles-ci ne remettent pas entièrement en cause les faits établis."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 2,
+    "moduleId": "b2-r05",
+    "title": "L’entretien du lundi",
+    "source": "Texte original — niveau B2 · workplace meeting record",
+    "paragraphs": [
+      "La responsable de production a ouvert la réunion en rappelant l’échéance du 15 juin, un délai contraignant pour tous. Le projet semblait avancer, mais les demandes des clients avaient créé une surcharge pour l’équipe. « Il faut que nous clarifiions le périmètre de la mission, a-t-elle déclaré. Je souhaite que chacun puisse signaler une difficulté sans craindre de paraître inefficace. »",
+      "Un technicien a expliqué que l’astreinte du week-end n’était pas répartie équitablement. Son collègue a proposé de tenir un compte rendu précis des incidents, afin que les décisions reposent sur des faits et non sur les impressions de quelques personnes. La responsable a accepté le principe, à condition que ce document ne serve pas à surveiller individuellement les salariés.",
+      "À la fin de l’échange, personne n’avait résolu toutes les difficultés. L’équipe a néanmoins fixé trois priorités et une nouvelle réunion. La responsable a insisté : « Il est indispensable que nous sachions ce que nous pouvons réellement promettre. » L’accord sur les limites du travail représentait déjà un progrès. Elle a demandé une responsabilité clairement définie pour chaque tâche.",
+      "Le secrétaire a proposé d'inscrire les décisions et les objections dans deux colonnes distinctes. Ainsi, lors du prochain bilan, il sera possible de savoir ce qui a réellement été accepté et ce qui devait encore être négocié."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 2,
+    "moduleId": "b2-r06",
+    "title": "Le télétravail qui divise",
+    "source": "Texte original — niveau B2 · two-person debate",
+    "paragraphs": [
+      "— Je comprends l’intérêt du télétravail, dit Clara, mais je ne crois pas que notre organisation soit prête. Les nouveaux collègues apprennent souvent en observant ceux qui les entourent. Une présence sur site me paraît nécessaire au moins deux jours par semaine.",
+      "— Je doute que le nombre de jours passés au bureau soit le véritable problème, répond Malik. Mon temps de trajet dépasse deux heures. Avec davantage d’autonomie, je pourrais consacrer ce temps à des tâches de fond. Il est certain que les réunions mal préparées nous font perdre du temps, que nous soyons ici ou chez nous.",
+      "La responsable propose un aménagement pour trois mois. Un arbitrage collectif sera ensuite organisé à partir de critères annoncés à l’avance : qualité des échanges, délais tenus et satisfaction des nouveaux arrivants. Clara reconnaît qu’elle n’avait pas envisagé tous les effets des déplacements. Malik admet qu’un accueil à distance doit être construit, et non improvisé. Aucun des deux ne considère désormais sa préférence comme une règle universelle.",
+      "L'essai comportera une enquête anonyme pour éviter que les salariés se sentent obligés de défendre publiquement leur situation familiale. Son objectif ne sera pas de désigner une formule gagnante, mais de comprendre dans quelles conditions chaque modalité fonctionne."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 2,
+    "moduleId": "b2-r07",
+    "title": "Une convention de partenariat",
+    "source": "Texte original — niveau B2 · formal agreement extracts",
+    "paragraphs": [
+      "Article 1 — L’association culturelle et la bibliothèque signent une convention destinée à faciliter l’accès aux ateliers. Les personnes auxquelles cette initiative s’adresse sont les habitants qui ne disposent pas de matériel numérique. Chaque signataire s’engage à communiquer clairement ses responsabilités.",
+      "Article 2 — Une clause précise les horaires et les conditions d’accueil. Le comité auquel les partenaires transmettront leurs résultats se réunira deux fois par an. Aucun bénévole ne peut être chargé d’une tâche pour laquelle il n’a pas reçu de formation. En contrepartie du prêt des salles, l’association fournira un bilan des activités.",
+      "Article 3 — Un avenant pourra être négocié si les besoins évoluent. L’échéance contractuelle reste fixée au 31 décembre. Les documents auxquels le public aura accès seront rendus anonymes lorsque cela sera nécessaire. Les responsables rappellent que les règles ne remplacent pas la coopération : elles doivent la rendre possible, notamment lorsque les moyens sont limités.",
+      "La bibliothèque rappelle qu'un accord écrit ne remplace jamais l'accessibilité de l'information : les usagers devront pouvoir demander une reformulation simple des passages les plus techniques. Un responsable sera chargé de documenter les questions récurrentes."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 2,
+    "moduleId": "b2-r08",
+    "title": "Un calendrier qu’il a fallu revoir",
+    "source": "Texte original — niveau B2 · retrospective team account",
+    "paragraphs": [
+      "Pendant plusieurs semaines, notre équipe a vécu avec un accord tacite : chacun disait oui aux demandes urgentes, même lorsque cela rendait les objectifs impossibles. Un jour, la nouvelle collègue a demandé pourquoi certaines tâches revenaient toujours aux mêmes personnes. Sa question a provoqué un silence assez révélateur.",
+      "Nous avons alors dessiné un tableau de bord où figuraient non seulement les résultats, mais aussi la répartition des responsabilités. Cet outil a mis au jour un dysfonctionnement : les décisions étaient prises par les personnes les plus disponibles, pas forcément par les plus concernées. Nous avons décidé d’interrompre deux activités secondaires et de considérer toute critique constructive comme une aide au projet.",
+      "Six semaines plus tard, le retour d’expérience a été nuancé. Nous avions gagné du temps, mais les tensions n’avaient pas disparu. Une collègue a fait remarquer que la transparence ne suffit pas lorsqu’une personne n’ose jamais exprimer son désaccord. Depuis, nous consacrons dix minutes à recueillir les réserves avant de valider une décision.",
+      "Au lieu d'ajouter un formulaire de plus, le groupe souhaite transformer ses habitudes de réunion. Désormais, celui qui anime la séance devra demander explicitement aux plus silencieux s'ils ont un point de vue différent à ajouter."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 3,
+    "moduleId": "b2-r09",
+    "title": "Le square et ses usages",
+    "source": "Texte original — niveau B2 · public consultation discussion",
+    "paragraphs": [
+      "Le projet de transformer une partie du square en jardin partagé divise les habitants. Les parents demandent le maintien d’une aire de jeux, tandis que des personnes âgées souhaitent des allées moins exposées au soleil, notamment une allée ombragée près des bancs. Une association évoque un îlot de chaleur : la température y reste élevée même après la tombée du jour.",
+      "Lors de la consultation, une architecte a proposé une cour végétalisée près de l’école. « Si la mairie plantait des arbres adaptés, les enfants disposeraient d’ombre sans perdre tout l’espace pour courir. » Un autre participant préférerait conserver la pelouse, de peur qu’un nouvel aménagement limite les rencontres spontanées.",
+      "La discussion a finalement porté sur l’idée d’un usage partagé. Personne n’a nié la nécessité de végétaliser, mais les propositions différaient sur les moyens. L’animatrice a demandé à chaque groupe de définir ce qu’il était prêt à modifier dans son projet. Le compte rendu ne présente pas un accord fictif : il distingue les objectifs communs et les décisions encore contestées.",
+      "L'architecte note que les plans doivent être testés à plusieurs heures de la journée : un espace agréable à huit heures peut devenir inconfortable à quinze heures. Les usages des enfants et des travailleurs ne se résument pas aux horaires du week-end."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 3,
+    "moduleId": "b2-r10",
+    "title": "La ligne de bus abandonnée",
+    "source": "Texte original — niveau B2 · retrospective readers letter",
+    "paragraphs": [
+      "Madame la rédactrice, j’ai appris que l’ancienne ligne de bus du nord ne serait pas rétablie. Cette desserte reliait autrefois plusieurs villages au terminus du tramway. Sa suppression a obligé de nombreux voyageurs à effectuer un détour, parfois en voiture, pour rejoindre leur lieu de travail.",
+      "Si la ligne avait été maintenue, ma mère aurait pu continuer à se rendre seule à ses rendez-vous médicaux. Aujourd’hui, elle dépend de ses voisins. Dans les réponses officielles, on explique que la fréquentation était insuffisante. Pourtant, personne ne précise combien de personnes ont renoncé au trajet après la réduction des horaires.",
+      "Une voie réservée aux autobus avait été envisagée, mais le projet n’a jamais abouti. Je comprends que les finances publiques imposent des choix. Cependant, une correspondance ratée ne représente pas seulement quelques minutes : pour certains, elle détermine la possibilité de travailler ou de se soigner. Il serait utile de mesurer ces effets avant de conclure que la ligne n’était pas nécessaire.",
+      "La lettre ne demande pas le retour automatique de l'ancien service. Elle réclame une comparaison honnête des solutions possibles, y compris un transport sur réservation, et des critères qui tiennent compte des voyageurs sans voiture."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 3,
+    "moduleId": "b2-r11",
+    "title": "Au conseil du quartier",
+    "source": "Texte original — niveau B2 · meeting transcript",
+    "paragraphs": [
+      "Présidente — Le quorum est atteint; nous pouvons commencer la séance. Le premier point concerne la circulation devant l’école. Un amendement propose de limiter l’accès des voitures aux heures d’entrée et de sortie, sans interdire les livraisons dans toute la rue.",
+      "Habitante — Bien que l’intention soit louable, je crains que le trafic ne se déplace vers les rues voisines. Même si nous acceptons ce risque, il faudrait mesurer les conséquences avant de rendre la mesure permanente.",
+      "Commerçant — Je demande une prise de parole pour rappeler que plusieurs salariés arrivent très tôt. La restriction risque de les pénaliser. Une période d’essai, accompagnée de données publiques, serait préférable à une décision définitive.",
+      "Présidente — La délibération se poursuivra le mois prochain. Deux membres annoncent leur abstention : ils approuvent la sécurité des enfants, mais jugent le calendrier précipité. Le procès-verbal reprendra les désaccords sans les caricaturer. Le conseil convient d’organiser un relevé de circulation, puis de reprendre la discussion à partir des résultats.",
+      "Une participante insiste pour que les résultats du relevé ne soient pas présentés comme une réponse définitive. Les chiffres indiqueront où passent les véhicules; ils ne diront pas, à eux seuls, pourquoi certaines familles choisissent ces itinéraires."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 3,
+    "moduleId": "b2-r12",
+    "title": "Une place pour tous ?",
+    "source": "Texte original — niveau B2 · design critique",
+    "paragraphs": [
+      "Sur le dessin de la future place, le mobilier urbain paraît élégant : bancs étroits, jardinières géométriques et éclairage discret. Mais les personnes consultées ne lisent pas toutes ce plan de la même façon. Pour une mère qui accompagne un enfant en poussette, le parcours accessible reste trop compliqué.",
+      "Une association propose un banc inclusif, avec dossier et accoudoirs, plutôt qu’une longue surface sur laquelle certaines personnes peinent à se relever. La zone piétonne prévue devant les commerces pourrait accueillir des terrasses, mais elle supprimerait aussi plusieurs arbres adultes. L’ombre portée de ces arbres serait difficile à remplacer immédiatement.",
+      "Le concepteur affirme que les usages évolueront. Une habitante lui répond qu’un projet vraiment ouvert doit permettre cette évolution sans exclure aujourd’hui les usagers les plus vulnérables. Le dossier sera modifié : la beauté d’un lieu public se juge aussi à la possibilité d’y rester, de s’y reposer et d’y circuler sans demander de l’aide.",
+      "Le maître d'œuvre reconnaît que les premières images avaient privilégié une perspective aérienne. Les habitants demandent désormais des simulations prises à hauteur de fauteuil roulant, de poussette et de piéton âgé avant d'accepter le dessin final."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 4,
+    "moduleId": "b2-r13",
+    "title": "Notre consommation d’énergie",
+    "source": "Texte original — niveau B2 · municipal energy bulletin",
+    "paragraphs": [
+      "Le relevé de compteur effectué dans les bâtiments municipaux montre une forte hausse en janvier. Une pointe de consommation a été observée durant trois matinées particulièrement froides. Puisque plusieurs salles étaient chauffées simultanément, les appareils ont fonctionné à pleine puissance pendant des heures.",
+      "Le bilan carbone ne suffit pas à lui seul pour expliquer la situation. Une expertise a identifié une isolation défaillante dans deux écoles; par ailleurs, une fuite thermique au niveau des fenêtres fait perdre une partie de la chaleur. Faute de travaux rapides, les dépenses augmenteraient encore l’hiver prochain, si bien que certaines activités devraient être réduites.",
+      "La mairie annonce un calendrier de rénovation, mais les habitants demandent des objectifs mesurables. Ils souhaitent connaître les économies attendues et les coûts réels, plutôt qu’une simple promesse de sobriété. Le bulletin distingue donc les résultats observés, les prévisions incertaines et les choix qui nécessitent encore un débat.",
+      "Le service prévoit de publier un suivi trimestriel afin que les économies annoncées puissent être comparées aux factures réelles. En cas d'écart important, un commentaire expliquera les changements de météo, de fréquentation et d'organisation."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 4,
+    "moduleId": "b2-r14",
+    "title": "Le rapport des bénévoles",
+    "source": "Texte original — niveau B2 · nonprofit annual report excerpt",
+    "paragraphs": [
+      "L’association présente cette année les résultats de sa collecte sélective. Après la création de trois nouveaux points de dépôt, la réduction des déchets incinérés a été sensible. Toutefois, l’augmentation des volumes recueillis ne prouve pas automatiquement une amélioration : certains objets auraient pu être réparés plutôt que jetés.",
+      "Le rapport propose un indicateur différent, calculé à partir du nombre d’objets réellement réemployés. Il recommande également une réaffectation des locaux inutilisés pour accueillir un atelier de réparation. Cette transformation nécessiterait un budget modeste, mais un engagement régulier des bénévoles.",
+      "La gestion mutualisée des outils avec deux associations voisines est envisagée. Le document souligne les limites de ses propres calculs : les données proviennent d’équipes différentes et n’ont pas toujours été recueillies de la même manière. Il invite les membres à améliorer la méthode avant de comparer publiquement les quartiers entre eux.",
+      "Une réunion de restitution aura lieu avec les bénévoles qui effectuent la collecte sur le terrain. Leurs remarques permettront de compléter les tableaux statistiques par des obstacles concrets, comme des horaires inadaptés ou le manque d'espace de stockage."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 4,
+    "moduleId": "b2-r15",
+    "title": "Avant que les travaux commencent",
+    "source": "Texte original — niveau B2 · resident association letter",
+    "paragraphs": [
+      "Monsieur le directeur, nous avons découvert hier qu’un échafaudage serait installé devant nos immeubles dès lundi. Nous reconnaissons que ces réparations sont nécessaires. Toutefois, nous souhaitons recevoir une information préalable avant que l’entreprise ne commence à occuper l’entrée principale.",
+      "Les habitants demandent que les travaux les plus bruyants soient limités à un créneau connu de tous. Une nuisance sonore ponctuelle peut être acceptable; des horaires qui changent chaque matin sont plus difficiles à organiser, notamment pour les personnes travaillant de nuit.",
+      "Après que la mairie a validé le chantier, aucun échange n’a été prévu avec les résidents. Nous proposons une protection temporaire ainsi qu’un dispositif de protection pour les accès des personnes à mobilité réduite et une permanence téléphonique pendant toute la durée du chantier. Notre demande ne vise pas à retarder le projet, mais à rendre ses conséquences prévisibles. Nous espérons qu’un rendez-vous pourra être fixé avant vendredi.",
+      "Le collectif précise qu'il ne souhaite pas remplacer les techniciens dans leurs décisions. En revanche, ceux-ci devraient connaître les périodes où des soins à domicile sont assurés, afin que les accès ne soient jamais bloqués sans solution alternative."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 4,
+    "moduleId": "b2-r16",
+    "title": "Une ferme urbaine sur les toits",
+    "source": "Texte original — niveau B2 · feature report",
+    "paragraphs": [
+      "Au sommet d’un ancien entrepôt de Namur, une serre partagée accueille depuis trois ans des habitants de différents âges. Les légumes poussent dans un substrat léger, adapté aux contraintes du bâtiment. Une récupération d’eau de pluie réduit les besoins en eau potable, mais elle ne remplace pas l’entretien quotidien.",
+      "Chaque semaine, une récolte solidaire est distribuée à une cuisine associative. Les organisateurs souhaitent développer un circuit court entre le toit et les commerces voisins. Ils refusent cependant de présenter leur projet comme une solution miracle à l’insécurité alimentaire : les volumes restent modestes et l’accès au toit exige un encadrement.",
+      "Une chercheuse invitée rappelle que l’intérêt principal est peut-être ailleurs. Le lieu permet d’expérimenter, de transmettre des savoir-faire et de discuter de la consommation sans culpabiliser les visiteurs. Si l’expérience inspire d’autres quartiers, elle devra être adaptée aux bâtiments, aux moyens et aux habitudes locales plutôt que reproduite à l’identique.",
+      "Le projet intéresse déjà une école voisine, mais ses enseignants hésitent à organiser des visites régulières. Le toit n'est accessible que par un escalier étroit; l'association envisage donc des ateliers au rez-de-chaussée pour ne pas exclure certains élèves."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 5,
+    "moduleId": "b2-r17",
+    "title": "La commission des données",
+    "source": "Texte original — niveau B2 · ethics committee minutes",
+    "paragraphs": [
+      "La commission a reçu des plaintes concernant une application de suivi de santé. Les utilisateurs avaient accepté un formulaire général, mais la finalité de certaines analyses restait peu claire. Les juristes ont rappelé qu’un consentement explicite ne peut pas être remplacé par une phrase vague, placée au bas d’une longue page.",
+      "La direction a fourni une description des catégories collectées. Elle a précisé qu’une donnée sensible serait séparée des informations ordinaires et qu’une anonymisation serait mise en place avant toute étude. « Les documents que vous demandez, nous les leur avons remis », a assuré le directeur, en désignant les représentants des patients. Plusieurs membres ont néanmoins contesté la précision de cette réponse.",
+      "La commission a demandé un accès restreint aux dossiers et une durée de conservation limitée, clairement annoncée dans l’application. Elle souhaite que les utilisateurs puissent comprendre non seulement ce qui est techniquement possible, mais aussi ce à quoi ils ont réellement consenti. Les recommandations seront rendues publiques après une nouvelle audition.",
+      "Un membre du comité propose un formulaire plus court où l'utilisateur pourrait accepter séparément chaque finalité. La direction répond que cette solution demanderait du travail supplémentaire; le représentant des patients réplique que la simplicité de gestion ne suffit pas à justifier une autorisation générale."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 5,
+    "moduleId": "b2-r18",
+    "title": "Apprendre avec une machine",
+    "source": "Texte original — niveau B2 · opinion essay",
+    "paragraphs": [
+      "En consultant une plateforme d’apprentissage, on reçoit souvent une recommandation automatique : un texte, un exercice ou une vidéo. Le service paraît personnalisé, mais il repose sur un jeu de données dont l’utilisateur ignore généralement la composition. Deux personnes ayant les mêmes difficultés ne voient pas nécessairement les mêmes propositions.",
+      "Un biais algorithmique peut renforcer des écarts déjà présents : si l’on suppose qu’un groupe réussit moins certains exercices, le système risque de lui en proposer systématiquement de plus simples. Cette opacité rend difficile toute contestation. Il serait pourtant excessif de conclure que les machines sont inutiles; elles peuvent aider à repérer des besoins qu’un enseignant débordé ne perçoit pas immédiatement.",
+      "Le véritable enjeu est le contrôle humain. En examinant régulièrement les recommandations, les équipes pédagogiques peuvent détecter des erreurs et modifier leurs critères. La technologie devrait rendre les choix plus discutables, au sens positif du terme, plutôt que leur donner une apparence d’objectivité inaccessible aux élèves.",
+      "L'autrice conclut que la meilleure méthode consiste peut-être à comparer les résultats de plusieurs systèmes avec les jugements d'enseignants expérimentés. Une divergence ne prouverait pas automatiquement que l'un des deux s'est trompé; elle ouvrirait une enquête utile."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 5,
+    "moduleId": "b2-r19",
+    "title": "Choisir un traitement, comprendre le risque",
+    "source": "Texte original — niveau B2 · patient information dialogue",
+    "paragraphs": [
+      "— Le nouveau traitement est-il forcément meilleur ? demande une patiente. — Pas nécessairement, répond le médecin. Dans certaines situations, il réduit davantage les symptômes, mais son effet secondaire principal peut gêner le sommeil. Nous devons tenir compte de ce qui compte le plus pour vous.",
+      "Le médecin expose les contraintes de chaque option thérapeutique. L’une est plus facile à suivre au quotidien, tandis que l’autre exige des consultations plus fréquentes. Le protocole recommandé est de plus en plus individualisé; cela ne signifie pas que chaque détail puisse être prévu.",
+      "La patiente remarque une incertitude clinique dans les résultats présentés. Le médecin ne la minimise pas et propose une décision partagée après une nouvelle discussion. Il insiste sur la différence entre un bénéfice moyen observé dans une étude et le résultat possible pour une personne précise. En sortant, la patiente n’a pas une réponse immédiate, mais elle dispose de questions plus claires pour choisir.",
+      "Avant de prendre sa décision, la patiente demande une présentation écrite des avantages et des inconvénients de chaque solution. Elle souhaite aussi savoir quelles données nouvelles pourraient justifier une modification du traitement après quelques semaines."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 5,
+    "moduleId": "b2-r20",
+    "title": "Réponses aux habitants sur les capteurs",
+    "source": "Texte original — niveau B2 · public FAQ",
+    "paragraphs": [
+      "Pourquoi installer des capteurs dans les rues ? La municipalité répond qu’ils permettront de mesurer le bruit et la qualité de l’air, sans enregistrer les conversations privées. Elle promet un registre public où chacun pourra consulter les finalités des dispositifs.",
+      "Qui contrôlera les usages ? Un comité indépendant examinera les données collectées et pourra demander une procédure d’appel lorsqu’une décision automatisée affectera directement un habitant. Plusieurs associations demandent une transparence accrue sur les entreprises chargées de l’analyse.",
+      "Les capteurs peuvent-ils devenir un outil de surveillance disproportionnée ? Les responsables reconnaissent ce risque. Ils invoquent une obligation de sécurité, mais précisent qu’elle ne justifie pas une collecte illimitée. La foire aux questions sera modifiée après les réunions publiques. L’objectif annoncé n’est pas de supprimer les désaccords, mais de donner aux citoyens les moyens de vérifier les engagements pris et de signaler les écarts.",
+      "L'administration s'engage à archiver les questions difficiles, même lorsqu'elle n'est pas en mesure d'y répondre immédiatement. Les associations pourront ainsi vérifier, lors d'une seconde réunion, si les engagements annoncés ont effectivement été suivis d'effets."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 6,
+    "moduleId": "b2-r21",
+    "title": "Le retour du cinéma de village",
+    "source": "Texte original — niveau B2 · cultural chronicle",
+    "paragraphs": [
+      "En 1984, la dernière salle de cinéma du village ferme. Les spectateurs se rappellent encore les fauteuils usés, les bruits de pellicule et les discussions qui continuaient devant la porte. Pendant trente ans, le bâtiment sert d’entrepôt; personne ne croit vraiment à sa réouverture.",
+      "Puis, un soir de novembre, une association organise une séance unique dans l’ancienne salle. La première projection itinérante attire plus de monde que prévu. Au moment où l’écran s’allume, les conversations s’arrêtent. Un ancien projectionniste raconte qu’il avait conservé une partie du matériel, sans savoir si elle fonctionnerait encore.",
+      "Aujourd’hui, une mémoire collective se construit autour de ce lieu. Elle n’est pas identique pour tous : les plus jeunes y voient un espace nouveau, tandis que leurs aînés se souviennent d’un monde disparu. Le projet ne cherche pas à recréer exactement le passé, mais à faire dialoguer des expériences qui ne se seraient peut-être jamais croisées.",
+      "La première séance s'est terminée par une discussion improvisée autour d'un film que presque personne n'avait vu lors de sa sortie. Ce décalage entre souvenirs et découvertes a convaincu les bénévoles de proposer des projections commentées par des habitants."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 6,
+    "moduleId": "b2-r22",
+    "title": "Le musée sans murs",
+    "source": "Texte original — niveau B2 · curator interview",
+    "paragraphs": [
+      "— Pourquoi avoir choisi de présenter votre collection dans les bibliothèques et non dans un grand bâtiment ? — Ce qui nous intéressait, c’était de rencontrer des personnes qui ne poussent jamais la porte d’un musée. La scénographie change selon le lieu : parfois une table suffit à faire parler un objet.",
+      "— Comment travaillez-vous avec les habitants ? — Nous conservons un fonds documentaire, mais nous recueillons aussi des archives orales : les récits de ceux dont les objets faisaient partie de la vie quotidienne. Une médiation culturelle est indispensable pour éviter de présenter ces témoignages comme de simples curiosités.",
+      "— Que faites-vous après une exposition ? — Nous organisons une restitution publique. Les habitants peuvent expliquer ce qu’ils ont reconnu, ce qu’ils contestent et ce dont ils souhaiteraient garder une trace. L’exposition n’est pas un récit définitif. Elle met en présence des souvenirs partiels et nous oblige à dire clairement qui parle, pour qui, et à partir de quelles sources.",
+      "La commissaire ajoute que les fiches explicatives peuvent être contestées. Lorsqu'une famille juge qu'un objet a été mal décrit, le musée préfère conserver la trace de cette divergence plutôt que remplacer silencieusement le premier commentaire."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 6,
+    "moduleId": "b2-r23",
+    "title": "Une traduction qui dérange",
+    "source": "Texte original — niveau B2 · literary review",
+    "paragraphs": [
+      "La nouvelle édition d’un roman francophone comporte une traduction annotée de plusieurs passages rédigés dans une langue régionale. L’éditeur défend ce choix : les notes donneraient au lecteur les repères nécessaires. Certains critiques considèrent, au contraire, qu’elles interrompent le rythme du récit.",
+      "C’est surtout la voix narrative que la traductrice a voulu préserver. Elle s’est refusée à transformer une expression ambiguë en affirmation catégorique. Un contresens figurant dans une édition antérieure faisait dire au personnage qu’il regrettait son départ, alors qu’il exprimait simplement un doute.",
+      "Un passage censuré à l’époque de la première publication a été rétabli. C’est cette décision que le débat public a retenue, au détriment de questions plus discrètes de fidélité au texte. La critique propose de comparer les versions plutôt que de désigner une traduction comme la seule légitime. Elle rappelle qu’une traduction rend certains détails visibles et en laisse inévitablement d’autres dans l’ombre.",
+      "La chronique rappelle enfin que les jugements esthétiques ne se vérifient pas de la même façon qu'une date de publication. Elle demande donc aux critiques de citer des passages précis et d'indiquer la version qu'ils ont réellement lue."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 6,
+    "moduleId": "b2-r24",
+    "title": "Le nom d’une rue",
+    "source": "Texte original — niveau B2 · letter to the editor",
+    "paragraphs": [
+      "Madame, Monsieur, notre quartier débat du changement de nom d’une rue. La personnalité honorée a contribué à la création d’une école, mais son parcours comporte aussi des choix aujourd’hui contestés. Cet héritage controversé ne peut être résumé par une formule de quelques mots.",
+      "Une plaque commémorative pourrait expliquer les faits dans leur contexte. D’autres habitants pensent qu’elle maintiendrait malgré tout un hommage injustifié. La mémoire fragmentée des familles, des anciens élèves et des nouveaux arrivants ne se laisse pas facilement réunir dans un seul récit.",
+      "Un acte symbolique peut ouvrir une discussion; il ne dispense pas de mener une enquête historique. Je propose que les archives soient mises à disposition, que plusieurs générations puissent s’exprimer et que la décision soit motivée publiquement. Changer un nom peut sembler secondaire face aux problèmes matériels du quartier. Pourtant, les mots inscrits dans la ville disent aussi qui nous choisissons de rendre visible.",
+      "Les élus reconnaissent que la consultation doit aussi concerner les personnes qui utilisent cette rue sans y habiter. Une signalétique nouvelle peut devenir un outil pédagogique, à condition d'être accompagnée d'un travail historique ouvert à la discussion."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 7,
+    "moduleId": "b2-r25",
+    "title": "Faut-il limiter les locations de courte durée ?",
+    "source": "Texte original — niveau B2 · argumentative editorial",
+    "paragraphs": [
+      "Dans les quartiers touristiques, la pénurie de logements abordables pousse certaines municipalités à agir. Elles envisagent un encadrement des locations de courte durée, surtout lorsqu’un appartement entier est retiré du marché résidentiel pour être proposé aux visiteurs.",
+      "Les propriétaires soulignent que la location d’une résidence secondaire constitue parfois un complément de revenu nécessaire. Ils rappellent aussi les retombées économiques pour les commerces. Toutefois, ces bénéfices ne se répartissent pas également : les habitants permanents supportent une partie des nuisances et de la hausse des prix.",
+      "Une mesure transitoire pourrait limiter le nombre de nuitées autorisées tout en protégeant les petits loueurs. Encore faudrait-il publier des indicateurs permettant de vérifier ses effets. Ce n’est ni en opposant tous les habitants aux touristes, ni en traitant chaque propriétaire comme un investisseur que l’on élaborera une politique durable. La question centrale est celle du partage des avantages et des coûts.",
+      "L'éditorial appelle enfin à distinguer les logements occasionnellement loués par leurs habitants des biens exploités presque exclusivement pour les visiteurs. Sans cette distinction, une réglementation uniforme risquerait de pénaliser des situations très différentes."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 7,
+    "moduleId": "b2-r26",
+    "title": "Questions au maire",
+    "source": "Texte original — niveau B2 · public interview",
+    "paragraphs": [
+      "Journaliste — Plusieurs lecteurs demandent si la municipalité publiera les avis défavorables reçus pendant la concertation. Pouvez-vous leur dire comment les décisions seront prises ?\nMaire — Une permanence citoyenne ouvrira le mercredi soir. Les habitants pourront présenter leur situation et demander une réponse argumentée, même lorsqu’aucune solution immédiate n’existe.",
+      "Journaliste — On ignore encore quelle procédure de saisine sera utilisée pour les demandes collectives. Pourriez-vous expliquer ce qui se passera après le dépôt d’un dossier ?\nMaire — Chaque demande sera enregistrée et transmise au service compétent. Un calendrier public indiquera ensuite les étapes, les responsables et les dates auxquelles les résultats seront discutés.",
+      "Journaliste — Certains craignent que ces réunions servent surtout à valider des décisions déjà prises.\nMaire — C’est une critique légitime. Il faudra publier non seulement ce que nous retenons, mais aussi ce que nous refusons et pourquoi. La qualité d’une concertation se mesure à la possibilité réelle de modifier le projet.",
+      "La journaliste demande également qui vérifiera le respect du calendrier. Le maire propose un comité d'habitants tirés au sort et assure que ses observations figureront dans un rapport public, même lorsqu'elles seront critiques."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 7,
+    "moduleId": "b2-r27",
+    "title": "La réponse au courrier",
+    "source": "Texte original — niveau B2 · formal administrative response",
+    "paragraphs": [
+      "Madame, nous accusons réception de votre courrier relatif à l’accès aux archives publiques. Vous nous avez signalé que plusieurs demandes étaient restées sans réponse pendant plus de deux mois. Après examen du dossier, nous confirmons qu’un retard de transmission s’est produit. Une enquête interne a été ouverte pour comprendre les erreurs de suivi.",
+      "Je regrette que les documents aient été envoyés aussi tardivement. Une pièce justificative manquait dans notre premier échange, mais cette difficulté ne suffisait pas à expliquer l’ensemble du délai. Nos services ont reçu pour instruction de revoir la procédure afin de garantir un traitement équitable des usagers.",
+      "Vous trouverez ci-joint un accusé de réception détaillé et les informations relatives au recours gracieux. Le délai de recours applicable y figure également. Nous comprenons que cette réponse ne compense pas le temps perdu. Elle vise néanmoins à rendre les étapes vérifiables et à permettre, si nécessaire, une nouvelle contestation. Je vous prie d’agréer, Madame, mes salutations distinguées.",
+      "L'administration propose de mettre en ligne un guide de recours rédigé dans une langue claire. Elle reconnaît toutefois qu'un guide ne suffit pas lorsque les délais ont déjà été dépassés et que les usagers ont subi des conséquences concrètes."
+    ]
+  },
+  {
+    "level": "B2",
+    "unit": 7,
+    "moduleId": "b2-r28",
+    "title": "La décision commune",
+    "source": "Texte original — niveau B2 · meeting report",
+    "paragraphs": [
+      "Après trois mois de discussions, les associations du quartier ont organisé un vote consultatif sur l’avenir d’un ancien bâtiment public. Les résultats n’avaient pas de valeur obligatoire, mais ils ont mis en évidence une préférence pour un espace partagé entre activités culturelles et aide aux devoirs.",
+      "Une motion présentée en début de réunion demandait une affectation exclusive à la culture. Une autre proposait de réserver toutes les salles aux associations sociales. Le groupe de travail a finalement rédigé un compromis provisoire, accompagné d’une garantie écrite sur les horaires et les conditions d’accès.",
+      "La décision motivée sera publiée avec les arguments des différents groupes et les objections qui restent ouvertes. Personne ne prétend que le désaccord a disparu. Cependant, plusieurs intervenants ont rappelé qu’une décision collective peut être légitime sans satisfaire parfaitement chacun de ses participants. Le conseil s’engage à réexaminer l’usage des salles après un an, à partir de données publiques et de témoignages d’usagers.",
+      "Un participant propose qu'une réunion de suivi soit ouverte aux personnes qui n'ont pas pris part aux premières discussions. Le groupe accepte cette idée : un compromis durable ne devrait pas être réservé à ceux qui ont le temps d'assister à chaque séance."
+    ]
+  }
 ];
+
+const practiceReadingIds = [
+    ['b2-r01', 'b2-r04'],
+    ['b2-r05', 'b2-r06'],
+    ['b2-r09', 'b2-r12'],
+    ['b2-r13'],
+    ['b2-r17', 'b2-r20'],
+    ['b2-r22', 'b2-r23'],
+    ['b2-r25', 'b2-r28'],
+];
+
+export function practiceSourcesB2(unit: number) {
+    const ids = practiceReadingIds[unit - 1] ?? [];
+    const sources = readingB2.filter(reading => ids.includes(reading.moduleId))
+        .map(reading => ({ title: reading.title, text: reading.paragraphs.join('\n\n') }));
+    if (unit === 4) {
+        sources.push({
+            title: 'Consommation d’électricité dans deux écoles municipales',
+            text: 'Données fictives, relevés sur deux périodes de cinq jours (kWh)\n\n'
+                + 'Janvier, avant les réglages : école A 420 ; école B 390\n'
+                + 'Mars, après les réglages : école A 355 ; école B 375\n\n'
+                + 'Il a fait plus froid en janvier. L’école A a accueilli deux événements en soirée en janvier et aucun en mars. Les relevés portent uniquement sur l’électricité.',
+        });
+    }
+    return sources;
+}

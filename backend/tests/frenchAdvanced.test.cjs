@@ -6,7 +6,7 @@ const { speakingLessons } = require('../dist/services/speaking/lessons');
 const { verbsData, verbById } = require('../dist/content/fr/verbs');
 const fr = learningContent.fr;
 for (const level of ['B1', 'B2', 'C1', 'C2']) {
-    const rebuilt = level === 'B1';
+    const rebuilt = ['B1', 'B2'].includes(level);
     test(`${level}: all seven units pair readings with vocabulary and end in a published exam`, () => {
         const course = fr.courses.find(course => course.level === level);
         assert.equal(course.units.length, 8);
@@ -41,7 +41,13 @@ for (const level of ['B1', 'B2', 'C1', 'C2']) {
             const expected = fr.reading.filter(item => item.level === level && item.unit === lesson.unit)
                 .map(item => ({ title: item.title, text: item.paragraphs.join('\n\n') }));
             if (rebuilt) {
-                for (const source of lesson.sources ?? []) assert.ok(expected.some(item => item.title === source.title && item.text === source.text));
+                for (const source of lesson.sources ?? []) {
+                    if (level === 'B2' && lesson.unit === 4 && source.title === 'Consommation d’électricité dans deux écoles municipales') {
+                        assert.match(source.text, /Données fictives/);
+                    } else {
+                        assert.ok(expected.some(item => item.title === source.title && item.text === source.text));
+                    }
+                }
             } else {
                 assert.deepEqual(lesson.sources, expected);
             }
@@ -96,4 +102,31 @@ test('French B1 vocabulary targets are distinct from the rebuilt A1 and A2', () 
     assert.equal(b1.length, 241);
     assert.equal(new Set(b1).size, b1.length);
     assert.deepEqual(b1.filter(word => earlier.has(word)), []);
+});
+
+test('French B2 has 248 distinct vocabulary targets beyond rebuilt A1–B1', () => {
+    const key = french => french.normalize('NFC').toLowerCase().replace(/’/g, "'").trim()
+        .replace(/^(?:(?:un|une|le|la|les|du|des|de la) |(?:l'|de l'))/, '');
+    const earlier = new Set(fr.modules.filter(module => ['A1', 'A2', 'B1'].includes(module.level))
+        .flatMap(module => fr.vocabulary[module.id].map(word => key(word.french))));
+    const b2 = fr.modules.filter(module => module.level === 'B2')
+        .flatMap(module => fr.vocabulary[module.id].map(word => key(word.french)));
+    assert.equal(b2.length, 248);
+    assert.equal(new Set(b2).size, b2.length);
+    assert.deepEqual(b2.filter(word => earlier.has(word)), []);
+});
+
+test('French B2 comprehension has distinct, machine-gradeable questions and optional productive practice', () => {
+    const exams = fr.exams.filter(exam => exam.level === 'B2');
+    assert.deepEqual(exams.map(exam => exam.questions.length), [18, 18, 18, 18, 18, 18, 18, 42]);
+    for (const exam of exams) {
+        assert.ok(exam.productivePractice.speaking.partnerPrompt);
+        assert.equal(exam.productivePractice.writing.criteria.length, 4);
+        for (const question of exam.questions) {
+            assert.equal(new Set(question.options).size, 3);
+            assert.ok(question.options.includes(question.answers[0]));
+        }
+    }
+    const questions = exams.flatMap(exam => exam.questions);
+    assert.equal(new Set(questions.map(q => JSON.stringify([q.prompt, q.context ?? '']))).size, questions.length);
 });

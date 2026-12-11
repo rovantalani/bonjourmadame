@@ -1,143 +1,1141 @@
 import type { Course } from '../../../types/courses';
 
 export const courseB2: Course = {
-    level: "B2",
-    title: "Confident Expression",
-    description: "Develop structured arguments, evaluate contrasting perspectives and negotiate effectively.",
-    color: "var(--course-b2)",
-    textColor: "var(--level-b2-text)",
-    units: [
-        { number: 1, title: "Identités et société" },
-        { number: 2, title: "Travail et mutations sociales" },
-        { number: 3, title: "Information et médias" },
-        { number: 4, title: "Écologie et modes de vie" },
-        { number: 5, title: "Éducation et création" },
-        { number: 6, title: "Sciences, santé et éthique" },
-        { number: 7, title: "Débats et engagement public" },
-        { number: 8, title: 'FINAL EXAM', kind: 'final-exam' },
-    ],
-    steps: [
-        // Unit 1 — Identités et société
-        { id: "b2-vocabulary-inclusion-et-societe", title: "Inclusion et société", module: "vocabulary", type: "vocabulary", contentId: "b2-inclusion-et-societe", path: "/vocabulary/b2-inclusion-et-societe", unit: 1 },
-        { id: "b2-reading-la-diversite-dans-lespace-public", title: "Reading: La diversité dans l’espace public", module: "lectures", type: "reading", contentId: "b2-la-diversite-dans-lespace-public", path: "/lectures/reading/b2-la-diversite-dans-lespace-public", unit: 1 },
-        { id: "b2-reading-vocab-la-diversite-dans-lespace-public", title: "Vocabulary: La diversité dans l’espace public", module: "vocabulary", type: "vocabulary", contentId: "b2-la-diversite-dans-lespace-public", path: "/vocabulary/b2-la-diversite-dans-lespace-public", unit: 1 },
-        { id: "b2-grammar-la-mise-en-relief-cest-qui-que", title: "La mise en relief : c’est… qui / que", module: "lectures", type: "grammar", contentId: "b2-la-mise-en-relief-cest-qui-que", path: "/lectures/grammar/b2-la-mise-en-relief-cest-qui-que", unit: 1 },
-        { id: "b2-reading-habiter-ensemble-sans-se-ressembler", title: "Reading: Habiter ensemble sans se ressembler", module: "lectures", type: "reading", contentId: "b2-habiter-ensemble-sans-se-ressembler", path: "/lectures/reading/b2-habiter-ensemble-sans-se-ressembler", unit: 1 },
-        { id: "b2-reading-vocab-habiter-ensemble-sans-se-ressembler", title: "Vocabulary: Habiter ensemble sans se ressembler", module: "vocabulary", type: "vocabulary", contentId: "b2-habiter-ensemble-sans-se-ressembler", path: "/vocabulary/b2-habiter-ensemble-sans-se-ressembler", unit: 1 },
-        { id: "b2-grammar-les-relatifs-composes", title: "Les relatifs composés", module: "lectures", type: "grammar", contentId: "b2-les-relatifs-composes", path: "/lectures/grammar/b2-les-relatifs-composes", unit: 1 },
-        { id: "b2-verbs-analyser", title: "Verb: analyser", module: "verbs", type: "verbs", contentId: "b2-analyser", path: "/verbs/b2-analyser/table", unit: 1 },
-        { id: "b2-vocabulary-identites-et-territoires", title: "Identités et territoires", module: "vocabulary", type: "vocabulary", contentId: "b2-identites-et-territoires", path: "/vocabulary/b2-identites-et-territoires", unit: 1 },
-        { id: "b2-reading-la-ville-et-ses-frontieres-invisibles", title: "Reading: La ville et ses frontières invisibles", module: "lectures", type: "reading", contentId: "b2-la-ville-et-ses-frontieres-invisibles", path: "/lectures/reading/b2-la-ville-et-ses-frontieres-invisibles", unit: 1 },
-        { id: "b2-reading-vocab-la-ville-et-ses-frontieres-invisibles", title: "Vocabulary: La ville et ses frontières invisibles", module: "vocabulary", type: "vocabulary", contentId: "b2-la-ville-et-ses-frontieres-invisibles", path: "/vocabulary/b2-la-ville-et-ses-frontieres-invisibles", unit: 1 },
-        { id: "b2-grammar-comparer-avec-precision", title: "Comparer avec précision", module: "lectures", type: "grammar", contentId: "b2-comparer-avec-precision", path: "/lectures/grammar/b2-comparer-avec-precision", unit: 1 },
-        { id: "b2-verbs-confronter", title: "Verb: confronter", module: "verbs", type: "verbs", contentId: "b2-confronter", path: "/verbs/b2-confronter/table", unit: 1 },
-        { id: "b2-phrases-comparer-des-perspectives-sociales", title: "Comparer des perspectives sociales", module: "lectures", type: "phrases", contentId: "b2-comparer-des-perspectives-sociales", path: "/lectures/phrases/b2-comparer-des-perspectives-sociales", unit: 1 },
-        { id: "b2-reading-le-sentiment-dappartenance", title: "Reading: Le sentiment d’appartenance", module: "lectures", type: "reading", contentId: "b2-le-sentiment-dappartenance", path: "/lectures/reading/b2-le-sentiment-dappartenance", unit: 1 },
-        { id: "b2-reading-vocab-le-sentiment-dappartenance", title: "Vocabulary: Le sentiment d’appartenance", module: "vocabulary", type: "vocabulary", contentId: "b2-le-sentiment-dappartenance", path: "/vocabulary/b2-le-sentiment-dappartenance", unit: 1 },
-        { id: "b2-exam-1", title: "Unit 1 exam", module: "exams", type: "exams", contentId: "b2-exam-1", path: "/exams/1", unit: 1, available: true, isDemo: false },
-        // Unit 2 — Travail et mutations sociales
-        { id: "b2-vocabulary-travail-et-innovation", title: "Travail et innovation", module: "vocabulary", type: "vocabulary", contentId: "b2-travail-et-innovation", path: "/vocabulary/b2-travail-et-innovation", unit: 2 },
-        { id: "b2-reading-la-semaine-de-quatre-jours-en-debat", title: "Reading: La semaine de quatre jours en débat", module: "lectures", type: "reading", contentId: "b2-la-semaine-de-quatre-jours-en-debat", path: "/lectures/reading/b2-la-semaine-de-quatre-jours-en-debat", unit: 2 },
-        { id: "b2-reading-vocab-la-semaine-de-quatre-jours-en-debat", title: "Vocabulary: La semaine de quatre jours en débat", module: "vocabulary", type: "vocabulary", contentId: "b2-la-semaine-de-quatre-jours-en-debat", path: "/vocabulary/b2-la-semaine-de-quatre-jours-en-debat", unit: 2 },
-        { id: "b2-grammar-hypothese-irreelle-au-present", title: "Hypothèse irréelle au présent", module: "lectures", type: "grammar", contentId: "b2-hypothese-irreelle-au-present", path: "/lectures/grammar/b2-hypothese-irreelle-au-present", unit: 2 },
-        { id: "b2-reading-lintelligence-artificielle-au-bureau", title: "Reading: L’intelligence artificielle au bureau", module: "lectures", type: "reading", contentId: "b2-lintelligence-artificielle-au-bureau", path: "/lectures/reading/b2-lintelligence-artificielle-au-bureau", unit: 2 },
-        { id: "b2-reading-vocab-lintelligence-artificielle-au-bureau", title: "Vocabulary: L’intelligence artificielle au bureau", module: "vocabulary", type: "vocabulary", contentId: "b2-lintelligence-artificielle-au-bureau", path: "/vocabulary/b2-lintelligence-artificielle-au-bureau", unit: 2 },
-        { id: "b2-grammar-hypothese-passee-si-plus-que-parfait", title: "Hypothèse passée : si + plus-que-parfait", module: "lectures", type: "grammar", contentId: "b2-hypothese-passee-si-plus-que-parfait", path: "/lectures/grammar/b2-hypothese-passee-si-plus-que-parfait", unit: 2 },
-        { id: "b2-verbs-argumenter", title: "Verb: argumenter", module: "verbs", type: "verbs", contentId: "b2-argumenter", path: "/verbs/b2-argumenter/table", unit: 2 },
-        { id: "b2-vocabulary-economie-du-travail", title: "Économie du travail", module: "vocabulary", type: "vocabulary", contentId: "b2-economie-du-travail", path: "/vocabulary/b2-economie-du-travail", unit: 2 },
-        { id: "b2-reading-former-sans-exclure", title: "Reading: Former sans exclure", module: "lectures", type: "reading", contentId: "b2-former-sans-exclure", path: "/lectures/reading/b2-former-sans-exclure", unit: 2 },
-        { id: "b2-reading-vocab-former-sans-exclure", title: "Vocabulary: Former sans exclure", module: "vocabulary", type: "vocabulary", contentId: "b2-former-sans-exclure", path: "/vocabulary/b2-former-sans-exclure", unit: 2 },
-        { id: "b2-grammar-le-passif-dans-differents-temps", title: "Le passif dans différents temps", module: "lectures", type: "grammar", contentId: "b2-le-passif-dans-differents-temps", path: "/lectures/grammar/b2-le-passif-dans-differents-temps", unit: 2 },
-        { id: "b2-verbs-negocier", title: "Verb: négocier", module: "verbs", type: "verbs", contentId: "b2-negocier", path: "/verbs/b2-negocier/table", unit: 2 },
-        { id: "b2-phrases-negocier-une-organisation-du-travail", title: "Négocier une organisation du travail", module: "lectures", type: "phrases", contentId: "b2-negocier-une-organisation-du-travail", path: "/lectures/phrases/b2-negocier-une-organisation-du-travail", unit: 2 },
-        { id: "b2-reading-quand-le-metier-evolue-plus-vite-que-le-diplome", title: "Reading: Quand le métier évolue plus vite que le diplôme", module: "lectures", type: "reading", contentId: "b2-quand-le-metier-evolue-plus-vite-que-le-diplome", path: "/lectures/reading/b2-quand-le-metier-evolue-plus-vite-que-le-diplome", unit: 2 },
-        { id: "b2-reading-vocab-quand-le-metier-evolue-plus-vite-que-le-diplome", title: "Vocabulary: Quand le métier évolue plus vite que le diplôme", module: "vocabulary", type: "vocabulary", contentId: "b2-quand-le-metier-evolue-plus-vite-que-le-diplome", path: "/vocabulary/b2-quand-le-metier-evolue-plus-vite-que-le-diplome", unit: 2 },
-        { id: "b2-exam-2", title: "Unit 2 exam", module: "exams", type: "exams", contentId: "b2-exam-2", path: "/exams/2", unit: 2, available: true, isDemo: false },
-        // Unit 3 — Information et médias
-        { id: "b2-vocabulary-medias-et-sources", title: "Médias et sources", module: "vocabulary", type: "vocabulary", contentId: "b2-medias-et-sources", path: "/vocabulary/b2-medias-et-sources", unit: 3 },
-        { id: "b2-reading-limage-qui-change-le-sens-dun-article", title: "Reading: L’image qui change le sens d’un article", module: "lectures", type: "reading", contentId: "b2-limage-qui-change-le-sens-dun-article", path: "/lectures/reading/b2-limage-qui-change-le-sens-dun-article", unit: 3 },
-        { id: "b2-reading-vocab-limage-qui-change-le-sens-dun-article", title: "Vocabulary: L’image qui change le sens d’un article", module: "vocabulary", type: "vocabulary", contentId: "b2-limage-qui-change-le-sens-dun-article", path: "/vocabulary/b2-limage-qui-change-le-sens-dun-article", unit: 3 },
-        { id: "b2-grammar-discours-indirect-et-concordance", title: "Discours indirect et concordance", module: "lectures", type: "grammar", contentId: "b2-discours-indirect-et-concordance", path: "/lectures/grammar/b2-discours-indirect-et-concordance", unit: 3 },
-        { id: "b2-reading-les-limites-dun-chiffre-spectaculaire", title: "Reading: Les limites d’un chiffre spectaculaire", module: "lectures", type: "reading", contentId: "b2-les-limites-dun-chiffre-spectaculaire", path: "/lectures/reading/b2-les-limites-dun-chiffre-spectaculaire", unit: 3 },
-        { id: "b2-reading-vocab-les-limites-dun-chiffre-spectaculaire", title: "Vocabulary: Les limites d’un chiffre spectaculaire", module: "vocabulary", type: "vocabulary", contentId: "b2-les-limites-dun-chiffre-spectaculaire", path: "/vocabulary/b2-les-limites-dun-chiffre-spectaculaire", unit: 3 },
-        { id: "b2-grammar-le-conditionnel-journalistique", title: "Le conditionnel journalistique", module: "lectures", type: "grammar", contentId: "b2-le-conditionnel-journalistique", path: "/lectures/grammar/b2-le-conditionnel-journalistique", unit: 3 },
-        { id: "b2-verbs-critiquer", title: "Verb: critiquer", module: "verbs", type: "verbs", contentId: "b2-critiquer", path: "/verbs/b2-critiquer/table", unit: 3 },
-        { id: "b2-vocabulary-argumentation-mediatique", title: "Argumentation médiatique", module: "vocabulary", type: "vocabulary", contentId: "b2-argumentation-mediatique", path: "/vocabulary/b2-argumentation-mediatique", unit: 3 },
-        { id: "b2-reading-le-debat-public-a-lere-des-plateformes", title: "Reading: Le débat public à l’ère des plateformes", module: "lectures", type: "reading", contentId: "b2-le-debat-public-a-lere-des-plateformes", path: "/lectures/reading/b2-le-debat-public-a-lere-des-plateformes", unit: 3 },
-        { id: "b2-reading-vocab-le-debat-public-a-lere-des-plateformes", title: "Vocabulary: Le débat public à l’ère des plateformes", module: "vocabulary", type: "vocabulary", contentId: "b2-le-debat-public-a-lere-des-plateformes", path: "/vocabulary/b2-le-debat-public-a-lere-des-plateformes", unit: 3 },
-        { id: "b2-grammar-nuancer-la-cause", title: "Nuancer la cause", module: "lectures", type: "grammar", contentId: "b2-nuancer-la-cause", path: "/lectures/grammar/b2-nuancer-la-cause", unit: 3 },
-        { id: "b2-phrases-interroger-des-sources-mediatiques", title: "Interroger des sources médiatiques", module: "lectures", type: "phrases", contentId: "b2-interroger-des-sources-mediatiques", path: "/lectures/phrases/b2-interroger-des-sources-mediatiques", unit: 3 },
-        { id: "b2-reading-entendre-toutes-les-voix", title: "Reading: Entendre toutes les voix", module: "lectures", type: "reading", contentId: "b2-entendre-toutes-les-voix", path: "/lectures/reading/b2-entendre-toutes-les-voix", unit: 3 },
-        { id: "b2-reading-vocab-entendre-toutes-les-voix", title: "Vocabulary: Entendre toutes les voix", module: "vocabulary", type: "vocabulary", contentId: "b2-entendre-toutes-les-voix", path: "/vocabulary/b2-entendre-toutes-les-voix", unit: 3 },
-        { id: "b2-exam-3", title: "Unit 3 exam", module: "exams", type: "exams", contentId: "b2-exam-3", path: "/exams/3", unit: 3, available: true, isDemo: false },
-        // Unit 4 — Écologie et modes de vie
-        { id: "b2-vocabulary-enjeux-ecologiques", title: "Enjeux écologiques", module: "vocabulary", type: "vocabulary", contentId: "b2-enjeux-ecologiques", path: "/vocabulary/b2-enjeux-ecologiques", unit: 4 },
-        { id: "b2-reading-des-arbres-contre-la-chaleur", title: "Reading: Des arbres contre la chaleur", module: "lectures", type: "reading", contentId: "b2-des-arbres-contre-la-chaleur", path: "/lectures/reading/b2-des-arbres-contre-la-chaleur", unit: 4 },
-        { id: "b2-reading-vocab-des-arbres-contre-la-chaleur", title: "Vocabulary: Des arbres contre la chaleur", module: "vocabulary", type: "vocabulary", contentId: "b2-des-arbres-contre-la-chaleur", path: "/vocabulary/b2-des-arbres-contre-la-chaleur", unit: 4 },
-        { id: "b2-grammar-concession-bien-que-malgre-meme-si", title: "Concession : bien que, malgré, même si", module: "lectures", type: "grammar", contentId: "b2-concession-bien-que-malgre-meme-si", path: "/lectures/grammar/b2-concession-bien-que-malgre-meme-si", unit: 4 },
-        { id: "b2-reading-peut-on-vraiment-voyager-responsable", title: "Reading: Peut-on vraiment voyager responsable ?", module: "lectures", type: "reading", contentId: "b2-peut-on-vraiment-voyager-responsable", path: "/lectures/reading/b2-peut-on-vraiment-voyager-responsable", unit: 4 },
-        { id: "b2-reading-vocab-peut-on-vraiment-voyager-responsable", title: "Vocabulary: Peut-on vraiment voyager responsable ?", module: "vocabulary", type: "vocabulary", contentId: "b2-peut-on-vraiment-voyager-responsable", path: "/vocabulary/b2-peut-on-vraiment-voyager-responsable", unit: 4 },
-        { id: "b2-grammar-infinitif-present-et-infinitif-passe", title: "Infinitif présent et infinitif passé", module: "lectures", type: "grammar", contentId: "b2-infinitif-present-et-infinitif-passe", path: "/lectures/grammar/b2-infinitif-present-et-infinitif-passe", unit: 4 },
-        { id: "b2-verbs-distinguer", title: "Verb: distinguer", module: "verbs", type: "verbs", contentId: "b2-distinguer", path: "/verbs/b2-distinguer/table", unit: 4 },
-        { id: "b2-vocabulary-choix-de-consommation", title: "Choix de consommation", module: "vocabulary", type: "vocabulary", contentId: "b2-choix-de-consommation", path: "/vocabulary/b2-choix-de-consommation", unit: 4 },
-        { id: "b2-reading-les-habitudes-alimentaires-en-transition", title: "Reading: Les habitudes alimentaires en transition", module: "lectures", type: "reading", contentId: "b2-les-habitudes-alimentaires-en-transition", path: "/lectures/reading/b2-les-habitudes-alimentaires-en-transition", unit: 4 },
-        { id: "b2-reading-vocab-les-habitudes-alimentaires-en-transition", title: "Vocabulary: Les habitudes alimentaires en transition", module: "vocabulary", type: "vocabulary", contentId: "b2-les-habitudes-alimentaires-en-transition", path: "/vocabulary/b2-les-habitudes-alimentaires-en-transition", unit: 4 },
-        { id: "b2-grammar-exprimer-le-but-pour-que-et-afin-que", title: "Exprimer le but : pour que et afin que", module: "lectures", type: "grammar", contentId: "b2-exprimer-le-but-pour-que-et-afin-que", path: "/lectures/grammar/b2-exprimer-le-but-pour-que-et-afin-que", unit: 4 },
-        { id: "b2-phrases-discuter-de-choix-environnementaux", title: "Discuter de choix environnementaux", module: "lectures", type: "phrases", contentId: "b2-discuter-de-choix-environnementaux", path: "/lectures/phrases/b2-discuter-de-choix-environnementaux", unit: 4 },
-        { id: "b2-reading-la-seconde-vie-des-objets", title: "Reading: La seconde vie des objets", module: "lectures", type: "reading", contentId: "b2-la-seconde-vie-des-objets", path: "/lectures/reading/b2-la-seconde-vie-des-objets", unit: 4 },
-        { id: "b2-reading-vocab-la-seconde-vie-des-objets", title: "Vocabulary: La seconde vie des objets", module: "vocabulary", type: "vocabulary", contentId: "b2-la-seconde-vie-des-objets", path: "/vocabulary/b2-la-seconde-vie-des-objets", unit: 4 },
-        { id: "b2-exam-4", title: "Unit 4 exam", module: "exams", type: "exams", contentId: "b2-exam-4", path: "/exams/4", unit: 4, available: true, isDemo: false },
-        // Unit 5 — Éducation et création
-        { id: "b2-vocabulary-culture-et-institutions", title: "Culture et institutions", module: "vocabulary", type: "vocabulary", contentId: "b2-culture-et-institutions", path: "/vocabulary/b2-culture-et-institutions", unit: 5 },
-        { id: "b2-reading-lecole-face-aux-nouvelles-evaluations", title: "Reading: L’école face aux nouvelles évaluations", module: "lectures", type: "reading", contentId: "b2-lecole-face-aux-nouvelles-evaluations", path: "/lectures/reading/b2-lecole-face-aux-nouvelles-evaluations", unit: 5 },
-        { id: "b2-reading-vocab-lecole-face-aux-nouvelles-evaluations", title: "Vocabulary: L’école face aux nouvelles évaluations", module: "vocabulary", type: "vocabulary", contentId: "b2-lecole-face-aux-nouvelles-evaluations", path: "/vocabulary/b2-lecole-face-aux-nouvelles-evaluations", unit: 5 },
-        { id: "b2-grammar-subjonctif-et-jugement", title: "Subjonctif et jugement", module: "lectures", type: "grammar", contentId: "b2-subjonctif-et-jugement", path: "/lectures/grammar/b2-subjonctif-et-jugement", unit: 5 },
-        { id: "b2-reading-les-bibliotheques-deviennent-des-lieux-de-creation", title: "Reading: Les bibliothèques deviennent des lieux de création", module: "lectures", type: "reading", contentId: "b2-les-bibliotheques-deviennent-des-lieux-de-creation", path: "/lectures/reading/b2-les-bibliotheques-deviennent-des-lieux-de-creation", unit: 5 },
-        { id: "b2-reading-vocab-les-bibliotheques-deviennent-des-lieux-de-creation", title: "Vocabulary: Les bibliothèques deviennent des lieux de création", module: "vocabulary", type: "vocabulary", contentId: "b2-les-bibliotheques-deviennent-des-lieux-de-creation", path: "/vocabulary/b2-les-bibliotheques-deviennent-des-lieux-de-creation", unit: 5 },
-        { id: "b2-grammar-gerondif-et-participe-present", title: "Gérondif et participe présent", module: "lectures", type: "grammar", contentId: "b2-gerondif-et-participe-present", path: "/lectures/grammar/b2-gerondif-et-participe-present", unit: 5 },
-        { id: "b2-verbs-demontrer", title: "Verb: démontrer", module: "verbs", type: "verbs", contentId: "b2-demontrer", path: "/verbs/b2-demontrer/table", unit: 5 },
-        { id: "b2-vocabulary-creation-et-education", title: "Création et éducation", module: "vocabulary", type: "vocabulary", contentId: "b2-creation-et-education", path: "/vocabulary/b2-creation-et-education", unit: 5 },
-        { id: "b2-reading-faut-il-separer-lartiste-de-son-uvre", title: "Reading: Faut-il séparer l’artiste de son œuvre ?", module: "lectures", type: "reading", contentId: "b2-faut-il-separer-lartiste-de-son-uvre", path: "/lectures/reading/b2-faut-il-separer-lartiste-de-son-uvre", unit: 5 },
-        { id: "b2-reading-vocab-faut-il-separer-lartiste-de-son-uvre", title: "Vocabulary: Faut-il séparer l’artiste de son œuvre ?", module: "vocabulary", type: "vocabulary", contentId: "b2-faut-il-separer-lartiste-de-son-uvre", path: "/vocabulary/b2-faut-il-separer-lartiste-de-son-uvre", unit: 5 },
-        { id: "b2-grammar-nominalisation-et-style-formel", title: "Nominalisation et style formel", module: "lectures", type: "grammar", contentId: "b2-nominalisation-et-style-formel", path: "/lectures/grammar/b2-nominalisation-et-style-formel", unit: 5 },
-        { id: "b2-phrases-commenter-une-uvre-ou-un-projet-culturel", title: "Commenter une œuvre ou un projet culturel", module: "lectures", type: "phrases", contentId: "b2-commenter-une-uvre-ou-un-projet-culturel", path: "/lectures/phrases/b2-commenter-une-uvre-ou-un-projet-culturel", unit: 5 },
-        { id: "b2-reading-creer-a-plusieurs-voix", title: "Reading: Créer à plusieurs voix", module: "lectures", type: "reading", contentId: "b2-creer-a-plusieurs-voix", path: "/lectures/reading/b2-creer-a-plusieurs-voix", unit: 5 },
-        { id: "b2-reading-vocab-creer-a-plusieurs-voix", title: "Vocabulary: Créer à plusieurs voix", module: "vocabulary", type: "vocabulary", contentId: "b2-creer-a-plusieurs-voix", path: "/vocabulary/b2-creer-a-plusieurs-voix", unit: 5 },
-        { id: "b2-exam-5", title: "Unit 5 exam", module: "exams", type: "exams", contentId: "b2-exam-5", path: "/exams/5", unit: 5, available: true, isDemo: false },
-        // Unit 6 — Sciences, santé et éthique
-        { id: "b2-vocabulary-sante-et-technologie", title: "Santé et technologie", module: "vocabulary", type: "vocabulary", contentId: "b2-sante-et-technologie", path: "/vocabulary/b2-sante-et-technologie", unit: 6 },
-        { id: "b2-reading-les-applications-de-sante-et-la-vie-privee", title: "Reading: Les applications de santé et la vie privée", module: "lectures", type: "reading", contentId: "b2-les-applications-de-sante-et-la-vie-privee", path: "/lectures/reading/b2-les-applications-de-sante-et-la-vie-privee", unit: 6 },
-        { id: "b2-reading-vocab-les-applications-de-sante-et-la-vie-privee", title: "Vocabulary: Les applications de santé et la vie privée", module: "vocabulary", type: "vocabulary", contentId: "b2-les-applications-de-sante-et-la-vie-privee", path: "/vocabulary/b2-les-applications-de-sante-et-la-vie-privee", unit: 6 },
-        { id: "b2-grammar-le-subjonctif-passe", title: "Le subjonctif passé", module: "lectures", type: "grammar", contentId: "b2-le-subjonctif-passe", path: "/lectures/grammar/b2-le-subjonctif-passe", unit: 6 },
-        { id: "b2-reading-un-debat-autour-du-depistage", title: "Reading: Un débat autour du dépistage", module: "lectures", type: "reading", contentId: "b2-un-debat-autour-du-depistage", path: "/lectures/reading/b2-un-debat-autour-du-depistage", unit: 6 },
-        { id: "b2-reading-vocab-un-debat-autour-du-depistage", title: "Vocabulary: Un débat autour du dépistage", module: "vocabulary", type: "vocabulary", contentId: "b2-un-debat-autour-du-depistage", path: "/vocabulary/b2-un-debat-autour-du-depistage", unit: 6 },
-        { id: "b2-grammar-certitude-doute-et-probabilite", title: "Certitude, doute et probabilité", module: "lectures", type: "grammar", contentId: "b2-certitude-doute-et-probabilite", path: "/lectures/grammar/b2-certitude-doute-et-probabilite", unit: 6 },
-        { id: "b2-verbs-approfondir", title: "Verb: approfondir", module: "verbs", type: "verbs", contentId: "b2-approfondir", path: "/verbs/b2-approfondir/table", unit: 6 },
-        { id: "b2-vocabulary-recherche-et-preuve", title: "Recherche et preuve", module: "vocabulary", type: "vocabulary", contentId: "b2-recherche-et-preuve", path: "/vocabulary/b2-recherche-et-preuve", unit: 6 },
-        { id: "b2-reading-la-recherche-et-ses-incertitudes", title: "Reading: La recherche et ses incertitudes", module: "lectures", type: "reading", contentId: "b2-la-recherche-et-ses-incertitudes", path: "/lectures/reading/b2-la-recherche-et-ses-incertitudes", unit: 6 },
-        { id: "b2-reading-vocab-la-recherche-et-ses-incertitudes", title: "Vocabulary: La recherche et ses incertitudes", module: "vocabulary", type: "vocabulary", contentId: "b2-la-recherche-et-ses-incertitudes", path: "/vocabulary/b2-la-recherche-et-ses-incertitudes", unit: 6 },
-        { id: "b2-verbs-valoriser", title: "Verb: valoriser", module: "verbs", type: "verbs", contentId: "b2-valoriser", path: "/verbs/b2-valoriser/table", unit: 6 },
-        { id: "b2-phrases-discuter-des-risques-et-des-preuves", title: "Discuter des risques et des preuves", module: "lectures", type: "phrases", contentId: "b2-discuter-des-risques-et-des-preuves", path: "/lectures/phrases/b2-discuter-des-risques-et-des-preuves", unit: 6 },
-        { id: "b2-reading-qui-decide-pour-les-technologies-medicales", title: "Reading: Qui décide pour les technologies médicales ?", module: "lectures", type: "reading", contentId: "b2-qui-decide-pour-les-technologies-medicales", path: "/lectures/reading/b2-qui-decide-pour-les-technologies-medicales", unit: 6 },
-        { id: "b2-reading-vocab-qui-decide-pour-les-technologies-medicales", title: "Vocabulary: Qui décide pour les technologies médicales ?", module: "vocabulary", type: "vocabulary", contentId: "b2-qui-decide-pour-les-technologies-medicales", path: "/vocabulary/b2-qui-decide-pour-les-technologies-medicales", unit: 6 },
-        { id: "b2-exam-6", title: "Unit 6 exam", module: "exams", type: "exams", contentId: "b2-exam-6", path: "/exams/6", unit: 6, available: true, isDemo: false },
-        // Unit 7 — Débats et engagement public
-        { id: "b2-vocabulary-decisions-publiques", title: "Décisions publiques", module: "vocabulary", type: "vocabulary", contentId: "b2-decisions-publiques", path: "/vocabulary/b2-decisions-publiques", unit: 7 },
-        { id: "b2-reading-une-consultation-citoyenne-utile", title: "Reading: Une consultation citoyenne utile ?", module: "lectures", type: "reading", contentId: "b2-une-consultation-citoyenne-utile", path: "/lectures/reading/b2-une-consultation-citoyenne-utile", unit: 7 },
-        { id: "b2-reading-vocab-une-consultation-citoyenne-utile", title: "Vocabulary: Une consultation citoyenne utile ?", module: "vocabulary", type: "vocabulary", contentId: "b2-une-consultation-citoyenne-utile", path: "/vocabulary/b2-une-consultation-citoyenne-utile", unit: 7 },
-        { id: "b2-grammar-structurer-une-argumentation", title: "Structurer une argumentation", module: "lectures", type: "grammar", contentId: "b2-structurer-une-argumentation", path: "/lectures/grammar/b2-structurer-une-argumentation", unit: 7 },
-        { id: "b2-reading-quand-un-debat-devient-conflictuel", title: "Reading: Quand un débat devient conflictuel", module: "lectures", type: "reading", contentId: "b2-quand-un-debat-devient-conflictuel", path: "/lectures/reading/b2-quand-un-debat-devient-conflictuel", unit: 7 },
-        { id: "b2-reading-vocab-quand-un-debat-devient-conflictuel", title: "Vocabulary: Quand un débat devient conflictuel", module: "vocabulary", type: "vocabulary", contentId: "b2-quand-un-debat-devient-conflictuel", path: "/vocabulary/b2-quand-un-debat-devient-conflictuel", unit: 7 },
-        { id: "b2-grammar-restriction-exclusion-et-exception", title: "Restriction, exclusion et exception", module: "lectures", type: "grammar", contentId: "b2-restriction-exclusion-et-exception", path: "/lectures/grammar/b2-restriction-exclusion-et-exception", unit: 7 },
-        { id: "b2-verbs-contester", title: "Verb: contester", module: "verbs", type: "verbs", contentId: "b2-contester", path: "/verbs/b2-contester/table", unit: 7 },
-        { id: "b2-vocabulary-debat-et-concertation", title: "Débat et concertation", module: "vocabulary", type: "vocabulary", contentId: "b2-debat-et-concertation", path: "/vocabulary/b2-debat-et-concertation", unit: 7 },
-        { id: "b2-reading-une-politique-evaluee-sur-ses-effets", title: "Reading: Une politique évaluée sur ses effets", module: "lectures", type: "reading", contentId: "b2-une-politique-evaluee-sur-ses-effets", path: "/lectures/reading/b2-une-politique-evaluee-sur-ses-effets", unit: 7 },
-        { id: "b2-reading-vocab-une-politique-evaluee-sur-ses-effets", title: "Vocabulary: Une politique évaluée sur ses effets", module: "vocabulary", type: "vocabulary", contentId: "b2-une-politique-evaluee-sur-ses-effets", path: "/vocabulary/b2-une-politique-evaluee-sur-ses-effets", unit: 7 },
-        { id: "b2-phrases-defendre-une-proposition-dans-un-debat", title: "Défendre une proposition dans un débat", module: "lectures", type: "phrases", contentId: "b2-defendre-une-proposition-dans-un-debat", path: "/lectures/phrases/b2-defendre-une-proposition-dans-un-debat", unit: 7 },
-        { id: "b2-reading-sengager-sans-convaincre-tout-le-monde", title: "Reading: S’engager sans convaincre tout le monde", module: "lectures", type: "reading", contentId: "b2-sengager-sans-convaincre-tout-le-monde", path: "/lectures/reading/b2-sengager-sans-convaincre-tout-le-monde", unit: 7 },
-        { id: "b2-reading-vocab-sengager-sans-convaincre-tout-le-monde", title: "Vocabulary: S’engager sans convaincre tout le monde", module: "vocabulary", type: "vocabulary", contentId: "b2-sengager-sans-convaincre-tout-le-monde", path: "/vocabulary/b2-sengager-sans-convaincre-tout-le-monde", unit: 7 },
-        { id: "b2-exam-7", title: "Unit 7 exam", module: "exams", type: "exams", contentId: "b2-exam-7", path: "/exams/7", unit: 7, available: true, isDemo: false },
-        // Unit 8 — FINAL EXAM
-        { id: "b2-exam-final", title: "B2 final exam", module: "exams", type: "exams", contentId: "b2-exam-final", path: "/exams/final", unit: 8, available: true, isDemo: false },
-    ],
+  "level": "B2",
+  "title": "French B2 — Nuance, Debate and Independent Argument",
+  "description": "Seven coherent B2 units; 28 original readings, reading-first grammar and independent practice exams.",
+  "color": "var(--course-b2)",
+  "textColor": "var(--level-b2-text)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Médias, information et esprit critique"
+    },
+    {
+      "number": 2,
+      "title": "Coopérer, négocier et travailler"
+    },
+    {
+      "number": 3,
+      "title": "Villes, logement et choix collectifs"
+    },
+    {
+      "number": 4,
+      "title": "Écologie et responsabilités partagées"
+    },
+    {
+      "number": 5,
+      "title": "Sciences, technologies et éthique"
+    },
+    {
+      "number": 6,
+      "title": "Cultures, langues et mémoires"
+    },
+    {
+      "number": 7,
+      "title": "Débattre, décider et convaincre"
+    },
+    {
+      "number": 8,
+      "title": "FINAL EXAM",
+      "kind": "final-exam"
+    }
+  ],
+  "steps": [
+    {
+      "unit": 1,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-general-u1-1",
+      "contentId": "b2-general-u1-1",
+      "title": "Fact-checking and sources",
+      "path": "/vocabulary/b2-general-u1-1"
+    },
+    {
+      "unit": 1,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r01",
+      "contentId": "b2-r01",
+      "title": "La note qui a tout changé",
+      "path": "/lectures/reading/b2-r01"
+    },
+    {
+      "unit": 1,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r01",
+      "contentId": "b2-r01",
+      "title": "Reading vocabulary: La note qui a tout changé",
+      "path": "/vocabulary/b2-r01"
+    },
+    {
+      "unit": 1,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b2-grammar-b2-g01",
+      "contentId": "b2-g01",
+      "title": "Reporting speech from a past viewpoint",
+      "path": "/lectures/grammar/b2-g01"
+    },
+    {
+      "unit": 1,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "b2-verbs-affirmer",
+      "contentId": "b2-affirmer",
+      "title": "Verb: affirmer",
+      "path": "/verbs/b2-affirmer/learn"
+    },
+    {
+      "unit": 1,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-general-u1-2",
+      "contentId": "b2-general-u1-2",
+      "title": "Circulation and interpretation",
+      "path": "/vocabulary/b2-general-u1-2"
+    },
+    {
+      "unit": 1,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r02",
+      "contentId": "b2-r02",
+      "title": "Un reportage sous embargo",
+      "path": "/lectures/reading/b2-r02"
+    },
+    {
+      "unit": 1,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r02",
+      "contentId": "b2-r02",
+      "title": "Reading vocabulary: Un reportage sous embargo",
+      "path": "/vocabulary/b2-r02"
+    },
+    {
+      "unit": 1,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b2-grammar-b2-g02",
+      "contentId": "b2-g02",
+      "title": "Passive voice and the agent of an action",
+      "path": "/lectures/grammar/b2-g02"
+    },
+    {
+      "unit": 1,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-general-u1-3",
+      "contentId": "b2-general-u1-3",
+      "title": "Ethics of publication",
+      "path": "/vocabulary/b2-general-u1-3"
+    },
+    {
+      "unit": 1,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r03",
+      "contentId": "b2-r03",
+      "title": "Ce que les chiffres ne disent pas",
+      "path": "/lectures/reading/b2-r03"
+    },
+    {
+      "unit": 1,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r03",
+      "contentId": "b2-r03",
+      "title": "Reading vocabulary: Ce que les chiffres ne disent pas",
+      "path": "/vocabulary/b2-r03"
+    },
+    {
+      "unit": 1,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b2-grammar-b2-g03",
+      "contentId": "b2-g03",
+      "title": "Conditional for unconfirmed information",
+      "path": "/lectures/grammar/b2-g03"
+    },
+    {
+      "unit": 1,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r04",
+      "contentId": "b2-r04",
+      "title": "Deux versions, un seul quartier",
+      "path": "/lectures/reading/b2-r04"
+    },
+    {
+      "unit": 1,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r04",
+      "contentId": "b2-r04",
+      "title": "Reading vocabulary: Deux versions, un seul quartier",
+      "path": "/vocabulary/b2-r04"
+    },
+    {
+      "unit": 1,
+      "module": "lectures",
+      "type": "phrases",
+      "id": "b2-phrases-b2-phrases-u1",
+      "contentId": "b2-phrases-u1",
+      "title": "Useful phrases: Médias, information et esprit critique",
+      "path": "/lectures/phrases/b2-phrases-u1"
+    },
+    {
+      "unit": 1,
+      "module": "exams",
+      "type": "exams",
+      "id": "fr-b2-exam-1",
+      "contentId": "b2-exam-1",
+      "title": "Unit 1 exam",
+      "path": "/exams/1",
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "unit": 2,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-general-u2-1",
+      "contentId": "b2-general-u2-1",
+      "title": "Working agreements",
+      "path": "/vocabulary/b2-general-u2-1"
+    },
+    {
+      "unit": 2,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r05",
+      "contentId": "b2-r05",
+      "title": "L’entretien du lundi",
+      "path": "/lectures/reading/b2-r05"
+    },
+    {
+      "unit": 2,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r05",
+      "contentId": "b2-r05",
+      "title": "Reading vocabulary: L’entretien du lundi",
+      "path": "/vocabulary/b2-r05"
+    },
+    {
+      "unit": 2,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b2-grammar-b2-g04",
+      "contentId": "b2-g04",
+      "title": "Subjunctive after necessity and wishes",
+      "path": "/lectures/grammar/b2-g04"
+    },
+    {
+      "unit": 2,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "b2-verbs-clarifier",
+      "contentId": "b2-clarifier",
+      "title": "Verb: clarifier",
+      "path": "/verbs/b2-clarifier/learn"
+    },
+    {
+      "unit": 2,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-general-u2-2",
+      "contentId": "b2-general-u2-2",
+      "title": "Reaching an agreement",
+      "path": "/vocabulary/b2-general-u2-2"
+    },
+    {
+      "unit": 2,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r06",
+      "contentId": "b2-r06",
+      "title": "Le télétravail qui divise",
+      "path": "/lectures/reading/b2-r06"
+    },
+    {
+      "unit": 2,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r06",
+      "contentId": "b2-r06",
+      "title": "Reading vocabulary: Le télétravail qui divise",
+      "path": "/vocabulary/b2-r06"
+    },
+    {
+      "unit": 2,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b2-grammar-b2-g05",
+      "contentId": "b2-g05",
+      "title": "Indicative or subjunctive after belief, doubt and certainty",
+      "path": "/lectures/grammar/b2-g05"
+    },
+    {
+      "unit": 2,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "b2-verbs-négocier",
+      "contentId": "b2-negocier",
+      "title": "Verb: négocier",
+      "path": "/verbs/b2-negocier/learn"
+    },
+    {
+      "unit": 2,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-general-u2-3",
+      "contentId": "b2-general-u2-3",
+      "title": "Professional and social safeguards",
+      "path": "/vocabulary/b2-general-u2-3"
+    },
+    {
+      "unit": 2,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r07",
+      "contentId": "b2-r07",
+      "title": "Une convention de partenariat",
+      "path": "/lectures/reading/b2-r07"
+    },
+    {
+      "unit": 2,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r07",
+      "contentId": "b2-r07",
+      "title": "Reading vocabulary: Une convention de partenariat",
+      "path": "/vocabulary/b2-r07"
+    },
+    {
+      "unit": 2,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b2-grammar-b2-g06",
+      "contentId": "b2-g06",
+      "title": "Compound relative pronouns and prepositions",
+      "path": "/lectures/grammar/b2-g06"
+    },
+    {
+      "unit": 2,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r08",
+      "contentId": "b2-r08",
+      "title": "Un calendrier qu’il a fallu revoir",
+      "path": "/lectures/reading/b2-r08"
+    },
+    {
+      "unit": 2,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r08",
+      "contentId": "b2-r08",
+      "title": "Reading vocabulary: Un calendrier qu’il a fallu revoir",
+      "path": "/vocabulary/b2-r08"
+    },
+    {
+      "unit": 2,
+      "module": "lectures",
+      "type": "phrases",
+      "id": "b2-phrases-b2-phrases-u2",
+      "contentId": "b2-phrases-u2",
+      "title": "Useful phrases: Coopérer, négocier et travailler",
+      "path": "/lectures/phrases/b2-phrases-u2"
+    },
+    {
+      "unit": 2,
+      "module": "exams",
+      "type": "exams",
+      "id": "fr-b2-exam-2",
+      "contentId": "b2-exam-2",
+      "title": "Unit 2 exam",
+      "path": "/exams/2",
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "unit": 3,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-general-u3-1",
+      "contentId": "b2-general-u3-1",
+      "title": "Urban planning",
+      "path": "/vocabulary/b2-general-u3-1"
+    },
+    {
+      "unit": 3,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r09",
+      "contentId": "b2-r09",
+      "title": "Le square et ses usages",
+      "path": "/lectures/reading/b2-r09"
+    },
+    {
+      "unit": 3,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r09",
+      "contentId": "b2-r09",
+      "title": "Reading vocabulary: Le square et ses usages",
+      "path": "/vocabulary/b2-r09"
+    },
+    {
+      "unit": 3,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b2-grammar-b2-g07",
+      "contentId": "b2-g07",
+      "title": "Hypothetical situations: si + imperfect, present conditional",
+      "path": "/lectures/grammar/b2-g07"
+    },
+    {
+      "unit": 3,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "b2-verbs-conserver",
+      "contentId": "b2-conserver",
+      "title": "Verb: conserver",
+      "path": "/verbs/b2-conserver/learn"
+    },
+    {
+      "unit": 3,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-general-u3-2",
+      "contentId": "b2-general-u3-2",
+      "title": "Public debate",
+      "path": "/vocabulary/b2-general-u3-2"
+    },
+    {
+      "unit": 3,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r10",
+      "contentId": "b2-r10",
+      "title": "La ligne de bus abandonnée",
+      "path": "/lectures/reading/b2-r10"
+    },
+    {
+      "unit": 3,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r10",
+      "contentId": "b2-r10",
+      "title": "Reading vocabulary: La ligne de bus abandonnée",
+      "path": "/vocabulary/b2-r10"
+    },
+    {
+      "unit": 3,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b2-grammar-b2-g08",
+      "contentId": "b2-g08",
+      "title": "Past counterfactuals: si + pluperfect, past conditional",
+      "path": "/lectures/grammar/b2-g08"
+    },
+    {
+      "unit": 3,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-general-u3-3",
+      "contentId": "b2-general-u3-3",
+      "title": "Daily mobility",
+      "path": "/vocabulary/b2-general-u3-3"
+    },
+    {
+      "unit": 3,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r11",
+      "contentId": "b2-r11",
+      "title": "Au conseil du quartier",
+      "path": "/lectures/reading/b2-r11"
+    },
+    {
+      "unit": 3,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r11",
+      "contentId": "b2-r11",
+      "title": "Reading vocabulary: Au conseil du quartier",
+      "path": "/vocabulary/b2-r11"
+    },
+    {
+      "unit": 3,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b2-grammar-b2-g09",
+      "contentId": "b2-g09",
+      "title": "Concession: bien que, quoique and même si",
+      "path": "/lectures/grammar/b2-g09"
+    },
+    {
+      "unit": 3,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r12",
+      "contentId": "b2-r12",
+      "title": "Une place pour tous ?",
+      "path": "/lectures/reading/b2-r12"
+    },
+    {
+      "unit": 3,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r12",
+      "contentId": "b2-r12",
+      "title": "Reading vocabulary: Une place pour tous ?",
+      "path": "/vocabulary/b2-r12"
+    },
+    {
+      "unit": 3,
+      "module": "lectures",
+      "type": "phrases",
+      "id": "b2-phrases-b2-phrases-u3",
+      "contentId": "b2-phrases-u3",
+      "title": "Useful phrases: Villes, logement et choix collectifs",
+      "path": "/lectures/phrases/b2-phrases-u3"
+    },
+    {
+      "unit": 3,
+      "module": "exams",
+      "type": "exams",
+      "id": "fr-b2-exam-3",
+      "contentId": "b2-exam-3",
+      "title": "Unit 3 exam",
+      "path": "/exams/3",
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "unit": 4,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-general-u4-1",
+      "contentId": "b2-general-u4-1",
+      "title": "Energy and climate",
+      "path": "/vocabulary/b2-general-u4-1"
+    },
+    {
+      "unit": 4,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r13",
+      "contentId": "b2-r13",
+      "title": "Notre consommation d’énergie",
+      "path": "/lectures/reading/b2-r13"
+    },
+    {
+      "unit": 4,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r13",
+      "contentId": "b2-r13",
+      "title": "Reading vocabulary: Notre consommation d’énergie",
+      "path": "/vocabulary/b2-r13"
+    },
+    {
+      "unit": 4,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b2-grammar-b2-g10",
+      "contentId": "b2-g10",
+      "title": "Expressing complex causes and consequences",
+      "path": "/lectures/grammar/b2-g10"
+    },
+    {
+      "unit": 4,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "b2-verbs-mesurer",
+      "contentId": "b2-mesurer",
+      "title": "Verb: mesurer",
+      "path": "/verbs/b2-mesurer/learn"
+    },
+    {
+      "unit": 4,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-general-u4-2",
+      "contentId": "b2-general-u4-2",
+      "title": "Public indicators",
+      "path": "/vocabulary/b2-general-u4-2"
+    },
+    {
+      "unit": 4,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r14",
+      "contentId": "b2-r14",
+      "title": "Le rapport des bénévoles",
+      "path": "/lectures/reading/b2-r14"
+    },
+    {
+      "unit": 4,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r14",
+      "contentId": "b2-r14",
+      "title": "Reading vocabulary: Le rapport des bénévoles",
+      "path": "/vocabulary/b2-r14"
+    },
+    {
+      "unit": 4,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b2-grammar-b2-g11",
+      "contentId": "b2-g11",
+      "title": "Nominalisation in formal reports",
+      "path": "/lectures/grammar/b2-g11"
+    },
+    {
+      "unit": 4,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-general-u4-3",
+      "contentId": "b2-general-u4-3",
+      "title": "Circular economy",
+      "path": "/vocabulary/b2-general-u4-3"
+    },
+    {
+      "unit": 4,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r15",
+      "contentId": "b2-r15",
+      "title": "Avant que les travaux commencent",
+      "path": "/lectures/reading/b2-r15"
+    },
+    {
+      "unit": 4,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r15",
+      "contentId": "b2-r15",
+      "title": "Reading vocabulary: Avant que les travaux commencent",
+      "path": "/vocabulary/b2-r15"
+    },
+    {
+      "unit": 4,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b2-grammar-b2-g12",
+      "contentId": "b2-g12",
+      "title": "Time clauses: avant que, après que, jusqu’à ce que",
+      "path": "/lectures/grammar/b2-g12"
+    },
+    {
+      "unit": 4,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r16",
+      "contentId": "b2-r16",
+      "title": "Une ferme urbaine sur les toits",
+      "path": "/lectures/reading/b2-r16"
+    },
+    {
+      "unit": 4,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r16",
+      "contentId": "b2-r16",
+      "title": "Reading vocabulary: Une ferme urbaine sur les toits",
+      "path": "/vocabulary/b2-r16"
+    },
+    {
+      "unit": 4,
+      "module": "lectures",
+      "type": "phrases",
+      "id": "b2-phrases-b2-phrases-u4",
+      "contentId": "b2-phrases-u4",
+      "title": "Useful phrases: Écologie et responsabilités partagées",
+      "path": "/lectures/phrases/b2-phrases-u4"
+    },
+    {
+      "unit": 4,
+      "module": "exams",
+      "type": "exams",
+      "id": "fr-b2-exam-4",
+      "contentId": "b2-exam-4",
+      "title": "Unit 4 exam",
+      "path": "/exams/4",
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "unit": 5,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-general-u5-1",
+      "contentId": "b2-general-u5-1",
+      "title": "Scientific evidence",
+      "path": "/vocabulary/b2-general-u5-1"
+    },
+    {
+      "unit": 5,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r17",
+      "contentId": "b2-r17",
+      "title": "La commission des données",
+      "path": "/lectures/reading/b2-r17"
+    },
+    {
+      "unit": 5,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r17",
+      "contentId": "b2-r17",
+      "title": "Reading vocabulary: La commission des données",
+      "path": "/vocabulary/b2-r17"
+    },
+    {
+      "unit": 5,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b2-grammar-b2-g13",
+      "contentId": "b2-g13",
+      "title": "Double object pronouns in real discourse",
+      "path": "/lectures/grammar/b2-g13"
+    },
+    {
+      "unit": 5,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "b2-verbs-examiner",
+      "contentId": "b2-examiner",
+      "title": "Verb: examiner",
+      "path": "/verbs/b2-examiner/learn"
+    },
+    {
+      "unit": 5,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-general-u5-2",
+      "contentId": "b2-general-u5-2",
+      "title": "Digital rights",
+      "path": "/vocabulary/b2-general-u5-2"
+    },
+    {
+      "unit": 5,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r18",
+      "contentId": "b2-r18",
+      "title": "Apprendre avec une machine",
+      "path": "/lectures/reading/b2-r18"
+    },
+    {
+      "unit": 5,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r18",
+      "contentId": "b2-r18",
+      "title": "Reading vocabulary: Apprendre avec une machine",
+      "path": "/vocabulary/b2-r18"
+    },
+    {
+      "unit": 5,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b2-grammar-b2-g14",
+      "contentId": "b2-g14",
+      "title": "Gerund, present participle and subordinate meaning",
+      "path": "/lectures/grammar/b2-g14"
+    },
+    {
+      "unit": 5,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "b2-verbs-exiger",
+      "contentId": "b2-exiger",
+      "title": "Verb: exiger",
+      "path": "/verbs/b2-exiger/learn"
+    },
+    {
+      "unit": 5,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r19",
+      "contentId": "b2-r19",
+      "title": "Choisir un traitement, comprendre le risque",
+      "path": "/lectures/reading/b2-r19"
+    },
+    {
+      "unit": 5,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r19",
+      "contentId": "b2-r19",
+      "title": "Reading vocabulary: Choisir un traitement, comprendre le risque",
+      "path": "/vocabulary/b2-r19"
+    },
+    {
+      "unit": 5,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b2-grammar-b2-g15",
+      "contentId": "b2-g15",
+      "title": "Degree, evolving comparisons and qualified judgements",
+      "path": "/lectures/grammar/b2-g15"
+    },
+    {
+      "unit": 5,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r20",
+      "contentId": "b2-r20",
+      "title": "Réponses aux habitants sur les capteurs",
+      "path": "/lectures/reading/b2-r20"
+    },
+    {
+      "unit": 5,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r20",
+      "contentId": "b2-r20",
+      "title": "Reading vocabulary: Réponses aux habitants sur les capteurs",
+      "path": "/vocabulary/b2-r20"
+    },
+    {
+      "unit": 5,
+      "module": "lectures",
+      "type": "phrases",
+      "id": "b2-phrases-b2-phrases-u5",
+      "contentId": "b2-phrases-u5",
+      "title": "Useful phrases: Sciences, technologies et éthique",
+      "path": "/lectures/phrases/b2-phrases-u5"
+    },
+    {
+      "unit": 5,
+      "module": "exams",
+      "type": "exams",
+      "id": "fr-b2-exam-5",
+      "contentId": "b2-exam-5",
+      "title": "Unit 5 exam",
+      "path": "/exams/5",
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "unit": 6,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-general-u6-1",
+      "contentId": "b2-general-u6-1",
+      "title": "Artistic interpretation",
+      "path": "/vocabulary/b2-general-u6-1"
+    },
+    {
+      "unit": 6,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r21",
+      "contentId": "b2-r21",
+      "title": "Le retour du cinéma de village",
+      "path": "/lectures/reading/b2-r21"
+    },
+    {
+      "unit": 6,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r21",
+      "contentId": "b2-r21",
+      "title": "Reading vocabulary: Le retour du cinéma de village",
+      "path": "/vocabulary/b2-r21"
+    },
+    {
+      "unit": 6,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b2-grammar-b2-g16",
+      "contentId": "b2-g16",
+      "title": "Historical present and past narrative viewpoint",
+      "path": "/lectures/grammar/b2-g16"
+    },
+    {
+      "unit": 6,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "b2-verbs-préserver",
+      "contentId": "b2-preserver",
+      "title": "Verb: préserver",
+      "path": "/verbs/b2-preserver/learn"
+    },
+    {
+      "unit": 6,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-general-u6-2",
+      "contentId": "b2-general-u6-2",
+      "title": "Heritage and transmission",
+      "path": "/vocabulary/b2-general-u6-2"
+    },
+    {
+      "unit": 6,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r22",
+      "contentId": "b2-r22",
+      "title": "Le musée sans murs",
+      "path": "/lectures/reading/b2-r22"
+    },
+    {
+      "unit": 6,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r22",
+      "contentId": "b2-r22",
+      "title": "Reading vocabulary: Le musée sans murs",
+      "path": "/vocabulary/b2-r22"
+    },
+    {
+      "unit": 6,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b2-grammar-b2-g17",
+      "contentId": "b2-g17",
+      "title": "Complex relatives: ce qui, ce que, ce dont",
+      "path": "/lectures/grammar/b2-g17"
+    },
+    {
+      "unit": 6,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r23",
+      "contentId": "b2-r23",
+      "title": "Une traduction qui dérange",
+      "path": "/lectures/reading/b2-r23"
+    },
+    {
+      "unit": 6,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r23",
+      "contentId": "b2-r23",
+      "title": "Reading vocabulary: Une traduction qui dérange",
+      "path": "/vocabulary/b2-r23"
+    },
+    {
+      "unit": 6,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b2-grammar-b2-g18",
+      "contentId": "b2-g18",
+      "title": "Emphasis: c’est… qui, c’est… que and contrastive focus",
+      "path": "/lectures/grammar/b2-g18"
+    },
+    {
+      "unit": 6,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r24",
+      "contentId": "b2-r24",
+      "title": "Le nom d’une rue",
+      "path": "/lectures/reading/b2-r24"
+    },
+    {
+      "unit": 6,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r24",
+      "contentId": "b2-r24",
+      "title": "Reading vocabulary: Le nom d’une rue",
+      "path": "/vocabulary/b2-r24"
+    },
+    {
+      "unit": 6,
+      "module": "lectures",
+      "type": "phrases",
+      "id": "b2-phrases-b2-phrases-u6",
+      "contentId": "b2-phrases-u6",
+      "title": "Useful phrases: Cultures, langues et mémoires",
+      "path": "/lectures/phrases/b2-phrases-u6"
+    },
+    {
+      "unit": 6,
+      "module": "exams",
+      "type": "exams",
+      "id": "fr-b2-exam-6",
+      "contentId": "b2-exam-6",
+      "title": "Unit 6 exam",
+      "path": "/exams/6",
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "unit": 7,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-general-u7-1",
+      "contentId": "b2-general-u7-1",
+      "title": "Debate and dissent",
+      "path": "/vocabulary/b2-general-u7-1"
+    },
+    {
+      "unit": 7,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r25",
+      "contentId": "b2-r25",
+      "title": "Faut-il limiter les locations de courte durée ?",
+      "path": "/lectures/reading/b2-r25"
+    },
+    {
+      "unit": 7,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r25",
+      "contentId": "b2-r25",
+      "title": "Reading vocabulary: Faut-il limiter les locations de courte durée ?",
+      "path": "/vocabulary/b2-r25"
+    },
+    {
+      "unit": 7,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b2-grammar-b2-g19",
+      "contentId": "b2-g19",
+      "title": "Conceding an argument and structuring counterargument",
+      "path": "/lectures/grammar/b2-g19"
+    },
+    {
+      "unit": 7,
+      "module": "verbs",
+      "type": "verbs",
+      "id": "b2-verbs-limiter",
+      "contentId": "b2-limiter",
+      "title": "Verb: limiter",
+      "path": "/verbs/b2-limiter/learn"
+    },
+    {
+      "unit": 7,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-general-u7-2",
+      "contentId": "b2-general-u7-2",
+      "title": "Mediation and decisions",
+      "path": "/vocabulary/b2-general-u7-2"
+    },
+    {
+      "unit": 7,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r26",
+      "contentId": "b2-r26",
+      "title": "Questions au maire",
+      "path": "/lectures/reading/b2-r26"
+    },
+    {
+      "unit": 7,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r26",
+      "contentId": "b2-r26",
+      "title": "Reading vocabulary: Questions au maire",
+      "path": "/vocabulary/b2-r26"
+    },
+    {
+      "unit": 7,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b2-grammar-b2-g20",
+      "contentId": "b2-g20",
+      "title": "Reported questions and embedded interrogatives",
+      "path": "/lectures/grammar/b2-g20"
+    },
+    {
+      "unit": 7,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r27",
+      "contentId": "b2-r27",
+      "title": "La réponse au courrier",
+      "path": "/lectures/reading/b2-r27"
+    },
+    {
+      "unit": 7,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r27",
+      "contentId": "b2-r27",
+      "title": "Reading vocabulary: La réponse au courrier",
+      "path": "/vocabulary/b2-r27"
+    },
+    {
+      "unit": 7,
+      "module": "lectures",
+      "type": "grammar",
+      "id": "b2-grammar-b2-g21",
+      "contentId": "b2-g21",
+      "title": "Past subjunctive for reactions to completed events",
+      "path": "/lectures/grammar/b2-g21"
+    },
+    {
+      "unit": 7,
+      "module": "lectures",
+      "type": "reading",
+      "id": "b2-reading-b2-r28",
+      "contentId": "b2-r28",
+      "title": "La décision commune",
+      "path": "/lectures/reading/b2-r28"
+    },
+    {
+      "unit": 7,
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "id": "b2-vocabulary-b2-r28",
+      "contentId": "b2-r28",
+      "title": "Reading vocabulary: La décision commune",
+      "path": "/vocabulary/b2-r28"
+    },
+    {
+      "unit": 7,
+      "module": "lectures",
+      "type": "phrases",
+      "id": "b2-phrases-b2-phrases-u7",
+      "contentId": "b2-phrases-u7",
+      "title": "Useful phrases: Débattre, décider et convaincre",
+      "path": "/lectures/phrases/b2-phrases-u7"
+    },
+    {
+      "unit": 7,
+      "module": "exams",
+      "type": "exams",
+      "id": "fr-b2-exam-7",
+      "contentId": "b2-exam-7",
+      "title": "Unit 7 exam",
+      "path": "/exams/7",
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "unit": 8,
+      "module": "exams",
+      "type": "exams",
+      "id": "fr-b2-exam-final",
+      "contentId": "b2-exam-final",
+      "title": "B2 final examination",
+      "path": "/exams/final",
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    }
+  ]
 };

@@ -13,6 +13,17 @@ export default function UnitExam() {
         unitTitle={courses.find(course => course.level.toLowerCase() === level.toLowerCase())?.units?.find(item => unit === 'final' ? item.kind === 'final-exam' : String(item.number) === unit)?.title} />;
 }
 
+function QuestionContext({ context, repeated, french }: { context?: string; repeated: boolean; french: boolean }) {
+    if (!context) return null;
+    const passage = <blockquote>{context}</blockquote>;
+    return repeated
+        ? <details className="exam-repeat-context">
+            <summary>{french ? 'Relire le texte' : 'Read the passage again'}</summary>
+            {passage}
+        </details>
+        : passage;
+}
+
 function ProductivePractice({ speaking, writing }: ExamProductivePractice) {
     return <details className="exam-notice">
         <summary>Speaking and writing practice</summary>
@@ -71,6 +82,13 @@ function ExamAttempt({ language, level, unit, unitTitle }: {
             {french ? 'Réessayer' : 'Retry'}</button> {back}</main>;
     if (!exam) return <main className="page unit-exam"><p role="status">{french ? 'Chargement…' : 'Loading…'}</p></main>;
 
+    const firstQuestionByContext = new Map<string, string>();
+    for (const question of exam.questions) {
+        if (question.context && !firstQuestionByContext.has(question.context)) {
+            firstQuestionByContext.set(question.context, question.id);
+        }
+    }
+
     const submit = () => {
         if (result) return;
         const scored = scoreExam(exam, answers);
@@ -99,7 +117,8 @@ function ExamAttempt({ language, level, unit, unitTitle }: {
                     `You need ${exam.passPercent}% to pass. Review the corrections and try again.`)}</p>
             <ol className="exam-questions">
                 {result.results.map(({ question, answer, correct }) => <li key={question.id} className={`exam-question exam-question--${correct ? 'correct' : 'wrong'}`}>
-                    {question.context && <blockquote>{question.context}</blockquote>}
+                    <QuestionContext context={question.context} french={french}
+                        repeated={!!question.context && firstQuestionByContext.get(question.context) !== question.id} />
                     <h3>{question.prompt}</h3>
                     <p><strong>{correct ? 'Correct' : 'Incorrect'}</strong></p>
                     <p>{french ? 'Votre réponse : ' : 'Your answer: '}{answer || (french ? 'Aucune réponse' : 'No answer')}</p>
@@ -114,7 +133,8 @@ function ExamAttempt({ language, level, unit, unitTitle }: {
                 `Answer the questions, then submit your exam. Pass mark: ${exam.passPercent}%.`}</p>
             <ol className="exam-questions">
                 {exam.questions.map(question => <li key={question.id} className="exam-question">
-                    {question.context && <blockquote>{question.context}</blockquote>}
+                    <QuestionContext context={question.context} french={french}
+                        repeated={!!question.context && firstQuestionByContext.get(question.context) !== question.id} />
                     {question.options ? <fieldset><legend>{question.prompt}</legend>
                         {question.options.map(option => <label className="exam-option" key={option}>
                             <input type="radio" name={question.id} value={option} checked={answers[question.id] === option}
