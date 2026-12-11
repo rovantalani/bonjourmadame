@@ -83,7 +83,28 @@ entries with no exact normalized matches within A2 or against the rebuilt A1.
 Replaced lessons use new content IDs. Exam URLs stay stable, with the new exams
 tracked separately from previous passes.
 
-## French B1–C2 replacement
+## French B1 rebuild
+
+The `French_B1_Complete_Course.zip` package replaces the earlier B1 curriculum.
+Its 119 roadmap steps include 28 readings paired with vocabulary quizzes,
+18 standalone vocabulary quizzes, 21 grammar lessons, nine verb lessons with
+usage notes, seven phrase lessons and eight exams. The unit exams contain 126
+questions and the final contains 42.
+
+The speaking overview includes seven recording tasks and 21 listening exercises
+with French browser speech synthesis, transcripts and script-specific self-check
+answers. The writing overview contains seven activities with word ranges matched
+to their instructions. Where an activity refers to a notice, application or
+debate, it includes the relevant source text. Each B1 exam also offers optional
+speaking and writing practice for use with a teacher or partner, separately
+from the quiz score.
+
+Integration gives grammar examples lesson-specific explanations, clarifies
+answer keys and accepts valid alternatives for open connectors. The 241 B1
+vocabulary entries have distinct normalized quiz keys within B1 and against
+the rebuilt A1 and A2. Existing exam URLs use versioned progress for new passes.
+
+## Original French B1–C2 replacement
 
 The supplied `French_B1_to_C2_Complete` content replaces the four advanced French
 levels. Each level has seven teaching units plus its final exam (114 steps),

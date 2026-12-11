@@ -12,6 +12,7 @@ import './VerbLearn.css';
 
 interface VerbData {
     infinitive: string;
+    usageNotes?: string[];
     translation: string;
     type: string;
     color: string;
@@ -119,6 +120,11 @@ export default function VerbLearn() {
             </header>
 
             <p className="vl-practice-instruction">{t.verbLearn.listenRepeat}</p>
+
+            {verb.usageNotes && <section>
+                <h2>{isENMode ? 'Usage' : 'How to use this verb'}</h2>
+                <ul>{verb.usageNotes.map(note => <li key={note}>{note}</li>)}</ul>
+            </section>}
 
             <div className="card vl-table-card">
                 <div className="table-scroll">

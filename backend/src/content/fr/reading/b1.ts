@@ -1,228 +1,342 @@
 import type { ReadingPassage } from '../../../types/lectures/reading';
 
 export const readingB1: ReadingPassage[] = [
-    {
-        level: 'B1', unit: 1, moduleId: "b1-changer-de-ville-pour-recommencer", title: "Changer de ville pour recommencer", source: "Texte original — niveau B1",
-        paragraphs: [
-            "Après avoir terminé ses études, Manon a quitté Limoges pour s'installer à Grenoble. Elle connaissait peu de monde et redoutait de devoir reconstruire toute sa vie sociale. Pourtant, son nouvel emploi dans une association lui a rapidement permis de rencontrer des personnes de son âge.",
-            "Au début, elle comparait sans cesse les deux villes. À Limoges, tout lui semblait familier ; à Grenoble, même prendre le tramway lui demandait un effort. Six mois plus tard, elle apprécie les montagnes et les activités qu'elle n'aurait pas découvertes en restant chez elle.",
-            "Manon n'affirme pas que ce déménagement a réglé tous ses problèmes. Elle a surtout appris qu'un changement important exige de la patience et quelques initiatives personnelles.",
-        ],
-    },
-    {
-        level: 'B1', unit: 1, moduleId: "b1-un-an-sans-voiture", title: "Un an sans voiture", source: "Texte original — niveau B1",
-        paragraphs: [
-            "Il y a un an, Damien a vendu sa voiture. Ses proches pensaient qu'il aurait rapidement des difficultés, surtout pour rendre visite à sa famille qui vit à la campagne. Il a pourtant choisi de tester les transports en commun et le vélo pendant douze mois.",
-            "Pour les déplacements quotidiens, l'expérience s'est révélée plus simple que prévu. Il économise de l'argent et profite du trajet en train pour lire. En revanche, lorsqu'un train est supprimé, il doit modifier ses plans au dernier moment.",
-            "Damien envisage maintenant de louer un véhicule pour les voyages exceptionnels. Selon lui, réduire l'usage de la voiture est possible, à condition d'organiser certains déplacements à l'avance.",
-        ],
-    },
-    {
-        level: 'B1', unit: 1, moduleId: "b1-le-choix-dune-annee-de-pause", title: "Le choix d’une année de pause", source: "Texte original — niveau B1",
-        paragraphs: [
-            "À vingt-deux ans, Léo a interrompu sa formation pour travailler dans une ferme biologique. Ses parents auraient préféré qu'il obtienne immédiatement son diplôme, mais il voulait réfléchir à son avenir avant de choisir une spécialisation.",
-            "Dans la ferme, il a découvert des tâches qu'il ne connaissait pas : préparer les semis, accueillir les clients et tenir les comptes. Les journées étaient exigeantes, et il regrettait parfois le confort de sa vie étudiante. Il a néanmoins développé des compétences pratiques.",
-            "De retour à l'université, Léo étudie désormais l'agronomie. Il estime que cette année lui a donné une meilleure idée des problèmes qu'il souhaite résoudre dans son futur métier.",
-        ],
-    },
-    {
-        level: 'B1', unit: 1, moduleId: "b1-faire-du-benevolat-le-samedi", title: "Faire du bénévolat le samedi", source: "Texte original — niveau B1",
-        paragraphs: [
-            "Chaque samedi, Amina participe à la distribution de repas organisée par une association de quartier. Elle a commencé après avoir découvert une annonce sur un panneau municipal. Au départ, elle craignait de manquer d'expérience pour aider efficacement.",
-            "Les premières semaines, elle préparait simplement les sacs. Puis elle a appris à accueillir les personnes, à orienter les nouveaux bénévoles et à répondre aux demandes particulières. Elle apprécie surtout le travail d'équipe, même lorsque les journées sont fatigantes.",
-            "Amina reconnaît que quelques heures ne suffisent pas à résoudre la pauvreté. Elle considère néanmoins que cette activité lui permet de mieux comprendre son quartier et de participer à un effort collectif.",
-        ],
-    },
-    {
-        level: 'B1', unit: 2, moduleId: "b1-une-fete-de-voisins-reussie", title: "Une fête de voisins réussie", source: "Texte original — niveau B1",
-        paragraphs: [
-            "Dans l'immeuble de Paul, les habitants se croisaient rarement. Une résidente a proposé d'organiser un repas dans la cour pour créer davantage de liens. Certains voisins hésitaient, car ils ne voulaient pas imposer leur présence aux autres.",
-            "L'organisatrice a placé une affiche près des boîtes aux lettres et a demandé à chacun d'apporter quelque chose. Le jour prévu, une trentaine de personnes se sont retrouvées autour de grandes tables. Les enfants ont préparé des jeux, tandis que les adultes échangeaient des recettes.",
-            "Depuis cette soirée, les habitants se saluent plus souvent. Ils ont même créé un groupe pour s'entraider lorsqu'un colis doit être récupéré ou qu'une personne âgée a besoin d'un service.",
-        ],
-    },
-    {
-        level: 'B1', unit: 2, moduleId: "b1-quand-un-message-est-mal-compris", title: "Quand un message est mal compris", source: "Texte original — niveau B1",
-        paragraphs: [
-            "Camille a écrit à son ami Hugo pour lui proposer de dîner : « On se voit quand tu peux. » Hugo a répondu deux jours plus tard. Comme elle attendait une réaction plus rapide, Camille a cru qu'il ne souhaitait plus la rencontrer.",
-            "Lorsqu'ils se sont enfin parlé au téléphone, Hugo lui a expliqué qu'il travaillait de nuit et qu'il consultait rarement ses messages. Camille a compris qu'elle avait interprété son silence comme un refus, sans connaître les circonstances.",
-            "Ils ont décidé de préciser davantage leurs disponibilités. Cette petite dispute leur a rappelé qu'un message écrit ne transmet ni le ton de la voix ni toutes les intentions de celui qui l'envoie.",
-        ],
-    },
-    {
-        level: 'B1', unit: 2, moduleId: "b1-un-club-pour-les-nouveaux-arrivants", title: "Un club pour les nouveaux arrivants", source: "Texte original — niveau B1",
-        paragraphs: [
-            "La médiathèque de Tours propose désormais un club destiné aux habitants récemment installés. Chaque mois, les participants présentent une tradition, un lieu ou une recette de leur région d'origine. L'idée est née après une enquête municipale montrant que de nombreuses personnes se sentaient isolées.",
-            "Le club n'impose aucune inscription payante. Les rencontres commencent par une activité courte, puis les participants discutent librement. La bibliothèque fournit du matériel et aide ceux qui souhaitent préparer une présentation.",
-            "Selon la responsable, le succès ne se mesure pas seulement au nombre de visiteurs. Elle se réjouit surtout lorsque les membres continuent à se voir en dehors des réunions.",
-        ],
-    },
-    {
-        level: 'B1', unit: 2, moduleId: "b1-prendre-soin-dun-parent", title: "Prendre soin d’un parent", source: "Texte original — niveau B1",
-        paragraphs: [
-            "Depuis l'accident de sa mère, Julien lui rend visite trois soirs par semaine. Elle peut toujours vivre seule, mais certains gestes sont devenus difficiles. Julien l'aide à faire ses courses et à préparer les rendez-vous médicaux.",
-            "Au début, il voulait tout faire lui-même et s'est rapidement épuisé. Sa sœur lui a alors proposé de répartir les tâches. Ils ont aussi contacté un service local qui accompagne les personnes âgées à domicile.",
-            "Julien a compris que demander de l'aide n'était pas un échec. Il essaie maintenant de préserver du temps pour son travail et sa vie personnelle, tout en restant présent auprès de sa mère.",
-        ],
-    },
-    {
-        level: 'B1', unit: 3, moduleId: "b1-un-stage-qui-change-les-idees", title: "Un stage qui change les idées", source: "Texte original — niveau B1",
-        paragraphs: [
-            "Pour valider son diplôme, Salomé a effectué un stage dans une petite entreprise de réparation de vélos. Elle imaginait surtout répondre au téléphone et classer des documents. Dès la première semaine, son responsable lui a proposé d'observer les mécaniciens.",
-            "Elle a découvert que l'atelier collaborait avec des écoles pour apprendre aux enfants à entretenir leurs vélos. Salomé a préparé une affiche pour annoncer une journée ouverte au public et a aidé à organiser les inscriptions.",
-            "Cette expérience lui a donné envie de travailler dans la communication associative. Elle recommande aux étudiants de poser des questions et de ne pas limiter leurs ambitions aux tâches prévues au départ.",
-        ],
-    },
-    {
-        level: 'B1', unit: 3, moduleId: "b1-reprendre-des-etudes-a-quarante-ans", title: "Reprendre des études à quarante ans", source: "Texte original — niveau B1",
-        paragraphs: [
-            "Après quinze années dans la vente, Noura a décidé de suivre une formation de comptabilité. Elle appréciait ses collègues, mais elle souhaitait un métier offrant des horaires plus réguliers. Son principal obstacle était la peur de retourner en classe.",
-            "Le premier mois a été compliqué : elle devait apprendre à utiliser de nouveaux logiciels tout en s'occupant de ses enfants. Heureusement, un groupe d'étudiants s'est organisé pour partager des notes et préparer les examens.",
-            "Aujourd'hui, Noura effectue un stage dans une entreprise locale. Elle explique qu'il n'est pas nécessaire de tout savoir avant de commencer, mais qu'il faut accepter de progresser étape par étape.",
-        ],
-    },
-    {
-        level: 'B1', unit: 3, moduleId: "b1-une-reunion-qui-derape", title: "Une réunion qui dérape", source: "Texte original — niveau B1",
-        paragraphs: [
-            "Dans une entreprise de livraison, l'équipe de Nora discutait d'un nouveau planning. Deux collègues voulaient commencer plus tôt, alors que les autres préféraient conserver les horaires actuels. Très vite, chacun a défendu son point de vue sans écouter les arguments opposés.",
-            "Nora a proposé de noter les besoins de chaque personne. Elle a demandé quelles tâches exigeaient réellement une présence matinale et si certains horaires pouvaient être alternés. Peu à peu, le ton est devenu plus calme.",
-            "Finalement, l'équipe a décidé de tester deux plannings pendant un mois. La solution n'a pas satisfait tout le monde, mais chacun a eu le sentiment d'avoir été entendu.",
-        ],
-    },
-    {
-        level: 'B1', unit: 3, moduleId: "b1-une-candidature-bien-preparee", title: "Une candidature bien préparée", source: "Texte original — niveau B1",
-        paragraphs: [
-            "Mehdi souhaitait travailler dans un centre culturel. Il a trouvé une annonce pour un poste d'accueil, mais ne possédait pas toute l'expérience demandée. Au lieu de renoncer, il a cherché quelles compétences acquises dans ses emplois précédents pourraient être utiles.",
-            "Dans sa lettre, il a décrit son travail dans un restaurant, où il avait appris à recevoir le public et à résoudre des problèmes rapidement. Il a également demandé à une amie de relire son curriculum vitae.",
-            "Quelques jours plus tard, il a été invité à un entretien. Même s'il ne connaît pas encore le résultat, Mehdi estime que préparer cette candidature l'a aidé à mieux présenter ses capacités.",
-        ],
-    },
-    {
-        level: 'B1', unit: 4, moduleId: "b1-une-correspondance-manquee", title: "Une correspondance manquée", source: "Texte original — niveau B1",
-        paragraphs: [
-            "À cause d'un retard sur la première ligne, Valérie a manqué sa correspondance à Dijon. Elle devait arriver à Besançon avant dix-huit heures pour retrouver des amis. Au guichet, un agent lui a expliqué qu'un autre train partait quarante minutes plus tard.",
-            "Valérie a demandé si son billet restait valable. L'agent lui a confirmé qu'elle n'avait rien à payer, car le retard provenait de la compagnie ferroviaire. Elle a alors envoyé un message à ses amis pour prévenir de son arrivée tardive.",
-            "Le voyage a duré plus longtemps que prévu, mais Valérie a apprécié de recevoir des informations précises. Elle a compris qu'en cas de problème, mieux vaut demander immédiatement quelles solutions sont possibles.",
-        ],
-    },
-    {
-        level: 'B1', unit: 4, moduleId: "b1-chez-une-famille-daccueil", title: "Chez une famille d’accueil", source: "Texte original — niveau B1",
-        paragraphs: [
-            "Pendant son séjour linguistique à Nantes, Pedro a vécu chez une famille française. Au dîner, chacun racontait sa journée, ce qui lui donnait l'occasion de pratiquer la langue dans une situation naturelle. Les premières semaines, il demandait souvent de répéter les expressions inconnues.",
-            "Un dimanche, sa famille d'accueil l'a invité à une fête de village. Pedro a découvert des spécialités régionales et a discuté avec des habitants. Il a compris que les coutumes varient selon les régions, même à l'intérieur d'un même pays.",
-            "De retour chez lui, il continue à échanger des messages avec la famille. Pour lui, le souvenir le plus marquant n'est pas une visite touristique, mais l'accueil reçu au quotidien.",
-        ],
-    },
-    {
-        level: 'B1', unit: 4, moduleId: "b1-un-voyage-organise-autrement", title: "Un voyage organisé autrement", source: "Texte original — niveau B1",
-        paragraphs: [
-            "Avant de partir en Italie, Léna et ses amis ont décidé de limiter leurs déplacements en avion. Ils ont comparé plusieurs itinéraires ferroviaires et réservé des hébergements proches des gares. Le trajet devait durer plus longtemps, mais ils souhaitaient découvrir des villes moins connues.",
-            "À Turin, ils ont rencontré un guide qui leur a conseillé un marché couvert. À Bologne, une habitante leur a indiqué une promenade au bord d'un canal. Ces recommandations ont modifié leur programme initial.",
-            "Léna reconnaît que ce type de voyage demande davantage de préparation. En échange, le groupe a découvert des lieux qu'il n'aurait probablement pas visités lors d'un séjour plus rapide.",
-        ],
-    },
-    {
-        level: 'B1', unit: 4, moduleId: "b1-la-visite-dun-musee-inattendu", title: "La visite d’un musée inattendu", source: "Texte original — niveau B1",
-        paragraphs: [
-            "Pendant des vacances à Lille, Éric est entré dans un musée consacré aux objets du quotidien. Il pensait n'y passer qu'une demi-heure. Une exposition sur les anciennes machines à écrire l'a pourtant retenu beaucoup plus longtemps.",
-            "Le parcours présentait des témoignages de secrétaires et de journalistes qui utilisaient ces machines. Éric a remarqué que leurs conditions de travail étaient très différentes des siennes. Il a aussi essayé de taper quelques lignes sur un modèle ancien.",
-            "À la sortie, il a recommandé le musée à sa sœur. Cette visite lui a montré qu'un objet apparemment banal peut raconter l'histoire d'une époque entière.",
-        ],
-    },
-    {
-        level: 'B1', unit: 5, moduleId: "b1-une-semaine-sans-reseaux-sociaux", title: "Une semaine sans réseaux sociaux", source: "Texte original — niveau B1",
-        paragraphs: [
-            "Ana utilisait son téléphone dès le réveil et consultait les réseaux sociaux plusieurs fois par heure. Pour comprendre cette habitude, elle s'est fixé un défi : ne pas ouvrir ses applications pendant sept jours, sauf pour répondre à des messages indispensables.",
-            "Les deux premiers jours, elle a eu du mal à se concentrer. Puis elle a retrouvé du temps pour lire et faire du sport. Elle a également remarqué qu'elle manquait parfois des informations pratiques diffusées uniquement en ligne.",
-            "À la fin de la semaine, Ana n'a pas supprimé tous ses comptes. Elle a choisi de désactiver certaines notifications et de réserver des moments précis aux réseaux sociaux.",
-        ],
-    },
-    {
-        level: 'B1', unit: 5, moduleId: "b1-une-information-trop-belle-pour-etre-vraie", title: "Une information trop belle pour être vraie", source: "Texte original — niveau B1",
-        paragraphs: [
-            "Un message partagé dans le groupe familial d'Adrien annonçait qu'une grande entreprise offrait gratuitement des ordinateurs aux étudiants. Plusieurs personnes voulaient remplir le formulaire indiqué par le lien. Adrien a trouvé cette offre suspecte.",
-            "Il a vérifié l'adresse du site et cherché un communiqué officiel. Aucun résultat sérieux ne confirmait l'annonce. Il a également découvert que le formulaire demandait des renseignements personnels sans expliquer leur utilisation.",
-            "Adrien a averti sa famille avant que quelqu'un communique ses données. Depuis, les membres du groupe se demandent davantage qui publie une information et si elle peut être confirmée ailleurs.",
-        ],
-    },
-    {
-        level: 'B1', unit: 5, moduleId: "b1-le-podcast-de-notre-quartier", title: "Le podcast de notre quartier", source: "Texte original — niveau B1",
-        paragraphs: [
-            "Trois lycéens ont créé un podcast pour présenter les personnes qui font vivre leur quartier. Leur première émission était consacrée à une libraire, la deuxième à un entraîneur de basket et la troisième à une bénévole d'une association.",
-            "Avant chaque enregistrement, ils préparent des questions ouvertes afin que les invités puissent raconter leurs expériences. Ils ont vite découvert qu'il fallait aussi apprendre à couper les passages trop longs sans déformer les propos.",
-            "Leur objectif n'est pas de devenir célèbres, mais de montrer que des histoires intéressantes existent près de chez soi. Plusieurs habitants leur ont déjà proposé de nouveaux sujets.",
-        ],
-    },
-    {
-        level: 'B1', unit: 5, moduleId: "b1-quand-les-ecrans-rapprochent", title: "Quand les écrans rapprochent", source: "Texte original — niveau B1",
-        paragraphs: [
-            "Depuis que ses grands-parents ont déménagé, Eva les voit moins souvent. Elle leur a montré comment utiliser un service d'appel vidéo. Au début, ils hésitaient à manipuler la tablette, mais ils ont rapidement pris confiance.",
-            "Chaque dimanche, la famille organise maintenant un appel collectif. Eva raconte ses études, ses grands-parents montrent leur jardin et les cousins participent depuis différentes villes. La conversation est parfois interrompue par un problème de connexion, ce qui fait rire tout le monde.",
-            "Eva sait qu'un écran ne remplace pas une visite. Cependant, elle trouve que ces appels permettent de maintenir des liens entre deux rencontres.",
-        ],
-    },
-    {
-        level: 'B1', unit: 6, moduleId: "b1-le-marche-des-producteurs", title: "Le marché des producteurs", source: "Texte original — niveau B1",
-        paragraphs: [
-            "La commune de Chloé a ouvert un marché réservé aux producteurs situés à moins de cinquante kilomètres. Les habitants y trouvent des fruits, des légumes, du pain et du fromage. Les prix sont parfois plus élevés, mais plusieurs clients apprécient de savoir d'où viennent leurs achats.",
-            "Chaque vendeur affiche des informations sur son exploitation et sur les saisons de production. Chloé a découvert que certains légumes ne sont pas disponibles toute l'année, contrairement à ce qu'elle pensait.",
-            "Elle continue à faire une partie de ses courses au supermarché, mais elle privilégie désormais les produits locaux pour certains repas. Elle considère que ce changement doit rester compatible avec son budget.",
-        ],
-    },
-    {
-        level: 'B1', unit: 6, moduleId: "b1-reparer-plutot-que-remplacer", title: "Réparer plutôt que remplacer", source: "Texte original — niveau B1",
-        paragraphs: [
-            "Le lave-linge de Samuel est tombé en panne après six années d'utilisation. Le vendeur lui a conseillé d'acheter un modèle neuf, mais Samuel a demandé un devis de réparation avant de prendre une décision.",
-            "Le technicien a identifié une pièce abîmée dont le remplacement coûtait beaucoup moins cher qu'une nouvelle machine. La réparation a pris quelques jours. Samuel a profité de cette expérience pour se renseigner sur les ateliers qui aident les habitants à réparer leurs appareils.",
-            "Il estime que prolonger la durée de vie des objets permet parfois d'économiser de l'argent et de produire moins de déchets. Il reconnaît cependant que la réparation n'est pas toujours possible.",
-        ],
-    },
-    {
-        level: 'B1', unit: 6, moduleId: "b1-un-jardin-partage-en-ville", title: "Un jardin partagé en ville", source: "Texte original — niveau B1",
-        paragraphs: [
-            "Dans un quartier dense, un terrain inutilisé a été transformé en jardin partagé. Les habitants peuvent y cultiver des légumes et des fleurs, à condition de participer à l'entretien collectif. Une association organise également des ateliers pour les débutants.",
-            "Au printemps, plusieurs familles ont planté des tomates, mais une période très sèche a compliqué leur croissance. Les bénévoles ont alors installé un système pour récupérer l'eau de pluie et ont choisi des plantes moins exigeantes.",
-            "Le jardin est devenu un lieu de rencontre autant qu'un espace vert. Les participants espèrent maintenant accueillir des classes pour expliquer aux enfants comment poussent les aliments.",
-        ],
-    },
-    {
-        level: 'B1', unit: 6, moduleId: "b1-choisir-un-abonnement-plus-juste", title: "Choisir un abonnement plus juste", source: "Texte original — niveau B1",
-        paragraphs: [
-            "En comparant ses dépenses, Zoé a découvert qu'elle payait trois abonnements de vidéo alors qu'elle utilisait presque toujours la même plateforme. Elle a décidé d'annuler deux contrats et de mieux suivre son budget mensuel.",
-            "Avant de résilier, elle a lu les conditions de chaque service. L'un permettait un arrêt immédiat, tandis qu'un autre exigeait une demande écrite quinze jours avant la prochaine facture. Elle a donc préparé les démarches nécessaires.",
-            "Zoé a compris que le prix affiché n'est pas toujours le seul élément à comparer : la durée d'engagement et les modalités de résiliation comptent aussi.",
-        ],
-    },
-    {
-        level: 'B1', unit: 7, moduleId: "b1-le-cinema-en-plein-air", title: "Le cinéma en plein air", source: "Texte original — niveau B1",
-        paragraphs: [
-            "Chaque été, une association de quartier organise des projections de films dans un parc. Cette année, les bénévoles ont demandé aux habitants de voter pour les œuvres qu'ils souhaitaient voir. Le choix a été difficile, car les générations n'avaient pas toutes les mêmes goûts.",
-            "Le comité a finalement retenu un film familial, une comédie et un documentaire. Après chaque séance, les spectateurs pourront discuter avec un animateur. Les organisateurs espèrent ainsi encourager les échanges plutôt que proposer seulement un divertissement.",
-            "La première projection est gratuite, mais chacun doit réserver sa place. Si la météo est mauvaise, la séance sera déplacée dans la salle municipale.",
-        ],
-    },
-    {
-        level: 'B1', unit: 7, moduleId: "b1-une-exposition-sur-la-memoire-locale", title: "Une exposition sur la mémoire locale", source: "Texte original — niveau B1",
-        paragraphs: [
-            "Dans une ancienne gare, une exposition présente la vie des habitants pendant les années 1960. Les organisateurs ont recueilli des photographies, des lettres et des témoignages de personnes qui avaient travaillé dans les usines voisines.",
-            "Les visiteurs découvrent les loisirs, les transports et les métiers de l'époque. Une partie de l'exposition est consacrée aux transformations du quartier. Plusieurs bâtiments ont disparu, mais certaines rues ont conservé leur aspect d'origine.",
-            "La responsable souhaite que les jeunes générations comprennent l'histoire de leur ville. Elle invite aussi les visiteurs à enregistrer leurs propres souvenirs pour enrichir les archives locales.",
-        ],
-    },
-    {
-        level: 'B1', unit: 7, moduleId: "b1-les-jeunes-prennent-la-parole", title: "Les jeunes prennent la parole", source: "Texte original — niveau B1",
-        paragraphs: [
-            "Un conseil municipal a invité des lycéens à proposer des améliorations pour leur quartier. Pendant trois réunions, ils ont discuté des pistes cyclables, des horaires de la bibliothèque et des espaces réservés aux jeunes.",
-            "Chaque groupe a préparé une présentation de cinq minutes. Les élus ont posé des questions sur le coût des propositions et sur les personnes qui pourraient en bénéficier. Les élèves ont découvert qu'une bonne idée doit aussi être réalisable.",
-            "Le conseil n'a pas accepté toutes les demandes, mais il a décidé de tester une ouverture plus tardive de la bibliothèque le vendredi. Les jeunes suivront les résultats de cette expérience.",
-        ],
-    },
-    {
-        level: 'B1', unit: 7, moduleId: "b1-un-festival-aux-cultures-multiples", title: "Un festival aux cultures multiples", source: "Texte original — niveau B1",
-        paragraphs: [
-            "Dans une ville universitaire, un festival réunit chaque année des associations culturelles. On y trouve des ateliers de musique, des spectacles et des stands de cuisine. Cette fois, les organisateurs ont demandé aux participants de présenter une tradition en expliquant son origine.",
-            "Au cours d'une discussion, plusieurs visiteurs ont remarqué que les traditions changent aussi lorsqu'elles voyagent. Une danse peut prendre une nouvelle forme dans un autre pays, tandis qu'une recette familiale s'adapte aux ingrédients disponibles.",
-            "Les bénévoles souhaitent éviter les présentations trop simples d'une culture. Pour eux, le festival doit donner envie de rencontrer des personnes, de poser des questions et de découvrir des parcours différents.",
-        ],
-    },
+  {
+    "level": "B1",
+    "unit": 1,
+    "moduleId": "b1-r01",
+    "title": "La clé de l’atelier",
+    "source": "Texte original — niveau B1 · first-person memoir",
+    "paragraphs": [
+      "Je gardais depuis longtemps une vieille clé dans une boîte, sans savoir à quoi elle servait. Quand ma tante m'a proposé de vider l'atelier de mon grand-père, j'ai accepté. Il avait réparé des vélos dans ce local pendant quarante ans. Avant sa retraite, il avait aussi appris son métier à plusieurs jeunes du quartier.",
+      "En ouvrant les tiroirs, j'ai retrouvé un carnet. Mon grand-père y avait noté des conseils pour réparer une roue, mais aussi des prénoms et des dates. J'ai compris que la clé ouvrait une petite armoire cachée derrière son établi. À l'intérieur, il y avait des lettres de remerciement et des photographies.",
+      "Je pensais découvrir des outils; j'ai découvert des histoires. Aujourd'hui, je voudrais transmettre ce carnet à l'association du quartier. Ce serait une façon de conserver la mémoire de cet atelier et de ceux qui y sont passés."
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 1,
+    "moduleId": "b1-r02",
+    "title": "La nuit du spectacle",
+    "source": "Texte original — niveau B1 · interview with stage technician",
+    "paragraphs": [
+      "— Vous avez l'air soulagé. Pourquoi ? — Parce que notre spectacle a finalement eu lieu ! Peu avant l’ouverture des portes, les lumières se sont éteintes. Nous avions déjà accueilli les artistes, et le public attendait dans le hall.",
+      "— Qu'avez-vous fait ? — La directrice a appelé un électricien pendant que je cherchais des lampes de secours. Au début, personne ne connaissait la cause de la panne. Puis un collègue a trouvé un câble abîmé. Dès que le problème a été réglé, les techniciens ont vérifié la scène.",
+      "— Et les spectateurs ? — Nous leur avons expliqué la situation. Certains étaient inquiets, mais personne n'est parti. Nous avons commencé avec quarante minutes de retard. Ce soir-là, j'ai appris qu'un imprévu peut rapprocher une équipe, à condition de rester calme."
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 1,
+    "moduleId": "b1-r03",
+    "title": "Les photos que j’ai retrouvées",
+    "source": "Texte original — niveau B1 · blog post about family archive",
+    "paragraphs": [
+      "En rangeant le grenier de notre maison, ma sœur a découvert une enveloppe pleine de photos. Les images que nous avons retrouvées montraient nos parents à vingt ans. Je ne les avais jamais vus aussi jeunes. Sur l'une d'elles, ma mère portait la robe qu'elle avait cousue elle-même.",
+      "Nous avons demandé à nos parents de raconter cette période. Ils se sont souvenus d'un voyage en train, d'un concert et de voisins qui les avaient beaucoup aidés. Ma sœur a numérisé les photos et les a envoyées à toute la famille. Les histoires que nos parents nous ont racontées ont changé notre façon de regarder ces images.",
+      "Je pensais que les photos parlaient d'elles-mêmes. Maintenant, je sais qu'une image devient plus précieuse quand quelqu'un en explique le contexte."
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 1,
+    "moduleId": "b1-r04",
+    "title": "Le carnet des souvenirs",
+    "source": "Texte original — niveau B1 · short cultural heritage notice",
+    "paragraphs": [
+      "La médiathèque de Saint-Brieuc lance un projet consacré aux souvenirs du quartier. Les habitants peuvent apporter une photographie, une lettre ou un objet et raconter l'histoire qui l'accompagne. Une équipe de bénévoles enregistre ces témoignages pour créer une exposition accessible à tous.",
+      "À la première rencontre, une ancienne infirmière a raconté comment les rues avaient changé depuis son arrivée. Un musicien a expliqué pourquoi il avait conservé l'affiche de son premier concert. Une famille a présenté un cahier de recettes transmis depuis trois générations.",
+      "Les organisateurs ne cherchent pas seulement des événements extraordinaires. Ils veulent montrer que l'histoire d'un lieu se construit aussi avec des gestes quotidiens. La participation est gratuite, et chacun pourra relire son témoignage avant sa publication."
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 2,
+    "moduleId": "b1-r05",
+    "title": "Le métier dont je rêvais",
+    "source": "Texte original — niveau B1 · interview with a career changer",
+    "paragraphs": [
+      "À trente-deux ans, Maëlle a quitté son poste de comptable pour devenir ébéniste. « C'était un métier dont je rêvais depuis l'adolescence, mais je pensais qu'il fallait commencer très jeune », explique-t-elle. Une visite d'atelier lui a donné confiance. Elle a suivi une formation qui alternait cours pratiques et stages.",
+      "Au début, elle craignait de ne pas être assez rapide. Son formateur lui a conseillé de regarder le travail des autres plutôt que de se comparer en permanence. Aujourd'hui, elle fabrique des meubles sur mesure et partage son expérience avec de nouveaux stagiaires.",
+      "« Le plus difficile n'était pas d'apprendre à utiliser les machines. C'était d'accepter de redevenir débutante. Je ne regrette pas mon choix, même si les premiers mois ont été exigeants. »"
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 2,
+    "moduleId": "b1-r06",
+    "title": "Ce qui compte dans un entretien",
+    "source": "Texte original — niveau B1 · human resources advice column",
+    "paragraphs": [
+      "Lors d'un entretien d'embauche, certaines personnes veulent donner la bonne réponse à chaque question. Pourtant, ce qui compte, c'est de présenter des exemples précis. Le recruteur cherche à comprendre ce que vous avez réellement accompli et ce que vous souhaitez apprendre.",
+      "Préparez deux expériences dont vous êtes satisfait. Expliquez la situation, votre rôle et le résultat. Si vous avez rencontré une difficulté, dites comment vous l'avez résolue. Vous pouvez également demander ce qui est prévu pour l'intégration des nouveaux salariés.",
+      "À la fin de l'échange, reformulez les prochaines étapes. Ce qui surprend parfois les candidats, c'est qu'une question sincère sur l'équipe peut être plus utile qu'une longue liste de qualités."
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 2,
+    "moduleId": "b1-r07",
+    "title": "Apprendre en travaillant",
+    "source": "Texte original — niveau B1 · workshop report",
+    "paragraphs": [
+      "Une coopérative de Grenoble propose aux employés de se former pendant leurs heures de travail. En observant leurs collègues, les participants découvrent des méthodes différentes. En posant des questions, ils comprennent pourquoi certaines opérations demandent plus de précision que d'autres.",
+      "Le programme est simple : chaque semaine, deux personnes présentent un problème qu'elles ont rencontré. Le groupe propose ensuite plusieurs solutions, puis choisit celle qui paraît la plus réaliste. La responsable note les difficultés fréquentes et adapte les séances suivantes.",
+      "Cette approche ne remplace pas une formation spécialisée, mais elle permet d'apprendre sans quitter l'entreprise. Plusieurs salariés disent qu'ils osent davantage demander de l'aide depuis le début du programme."
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 2,
+    "moduleId": "b1-r08",
+    "title": "Une candidature expliquée",
+    "source": "Texte original — niveau B1 · application email and employer reply",
+    "paragraphs": [
+      "Madame, Monsieur, je vous écris au sujet du poste d'assistante de projet publié lundi. Après plusieurs années dans l'accueil, j'ai suivi une formation en gestion d'équipe. Je souhaite maintenant mettre ces compétences au service d'une structure culturelle. Je joins mon CV et reste disponible pour un échange.",
+      "Bien cordialement, Salomé Arnaud.",
+      "Bonjour Madame Arnaud, merci pour votre candidature. Votre parcours nous intéresse, notamment votre expérience auprès du public. Pourriez-vous nous préciser les outils numériques que vous utilisez le plus souvent ? Nous organisons des entretiens la semaine prochaine. Si vous êtes disponible jeudi, nous pourrions convenir d'un horaire.",
+      "Salomé répond en proposant deux créneaux et en donnant un exemple concret d'un événement qu'elle a coordonné. Le ton reste professionnel, clair et courtois."
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 3,
+    "moduleId": "b1-r09",
+    "title": "Pourquoi le dossier est-il incomplet ?",
+    "source": "Texte original — niveau B1 · support dialogue",
+    "paragraphs": [
+      "— Bonjour, je vous contacte parce que ma demande de carte a été refusée. Pourriez-vous me dire pourquoi mon dossier est incomplet ? — Je vais vérifier, madame. Avez-vous reçu notre dernier courriel ? — Oui, mais je ne comprends pas quel document manque.",
+      "L'agent lui explique qu'il faut une preuve récente de domicile. La cliente demande si une facture d'électricité convient et à quelle date elle doit l'envoyer. Il précise que le document doit dater de moins de trois mois. Elle reformule la consigne pour être certaine de l'avoir comprise.",
+      "Avant de terminer, l'agent lui indique un numéro de suivi. Elle le note et demande quand elle recevra une réponse. Le dialogue reste poli malgré la difficulté, car chacun pose des questions précises et vérifie les informations."
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 3,
+    "moduleId": "b1-r10",
+    "title": "Ce que le médecin me conseillerait",
+    "source": "Texte original — niveau B1 · health advice radio script",
+    "paragraphs": [
+      "« Depuis plusieurs semaines, je dors mal et je suis souvent fatigué », écrit un auditeur à l'émission. La médecin invitée répond qu'il serait préférable d'observer son rythme de vie avant de changer plusieurs habitudes à la fois.",
+      "Elle conseille de noter l'heure du coucher, de limiter les écrans en soirée et de pratiquer une activité douce. « Vous pourriez aussi parler de ces difficultés à un professionnel de santé. Une consultation permet d'examiner votre situation personnelle », ajoute-t-elle.",
+      "L'animateur rappelle que l'émission donne des informations générales et ne remplace pas un diagnostic. À la fin, l'auditeur remercie l'équipe : il comprend mieux les questions à poser lors de son prochain rendez-vous."
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 3,
+    "moduleId": "b1-r11",
+    "title": "Envoyez-le-nous avant vendredi",
+    "source": "Texte original — niveau B1 · instructions from a service desk",
+    "paragraphs": [
+      "Pour finaliser votre inscription, choisissez un justificatif dans la liste ci-dessous. Envoyez-le-nous avant vendredi depuis votre espace personnel. Si le site ne fonctionne pas, signalez-nous le problème par courriel.",
+      "Vous avez déjà envoyé le formulaire ? Ne le renvoyez pas une seconde fois. Vérifiez plutôt l'état de votre demande et conservez le numéro de référence. Si vous contactez le service par téléphone, donnez-le à l'agent : cela facilitera les recherches.",
+      "Une usagère explique qu'elle a d'abord envoyé le mauvais fichier. L'agent lui répond : « Remplacez-le dans votre dossier, puis confirmez-nous le changement. » Elle suit ces étapes et reçoit une notification confirmant le dépôt. Elle apprécie que les instructions soient courtes et ordonnées."
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 3,
+    "moduleId": "b1-r12",
+    "title": "Un problème de livraison résolu",
+    "source": "Texte original — niveau B1 · complaint and resolution emails",
+    "paragraphs": [
+      "Objet : Colis livré à la mauvaise adresse. Bonjour, mon suivi indique que la commande a été livrée lundi, mais je n'ai rien reçu. J'ai demandé aux voisins et vérifié la loge de l'immeuble. Pourriez-vous rechercher le colis et me proposer une solution ? Je peux fournir une copie de la confirmation de commande.",
+      "Bonjour, après vérification, le transporteur a déposé le colis dans une autre rue. Nous avons organisé une nouvelle livraison pour mercredi. Si ce délai ne vous convient pas, nous pouvons annuler l'envoi et procéder au remboursement.",
+      "La cliente accepte la nouvelle date et remercie le service pour sa réponse détaillée. Dans son dernier message, elle confirme que le colis est bien arrivé. Elle précise toutefois que les informations de suivi devraient être plus fiables."
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 4,
+    "moduleId": "b1-r13",
+    "title": "Un festival qui change la ville",
+    "source": "Texte original — niveau B1 · local cultural article",
+    "paragraphs": [
+      "Depuis trois ans, un festival de courts métrages transforme une ancienne gare de Besançon en lieu de rencontre. L'organisatrice explique que le projet a commencé avec quelques bénévoles. Aujourd'hui, des réalisateurs venus de plusieurs pays présentent leurs films et répondent aux questions du public.",
+      "Elle affirme que le cinéma permet de découvrir des réalités différentes. Un habitant raconte qu'il a rencontré ses voisins grâce aux projections gratuites. D'autres trouvent cependant que les horaires tardifs sont difficiles pour les familles.",
+      "La mairie annonce qu'elle cherchera une solution pour proposer des séances plus tôt l'an prochain. Le débat montre qu'un événement culturel peut être apprécié tout en soulevant des questions pratiques."
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 4,
+    "moduleId": "b1-r14",
+    "title": "Faut-il toujours lire les avis ?",
+    "source": "Texte original — niveau B1 · opinion blog",
+    "paragraphs": [
+      "Avant de réserver un restaurant ou d'acheter un livre, je consulte souvent les commentaires en ligne. C'est utile parce qu'on peut comparer des expériences. Cependant, certains avis exagèrent les qualités ou les défauts d'un produit. Il est donc préférable de lire plusieurs témoignages plutôt que de faire confiance à une seule note.",
+      "À mon avis, la diversité des sources est essentielle. Une critique négative peut signaler un problème réel, mais elle ne signifie pas que tout le monde vivra la même expérience. D'ailleurs, je cherche maintenant les explications détaillées : elles m'aident davantage que les étoiles.",
+      "En conclusion, les avis ne sont ni inutiles ni suffisants. Il faut apprendre à les interpréter, surtout lorsque notre choix a des conséquences importantes."
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 4,
+    "moduleId": "b1-r15",
+    "title": "Il faut que la culture soit ouverte",
+    "source": "Texte original — niveau B1 · municipal consultation notes",
+    "paragraphs": [
+      "La ville organise une consultation sur l'accès à ses équipements culturels. Plusieurs habitants souhaitent que les bibliothèques soient ouvertes plus tard. Une étudiante explique qu'il faut que les salles de travail restent accessibles le soir, car elle termine ses cours à dix-huit heures.",
+      "Le directeur du centre culturel reconnaît que les budgets sont limités. Il propose néanmoins que la ville organise des ateliers gratuits le dimanche, en partenariat avec les associations. Une représentante des personnes âgées demande que les informations soient aussi disponibles sur papier.",
+      "Les propositions seront étudiées le mois prochain. La ville publiera ensuite un compte rendu et expliquera quels changements sont possibles dès cette année."
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 4,
+    "moduleId": "b1-r16",
+    "title": "Le livre qui a divisé notre groupe",
+    "source": "Texte original — niveau B1 · book-club review",
+    "paragraphs": [
+      "Notre club de lecture a discuté d'un roman qui suit deux amis pendant une période de changement. Le récit alterne leurs points de vue, ce qui permet de mieux comprendre leurs désaccords. Certains membres ont trouvé le rythme trop lent; d'autres ont apprécié les descriptions et les dialogues.",
+      "Pour ma part, j'ai été touchée par la manière dont les personnages prennent des décisions imparfaites. L'un d'eux ment pour protéger sa sœur, puis découvre que ce mensonge lui a fait du mal. Cette contradiction rend le roman intéressant, même si la fin m'a semblé rapide.",
+      "Au prochain rendez-vous, nous lirons une nouvelle plus courte. Le groupe aimerait comparer les deux formes et discuter de ce qu'un texte laisse au lecteur à imaginer."
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 5,
+    "moduleId": "b1-r17",
+    "title": "Si notre rue devenait plus verte",
+    "source": "Texte original — niveau B1 · neighbourhood proposal",
+    "paragraphs": [
+      "Dans notre quartier, les étés sont de plus en plus chauds. Si la rue avait davantage d'arbres, les passants trouveraient plus facilement de l'ombre. Les habitants aimeraient aussi installer des bancs près de l'école et réduire la circulation devant les commerces.",
+      "Une association a organisé une promenade pour repérer les endroits où planter des arbres serait possible. Les participants ont photographié les trottoirs, mesuré certains passages et discuté avec les commerçants. Ils savent que l'espace est limité et qu'il faudra tenir compte des livraisons.",
+      "Le projet n'est pas encore financé. Cependant, ses auteurs pensent qu'un petit changement pourrait améliorer la vie quotidienne. Ils présenteront leurs idées au conseil de quartier le mois prochain."
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 5,
+    "moduleId": "b1-r18",
+    "title": "Les vélos seront réparés ici",
+    "source": "Texte original — niveau B1 · workshop flyer",
+    "paragraphs": [
+      "À partir de samedi, une permanence de réparation de vélos sera organisée dans la cour de l'école. Les outils seront prêtés par l'association et les pièces usagées seront triées sur place. Les participants pourront apporter leur vélo, même s'ils ne savent pas encore comment le réparer.",
+      "L'atelier sera animé par deux bénévoles expérimentés. Une démonstration sera proposée à onze heures, puis les visiteurs travailleront en petits groupes. Les vélos seront réparés ici pendant la permanence. Les réparations simples seront gratuites; les pièces neuves devront être payées au prix d'achat.",
+      "Cette initiative a été préparée avec les élèves et les parents. Les organisateurs espèrent diminuer les déchets et encourager l'entraide, sans promettre de résoudre toutes les pannes en une journée."
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 5,
+    "moduleId": "b1-r19",
+    "title": "Pour que chacun puisse participer",
+    "source": "Texte original — niveau B1 · open letter from residents",
+    "paragraphs": [
+      "Madame la Maire, nous souhaitons organiser une journée de nettoyage du canal. Pour que chacun puisse participer, nous proposons deux horaires : une équipe le matin et une autre l'après-midi. Nous aimerions aussi que la ville fournisse des gants et des sacs adaptés.",
+      "Nous avons rencontré des habitants qui veulent aider mais ne peuvent pas porter de charges lourdes. Afin qu'ils aient un rôle utile, nous prévoyons des tâches d'accueil et de sensibilisation. Une association locale pourrait également expliquer pourquoi certains déchets sont dangereux.",
+      "Notre objectif n'est pas de remplacer les services municipaux. Nous souhaitons travailler avec eux et montrer qu'une action collective peut rendre les espaces publics plus agréables. Nous vous remercions d'étudier notre proposition."
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 5,
+    "moduleId": "b1-r20",
+    "title": "Bilan d’un jardin partagé",
+    "source": "Texte original — niveau B1 · short public report",
+    "paragraphs": [
+      "Un an après son ouverture, le jardin partagé de la rue des Tilleuls accueille trente familles. Le rapport annuel indique que la participation a augmenté au printemps et que les ateliers de compostage ont attiré de nouveaux habitants.",
+      "Cependant, plusieurs problèmes restent à résoudre. L'accès à l'eau coûte cher et certains créneaux de jardinage sont peu pratiques. Le comité propose donc de récupérer l'eau de pluie et de modifier les horaires des réunions.",
+      "Les familles expliquent que le jardin a créé des liens entre personnes qui ne se parlaient pas auparavant. Le comité veut préserver cet aspect social tout en améliorant l'organisation. Une réunion ouverte aura lieu en février pour discuter des décisions futures."
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 6,
+    "moduleId": "b1-r21",
+    "title": "Depuis six mois à Lausanne",
+    "source": "Texte original — niveau B1 · audio diary transcript",
+    "paragraphs": [
+      "Je vis à Lausanne depuis six mois et je découvre encore de nouvelles habitudes. Au début, je me déplaçais uniquement en bus; maintenant, je marche souvent jusqu'au lac. Il y a trois semaines, j'ai commencé à participer à un atelier de conversation. J'y rencontre des personnes qui viennent de plusieurs régions francophones.",
+      "Pendant mon premier mois, je me sentais parfois isolée. Depuis que j'ai rejoint le groupe, je connais mieux la ville et je pose plus facilement des questions. Les participants racontent leurs expériences sans prétendre qu'une seule façon de vivre est la bonne.",
+      "L'atelier dure une heure et demie chaque jeudi. Pour moi, c'est devenu un rendez-vous important. Je ne parle pas parfaitement, mais j'ose davantage expliquer ce que je pense et demander une reformulation."
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 6,
+    "moduleId": "b1-r22",
+    "title": "Après avoir raté la correspondance",
+    "source": "Texte original — niveau B1 · travel incident report",
+    "paragraphs": [
+      "Après avoir raté notre correspondance à Namur, nous avons cherché un agent à la gare. Avant de partir, nous avions consulté les horaires, mais un changement de quai n'avait pas été annoncé clairement. Nous étions frustrés, car nous devions arriver à Liège avant midi.",
+      "L'agent a vérifié nos billets et nous a proposé un autre trajet. En attendant le train suivant, nous avons prévenu les personnes qui nous attendaient. Nous avons finalement pris un bus pour la dernière partie du voyage.",
+      "Cette mésaventure nous a appris à conserver les informations de réservation et à prévoir une marge pour les correspondances. Malgré le retard, nous sommes arrivés à temps pour la réunion de l'après-midi."
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 6,
+    "moduleId": "b1-r23",
+    "title": "Je le lui ai expliqué",
+    "source": "Texte original — niveau B1 · dialogue about cultural practices",
+    "paragraphs": [
+      "À Montréal, une étudiante étrangère demande à son colocataire pourquoi certains collègues utilisent le prénom dès le premier échange. Il lui explique que les pratiques varient selon les milieux et qu'il vaut mieux observer avant de généraliser.",
+      "« J'ai posé la question à mon responsable, mais je ne savais pas comment formuler ma demande », dit-elle. « Tu peux lui expliquer ton hésitation, puis lui demander ce qu'il préfère », répond son colocataire. « Je le lui ai expliqué hier, et il m'a répondu très simplement. »",
+      "Les deux étudiants comparent ensuite les façons de saluer les personnes qu'ils ne connaissent pas. Ils concluent que les différences ne sont pas des règles absolues et qu'il est utile de laisser chacun préciser ses préférences."
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 6,
+    "moduleId": "b1-r24",
+    "title": "Carnet d’un séjour linguistique",
+    "source": "Texte original — niveau B1 · letter to a language-school mentor",
+    "paragraphs": [
+      "Bonjour Madame Pelletier, je vous remercie de votre accompagnement pendant mon séjour à Québec. Les premières journées ont été intenses : je comprenais les consignes en classe, mais j'avais du mal à suivre les discussions à plusieurs voix. Progressivement, j'ai appris à demander qu'on répète ou qu'on explique autrement.",
+      "J'ai particulièrement aimé la visite d'une radio associative. Les animateurs nous ont présenté leur travail et nous avons comparé différentes façons de raconter un même événement. J'ai également participé à un repas partagé où chaque invité pouvait raconter un souvenir lié à un plat.",
+      "Cette expérience m'a donné confiance. Je sais maintenant qu'apprendre une langue, ce n'est pas seulement mémoriser des règles : c'est aussi écouter les autres et accepter de ne pas tout comprendre immédiatement."
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 7,
+    "moduleId": "b1-r25",
+    "title": "Ce que j’aurais changé",
+    "source": "Texte original — niveau B1 · reader letter reflecting on a project",
+    "paragraphs": [
+      "L'an dernier, notre association a organisé une journée de découverte des métiers. Beaucoup de visiteurs sont venus, mais nous avions prévu trop peu de temps pour les échanges avec les intervenants. Si nous avions invité moins de personnes à parler, chaque présentation aurait été plus approfondie.",
+      "Je regrette surtout de ne pas avoir demandé l'avis des élèves avant de préparer le programme. Plusieurs auraient préféré participer à des ateliers plutôt qu'écouter de longues interventions. Nous aurions pu proposer des petits groupes et un espace pour poser des questions.",
+      "Malgré ces difficultés, le projet a eu des effets positifs. Des élèves ont découvert des professions qu'ils ne connaissaient pas. Cette année, nous allons utiliser les remarques recueillies pour préparer une journée plus participative."
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 7,
+    "moduleId": "b1-r26",
+    "title": "La proposition de chacun",
+    "source": "Texte original — niveau B1 · meeting minutes",
+    "paragraphs": [
+      "Lors de la réunion de quartier, les habitants ont discuté de la transformation d'un parking en espace de rencontre. La plupart souhaitent davantage de végétation, mais plusieurs commerçants craignent de perdre des places de stationnement.",
+      "Une habitante propose que l'on garde une partie du parking et que l'on crée un jardin sur le reste de la surface. Le président de séance insiste : « Il faut que chacun puisse donner son avis. » Les participants demandent également que les décisions soient expliquées publiquement.",
+      "Après deux heures de débat, le groupe n'a pas choisi une solution définitive. Il a décidé de demander une étude de circulation avant le prochain vote. Cette étape permettra, espère-t-il, de discuter à partir d'informations plus précises."
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 7,
+    "moduleId": "b1-r27",
+    "title": "Ce n’est qu’un début",
+    "source": "Texte original — niveau B1 · editorial on young volunteers",
+    "paragraphs": [
+      "La nouvelle équipe de bénévoles n'a organisé qu'une seule collecte, mais elle a déjà montré qu'un petit projet peut avoir un effet concret. Certains observateurs ont critiqué le faible nombre de participants. Pourtant, ils oublient que le groupe s'est constitué il y a seulement deux mois.",
+      "Les bénévoles reconnaissent qu'ils doivent mieux communiquer. Ils veulent également que les nouveaux membres trouvent facilement leur place. Pour cela, ils préparent une réunion d'accueil et un document simple qui explique les responsabilités de chacun.",
+      "À mon sens, il ne faut pas mesurer la réussite uniquement par les chiffres. La qualité des échanges compte aussi. L'essentiel est de poursuivre le travail sans annoncer des résultats impossibles à garantir."
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 7,
+    "moduleId": "b1-r28",
+    "title": "Trois voix sur un même projet",
+    "source": "Texte original — niveau B1 · three perspectives and synthesis",
+    "paragraphs": [
+      "« La ville doit créer des lieux où les habitants puissent se rencontrer », affirme Léonie, étudiante. À ses yeux, un espace partagé aiderait surtout les personnes qui viennent d'arriver. Elle propose une salle ouverte certains soirs.",
+      "« L'idée me plaît, répond Marc, artisan, mais il faudra prévoir un budget régulier. Sans entretien, le lieu risque de se dégrader. » Il aimerait aussi que les associations participent à la gestion.",
+      "Nadia, médiatrice, voit un troisième enjeu : « Nous devons écouter les personnes qui ne viennent jamais aux réunions. Sinon, nous ne connaîtrons que l'avis des plus disponibles. »",
+      "Ces positions ne sont pas incompatibles. Le projet pourrait commencer par une période d’essai de six mois, avec des horaires précis, des responsabilités partagées et une évaluation publique. Ce serait un moyen d'essayer sans promettre une solution parfaite."
+    ]
+  }
 ];

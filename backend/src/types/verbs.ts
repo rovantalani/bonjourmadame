@@ -32,6 +32,7 @@ export interface HelperVerbEN extends HelperVerbFR {
 export interface VerbEntry extends CoursePlacement {
     id: string;
     infinitive: string;
+    usageNotes?: string[];
     translation: string;
     type: string;
     color: string;

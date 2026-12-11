@@ -1,112 +1,1761 @@
 import type { UnitExam } from '../../../types/exams';
 
 export const unitExamsB1: UnitExam[] = [
-    { level: "B1", unit: 1, isDemo: false, passPercent: 80, questions: [
-            { id: "b1-u1-reading-changer-de-ville-pour-recommencer", sourceStepId: "b1-reading-changer-de-ville-pour-recommencer", context: "Après avoir terminé ses études, Manon a quitté Limoges pour s'installer à Grenoble. Elle connaissait peu de monde et redoutait de devoir reconstruire toute sa vie sociale. Pourtant, son nouvel emploi dans une association lui a rapidement permis de rencontrer des personnes de son âge.\n\nAu début, elle comparait sans cesse les deux villes. À Limoges, tout lui semblait familier ; à Grenoble, même prendre le tramway lui demandait un effort. Six mois plus tard, elle apprécie les montagnes et les activités qu'elle n'aurait pas découvertes en restant chez elle.\n\nManon n'affirme pas que ce déménagement a réglé tous ses problèmes. Elle a surtout appris qu'un changement important exige de la patience et quelques initiatives personnelles.", prompt: "Dans quelle ville Manon s’est-elle installée ?", answers: ["Grenoble"], options: ["douze mois","l’agronomie","le samedi","Grenoble"], explanation: "Réponse suggérée : Grenoble. La justification figure dans le texte." },
-            { id: "b1-u1-reading-un-an-sans-voiture", sourceStepId: "b1-reading-un-an-sans-voiture", context: "Il y a un an, Damien a vendu sa voiture. Ses proches pensaient qu'il aurait rapidement des difficultés, surtout pour rendre visite à sa famille qui vit à la campagne. Il a pourtant choisi de tester les transports en commun et le vélo pendant douze mois.\n\nPour les déplacements quotidiens, l'expérience s'est révélée plus simple que prévu. Il économise de l'argent et profite du trajet en train pour lire. En revanche, lorsqu'un train est supprimé, il doit modifier ses plans au dernier moment.\n\nDamien envisage maintenant de louer un véhicule pour les voyages exceptionnels. Selon lui, réduire l'usage de la voiture est possible, à condition d'organiser certains déplacements à l'avance.", prompt: "Combien de temps Damien a-t-il testé sa vie sans voiture ?", answers: ["douze mois"], options: ["l’agronomie","le samedi","Grenoble","douze mois"], explanation: "Réponse suggérée : douze mois. La justification figure dans le texte." },
-            { id: "b1-u1-reading-le-choix-dune-annee-de-pause", sourceStepId: "b1-reading-le-choix-dune-annee-de-pause", context: "À vingt-deux ans, Léo a interrompu sa formation pour travailler dans une ferme biologique. Ses parents auraient préféré qu'il obtienne immédiatement son diplôme, mais il voulait réfléchir à son avenir avant de choisir une spécialisation.\n\nDans la ferme, il a découvert des tâches qu'il ne connaissait pas : préparer les semis, accueillir les clients et tenir les comptes. Les journées étaient exigeantes, et il regrettait parfois le confort de sa vie étudiante. Il a néanmoins développé des compétences pratiques.\n\nDe retour à l'université, Léo étudie désormais l'agronomie. Il estime que cette année lui a donné une meilleure idée des problèmes qu'il souhaite résoudre dans son futur métier.", prompt: "Quel domaine Léo étudie-t-il maintenant ?", answers: ["l’agronomie"], options: ["le samedi","Grenoble","douze mois","l’agronomie"], explanation: "Réponse suggérée : l’agronomie. La justification figure dans le texte." },
-            { id: "b1-u1-reading-faire-du-benevolat-le-samedi", sourceStepId: "b1-reading-faire-du-benevolat-le-samedi", context: "Chaque samedi, Amina participe à la distribution de repas organisée par une association de quartier. Elle a commencé après avoir découvert une annonce sur un panneau municipal. Au départ, elle craignait de manquer d'expérience pour aider efficacement.\n\nLes premières semaines, elle préparait simplement les sacs. Puis elle a appris à accueillir les personnes, à orienter les nouveaux bénévoles et à répondre aux demandes particulières. Elle apprécie surtout le travail d'équipe, même lorsque les journées sont fatigantes.\n\nAmina reconnaît que quelques heures ne suffisent pas à résoudre la pauvreté. Elle considère néanmoins que cette activité lui permet de mieux comprendre son quartier et de participer à un effort collectif.", prompt: "Quel jour Amina fait-elle du bénévolat ?", answers: ["le samedi"], options: ["Grenoble","douze mois","l’agronomie","le samedi"], explanation: "Réponse suggérée : le samedi. La justification figure dans le texte." },
-            { id: "b1-u1-grammar-passe-compose-et-imparfait-raconter-1", sourceStepId: "b1-grammar-passe-compose-et-imparfait-raconter", prompt: "Retrouvez la forme ou l’expression de la leçon : Hier, il ___ quand je suis sorti.", answers: ["pleuvait"], explanation: "La forme attendue est : pleuvait." },
-            { id: "b1-u1-grammar-passe-compose-et-imparfait-raconter-3", sourceStepId: "b1-grammar-passe-compose-et-imparfait-raconter", prompt: "Retrouvez la forme ou l’expression de la leçon : Nous ___ près du lycée.", answers: ["habitions"], explanation: "La forme attendue est : habitions." },
-            { id: "b1-u1-grammar-le-plus-que-parfait-1", sourceStepId: "b1-grammar-le-plus-que-parfait", prompt: "Retrouvez la forme ou l’expression de la leçon : J'___ mon billet.", answers: ["avais oublié"], explanation: "La forme attendue est : avais oublié." },
-            { id: "b1-u1-grammar-le-plus-que-parfait-3", sourceStepId: "b1-grammar-le-plus-que-parfait", prompt: "Retrouvez la forme ou l’expression de la leçon : Nous ___ la salle.", answers: ["avions réservé"], explanation: "La forme attendue est : avions réservé." },
-            { id: "b1-u1-grammar-exprimer-cause-et-consequence-1", sourceStepId: "b1-grammar-exprimer-cause-et-consequence", prompt: "Retrouvez la forme ou l’expression de la leçon : ___ il était tard, nous sommes partis.", answers: ["Comme"], explanation: "La forme attendue est : Comme." },
-            { id: "b1-u1-grammar-exprimer-cause-et-consequence-3", sourceStepId: "b1-grammar-exprimer-cause-et-consequence", prompt: "Retrouvez la forme ou l’expression de la leçon : Il a travaillé dur, ___ il a réussi.", answers: ["donc"], explanation: "La forme attendue est : donc." },
-            { id: "b1-u1-vocabulary-parcours-et-decisions", sourceStepId: "b1-vocabulary-parcours-et-decisions", prompt: "Traduisez en français : an association", answers: ["une association"], explanation: "Traduction proposée : une association." },
-            { id: "b1-u1-vocabulary-changements-et-experiences", sourceStepId: "b1-vocabulary-changements-et-experiences", prompt: "Traduisez en français : to cancel", answers: ["supprimer"], explanation: "Traduction proposée : supprimer." },
-            { id: "b1-u1-phrases", sourceStepId: "b1-phrases-expliquer-un-choix-de-vie", prompt: "Exprimez en français : I decided to move cities", answers: ["J'ai décidé de changer de ville."], explanation: "Expression utile : J'ai décidé de changer de ville.." },
-            { id: "b1-u1-verb", sourceStepId: "b1-verbs-preparer", prompt: "Conjuguez au présent à il/elle : préparer", answers: ["prépare"], explanation: "Au présent : il/elle prépare." },
-    ] },
-    { level: "B1", unit: 2, isDemo: false, passPercent: 80, questions: [
-            { id: "b1-u2-reading-une-fete-de-voisins-reussie", sourceStepId: "b1-reading-une-fete-de-voisins-reussie", context: "Dans l'immeuble de Paul, les habitants se croisaient rarement. Une résidente a proposé d'organiser un repas dans la cour pour créer davantage de liens. Certains voisins hésitaient, car ils ne voulaient pas imposer leur présence aux autres.\n\nL'organisatrice a placé une affiche près des boîtes aux lettres et a demandé à chacun d'apporter quelque chose. Le jour prévu, une trentaine de personnes se sont retrouvées autour de grandes tables. Les enfants ont préparé des jeux, tandis que les adultes échangeaient des recettes.\n\nDepuis cette soirée, les habitants se saluent plus souvent. Ils ont même créé un groupe pour s'entraider lorsqu'un colis doit être récupéré ou qu'une personne âgée a besoin d'un service.", prompt: "Où les voisins ont-ils organisé le repas ?", answers: ["dans la cour"], options: ["chaque mois","trois","dans la cour","il travaillait de nuit"], explanation: "Réponse suggérée : dans la cour. La justification figure dans le texte." },
-            { id: "b1-u2-reading-quand-un-message-est-mal-compris", sourceStepId: "b1-reading-quand-un-message-est-mal-compris", context: "Camille a écrit à son ami Hugo pour lui proposer de dîner : « On se voit quand tu peux. » Hugo a répondu deux jours plus tard. Comme elle attendait une réaction plus rapide, Camille a cru qu'il ne souhaitait plus la rencontrer.\n\nLorsqu'ils se sont enfin parlé au téléphone, Hugo lui a expliqué qu'il travaillait de nuit et qu'il consultait rarement ses messages. Camille a compris qu'elle avait interprété son silence comme un refus, sans connaître les circonstances.\n\nIls ont décidé de préciser davantage leurs disponibilités. Cette petite dispute leur a rappelé qu'un message écrit ne transmet ni le ton de la voix ni toutes les intentions de celui qui l'envoie.", prompt: "Pourquoi Hugo a-t-il répondu tard ?", answers: ["il travaillait de nuit"], options: ["trois","dans la cour","il travaillait de nuit","chaque mois"], explanation: "Réponse suggérée : il travaillait de nuit. La justification figure dans le texte." },
-            { id: "b1-u2-reading-un-club-pour-les-nouveaux-arrivants", sourceStepId: "b1-reading-un-club-pour-les-nouveaux-arrivants", context: "La médiathèque de Tours propose désormais un club destiné aux habitants récemment installés. Chaque mois, les participants présentent une tradition, un lieu ou une recette de leur région d'origine. L'idée est née après une enquête municipale montrant que de nombreuses personnes se sentaient isolées.\n\nLe club n'impose aucune inscription payante. Les rencontres commencent par une activité courte, puis les participants discutent librement. La bibliothèque fournit du matériel et aide ceux qui souhaitent préparer une présentation.\n\nSelon la responsable, le succès ne se mesure pas seulement au nombre de visiteurs. Elle se réjouit surtout lorsque les membres continuent à se voir en dehors des réunions.", prompt: "À quelle fréquence le club se réunit-il ?", answers: ["chaque mois"], options: ["dans la cour","il travaillait de nuit","chaque mois","trois"], explanation: "Réponse suggérée : chaque mois. La justification figure dans le texte." },
-            { id: "b1-u2-reading-prendre-soin-dun-parent", sourceStepId: "b1-reading-prendre-soin-dun-parent", context: "Depuis l'accident de sa mère, Julien lui rend visite trois soirs par semaine. Elle peut toujours vivre seule, mais certains gestes sont devenus difficiles. Julien l'aide à faire ses courses et à préparer les rendez-vous médicaux.\n\nAu début, il voulait tout faire lui-même et s'est rapidement épuisé. Sa sœur lui a alors proposé de répartir les tâches. Ils ont aussi contacté un service local qui accompagne les personnes âgées à domicile.\n\nJulien a compris que demander de l'aide n'était pas un échec. Il essaie maintenant de préserver du temps pour son travail et sa vie personnelle, tout en restant présent auprès de sa mère.", prompt: "Combien de soirs par semaine Julien rend-il visite à sa mère ?", answers: ["trois"], options: ["il travaillait de nuit","chaque mois","trois","dans la cour"], explanation: "Réponse suggérée : trois. La justification figure dans le texte." },
-            { id: "b1-u2-grammar-les-relatifs-qui-que-et-ou-1", sourceStepId: "b1-grammar-les-relatifs-qui-que-et-ou", prompt: "Retrouvez la forme ou l’expression de la leçon : C'est une personne ___ aide les autres.", answers: ["qui"], explanation: "La forme attendue est : qui." },
-            { id: "b1-u2-grammar-les-relatifs-qui-que-et-ou-3", sourceStepId: "b1-grammar-les-relatifs-qui-que-et-ou", prompt: "Retrouvez la forme ou l’expression de la leçon : C'est la ville ___ j'ai grandi.", answers: ["où"], explanation: "La forme attendue est : où." },
-            { id: "b1-u2-grammar-les-pronoms-complements-cod-et-coi-1", sourceStepId: "b1-grammar-les-pronoms-complements-cod-et-coi", prompt: "Retrouvez la forme ou l’expression de la leçon : Je ___ téléphone demain.", answers: ["lui"], explanation: "La forme attendue est : lui." },
-            { id: "b1-u2-grammar-les-pronoms-complements-cod-et-coi-3", sourceStepId: "b1-grammar-les-pronoms-complements-cod-et-coi", prompt: "Retrouvez la forme ou l’expression de la leçon : Elle veut ___ parler.", answers: ["leur"], explanation: "La forme attendue est : leur." },
-            { id: "b1-u2-grammar-exprimer-le-but-et-lobligation-1", sourceStepId: "b1-grammar-exprimer-le-but-et-lobligation", prompt: "Retrouvez la forme ou l’expression de la leçon : Je m'entraîne ___ progresser.", answers: ["pour"], explanation: "La forme attendue est : pour." },
-            { id: "b1-u2-grammar-exprimer-le-but-et-lobligation-3", sourceStepId: "b1-grammar-exprimer-le-but-et-lobligation", prompt: "Retrouvez la forme ou l’expression de la leçon : Il ___ apporter son badge.", answers: ["faut"], explanation: "La forme attendue est : faut." },
-            { id: "b1-u2-vocabulary-vie-collective", sourceStepId: "b1-vocabulary-vie-collective", prompt: "Traduisez en français : a bond", answers: ["un lien"], explanation: "Traduction proposée : un lien." },
-            { id: "b1-u2-vocabulary-relations-et-entraide", sourceStepId: "b1-vocabulary-relations-et-entraide", prompt: "Traduisez en français : circumstances", answers: ["les circonstances"], explanation: "Traduction proposée : les circonstances." },
-            { id: "b1-u2-phrases", sourceStepId: "b1-phrases-gerer-les-relations-et-les-malentendus", prompt: "Exprimez en français : I think there is a misunderstanding", answers: ["Je crois qu'il y a un malentendu."], explanation: "Expression utile : Je crois qu'il y a un malentendu.." },
-            { id: "b1-u2-verb", sourceStepId: "b1-verbs-reussir", prompt: "Conjuguez au présent à il/elle : réussir", answers: ["réussit"], explanation: "Au présent : il/elle réussit." },
-    ] },
-    { level: "B1", unit: 3, isDemo: false, passPercent: 80, questions: [
-            { id: "b1-u3-reading-un-stage-qui-change-les-idees", sourceStepId: "b1-reading-un-stage-qui-change-les-idees", context: "Pour valider son diplôme, Salomé a effectué un stage dans une petite entreprise de réparation de vélos. Elle imaginait surtout répondre au téléphone et classer des documents. Dès la première semaine, son responsable lui a proposé d'observer les mécaniciens.\n\nElle a découvert que l'atelier collaborait avec des écoles pour apprendre aux enfants à entretenir leurs vélos. Salomé a préparé une affiche pour annoncer une journée ouverte au public et a aidé à organiser les inscriptions.\n\nCette expérience lui a donné envie de travailler dans la communication associative. Elle recommande aux étudiants de poser des questions et de ne pas limiter leurs ambitions aux tâches prévues au départ.", prompt: "Dans quel type d’entreprise Salomé a-t-elle fait son stage ?", answers: ["une entreprise de réparation de vélos"], options: ["un centre culturel","une entreprise de réparation de vélos","la comptabilité","un mois"], explanation: "Réponse suggérée : une entreprise de réparation de vélos. La justification figure dans le texte." },
-            { id: "b1-u3-reading-reprendre-des-etudes-a-quarante-ans", sourceStepId: "b1-reading-reprendre-des-etudes-a-quarante-ans", context: "Après quinze années dans la vente, Noura a décidé de suivre une formation de comptabilité. Elle appréciait ses collègues, mais elle souhaitait un métier offrant des horaires plus réguliers. Son principal obstacle était la peur de retourner en classe.\n\nLe premier mois a été compliqué : elle devait apprendre à utiliser de nouveaux logiciels tout en s'occupant de ses enfants. Heureusement, un groupe d'étudiants s'est organisé pour partager des notes et préparer les examens.\n\nAujourd'hui, Noura effectue un stage dans une entreprise locale. Elle explique qu'il n'est pas nécessaire de tout savoir avant de commencer, mais qu'il faut accepter de progresser étape par étape.", prompt: "Quelle formation Noura a-t-elle choisie ?", answers: ["la comptabilité"], options: ["une entreprise de réparation de vélos","la comptabilité","un mois","un centre culturel"], explanation: "Réponse suggérée : la comptabilité. La justification figure dans le texte." },
-            { id: "b1-u3-reading-une-reunion-qui-derape", sourceStepId: "b1-reading-une-reunion-qui-derape", context: "Dans une entreprise de livraison, l'équipe de Nora discutait d'un nouveau planning. Deux collègues voulaient commencer plus tôt, alors que les autres préféraient conserver les horaires actuels. Très vite, chacun a défendu son point de vue sans écouter les arguments opposés.\n\nNora a proposé de noter les besoins de chaque personne. Elle a demandé quelles tâches exigeaient réellement une présence matinale et si certains horaires pouvaient être alternés. Peu à peu, le ton est devenu plus calme.\n\nFinalement, l'équipe a décidé de tester deux plannings pendant un mois. La solution n'a pas satisfait tout le monde, mais chacun a eu le sentiment d'avoir été entendu.", prompt: "Combien de temps l’équipe va-t-elle tester les deux plannings ?", answers: ["un mois"], options: ["la comptabilité","un mois","un centre culturel","une entreprise de réparation de vélos"], explanation: "Réponse suggérée : un mois. La justification figure dans le texte." },
-            { id: "b1-u3-reading-une-candidature-bien-preparee", sourceStepId: "b1-reading-une-candidature-bien-preparee", context: "Mehdi souhaitait travailler dans un centre culturel. Il a trouvé une annonce pour un poste d'accueil, mais ne possédait pas toute l'expérience demandée. Au lieu de renoncer, il a cherché quelles compétences acquises dans ses emplois précédents pourraient être utiles.\n\nDans sa lettre, il a décrit son travail dans un restaurant, où il avait appris à recevoir le public et à résoudre des problèmes rapidement. Il a également demandé à une amie de relire son curriculum vitae.\n\nQuelques jours plus tard, il a été invité à un entretien. Même s'il ne connaît pas encore le résultat, Mehdi estime que préparer cette candidature l'a aidé à mieux présenter ses capacités.", prompt: "Dans quel établissement Mehdi voulait-il travailler ?", answers: ["un centre culturel"], options: ["un mois","un centre culturel","une entreprise de réparation de vélos","la comptabilité"], explanation: "Réponse suggérée : un centre culturel. La justification figure dans le texte." },
-            { id: "b1-u3-grammar-le-discours-rapporte-au-present-1", sourceStepId: "b1-grammar-le-discours-rapporte-au-present", prompt: "Retrouvez la forme ou l’expression de la leçon : Il dit ___ sera absent.", answers: ["qu'il"], explanation: "La forme attendue est : qu'il." },
-            { id: "b1-u3-grammar-le-discours-rapporte-au-present-3", sourceStepId: "b1-grammar-le-discours-rapporte-au-present", prompt: "Retrouvez la forme ou l’expression de la leçon : Ils expliquent ___ la réunion commence à huit heures.", answers: ["que"], explanation: "La forme attendue est : que." },
-            { id: "b1-u3-grammar-le-gerondif-en-participe-present-1", sourceStepId: "b1-grammar-le-gerondif-en-participe-present", prompt: "Retrouvez la forme ou l’expression de la leçon : Il apprend ___ la presse.", answers: ["en lisant"], explanation: "La forme attendue est : en lisant." },
-            { id: "b1-u3-grammar-le-gerondif-en-participe-present-3", sourceStepId: "b1-grammar-le-gerondif-en-participe-present", prompt: "Retrouvez la forme ou l’expression de la leçon : On progresse ___ régulièrement.", answers: ["en pratiquant"], explanation: "La forme attendue est : en pratiquant." },
-            { id: "b1-u3-grammar-le-conditionnel-pour-proposer-et-demander-1", sourceStepId: "b1-grammar-le-conditionnel-pour-proposer-et-demander", prompt: "Retrouvez la forme ou l’expression de la leçon : Je ___ poser une question.", answers: ["voudrais"], explanation: "La forme attendue est : voudrais." },
-            { id: "b1-u3-grammar-le-conditionnel-pour-proposer-et-demander-3", sourceStepId: "b1-grammar-le-conditionnel-pour-proposer-et-demander", prompt: "Retrouvez la forme ou l’expression de la leçon : Nous ___ participer.", answers: ["aimerions"], explanation: "La forme attendue est : aimerions." },
-            { id: "b1-u3-vocabulary-vie-professionnelle", sourceStepId: "b1-vocabulary-vie-professionnelle", prompt: "Traduisez en français : a mechanic", answers: ["un mécanicien"], explanation: "Traduction proposée : un mécanicien." },
-            { id: "b1-u3-vocabulary-formation-et-competences", sourceStepId: "b1-vocabulary-formation-et-competences", prompt: "Traduisez en français : a class note", answers: ["une note de cours"], explanation: "Traduction proposée : une note de cours." },
-            { id: "b1-u3-phrases", sourceStepId: "b1-phrases-presenter-son-experience-professionnelle", prompt: "Exprimez en français : I completed an internship at...", answers: ["J'ai effectué un stage dans..."], explanation: "Expression utile : J'ai effectué un stage dans...." },
-            { id: "b1-u3-verb", sourceStepId: "b1-verbs-participer", prompt: "Conjuguez au présent à il/elle : participer", answers: ["participe"], explanation: "Au présent : il/elle participe." },
-    ] },
-    { level: "B1", unit: 4, isDemo: false, passPercent: 80, questions: [
-            { id: "b1-u4-reading-une-correspondance-manquee", sourceStepId: "b1-reading-une-correspondance-manquee", context: "À cause d'un retard sur la première ligne, Valérie a manqué sa correspondance à Dijon. Elle devait arriver à Besançon avant dix-huit heures pour retrouver des amis. Au guichet, un agent lui a expliqué qu'un autre train partait quarante minutes plus tard.\n\nValérie a demandé si son billet restait valable. L'agent lui a confirmé qu'elle n'avait rien à payer, car le retard provenait de la compagnie ferroviaire. Elle a alors envoyé un message à ses amis pour prévenir de son arrivée tardive.\n\nLe voyage a duré plus longtemps que prévu, mais Valérie a apprécié de recevoir des informations précises. Elle a compris qu'en cas de problème, mieux vaut demander immédiatement quelles solutions sont possibles.", prompt: "Dans quelle ville Valérie a-t-elle manqué sa correspondance ?", answers: ["Dijon"], options: ["Dijon","Nantes","le train","les machines à écrire"], explanation: "Réponse suggérée : Dijon. La justification figure dans le texte." },
-            { id: "b1-u4-reading-chez-une-famille-daccueil", sourceStepId: "b1-reading-chez-une-famille-daccueil", context: "Pendant son séjour linguistique à Nantes, Pedro a vécu chez une famille française. Au dîner, chacun racontait sa journée, ce qui lui donnait l'occasion de pratiquer la langue dans une situation naturelle. Les premières semaines, il demandait souvent de répéter les expressions inconnues.\n\nUn dimanche, sa famille d'accueil l'a invité à une fête de village. Pedro a découvert des spécialités régionales et a discuté avec des habitants. Il a compris que les coutumes varient selon les régions, même à l'intérieur d'un même pays.\n\nDe retour chez lui, il continue à échanger des messages avec la famille. Pour lui, le souvenir le plus marquant n'est pas une visite touristique, mais l'accueil reçu au quotidien.", prompt: "Dans quelle ville Pedro a-t-il séjourné ?", answers: ["Nantes"], options: ["Nantes","le train","les machines à écrire","Dijon"], explanation: "Réponse suggérée : Nantes. La justification figure dans le texte." },
-            { id: "b1-u4-reading-un-voyage-organise-autrement", sourceStepId: "b1-reading-un-voyage-organise-autrement", context: "Avant de partir en Italie, Léna et ses amis ont décidé de limiter leurs déplacements en avion. Ils ont comparé plusieurs itinéraires ferroviaires et réservé des hébergements proches des gares. Le trajet devait durer plus longtemps, mais ils souhaitaient découvrir des villes moins connues.\n\nÀ Turin, ils ont rencontré un guide qui leur a conseillé un marché couvert. À Bologne, une habitante leur a indiqué une promenade au bord d'un canal. Ces recommandations ont modifié leur programme initial.\n\nLéna reconnaît que ce type de voyage demande davantage de préparation. En échange, le groupe a découvert des lieux qu'il n'aurait probablement pas visités lors d'un séjour plus rapide.", prompt: "Quel moyen de transport le groupe a-t-il privilégié ?", answers: ["le train"], options: ["le train","les machines à écrire","Dijon","Nantes"], explanation: "Réponse suggérée : le train. La justification figure dans le texte." },
-            { id: "b1-u4-reading-la-visite-dun-musee-inattendu", sourceStepId: "b1-reading-la-visite-dun-musee-inattendu", context: "Pendant des vacances à Lille, Éric est entré dans un musée consacré aux objets du quotidien. Il pensait n'y passer qu'une demi-heure. Une exposition sur les anciennes machines à écrire l'a pourtant retenu beaucoup plus longtemps.\n\nLe parcours présentait des témoignages de secrétaires et de journalistes qui utilisaient ces machines. Éric a remarqué que leurs conditions de travail étaient très différentes des siennes. Il a aussi essayé de taper quelques lignes sur un modèle ancien.\n\nÀ la sortie, il a recommandé le musée à sa sœur. Cette visite lui a montré qu'un objet apparemment banal peut raconter l'histoire d'une époque entière.", prompt: "Quel objet était au centre de l’exposition ?", answers: ["les machines à écrire"], options: ["les machines à écrire","Dijon","Nantes","le train"], explanation: "Réponse suggérée : les machines à écrire. La justification figure dans le texte." },
-            { id: "b1-u4-grammar-si-present-et-futur-1", sourceStepId: "b1-grammar-si-present-et-futur", prompt: "Retrouvez la forme ou l’expression de la leçon : Si tu viens, nous ___ le musée.", answers: ["visiterons"], explanation: "La forme attendue est : visiterons." },
-            { id: "b1-u4-grammar-si-present-et-futur-3", sourceStepId: "b1-grammar-si-present-et-futur", prompt: "Retrouvez la forme ou l’expression de la leçon : Nous partirons ___ la météo le permet.", answers: ["si"], explanation: "La forme attendue est : si." },
-            { id: "b1-u4-grammar-le-subjonctif-apres-la-necessite-1", sourceStepId: "b1-grammar-le-subjonctif-apres-la-necessite", prompt: "Retrouvez la forme ou l’expression de la leçon : Il faut que tu ___ à l'heure.", answers: ["sois"], explanation: "La forme attendue est : sois." },
-            { id: "b1-u4-grammar-le-subjonctif-apres-la-necessite-3", sourceStepId: "b1-grammar-le-subjonctif-apres-la-necessite", prompt: "Retrouvez la forme ou l’expression de la leçon : Il faut que nous ___ une réservation.", answers: ["fassions"], explanation: "La forme attendue est : fassions." },
-            { id: "b1-u4-grammar-les-temps-dans-le-discours-rapporte-au-passe-1", sourceStepId: "b1-grammar-les-temps-dans-le-discours-rapporte-au-passe", prompt: "Retrouvez la forme ou l’expression de la leçon : Elle a dit qu'elle ___ fatiguée.", answers: ["était"], explanation: "La forme attendue est : était." },
-            { id: "b1-u4-grammar-les-temps-dans-le-discours-rapporte-au-passe-3", sourceStepId: "b1-grammar-les-temps-dans-le-discours-rapporte-au-passe", prompt: "Retrouvez la forme ou l’expression de la leçon : Ils ont expliqué qu'ils ___ le document.", answers: ["avaient perdu"], explanation: "La forme attendue est : avaient perdu." },
-            { id: "b1-u4-vocabulary-voyages-et-deplacements", sourceStepId: "b1-vocabulary-voyages-et-deplacements", prompt: "Traduisez en français : a ticket counter", answers: ["un guichet"], explanation: "Traduction proposée : un guichet." },
-            { id: "b1-u4-vocabulary-rencontres-interculturelles", sourceStepId: "b1-vocabulary-rencontres-interculturelles", prompt: "Traduisez en français : a custom", answers: ["une coutume"], explanation: "Traduction proposée : une coutume." },
-            { id: "b1-u4-phrases", sourceStepId: "b1-phrases-faire-face-a-un-imprevu-en-voyage", prompt: "Exprimez en français : I missed my connection", answers: ["J'ai manqué ma correspondance."], explanation: "Expression utile : J'ai manqué ma correspondance.." },
-            { id: "b1-u4-verb", sourceStepId: "b1-verbs-organiser", prompt: "Conjuguez au présent à il/elle : organiser", answers: ["organise"], explanation: "Au présent : il/elle organise." },
-    ] },
-    { level: "B1", unit: 5, isDemo: false, passPercent: 80, questions: [
-            { id: "b1-u5-reading-une-semaine-sans-reseaux-sociaux", sourceStepId: "b1-reading-une-semaine-sans-reseaux-sociaux", context: "Ana utilisait son téléphone dès le réveil et consultait les réseaux sociaux plusieurs fois par heure. Pour comprendre cette habitude, elle s'est fixé un défi : ne pas ouvrir ses applications pendant sept jours, sauf pour répondre à des messages indispensables.\n\nLes deux premiers jours, elle a eu du mal à se concentrer. Puis elle a retrouvé du temps pour lire et faire du sport. Elle a également remarqué qu'elle manquait parfois des informations pratiques diffusées uniquement en ligne.\n\nÀ la fin de la semaine, Ana n'a pas supprimé tous ses comptes. Elle a choisi de désactiver certaines notifications et de réserver des moments précis aux réseaux sociaux.", prompt: "Combien de jours a duré le défi d’Ana ?", answers: ["sept"], options: ["aucune source officielle ne la confirmait","une libraire","le dimanche","sept"], explanation: "Réponse suggérée : sept. La justification figure dans le texte." },
-            { id: "b1-u5-reading-une-information-trop-belle-pour-etre-vraie", sourceStepId: "b1-reading-une-information-trop-belle-pour-etre-vraie", context: "Un message partagé dans le groupe familial d'Adrien annonçait qu'une grande entreprise offrait gratuitement des ordinateurs aux étudiants. Plusieurs personnes voulaient remplir le formulaire indiqué par le lien. Adrien a trouvé cette offre suspecte.\n\nIl a vérifié l'adresse du site et cherché un communiqué officiel. Aucun résultat sérieux ne confirmait l'annonce. Il a également découvert que le formulaire demandait des renseignements personnels sans expliquer leur utilisation.\n\nAdrien a averti sa famille avant que quelqu'un communique ses données. Depuis, les membres du groupe se demandent davantage qui publie une information et si elle peut être confirmée ailleurs.", prompt: "Pourquoi Adrien trouvait-il l’offre suspecte ?", answers: ["aucune source officielle ne la confirmait"], options: ["une libraire","le dimanche","sept","aucune source officielle ne la confirmait"], explanation: "Réponse suggérée : aucune source officielle ne la confirmait. La justification figure dans le texte." },
-            { id: "b1-u5-reading-le-podcast-de-notre-quartier", sourceStepId: "b1-reading-le-podcast-de-notre-quartier", context: "Trois lycéens ont créé un podcast pour présenter les personnes qui font vivre leur quartier. Leur première émission était consacrée à une libraire, la deuxième à un entraîneur de basket et la troisième à une bénévole d'une association.\n\nAvant chaque enregistrement, ils préparent des questions ouvertes afin que les invités puissent raconter leurs expériences. Ils ont vite découvert qu'il fallait aussi apprendre à couper les passages trop longs sans déformer les propos.\n\nLeur objectif n'est pas de devenir célèbres, mais de montrer que des histoires intéressantes existent près de chez soi. Plusieurs habitants leur ont déjà proposé de nouveaux sujets.", prompt: "À qui était consacrée la première émission ?", answers: ["une libraire"], options: ["le dimanche","sept","aucune source officielle ne la confirmait","une libraire"], explanation: "Réponse suggérée : une libraire. La justification figure dans le texte." },
-            { id: "b1-u5-reading-quand-les-ecrans-rapprochent", sourceStepId: "b1-reading-quand-les-ecrans-rapprochent", context: "Depuis que ses grands-parents ont déménagé, Eva les voit moins souvent. Elle leur a montré comment utiliser un service d'appel vidéo. Au début, ils hésitaient à manipuler la tablette, mais ils ont rapidement pris confiance.\n\nChaque dimanche, la famille organise maintenant un appel collectif. Eva raconte ses études, ses grands-parents montrent leur jardin et les cousins participent depuis différentes villes. La conversation est parfois interrompue par un problème de connexion, ce qui fait rire tout le monde.\n\nEva sait qu'un écran ne remplace pas une visite. Cependant, elle trouve que ces appels permettent de maintenir des liens entre deux rencontres.", prompt: "Quel jour la famille organise-t-elle un appel vidéo ?", answers: ["le dimanche"], options: ["sept","aucune source officielle ne la confirmait","une libraire","le dimanche"], explanation: "Réponse suggérée : le dimanche. La justification figure dans le texte." },
-            { id: "b1-u5-grammar-opposition-et-concession-1", sourceStepId: "b1-grammar-opposition-et-concession", prompt: "Retrouvez la forme ou l’expression de la leçon : Elle travaille, ___ elle étudie le soir.", answers: ["pourtant"], explanation: "La forme attendue est : pourtant." },
-            { id: "b1-u5-grammar-opposition-et-concession-3", sourceStepId: "b1-grammar-opposition-et-concession", prompt: "Retrouvez la forme ou l’expression de la leçon : ___ je suis fatigué, je participerai.", answers: ["Même si"], explanation: "La forme attendue est : Même si." },
-            { id: "b1-u5-grammar-la-voix-passive-introduction-1", sourceStepId: "b1-grammar-la-voix-passive-introduction", prompt: "Retrouvez la forme ou l’expression de la leçon : Le message ___ aujourd'hui.", answers: ["est envoyé"], explanation: "La forme attendue est : est envoyé." },
-            { id: "b1-u5-grammar-la-voix-passive-introduction-3", sourceStepId: "b1-grammar-la-voix-passive-introduction", prompt: "Retrouvez la forme ou l’expression de la leçon : Les billets ___ en ligne.", answers: ["sont vendus"], explanation: "La forme attendue est : sont vendus." },
-            { id: "b1-u5-grammar-negation-et-restriction-1", sourceStepId: "b1-grammar-negation-et-restriction", prompt: "Retrouvez la forme ou l’expression de la leçon : Je n'ai ___ dix minutes.", answers: ["que"], explanation: "La forme attendue est : que." },
-            { id: "b1-u5-grammar-negation-et-restriction-3", sourceStepId: "b1-grammar-negation-et-restriction", prompt: "Retrouvez la forme ou l’expression de la leçon : Nous n'avons ___ reçu.", answers: ["rien"], explanation: "La forme attendue est : rien." },
-            { id: "b1-u5-vocabulary-medias-et-information", sourceStepId: "b1-vocabulary-medias-et-information", prompt: "Traduisez en français : a challenge", answers: ["un défi"], explanation: "Traduction proposée : un défi." },
-            { id: "b1-u5-vocabulary-communication-numerique", sourceStepId: "b1-vocabulary-communication-numerique", prompt: "Traduisez en français : to confirm", answers: ["confirmer"], explanation: "Traduction proposée : confirmer." },
-            { id: "b1-u5-phrases", sourceStepId: "b1-phrases-verifier-et-partager-une-information", prompt: "Exprimez en français : Where does this information come from?", answers: ["D'où vient cette information ?"], explanation: "Expression utile : D'où vient cette information ?." },
-            { id: "b1-u5-verb", sourceStepId: "b1-verbs-expliquer", prompt: "Conjuguez au présent à il/elle : expliquer", answers: ["explique"], explanation: "Au présent : il/elle explique." },
-    ] },
-    { level: "B1", unit: 6, isDemo: false, passPercent: 80, questions: [
-            { id: "b1-u6-reading-le-marche-des-producteurs", sourceStepId: "b1-reading-le-marche-des-producteurs", context: "La commune de Chloé a ouvert un marché réservé aux producteurs situés à moins de cinquante kilomètres. Les habitants y trouvent des fruits, des légumes, du pain et du fromage. Les prix sont parfois plus élevés, mais plusieurs clients apprécient de savoir d'où viennent leurs achats.\n\nChaque vendeur affiche des informations sur son exploitation et sur les saisons de production. Chloé a découvert que certains légumes ne sont pas disponibles toute l'année, contrairement à ce qu'elle pensait.\n\nElle continue à faire une partie de ses courses au supermarché, mais elle privilégie désormais les produits locaux pour certains repas. Elle considère que ce changement doit rester compatible avec son budget.", prompt: "À quelle distance maximale se trouvent les producteurs du marché ?", answers: ["cinquante kilomètres"], options: ["l’eau de pluie","deux","cinquante kilomètres","le lave-linge"], explanation: "Réponse suggérée : cinquante kilomètres. La justification figure dans le texte." },
-            { id: "b1-u6-reading-reparer-plutot-que-remplacer", sourceStepId: "b1-reading-reparer-plutot-que-remplacer", context: "Le lave-linge de Samuel est tombé en panne après six années d'utilisation. Le vendeur lui a conseillé d'acheter un modèle neuf, mais Samuel a demandé un devis de réparation avant de prendre une décision.\n\nLe technicien a identifié une pièce abîmée dont le remplacement coûtait beaucoup moins cher qu'une nouvelle machine. La réparation a pris quelques jours. Samuel a profité de cette expérience pour se renseigner sur les ateliers qui aident les habitants à réparer leurs appareils.\n\nIl estime que prolonger la durée de vie des objets permet parfois d'économiser de l'argent et de produire moins de déchets. Il reconnaît cependant que la réparation n'est pas toujours possible.", prompt: "Quel appareil de Samuel est tombé en panne ?", answers: ["le lave-linge"], options: ["deux","cinquante kilomètres","le lave-linge","l’eau de pluie"], explanation: "Réponse suggérée : le lave-linge. La justification figure dans le texte." },
-            { id: "b1-u6-reading-un-jardin-partage-en-ville", sourceStepId: "b1-reading-un-jardin-partage-en-ville", context: "Dans un quartier dense, un terrain inutilisé a été transformé en jardin partagé. Les habitants peuvent y cultiver des légumes et des fleurs, à condition de participer à l'entretien collectif. Une association organise également des ateliers pour les débutants.\n\nAu printemps, plusieurs familles ont planté des tomates, mais une période très sèche a compliqué leur croissance. Les bénévoles ont alors installé un système pour récupérer l'eau de pluie et ont choisi des plantes moins exigeantes.\n\nLe jardin est devenu un lieu de rencontre autant qu'un espace vert. Les participants espèrent maintenant accueillir des classes pour expliquer aux enfants comment poussent les aliments.", prompt: "Quelle ressource le jardin récupère-t-il grâce à son nouveau système ?", answers: ["l’eau de pluie"], options: ["cinquante kilomètres","le lave-linge","l’eau de pluie","deux"], explanation: "Réponse suggérée : l’eau de pluie. La justification figure dans le texte." },
-            { id: "b1-u6-reading-choisir-un-abonnement-plus-juste", sourceStepId: "b1-reading-choisir-un-abonnement-plus-juste", context: "En comparant ses dépenses, Zoé a découvert qu'elle payait trois abonnements de vidéo alors qu'elle utilisait presque toujours la même plateforme. Elle a décidé d'annuler deux contrats et de mieux suivre son budget mensuel.\n\nAvant de résilier, elle a lu les conditions de chaque service. L'un permettait un arrêt immédiat, tandis qu'un autre exigeait une demande écrite quinze jours avant la prochaine facture. Elle a donc préparé les démarches nécessaires.\n\nZoé a compris que le prix affiché n'est pas toujours le seul élément à comparer : la durée d'engagement et les modalités de résiliation comptent aussi.", prompt: "Combien d’abonnements Zoé a-t-elle annulés ?", answers: ["deux"], options: ["le lave-linge","l’eau de pluie","deux","cinquante kilomètres"], explanation: "Réponse suggérée : deux. La justification figure dans le texte." },
-            { id: "b1-u6-grammar-reprendre-avec-y-et-en-1", sourceStepId: "b1-grammar-reprendre-avec-y-et-en", prompt: "Retrouvez la forme ou l’expression de la leçon : Tu vas au marché ? Oui, j'___ vais.", answers: ["y"], explanation: "La forme attendue est : y." },
-            { id: "b1-u6-grammar-reprendre-avec-y-et-en-3", sourceStepId: "b1-grammar-reprendre-avec-y-et-en", prompt: "Retrouvez la forme ou l’expression de la leçon : Vous avez des livres ? J'___ ai trois.", answers: ["en"], explanation: "La forme attendue est : en." },
-            { id: "b1-u6-grammar-si-imparfait-et-conditionnel-1", sourceStepId: "b1-grammar-si-imparfait-et-conditionnel", prompt: "Retrouvez la forme ou l’expression de la leçon : Si j'avais le temps, je ___ du bénévolat.", answers: ["ferais"], explanation: "La forme attendue est : ferais." },
-            { id: "b1-u6-grammar-si-imparfait-et-conditionnel-3", sourceStepId: "b1-grammar-si-imparfait-et-conditionnel", prompt: "Retrouvez la forme ou l’expression de la leçon : ___ tu habitais ici, tu prendrais le vélo.", answers: ["Si"], explanation: "La forme attendue est : Si." },
-            { id: "b1-u6-vocabulary-consommation-responsable", sourceStepId: "b1-vocabulary-consommation-responsable", prompt: "Traduisez en français : a season", answers: ["une saison"], explanation: "Traduction proposée : une saison." },
-            { id: "b1-u6-vocabulary-environnement-local", sourceStepId: "b1-vocabulary-environnement-local", prompt: "Traduisez en français : to extend", answers: ["prolonger"], explanation: "Traduction proposée : prolonger." },
-            { id: "b1-u6-phrases", sourceStepId: "b1-phrases-proposer-des-gestes-plus-durables", prompt: "Exprimez en français : We could repair this appliance", answers: ["Nous pourrions réparer cet appareil."], explanation: "Expression utile : Nous pourrions réparer cet appareil.." },
-            { id: "b1-u6-verb", sourceStepId: "b1-verbs-reagir", prompt: "Conjuguez au présent à il/elle : réagir", answers: ["réagit"], explanation: "Au présent : il/elle réagit." },
-    ] },
-    { level: "B1", unit: 7, isDemo: false, passPercent: 80, questions: [
-            { id: "b1-u7-reading-le-cinema-en-plein-air", sourceStepId: "b1-reading-le-cinema-en-plein-air", context: "Chaque été, une association de quartier organise des projections de films dans un parc. Cette année, les bénévoles ont demandé aux habitants de voter pour les œuvres qu'ils souhaitaient voir. Le choix a été difficile, car les générations n'avaient pas toutes les mêmes goûts.\n\nLe comité a finalement retenu un film familial, une comédie et un documentaire. Après chaque séance, les spectateurs pourront discuter avec un animateur. Les organisateurs espèrent ainsi encourager les échanges plutôt que proposer seulement un divertissement.\n\nLa première projection est gratuite, mais chacun doit réserver sa place. Si la météo est mauvaise, la séance sera déplacée dans la salle municipale.", prompt: "Où aura lieu la projection si la météo est mauvaise ?", answers: ["dans la salle municipale"], options: ["son origine","dans la salle municipale","des années 1960","une ouverture plus tardive de la bibliothèque"], explanation: "Réponse suggérée : dans la salle municipale. La justification figure dans le texte." },
-            { id: "b1-u7-reading-une-exposition-sur-la-memoire-locale", sourceStepId: "b1-reading-une-exposition-sur-la-memoire-locale", context: "Dans une ancienne gare, une exposition présente la vie des habitants pendant les années 1960. Les organisateurs ont recueilli des photographies, des lettres et des témoignages de personnes qui avaient travaillé dans les usines voisines.\n\nLes visiteurs découvrent les loisirs, les transports et les métiers de l'époque. Une partie de l'exposition est consacrée aux transformations du quartier. Plusieurs bâtiments ont disparu, mais certaines rues ont conservé leur aspect d'origine.\n\nLa responsable souhaite que les jeunes générations comprennent l'histoire de leur ville. Elle invite aussi les visiteurs à enregistrer leurs propres souvenirs pour enrichir les archives locales.", prompt: "De quelle période parle l’exposition ?", answers: ["des années 1960"], options: ["dans la salle municipale","des années 1960","une ouverture plus tardive de la bibliothèque","son origine"], explanation: "Réponse suggérée : des années 1960. La justification figure dans le texte." },
-            { id: "b1-u7-reading-les-jeunes-prennent-la-parole", sourceStepId: "b1-reading-les-jeunes-prennent-la-parole", context: "Un conseil municipal a invité des lycéens à proposer des améliorations pour leur quartier. Pendant trois réunions, ils ont discuté des pistes cyclables, des horaires de la bibliothèque et des espaces réservés aux jeunes.\n\nChaque groupe a préparé une présentation de cinq minutes. Les élus ont posé des questions sur le coût des propositions et sur les personnes qui pourraient en bénéficier. Les élèves ont découvert qu'une bonne idée doit aussi être réalisable.\n\nLe conseil n'a pas accepté toutes les demandes, mais il a décidé de tester une ouverture plus tardive de la bibliothèque le vendredi. Les jeunes suivront les résultats de cette expérience.", prompt: "Quelle mesure sera testée le vendredi ?", answers: ["une ouverture plus tardive de la bibliothèque"], options: ["des années 1960","une ouverture plus tardive de la bibliothèque","son origine","dans la salle municipale"], explanation: "Réponse suggérée : une ouverture plus tardive de la bibliothèque. La justification figure dans le texte." },
-            { id: "b1-u7-reading-un-festival-aux-cultures-multiples", sourceStepId: "b1-reading-un-festival-aux-cultures-multiples", context: "Dans une ville universitaire, un festival réunit chaque année des associations culturelles. On y trouve des ateliers de musique, des spectacles et des stands de cuisine. Cette fois, les organisateurs ont demandé aux participants de présenter une tradition en expliquant son origine.\n\nAu cours d'une discussion, plusieurs visiteurs ont remarqué que les traditions changent aussi lorsqu'elles voyagent. Une danse peut prendre une nouvelle forme dans un autre pays, tandis qu'une recette familiale s'adapte aux ingrédients disponibles.\n\nLes bénévoles souhaitent éviter les présentations trop simples d'une culture. Pour eux, le festival doit donner envie de rencontrer des personnes, de poser des questions et de découvrir des parcours différents.", prompt: "Quel élément les participants doivent-ils expliquer lorsqu’ils présentent une tradition ?", answers: ["son origine"], options: ["une ouverture plus tardive de la bibliothèque","son origine","dans la salle municipale","des années 1960"], explanation: "Réponse suggérée : son origine. La justification figure dans le texte." },
-            { id: "b1-u7-grammar-exprimer-lopinion-et-le-doute-1", sourceStepId: "b1-grammar-exprimer-lopinion-et-le-doute", prompt: "Retrouvez la forme ou l’expression de la leçon : Je pense que le film ___ intéressant.", answers: ["est"], explanation: "La forme attendue est : est." },
-            { id: "b1-u7-grammar-exprimer-lopinion-et-le-doute-3", sourceStepId: "b1-grammar-exprimer-lopinion-et-le-doute", prompt: "Retrouvez la forme ou l’expression de la leçon : Je doute que cela ___.", answers: ["suffise"], explanation: "La forme attendue est : suffise." },
-            { id: "b1-u7-grammar-organiser-un-argument-simple-1", sourceStepId: "b1-grammar-organiser-un-argument-simple", prompt: "Retrouvez la forme ou l’expression de la leçon : ___, il faut étudier les besoins.", answers: ["D'abord"], explanation: "La forme attendue est : D'abord." },
-            { id: "b1-u7-grammar-organiser-un-argument-simple-3", sourceStepId: "b1-grammar-organiser-un-argument-simple", prompt: "Retrouvez la forme ou l’expression de la leçon : La proposition est utile. ___, elle reste coûteuse.", answers: ["Toutefois"], explanation: "La forme attendue est : Toutefois." },
-            { id: "b1-u7-vocabulary-culture-et-loisirs", sourceStepId: "b1-vocabulary-culture-et-loisirs", prompt: "Traduisez en français : to select", answers: ["retenir"], explanation: "Traduction proposée : retenir." },
-            { id: "b1-u7-vocabulary-vie-citoyenne", sourceStepId: "b1-vocabulary-vie-citoyenne", prompt: "Traduisez en français : a building", answers: ["un bâtiment"], explanation: "Traduction proposée : un bâtiment." },
-            { id: "b1-u7-phrases", sourceStepId: "b1-phrases-donner-et-justifier-son-opinion", prompt: "Exprimez en français : In my view this idea is useful", answers: ["À mon avis, cette idée est utile."], explanation: "Expression utile : À mon avis, cette idée est utile.." },
-            { id: "b1-u7-verb", sourceStepId: "b1-verbs-discuter", prompt: "Conjuguez au présent à il/elle : discuter", answers: ["discute"], explanation: "Au présent : il/elle discute." },
-    ] },
+  {
+    "level": "B1",
+    "unit": 1,
+    "isDemo": false,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "fr-b1-u01-q01",
+        "sourceStepId": "b1-reading-b1-r01",
+        "prompt": "What had Lucile’s aunt kept?",
+        "answers": [
+          "un carnet"
+        ],
+        "explanation": "The passage says her aunt had kept a notebook.",
+        "options": [
+          "des billets",
+          "un vélo",
+          "un carnet"
+        ],
+        "context": "Samedi, Lucile a retrouvé un carnet que sa tante avait conservé depuis 1998. Elle pensait y trouver des recettes, mais le carnet contenait des adresses de familles aidées par son grand-père."
+      },
+      {
+        "id": "fr-b1-u01-q02",
+        "sourceStepId": "b1-reading-b1-r01",
+        "prompt": "What did the notebook actually contain?",
+        "answers": [
+          "des adresses de familles"
+        ],
+        "explanation": "It contained addresses of families helped by her grandfather.",
+        "options": [
+          "des recettes de cuisine",
+          "des tickets de train",
+          "des adresses de familles"
+        ],
+        "context": "Samedi, Lucile a retrouvé un carnet que sa tante avait conservé depuis 1998. Elle pensait y trouver des recettes, mais le carnet contenait des adresses de familles aidées par son grand-père."
+      },
+      {
+        "id": "fr-b1-u01-q03",
+        "sourceStepId": "b1-reading-b1-r02",
+        "prompt": "When did the public enter the courtyard?",
+        "answers": [
+          "après l’arrêt de la pluie"
+        ],
+        "explanation": "The audience entered as soon as the rain stopped.",
+        "options": [
+          "après l’arrêt de la pluie",
+          "avant l’installation des barrières",
+          "pendant la représentation"
+        ],
+        "context": "Pendant que le vent soufflait, les bénévoles ont installé des barrières. Dès que la pluie s’est arrêtée, le public est entré dans la cour. La représentation a commencé vingt minutes après l’heure prévue."
+      },
+      {
+        "id": "fr-b1-u01-q04",
+        "sourceStepId": "b1-reading-b1-r02",
+        "prompt": "How late did the performance begin?",
+        "answers": [
+          "vingt minutes"
+        ],
+        "explanation": "The performance started twenty minutes late.",
+        "options": [
+          "dix minutes",
+          "une heure",
+          "vingt minutes"
+        ],
+        "context": "Pendant que le vent soufflait, les bénévoles ont installé des barrières. Dès que la pluie s’est arrêtée, le public est entré dans la cour. La représentation a commencé vingt minutes après l’heure prévue."
+      },
+      {
+        "id": "fr-b1-u01-q05",
+        "sourceStepId": "b1-grammar-b1-g01",
+        "prompt": "Use the plus-que-parfait: « Quand Alice est sortie, ses amis ___ déjà arrivés. »",
+        "answers": [
+          "étaient"
+        ],
+        "explanation": "Choose the correct auxiliary for an earlier completed arrival.",
+        "options": [
+          "ont",
+          "étaient",
+          "seraient"
+        ],
+        "context": "Quand Alice est sortie, ses amis ___ déjà arrivés."
+      },
+      {
+        "id": "fr-b1-u01-q06",
+        "sourceStepId": "b1-grammar-b1-g02",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "dessinées"
+        ],
+        "explanation": "Agree with the preceding feminine plural object.",
+        "options": [
+          "dessinées",
+          "dessiné",
+          "dessiner"
+        ],
+        "context": "Nous avons retrouvé les cartes que Léa avait ___."
+      },
+      {
+        "id": "fr-b1-u01-q07",
+        "sourceStepId": "b1-grammar-b1-g03",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "Pendant que"
+        ],
+        "explanation": "Both background actions take place at once.",
+        "options": [
+          "Alors que demain",
+          "Pendant que",
+          "Dès que"
+        ],
+        "context": "___ Hugo réparait la porte, Maud cherchait les clés."
+      },
+      {
+        "id": "fr-b1-u01-q08",
+        "sourceStepId": "b1-grammar-b1-g01",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "avait commencé"
+        ],
+        "explanation": "A completed event precedes the call.",
+        "options": [
+          "commence demain",
+          "avait commencé",
+          "commencera"
+        ],
+        "context": "Le spectacle ___ quand le directeur a téléphoné."
+      },
+      {
+        "id": "fr-b1-u01-q09",
+        "sourceStepId": "b1-grammar-b1-g02",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "enregistrées"
+        ],
+        "explanation": "Feminine plural direct object before avoir.",
+        "options": [
+          "enregistrées",
+          "enregistré",
+          "enregistrés"
+        ],
+        "context": "Les chansons qu’ils ont ___ sont magnifiques."
+      },
+      {
+        "id": "fr-b1-u01-q10",
+        "sourceStepId": "b1-grammar-b1-g03",
+        "prompt": "Which connector stresses that the visitors went in immediately after the room opened?",
+        "answers": [
+          "Dès que"
+        ],
+        "explanation": "The opening was followed immediately by entry.",
+        "options": [
+          "Dès que",
+          "Avant que",
+          "Chaque fois que"
+        ],
+        "context": "___ la salle a été ouverte, les visiteurs sont entrés."
+      },
+      {
+        "id": "fr-b1-u01-q11",
+        "sourceStepId": "b1-phrases-b1-phrases-u1",
+        "prompt": "Someone is recounting a difficult event. How do you invite an emotional reaction?",
+        "answers": [
+          "Comment as-tu réagi ?"
+        ],
+        "explanation": "Ask how the other person reacted.",
+        "options": [
+          "Tu paies comment ?",
+          "Comment as-tu réagi ?",
+          "À quel étage ?"
+        ]
+      },
+      {
+        "id": "fr-b1-u01-q12",
+        "sourceStepId": "b1-phrases-b1-phrases-u1",
+        "prompt": "Which opener introduces a personal narrative?",
+        "answers": [
+          "Je vais vous raconter ce qui s’est passé."
+        ],
+        "explanation": "Narrative opener.",
+        "options": [
+          "C’est à droite.",
+          "Je vais vous raconter ce qui s’est passé.",
+          "Le prix est affiché."
+        ]
+      },
+      {
+        "id": "fr-b1-u01-q13",
+        "sourceStepId": "b1-phrases-b1-phrases-u1",
+        "prompt": "Which expression introduces hindsight?",
+        "answers": [
+          "Avec du recul…"
+        ],
+        "explanation": "Avec du recul signals reflection.",
+        "options": [
+          "Avec du recul…",
+          "À la caisse…",
+          "Au guichet…"
+        ]
+      },
+      {
+        "id": "fr-b1-u01-q14",
+        "sourceStepId": "b1-phrases-b1-phrases-u1",
+        "prompt": "Which sentence asks about an unexpected result?",
+        "answers": [
+          "Tu ne t’y attendais pas ?"
+        ],
+        "explanation": "The speaker asks whether it was surprising.",
+        "options": [
+          "Où est la poste ?",
+          "Tu ne t’y attendais pas ?",
+          "Quel est ton numéro ?"
+        ]
+      },
+      {
+        "id": "fr-b1-u01-q15",
+        "sourceStepId": "b1-grammar-b1-g01",
+        "prompt": "Use finir in the plus-que-parfait: « Quand le taxi est arrivé, j’___ mon travail. »",
+        "answers": [
+          "avais fini"
+        ],
+        "explanation": "Je avais (j’avais) + fini."
+      },
+      {
+        "id": "fr-b1-u01-q16",
+        "sourceStepId": "b1-grammar-b1-g02",
+        "prompt": "Write the past participle of découvrir (masculine singular, with avoir and a following object).",
+        "answers": [
+          "découvert"
+        ],
+        "explanation": "The past participle is découvert."
+      },
+      {
+        "id": "fr-b1-u01-q17",
+        "sourceStepId": "b1-grammar-b1-g03",
+        "prompt": "Complete: « Les brochures que j’ai ___ sont sur la table. » (préparer, feminine plural)",
+        "answers": [
+          "préparées"
+        ],
+        "explanation": "Que refers to brochures, preceding the auxiliary."
+      },
+      {
+        "id": "fr-b1-u01-q18",
+        "sourceStepId": "b1-grammar-b1-g01",
+        "prompt": "Complete with the time connector: « ___ nous cherchions la sortie, le guide téléphonait. » (while)",
+        "answers": [
+          "Pendant que",
+          "Tandis que",
+          "Alors que"
+        ],
+        "explanation": "Each of these conjunctions can connect actions that were happening at the same time."
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 2,
+    "isDemo": false,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "fr-b1-u02-q01",
+        "sourceStepId": "b1-reading-b1-r05",
+        "prompt": "Why did Lila care about working hours?",
+        "answers": [
+          "pour suivre des cours du soir"
+        ],
+        "explanation": "Lila wanted to attend evening classes.",
+        "options": [
+          "pour suivre des cours du soir",
+          "pour fermer la boutique tôt",
+          "pour partir en voyage"
+        ],
+        "context": "Lila cherchait un poste dont les horaires lui permettraient de suivre des cours du soir. Elle a finalement accepté un travail dans une petite librairie où elle pourra conseiller les clients et apprendre la gestion des stocks."
+      },
+      {
+        "id": "fr-b1-u02-q02",
+        "sourceStepId": "b1-reading-b1-r05",
+        "prompt": "What will she learn at the bookshop?",
+        "answers": [
+          "la gestion des stocks"
+        ],
+        "explanation": "The new position will let her learn stock management.",
+        "options": [
+          "la photographie",
+          "la cuisine professionnelle",
+          "la gestion des stocks"
+        ],
+        "context": "Lila cherchait un poste dont les horaires lui permettraient de suivre des cours du soir. Elle a finalement accepté un travail dans une petite librairie où elle pourra conseiller les clients et apprendre la gestion des stocks."
+      },
+      {
+        "id": "fr-b1-u02-q03",
+        "sourceStepId": "b1-reading-b1-r06",
+        "prompt": "How did Sami prepare?",
+        "answers": [
+          "avec deux réalisations précises"
+        ],
+        "explanation": "He selected two concrete achievements.",
+        "options": [
+          "en apprenant son CV par cœur",
+          "en annulant son rendez-vous",
+          "avec deux réalisations précises"
+        ],
+        "context": "En préparant son entretien, Sami a choisi deux réalisations précises à présenter. Il n’a pas récité son CV mot à mot. Le recruteur lui a demandé ce qu’il avait appris d’une erreur récente."
+      },
+      {
+        "id": "fr-b1-u02-q04",
+        "sourceStepId": "b1-reading-b1-r06",
+        "prompt": "What did the recruiter ask him to explain?",
+        "answers": [
+          "une leçon tirée d’une erreur"
+        ],
+        "explanation": "The recruiter asked what Sami learned from a mistake.",
+        "options": [
+          "une leçon tirée d’une erreur",
+          "ses vacances d’été",
+          "sa destination préférée"
+        ],
+        "context": "En préparant son entretien, Sami a choisi deux réalisations précises à présenter. Il n’a pas récité son CV mot à mot. Le recruteur lui a demandé ce qu’il avait appris d’une erreur récente."
+      },
+      {
+        "id": "fr-b1-u02-q05",
+        "sourceStepId": "b1-grammar-b1-g04",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "dont"
+        ],
+        "explanation": "Avoir besoin de takes dont.",
+        "options": [
+          "où",
+          "que",
+          "dont"
+        ],
+        "context": "La formation ___ il a besoin est coûteuse."
+      },
+      {
+        "id": "fr-b1-u02-q06",
+        "sourceStepId": "b1-grammar-b1-g05",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "Ce qui"
+        ],
+        "explanation": "The whole clause is the subject of motive.",
+        "options": [
+          "Ce qui",
+          "Dont",
+          "Ce que"
+        ],
+        "context": "___ nous motive, c’est le contact avec le public."
+      },
+      {
+        "id": "fr-b1-u02-q07",
+        "sourceStepId": "b1-grammar-b1-g06",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "ce que"
+        ],
+        "explanation": "The relative clause contains an object.",
+        "options": [
+          "ce qui",
+          "ce que",
+          "dont"
+        ],
+        "context": "Je peux vous expliquer ___ cette entreprise produit."
+      },
+      {
+        "id": "fr-b1-u02-q08",
+        "sourceStepId": "b1-grammar-b1-g04",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "en observant"
+        ],
+        "explanation": "Gérondif: en + present participle.",
+        "options": [
+          "en observer",
+          "en observé",
+          "en observant"
+        ],
+        "context": "Elle progresse ___ ses collègues."
+      },
+      {
+        "id": "fr-b1-u02-q09",
+        "sourceStepId": "b1-grammar-b1-g05",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "dont"
+        ],
+        "explanation": "Parler de demands dont.",
+        "options": [
+          "où",
+          "qui",
+          "dont"
+        ],
+        "context": "Voici les compétences ___ nous parlions hier."
+      },
+      {
+        "id": "fr-b1-u02-q10",
+        "sourceStepId": "b1-grammar-b1-g06",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "en prenant"
+        ],
+        "explanation": "The same person listens and takes notes.",
+        "options": [
+          "en pris",
+          "en prenant",
+          "en prendre"
+        ],
+        "context": "Il écoute le formateur ___ des notes."
+      },
+      {
+        "id": "fr-b1-u02-q11",
+        "sourceStepId": "b1-phrases-b1-phrases-u2",
+        "prompt": "How do you ask about the duties of a role politely?",
+        "answers": [
+          "Pourriez-vous préciser les missions du poste ?"
+        ],
+        "explanation": "Ask to clarify responsibilities.",
+        "options": [
+          "Pourriez-vous préciser les missions du poste ?",
+          "Ce poste coûte combien ?",
+          "À quelle heure déjeunez-vous ?"
+        ]
+      },
+      {
+        "id": "fr-b1-u02-q12",
+        "sourceStepId": "b1-phrases-b1-phrases-u2",
+        "prompt": "Which response gives evidence of a skill?",
+        "answers": [
+          "Voici un exemple concret de mon travail."
+        ],
+        "explanation": "Concrete examples are stronger than unsupported claims.",
+        "options": [
+          "Je n’ai rien à dire.",
+          "Voici un exemple concret de mon travail.",
+          "Je suis toujours parfait."
+        ]
+      },
+      {
+        "id": "fr-b1-u02-q13",
+        "sourceStepId": "b1-phrases-b1-phrases-u2",
+        "prompt": "How do you check your understanding?",
+        "answers": [
+          "Si je comprends bien, vous recherchez…"
+        ],
+        "explanation": "Reformulation confirms understanding.",
+        "options": [
+          "Je refuse de comprendre.",
+          "Si je comprends bien, vous recherchez…",
+          "C’est obligatoire pour tous."
+        ]
+      },
+      {
+        "id": "fr-b1-u02-q14",
+        "sourceStepId": "b1-phrases-b1-phrases-u2",
+        "prompt": "Which closing is most appropriate in a job interview?",
+        "answers": [
+          "Merci pour cet échange."
+        ],
+        "explanation": "Professional register.",
+        "options": [
+          "Donne-moi la place !",
+          "Merci pour cet échange.",
+          "À plus, mon vieux !"
+        ]
+      },
+      {
+        "id": "fr-b1-u02-q15",
+        "sourceStepId": "b1-grammar-b1-g04",
+        "prompt": "Complete: « C’est une expérience ___ je suis fier. » (being proud of it)",
+        "answers": [
+          "dont"
+        ],
+        "explanation": "Être fier de takes dont."
+      },
+      {
+        "id": "fr-b1-u02-q16",
+        "sourceStepId": "b1-grammar-b1-g05",
+        "prompt": "Complete: « ___ m’intéresse, c’est le contact avec les clients. » (subject: what)",
+        "answers": [
+          "Ce qui"
+        ],
+        "explanation": "Ce qui is the subject of intéresse."
+      },
+      {
+        "id": "fr-b1-u02-q17",
+        "sourceStepId": "b1-grammar-b1-g06",
+        "prompt": "Write the gérondif of chercher with en.",
+        "answers": [
+          "en cherchant"
+        ],
+        "explanation": "Cherchons → cherchant."
+      },
+      {
+        "id": "fr-b1-u02-q18",
+        "sourceStepId": "b1-grammar-b1-g04",
+        "prompt": "Complete: « Je sais ___ tu attends. » (what as object)",
+        "answers": [
+          "ce que"
+        ],
+        "explanation": "Ce que introduces a nominal object relative."
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 3,
+    "isDemo": false,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "fr-b1-u03-q01",
+        "sourceStepId": "b1-reading-b1-r09",
+        "prompt": "What is missing from the original application?",
+        "answers": [
+          "une signature"
+        ],
+        "explanation": "The office said a signature was missing.",
+        "options": [
+          "une signature",
+          "une photographie",
+          "un paiement"
+        ],
+        "context": "Une association a envoyé sa demande de subvention le 4 avril. Le 12 avril, le service a indiqué qu’une signature manquait. L’association a renvoyé le formulaire signé le lendemain et attend maintenant une confirmation."
+      },
+      {
+        "id": "fr-b1-u03-q02",
+        "sourceStepId": "b1-reading-b1-r09",
+        "prompt": "When was the corrected form sent?",
+        "answers": [
+          "le 13 avril"
+        ],
+        "explanation": "It was resent the day after 12 April.",
+        "options": [
+          "le 12 avril",
+          "le 4 avril",
+          "le 13 avril"
+        ],
+        "context": "Une association a envoyé sa demande de subvention le 4 avril. Le 12 avril, le service a indiqué qu’une signature manquait. L’association a renvoyé le formulaire signé le lendemain et attend maintenant une confirmation."
+      },
+      {
+        "id": "fr-b1-u03-q03",
+        "sourceStepId": "b1-reading-b1-r10",
+        "prompt": "What remedy is offered first?",
+        "answers": [
+          "une réparation gratuite"
+        ],
+        "explanation": "The shop first offers a free repair.",
+        "options": [
+          "un nouvel achat payant",
+          "un remboursement immédiat",
+          "une réparation gratuite"
+        ],
+        "context": "Un client signale que son appareil s’éteint tout seul. Le vendeur propose d’abord une réparation gratuite. Si celle-ci est impossible, le client pourra obtenir un remplacement, mais le remboursement n’est pas proposé à ce stade."
+      },
+      {
+        "id": "fr-b1-u03-q04",
+        "sourceStepId": "b1-reading-b1-r10",
+        "prompt": "Under what condition is replacement possible?",
+        "answers": [
+          "si la réparation est impossible"
+        ],
+        "explanation": "Replacement is offered if the repair cannot be completed.",
+        "options": [
+          "si la garantie expire",
+          "si le client perd le ticket",
+          "si la réparation est impossible"
+        ],
+        "context": "Un client signale que son appareil s’éteint tout seul. Le vendeur propose d’abord une réparation gratuite. Si celle-ci est impossible, le client pourra obtenir un remplacement, mais le remboursement n’est pas proposé à ce stade."
+      },
+      {
+        "id": "fr-b1-u03-q05",
+        "sourceStepId": "b1-grammar-b1-g07",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "quand"
+        ],
+        "explanation": "Indirect question about time.",
+        "options": [
+          "quand",
+          "quel",
+          "est-ce que"
+        ],
+        "context": "Je souhaite savoir ___ les résultats seront disponibles."
+      },
+      {
+        "id": "fr-b1-u03-q06",
+        "sourceStepId": "b1-grammar-b1-g08",
+        "prompt": "Use the conditional to give advice: « Vous ___ consulter la notice avant de venir. »",
+        "answers": [
+          "devriez"
+        ],
+        "explanation": "Conditional expresses tactful advice.",
+        "options": [
+          "deviez",
+          "devrez",
+          "devriez"
+        ],
+        "context": "Vous ___ consulter la notice avant de venir."
+      },
+      {
+        "id": "fr-b1-u03-q07",
+        "sourceStepId": "b1-grammar-b1-g09",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "Envoyez"
+        ],
+        "explanation": "Affirmative imperative with two pronouns.",
+        "options": [
+          "Envoyer",
+          "Envoyez",
+          "Envoyez-vous"
+        ],
+        "context": "___-le-leur dès que possible."
+      },
+      {
+        "id": "fr-b1-u03-q08",
+        "sourceStepId": "b1-grammar-b1-g07",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "nous"
+        ],
+        "explanation": "Negative imperative places the indirect pronoun before le.",
+        "options": [
+          "nous",
+          "à nous",
+          "nous à"
+        ],
+        "context": "Ne ___ le donnez pas maintenant."
+      },
+      {
+        "id": "fr-b1-u03-q09",
+        "sourceStepId": "b1-grammar-b1-g08",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "pourquoi"
+        ],
+        "explanation": "Indirect why-question keeps normal clause order.",
+        "options": [
+          "pourquoi",
+          "est-ce que",
+          "que pourquoi"
+        ],
+        "context": "Le client demande ___ sa commande est bloquée."
+      },
+      {
+        "id": "fr-b1-u03-q10",
+        "sourceStepId": "b1-grammar-b1-g09",
+        "prompt": "Which form gives a tentative recommendation?",
+        "answers": [
+          "serait"
+        ],
+        "explanation": "Conditional softens recommendation.",
+        "options": [
+          "serait",
+          "est",
+          "sera"
+        ],
+        "context": "Il ___ préférable de contacter un agent."
+      },
+      {
+        "id": "fr-b1-u03-q11",
+        "sourceStepId": "b1-phrases-b1-phrases-u3",
+        "prompt": "What is a polite way to request a procedure?",
+        "answers": [
+          "Pourriez-vous m’indiquer la marche à suivre ?"
+        ],
+        "explanation": "Polite procedural request.",
+        "options": [
+          "Rends-moi ça !",
+          "Pourriez-vous m’indiquer la marche à suivre ?",
+          "Tu es nul !"
+        ]
+      },
+      {
+        "id": "fr-b1-u03-q12",
+        "sourceStepId": "b1-phrases-b1-phrases-u3",
+        "prompt": "How do you signal a lack of response?",
+        "answers": [
+          "Je n’ai toujours pas reçu de réponse."
+        ],
+        "explanation": "Explain the response is outstanding.",
+        "options": [
+          "Je n’ai toujours pas reçu de réponse.",
+          "Je cherche une recette.",
+          "Je suis parti hier."
+        ]
+      },
+      {
+        "id": "fr-b1-u03-q13",
+        "sourceStepId": "b1-phrases-b1-phrases-u3",
+        "prompt": "Which reply suggests rescheduling without imposing a new date?",
+        "answers": [
+          "Serait-il possible de modifier la date ?"
+        ],
+        "explanation": "Tactful problem solving.",
+        "options": [
+          "Serait-il possible de modifier la date ?",
+          "La date est déjà fixée.",
+          "On annule le rendez-vous pour de bon."
+        ]
+      },
+      {
+        "id": "fr-b1-u03-q14",
+        "sourceStepId": "b1-phrases-b1-phrases-u3",
+        "prompt": "Which ending suits a formal complaint?",
+        "answers": [
+          "Je reste à votre disposition."
+        ],
+        "explanation": "Formal closing.",
+        "options": [
+          "On verra bien, hein !",
+          "Je reste à votre disposition.",
+          "À tout !"
+        ]
+      },
+      {
+        "id": "fr-b1-u03-q15",
+        "sourceStepId": "b1-grammar-b1-g07",
+        "prompt": "Complete the indirect question: « Je voudrais savoir ___ vous êtes disponibles. » (when)",
+        "answers": [
+          "quand"
+        ],
+        "explanation": "A dependent indirect time question uses quand."
+      },
+      {
+        "id": "fr-b1-u03-q16",
+        "sourceStepId": "b1-grammar-b1-g08",
+        "prompt": "Complete with a polite conditional: « Vous ___ consulter le site. » (pouvoir)",
+        "answers": [
+          "pourriez"
+        ],
+        "explanation": "Vous pourriez gives advice."
+      },
+      {
+        "id": "fr-b1-u03-q17",
+        "sourceStepId": "b1-grammar-b1-g09",
+        "prompt": "Complete the affirmative instruction: « ___-la-moi ! » (donner, vous)",
+        "answers": [
+          "Donnez"
+        ],
+        "explanation": "Vous imperative is donnez."
+      },
+      {
+        "id": "fr-b1-u03-q18",
+        "sourceStepId": "b1-grammar-b1-g07",
+        "prompt": "Complete the negative command: « Ne ___ l’envoyez pas. » (to me)",
+        "answers": [
+          "me"
+        ],
+        "explanation": "Negative imperative uses me before l’envoyez."
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 4,
+    "isDemo": false,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "fr-b1-u04-q01",
+        "sourceStepId": "b1-reading-b1-r13",
+        "prompt": "Which part drew the most positive comments?",
+        "answers": [
+          "les photographies"
+        ],
+        "explanation": "Thirty respondents appreciated the photographs.",
+        "options": [
+          "les photographies",
+          "la durée des explications",
+          "les prix du café"
+        ],
+        "context": "Une radio locale a interrogé cinquante habitants sur une exposition. Trente personnes ont apprécié les photographies; douze ont trouvé les explications trop courtes. L’animatrice rappelle que ces réponses ne représentent pas toute la population."
+      },
+      {
+        "id": "fr-b1-u04-q02",
+        "sourceStepId": "b1-reading-b1-r13",
+        "prompt": "What limitation does the host acknowledge?",
+        "answers": [
+          "le sondage ne représente pas toute la population"
+        ],
+        "explanation": "The host says those surveyed do not represent the whole population. The passage gives no age breakdown or survey method.",
+        "options": [
+          "le sondage ne représente pas toute la population",
+          "les personnes les plus jeunes n’ont pas participé",
+          "le sondage a été mené uniquement en ligne"
+        ],
+        "context": "Une radio locale a interrogé cinquante habitants sur une exposition. Trente personnes ont apprécié les photographies; douze ont trouvé les explications trop courtes. L’animatrice rappelle que ces réponses ne représentent pas toute la population."
+      },
+      {
+        "id": "fr-b1-u04-q03",
+        "sourceStepId": "b1-reading-b1-r14",
+        "prompt": "What criticism does Aïcha accept?",
+        "answers": [
+          "le début est lent"
+        ],
+        "explanation": "She acknowledges the slow beginning.",
+        "options": [
+          "le début est lent",
+          "le titre est trompeur",
+          "la fin est confuse"
+        ],
+        "context": "Dans sa chronique, Aïcha affirme qu’un livre peut être important même s’il ne plaît pas à tout le monde. Elle reconnaît que le début est lent, mais elle trouve la fin particulièrement touchante."
+      },
+      {
+        "id": "fr-b1-u04-q04",
+        "sourceStepId": "b1-reading-b1-r14",
+        "prompt": "What is her opinion of the ending?",
+        "answers": [
+          "elle est touchante"
+        ],
+        "explanation": "She finds the ending moving.",
+        "options": [
+          "elle est incompréhensible",
+          "elle est touchante",
+          "elle est trop longue"
+        ],
+        "context": "Dans sa chronique, Aïcha affirme qu’un livre peut être important même s’il ne plaît pas à tout le monde. Elle reconnaît que le début est lent, mais elle trouve la fin particulièrement touchante."
+      },
+      {
+        "id": "fr-b1-u04-q05",
+        "sourceStepId": "b1-grammar-b1-g10",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "annonce"
+        ],
+        "explanation": "Reporting verb in present + que.",
+        "options": [
+          "annoncer",
+          "annonce",
+          "annoncé"
+        ],
+        "context": "Le maire ___ que l’entrée restera gratuite."
+      },
+      {
+        "id": "fr-b1-u04-q06",
+        "sourceStepId": "b1-grammar-b1-g11",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "donc"
+        ],
+        "explanation": "Donc expresses consequence.",
+        "options": [
+          "donc",
+          "parce que",
+          "mais que"
+        ],
+        "context": "Le projet a échoué; ___, il faut revoir le calendrier."
+      },
+      {
+        "id": "fr-b1-u04-q07",
+        "sourceStepId": "b1-grammar-b1-g12",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "prépariez"
+        ],
+        "explanation": "Necessity triggers present subjunctive.",
+        "options": [
+          "préparer",
+          "préparez",
+          "prépariez"
+        ],
+        "context": "Il faut que vous ___ la séance."
+      },
+      {
+        "id": "fr-b1-u04-q08",
+        "sourceStepId": "b1-grammar-b1-g10",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "cependant"
+        ],
+        "explanation": "Cependant expresses contrast.",
+        "options": [
+          "parce que",
+          "cependant",
+          "donc que"
+        ],
+        "context": "Je partage votre avis; ___, une autre solution est possible."
+      },
+      {
+        "id": "fr-b1-u04-q09",
+        "sourceStepId": "b1-grammar-b1-g11",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "soit"
+        ],
+        "explanation": "Wish clause triggers subjunctive.",
+        "options": [
+          "soit",
+          "sera",
+          "est"
+        ],
+        "context": "Elle souhaite que la salle ___ ouverte."
+      },
+      {
+        "id": "fr-b1-u04-q10",
+        "sourceStepId": "b1-grammar-b1-g12",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "que"
+        ],
+        "explanation": "Reported assertion uses que.",
+        "options": [
+          "est-ce que",
+          "que",
+          "qui que"
+        ],
+        "context": "Il a expliqué ___ les billets avaient été vendus."
+      },
+      {
+        "id": "fr-b1-u04-q11",
+        "sourceStepId": "b1-phrases-b1-phrases-u4",
+        "prompt": "How do you partially agree?",
+        "answers": [
+          "Je partage en partie cet avis."
+        ],
+        "explanation": "Partial agreement.",
+        "options": [
+          "Je vous donne mon code.",
+          "Votre avis est interdit.",
+          "Je partage en partie cet avis."
+        ]
+      },
+      {
+        "id": "fr-b1-u04-q12",
+        "sourceStepId": "b1-phrases-b1-phrases-u4",
+        "prompt": "Which expression cites a source?",
+        "answers": [
+          "Selon l’article…"
+        ],
+        "explanation": "Introduce source attribution.",
+        "options": [
+          "Derrière le marché…",
+          "À ma fenêtre…",
+          "Selon l’article…"
+        ]
+      },
+      {
+        "id": "fr-b1-u04-q13",
+        "sourceStepId": "b1-phrases-b1-phrases-u4",
+        "prompt": "How should you introduce a concession?",
+        "answers": [
+          "Je comprends cet argument. Cependant, le prix reste un obstacle."
+        ],
+        "explanation": "Cependant introduces a reservation after acknowledging someone else’s point.",
+        "options": [
+          "Je comprends cet argument. Le coût constitue d’ailleurs un deuxième avantage.",
+          "Je comprends cet argument. Cependant, le prix reste un obstacle.",
+          "Je comprends cet argument. C’est pourquoi je soutiens la proposition."
+        ]
+      },
+      {
+        "id": "fr-b1-u04-q14",
+        "sourceStepId": "b1-phrases-b1-phrases-u4",
+        "prompt": "Which phrase introduces a conclusion?",
+        "answers": [
+          "Pour conclure, je dirais que…"
+        ],
+        "explanation": "Conclusion marker.",
+        "options": [
+          "En arrivant au cinéma…",
+          "Pour conclure, je dirais que…",
+          "Au début du travail…"
+        ]
+      },
+      {
+        "id": "fr-b1-u04-q15",
+        "sourceStepId": "b1-grammar-b1-g10",
+        "prompt": "Complete: « Elle ___ que les places sont gratuites. » (affirmer, present, elle)",
+        "answers": [
+          "affirme"
+        ],
+        "explanation": "Elle affirme que reports a statement."
+      },
+      {
+        "id": "fr-b1-u04-q16",
+        "sourceStepId": "b1-grammar-b1-g11",
+        "prompt": "Complete with subjunctive: « Nous voulons que tu ___ à la réunion. » (venir)",
+        "answers": [
+          "viennes"
+        ],
+        "explanation": "Subjunctive after vouloir que."
+      },
+      {
+        "id": "fr-b1-u04-q17",
+        "sourceStepId": "b1-grammar-b1-g12",
+        "prompt": "Write the consequence connector: « Le local est fermé; ___, la séance est reportée. »",
+        "answers": [
+          "donc",
+          "par conséquent",
+          "alors"
+        ],
+        "explanation": "These connectors can introduce the postponement as a consequence of the closure."
+      },
+      {
+        "id": "fr-b1-u04-q18",
+        "sourceStepId": "b1-grammar-b1-g10",
+        "prompt": "Complete: « Je reconnais ce problème; ___, le projet reste intéressant. » (however)",
+        "answers": [
+          "cependant",
+          "pourtant",
+          "néanmoins",
+          "toutefois"
+        ],
+        "explanation": "All four adverbs introduce a contrast between acknowledging the problem and maintaining an interest in the project."
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 5,
+    "isDemo": false,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "fr-b1-u05-q01",
+        "sourceStepId": "b1-reading-b1-r17",
+        "prompt": "What do the shopkeepers want to keep?",
+        "answers": [
+          "une zone de livraison le matin"
+        ],
+        "explanation": "They ask for a morning delivery zone.",
+        "options": [
+          "un parking fermé tout le jour",
+          "une zone de livraison le matin",
+          "un arrêt de bus supplémentaire"
+        ],
+        "context": "Une enquête de quartier montre que les habitants aimeraient une piste cyclable. Toutefois, les commerçants demandent qu’une zone de livraison soit maintenue le matin. Le projet sera discuté à la réunion du 20 juin."
+      },
+      {
+        "id": "fr-b1-u05-q02",
+        "sourceStepId": "b1-reading-b1-r17",
+        "prompt": "When will the proposal be discussed?",
+        "answers": [
+          "le 20 juin"
+        ],
+        "explanation": "The meeting is scheduled for 20 June.",
+        "options": [
+          "le 20 juin",
+          "le 2 juin",
+          "le 30 juin"
+        ],
+        "context": "Une enquête de quartier montre que les habitants aimeraient une piste cyclable. Toutefois, les commerçants demandent qu’une zone de livraison soit maintenue le matin. Le projet sera discuté à la réunion du 20 juin."
+      },
+      {
+        "id": "fr-b1-u05-q03",
+        "sourceStepId": "b1-reading-b1-r18",
+        "prompt": "What is provided free of charge?",
+        "answers": [
+          "les graines"
+        ],
+        "explanation": "Seeds are supplied free of charge.",
+        "options": [
+          "les graines",
+          "tous les outils",
+          "le transport"
+        ],
+        "context": "Au jardin associatif, les graines sont fournies gratuitement. Les participants apportent leurs outils personnels, mais des gants sont disponibles sur place. L’eau de pluie est récupérée pour arroser les plantes."
+      },
+      {
+        "id": "fr-b1-u05-q04",
+        "sourceStepId": "b1-reading-b1-r18",
+        "prompt": "How is the garden watered?",
+        "answers": [
+          "avec de l’eau de pluie récupérée"
+        ],
+        "explanation": "Collected rainwater is used for watering.",
+        "options": [
+          "avec de l’eau de pluie récupérée",
+          "avec de l’eau achetée chaque matin",
+          "uniquement par camion"
+        ],
+        "context": "Au jardin associatif, les graines sont fournies gratuitement. Les participants apportent leurs outils personnels, mais des gants sont disponibles sur place. L’eau de pluie est récupérée pour arroser les plantes."
+      },
+      {
+        "id": "fr-b1-u05-q05",
+        "sourceStepId": "b1-grammar-b1-g13",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "prendrions"
+        ],
+        "explanation": "Imperfect condition with conditional consequence.",
+        "options": [
+          "prendrons",
+          "prenions",
+          "prendrions"
+        ],
+        "context": "Si les trains étaient moins chers, nous ___ le train plus souvent."
+      },
+      {
+        "id": "fr-b1-u05-q06",
+        "sourceStepId": "b1-grammar-b1-g14",
+        "prompt": "Use the future passive to announce the planting:",
+        "answers": [
+          "seront"
+        ],
+        "explanation": "Future passive uses être.",
+        "options": [
+          "seront",
+          "auraient été",
+          "étaient"
+        ],
+        "context": "Les arbres ___ plantés à l’automne."
+      },
+      {
+        "id": "fr-b1-u05-q07",
+        "sourceStepId": "b1-grammar-b1-g15",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "connaisse"
+        ],
+        "explanation": "Pour que triggers subjunctive.",
+        "options": [
+          "connaît",
+          "connaîtra",
+          "connaisse"
+        ],
+        "context": "Nous distribuons des plans pour que chacun ___ la route."
+      },
+      {
+        "id": "fr-b1-u05-q08",
+        "sourceStepId": "b1-grammar-b1-g13",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "avait"
+        ],
+        "explanation": "Use imperfect after si for a hypothetical present.",
+        "options": [
+          "avait",
+          "aura",
+          "aurait"
+        ],
+        "context": "Si elle ___ davantage de temps, elle participerait."
+      },
+      {
+        "id": "fr-b1-u05-q09",
+        "sourceStepId": "b1-grammar-b1-g14",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "réservées"
+        ],
+        "explanation": "Subject feminine plural determines agreement.",
+        "options": [
+          "réserver",
+          "réservées",
+          "réservé"
+        ],
+        "context": "Les places ont été ___ par la mairie."
+      },
+      {
+        "id": "fr-b1-u05-q10",
+        "sourceStepId": "b1-grammar-b1-g15",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "informer"
+        ],
+        "explanation": "Same subject uses pour + infinitive.",
+        "options": [
+          "que informer",
+          "informer",
+          "informés"
+        ],
+        "context": "Je prépare une affiche pour ___ les habitants."
+      },
+      {
+        "id": "fr-b1-u05-q11",
+        "sourceStepId": "b1-phrases-b1-phrases-u5",
+        "prompt": "How would you propose the first step?",
+        "answers": [
+          "Je propose de commencer par…"
+        ],
+        "explanation": "Suggest initial action.",
+        "options": [
+          "Cela vient d’hier.",
+          "Nous n’avons que fermé.",
+          "Je propose de commencer par…"
+        ]
+      },
+      {
+        "id": "fr-b1-u05-q12",
+        "sourceStepId": "b1-phrases-b1-phrases-u5",
+        "prompt": "Which phrase recognises constraints?",
+        "answers": [
+          "Nous devons tenir compte de…"
+        ],
+        "explanation": "Acknowledges practical constraints.",
+        "options": [
+          "Nous devons tenir compte de…",
+          "Tout est garanti.",
+          "Rien n’a d’importance."
+        ]
+      },
+      {
+        "id": "fr-b1-u05-q13",
+        "sourceStepId": "b1-phrases-b1-phrases-u5",
+        "prompt": "How do you seek agreement?",
+        "answers": [
+          "Nous pourrions chercher un compromis."
+        ],
+        "explanation": "Negotiating compromise.",
+        "options": [
+          "Nous pourrions chercher un compromis.",
+          "Je pars sans écouter.",
+          "Il n’y a jamais de débat."
+        ]
+      },
+      {
+        "id": "fr-b1-u05-q14",
+        "sourceStepId": "b1-phrases-b1-phrases-u5",
+        "prompt": "Which phrase imagines a benefit?",
+        "answers": [
+          "Ce serait bénéfique pour…"
+        ],
+        "explanation": "Hypothetical benefit.",
+        "options": [
+          "Ce serait bénéfique pour…",
+          "Cela s’est terminé hier.",
+          "Nous avons déjà vu."
+        ]
+      },
+      {
+        "id": "fr-b1-u05-q15",
+        "sourceStepId": "b1-grammar-b1-g13",
+        "prompt": "Complete: « Si nous avions des outils, nous ___ la porte. » (réparer, conditional)",
+        "answers": [
+          "réparerions"
+        ],
+        "explanation": "Conditional result with si + imperfect."
+      },
+      {
+        "id": "fr-b1-u05-q16",
+        "sourceStepId": "b1-grammar-b1-g14",
+        "prompt": "Complete the passive: « Le document ___ publié demain. » (future, singular)",
+        "answers": [
+          "sera"
+        ],
+        "explanation": "Sera + publié is future passive."
+      },
+      {
+        "id": "fr-b1-u05-q17",
+        "sourceStepId": "b1-grammar-b1-g15",
+        "prompt": "Complete with the present subjunctive: « pour que les enfants ___ jouer » (pouvoir)",
+        "answers": [
+          "puissent"
+        ],
+        "explanation": "Pouvoir: ils/elles puissent."
+      },
+      {
+        "id": "fr-b1-u05-q18",
+        "sourceStepId": "b1-grammar-b1-g13",
+        "prompt": "Complete: « Si tu ___ plus tôt, tu pourrais participer. » (venir, imperfect)",
+        "answers": [
+          "venais"
+        ],
+        "explanation": "Si + imperfect for hypothetical present."
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 6,
+    "isDemo": false,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "fr-b1-u06-q01",
+        "sourceStepId": "b1-reading-b1-r21",
+        "prompt": "Where did Inès stay?",
+        "answers": [
+          "dans une famille d’accueil"
+        ],
+        "explanation": "She stayed with a host family.",
+        "options": [
+          "dans une famille d’accueil",
+          "dans une auberge",
+          "chez une collègue de bureau"
+        ],
+        "context": "Pendant son séjour à Genève, Inès a passé deux mois dans une famille d’accueil. Elle a appris à prendre le tram, mais ce sont surtout les discussions du dîner qui l’ont aidée à comprendre des expressions nouvelles."
+      },
+      {
+        "id": "fr-b1-u06-q02",
+        "sourceStepId": "b1-reading-b1-r21",
+        "prompt": "What helped her understand new expressions most?",
+        "answers": [
+          "les conversations du dîner"
+        ],
+        "explanation": "The dinner conversations helped most.",
+        "options": [
+          "les exercices de calcul",
+          "les conversations du dîner",
+          "les affiches du tram"
+        ],
+        "context": "Pendant son séjour à Genève, Inès a passé deux mois dans une famille d’accueil. Elle a appris à prendre le tram, mais ce sont surtout les discussions du dîner qui l’ont aidée à comprendre des expressions nouvelles."
+      },
+      {
+        "id": "fr-b1-u06-q03",
+        "sourceStepId": "b1-reading-b1-r22",
+        "prompt": "Which languages appear on the map?",
+        "answers": [
+          "le français et le néerlandais"
+        ],
+        "explanation": "The map is in French and Dutch.",
+        "options": [
+          "le français et l’allemand",
+          "le français et le néerlandais",
+          "l’anglais et l’espagnol"
+        ],
+        "context": "Dans un centre culturel de Bruxelles, les visiteurs reçoivent un plan en français et en néerlandais. Une volontaire leur conseille de commencer par la salle des vidéos, car elle ferme plus tôt que la salle des photographies."
+      },
+      {
+        "id": "fr-b1-u06-q04",
+        "sourceStepId": "b1-reading-b1-r22",
+        "prompt": "Why does the volunteer recommend visiting the video room first?",
+        "answers": [
+          "la salle des vidéos ferme plus tôt"
+        ],
+        "explanation": "The video room closes before the photography room, so the volunteer recommends going there first.",
+        "options": [
+          "la salle des vidéos ferme plus tôt",
+          "les photographies sont interdites",
+          "la visite est gratuite uniquement le matin"
+        ],
+        "context": "Dans un centre culturel de Bruxelles, les visiteurs reçoivent un plan en français et en néerlandais. Une volontaire leur conseille de commencer par la salle des vidéos, car elle ferme plus tôt que la salle des photographies."
+      },
+      {
+        "id": "fr-b1-u06-q05",
+        "sourceStepId": "b1-grammar-b1-g16",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "depuis"
+        ],
+        "explanation": "A situation continuing now takes depuis.",
+        "options": [
+          "pendant de",
+          "il y a",
+          "depuis"
+        ],
+        "context": "Je travaille ici ___ septembre dernier."
+      },
+      {
+        "id": "fr-b1-u06-q06",
+        "sourceStepId": "b1-grammar-b1-g17",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "Après"
+        ],
+        "explanation": "Après avoir expresses earlier completed action.",
+        "options": [
+          "Avant de",
+          "Depuis que de",
+          "Après"
+        ],
+        "context": "___ avoir visité le musée, elle a rejoint ses amis."
+      },
+      {
+        "id": "fr-b1-u06-q07",
+        "sourceStepId": "b1-grammar-b1-g18",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "la"
+        ],
+        "explanation": "La comes before lui in two-pronoun ordering.",
+        "options": [
+          "la",
+          "lui",
+          "le à"
+        ],
+        "context": "Je ___ lui ai expliquée. (the rule: la règle)"
+      },
+      {
+        "id": "fr-b1-u06-q08",
+        "sourceStepId": "b1-grammar-b1-g16",
+        "prompt": "Which completion means they left two days ago?",
+        "answers": [
+          "il y a"
+        ],
+        "explanation": "A completed departure is located two days ago.",
+        "options": [
+          "depuis",
+          "pendant",
+          "il y a"
+        ],
+        "context": "Ils sont partis ___ deux jours."
+      },
+      {
+        "id": "fr-b1-u06-q09",
+        "sourceStepId": "b1-grammar-b1-g17",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "Avant"
+        ],
+        "explanation": "Avant de precedes an infinitive.",
+        "options": [
+          "Il y a",
+          "Avant",
+          "Après avoir"
+        ],
+        "context": "___ de quitter le centre, vérifiez l’adresse."
+      },
+      {
+        "id": "fr-b1-u06-q10",
+        "sourceStepId": "b1-grammar-b1-g18",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "nous"
+        ],
+        "explanation": "Nous is placed before the auxiliary.",
+        "options": [
+          "nous",
+          "leur nous",
+          "le"
+        ],
+        "context": "Elle ___ a demandé de patienter. (to us)"
+      },
+      {
+        "id": "fr-b1-u06-q11",
+        "sourceStepId": "b1-phrases-b1-phrases-u6",
+        "prompt": "What avoids overgeneralising a custom?",
+        "answers": [
+          "Cela dépend peut-être du contexte."
+        ],
+        "explanation": "Nuanced intercultural explanation.",
+        "options": [
+          "Les autres ont tort.",
+          "Tout le monde fait toujours pareil.",
+          "Cela dépend peut-être du contexte."
+        ]
+      },
+      {
+        "id": "fr-b1-u06-q12",
+        "sourceStepId": "b1-phrases-b1-phrases-u6",
+        "prompt": "How do you ask for rephrasing?",
+        "answers": [
+          "Pourriez-vous reformuler ce point ?"
+        ],
+        "explanation": "Reformuler asks someone to say the same thing another way.",
+        "options": [
+          "Pourriez-vous m’envoyer le règlement ?",
+          "Pourriez-vous reformuler ce point ?",
+          "Pourriez-vous confirmer l’horaire ?"
+        ]
+      },
+      {
+        "id": "fr-b1-u06-q13",
+        "sourceStepId": "b1-phrases-b1-phrases-u6",
+        "prompt": "Which reaction is respectful?",
+        "answers": [
+          "Merci de m’avoir expliqué cela."
+        ],
+        "explanation": "Respectful response.",
+        "options": [
+          "Merci de m’avoir expliqué cela.",
+          "Cette habitude est ridicule.",
+          "Personne n’a raison ici."
+        ]
+      },
+      {
+        "id": "fr-b1-u06-q14",
+        "sourceStepId": "b1-phrases-b1-phrases-u6",
+        "prompt": "How can you describe difference without judgement?",
+        "answers": [
+          "Je l’ai vécu différemment."
+        ],
+        "explanation": "Own experience without stereotyping.",
+        "options": [
+          "Cette culture est mauvaise.",
+          "Je l’ai vécu différemment.",
+          "Il ne faut pas parler."
+        ]
+      },
+      {
+        "id": "fr-b1-u06-q15",
+        "sourceStepId": "b1-grammar-b1-g16",
+        "prompt": "Complete: « Il habite ici ___ 2024. » (from then until now)",
+        "answers": [
+          "depuis"
+        ],
+        "explanation": "Depuis connects past starting point to present."
+      },
+      {
+        "id": "fr-b1-u06-q16",
+        "sourceStepId": "b1-grammar-b1-g17",
+        "prompt": "Complete: « ___ avoir réservé, elle a reçu un courriel. » (after)",
+        "answers": [
+          "Après"
+        ],
+        "explanation": "Après avoir expresses completed action before another."
+      },
+      {
+        "id": "fr-b1-u06-q17",
+        "sourceStepId": "b1-grammar-b1-g18",
+        "prompt": "Complete with the direct object pronoun for les clés: « Je ___ lui ai rendues. »",
+        "answers": [
+          "les"
+        ],
+        "explanation": "Les replaces les clés and goes before lui. The participle rendues agrees with the preceding direct object."
+      },
+      {
+        "id": "fr-b1-u06-q18",
+        "sourceStepId": "b1-grammar-b1-g16",
+        "prompt": "Complete: « ___ de partir, vérifiez votre billet. » (before)",
+        "answers": [
+          "Avant"
+        ],
+        "explanation": "Avant de + infinitive."
+      }
+    ]
+  },
+  {
+    "level": "B1",
+    "unit": 7,
+    "isDemo": false,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "fr-b1-u07-q01",
+        "sourceStepId": "b1-reading-b1-r25",
+        "prompt": "What did the participants want?",
+        "answers": [
+          "maintenir l’atelier avec de meilleurs horaires"
+        ],
+        "explanation": "They want to keep the workshop but change its schedule.",
+        "options": [
+          "supprimer définitivement l’atelier",
+          "maintenir l’atelier avec de meilleurs horaires",
+          "payer une cotisation plus élevée"
+        ],
+        "context": "Une maison de quartier a testé un atelier pendant trois mois. Le bilan montre que les participants souhaitent le conserver, mais ils demandent des horaires plus adaptés aux personnes qui travaillent."
+      },
+      {
+        "id": "fr-b1-u07-q02",
+        "sourceStepId": "b1-reading-b1-r25",
+        "prompt": "How long did the trial last?",
+        "answers": [
+          "trois mois"
+        ],
+        "explanation": "The test lasted three months.",
+        "options": [
+          "trois semaines",
+          "trois mois",
+          "un an"
+        ],
+        "context": "Une maison de quartier a testé un atelier pendant trois mois. Le bilan montre que les participants souhaitent le conserver, mais ils demandent des horaires plus adaptés aux personnes qui travaillent."
+      },
+      {
+        "id": "fr-b1-u07-q03",
+        "sourceStepId": "b1-reading-b1-r26",
+        "prompt": "What concern does Marc raise?",
+        "answers": [
+          "le coût"
+        ],
+        "explanation": "Marc worries about the cost.",
+        "options": [
+          "l’absence de livres",
+          "la couleur des murs",
+          "le coût"
+        ],
+        "context": "Léa défend la création d’un espace de lecture. Marc trouve l’idée intéressante mais s’inquiète du coût. Ils s’accordent sur une solution : ouvrir d’abord une petite salle et évaluer sa fréquentation après six mois."
+      },
+      {
+        "id": "fr-b1-u07-q04",
+        "sourceStepId": "b1-reading-b1-r26",
+        "prompt": "What compromise do they reach?",
+        "answers": [
+          "ouvrir une petite salle puis l’évaluer"
+        ],
+        "explanation": "They agree on a small pilot room and an evaluation.",
+        "options": [
+          "ouvrir une petite salle puis l’évaluer",
+          "construire tout de suite un grand bâtiment",
+          "abandonner le projet"
+        ],
+        "context": "Léa défend la création d’un espace de lecture. Marc trouve l’idée intéressante mais s’inquiète du coût. Ils s’accordent sur une solution : ouvrir d’abord une petite salle et évaluer sa fréquentation après six mois."
+      },
+      {
+        "id": "fr-b1-u07-q05",
+        "sourceStepId": "b1-grammar-b1-g19",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "aurions"
+        ],
+        "explanation": "Past conditional expresses unrealised possibility.",
+        "options": [
+          "sommes",
+          "ayons",
+          "aurions"
+        ],
+        "context": "Nous ___ dû consulter les habitants."
+      },
+      {
+        "id": "fr-b1-u07-q06",
+        "sourceStepId": "b1-grammar-b1-g20",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "donne"
+        ],
+        "explanation": "Wish clause with subjunctive.",
+        "options": [
+          "donne",
+          "a donné",
+          "donnera"
+        ],
+        "context": "Le président souhaite que tout le monde ___ son avis."
+      },
+      {
+        "id": "fr-b1-u07-q07",
+        "sourceStepId": "b1-grammar-b1-g21",
+        "prompt": "Which form means that two meetings were the only meetings they held?",
+        "answers": [
+          "que"
+        ],
+        "explanation": "Ne…que is a restriction.",
+        "options": [
+          "jamais",
+          "que",
+          "pas"
+        ],
+        "context": "Ils n’ont organisé ___ deux réunions."
+      },
+      {
+        "id": "fr-b1-u07-q08",
+        "sourceStepId": "b1-grammar-b1-g19",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "aurais"
+        ],
+        "explanation": "Past conditional in the result.",
+        "options": [
+          "gagneras",
+          "avais",
+          "aurais"
+        ],
+        "context": "Si tu avais préparé un plan, tu ___ gagné du temps."
+      },
+      {
+        "id": "fr-b1-u07-q09",
+        "sourceStepId": "b1-grammar-b1-g20",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "ayons"
+        ],
+        "explanation": "Present subjunctive of avoir.",
+        "options": [
+          "avons",
+          "aurons",
+          "ayons"
+        ],
+        "context": "Il faut que nous ___ une réponse rapide."
+      },
+      {
+        "id": "fr-b1-u07-q10",
+        "sourceStepId": "b1-grammar-b1-g21",
+        "prompt": "Choose the correct completion.",
+        "answers": [
+          "que"
+        ],
+        "explanation": "Ne…que restricts the quantity.",
+        "options": [
+          "que",
+          "rien",
+          "aucun"
+        ],
+        "context": "La commune n’a reçu ___ cinq propositions."
+      },
+      {
+        "id": "fr-b1-u07-q11",
+        "sourceStepId": "b1-phrases-b1-phrases-u7",
+        "prompt": "Which phrase offers a balanced synthesis?",
+        "answers": [
+          "En somme, les deux solutions ont des avantages."
+        ],
+        "explanation": "Summarises multiple views.",
+        "options": [
+          "En somme, les deux solutions ont des avantages.",
+          "Les autres ont forcément tort.",
+          "Je ne veux rien entendre."
+        ]
+      },
+      {
+        "id": "fr-b1-u07-q12",
+        "sourceStepId": "b1-phrases-b1-phrases-u7",
+        "prompt": "How do you ask about a counterargument?",
+        "answers": [
+          "Pourriez-vous expliquer votre objection ?"
+        ],
+        "explanation": "Clarify an objection.",
+        "options": [
+          "Pourriez-vous expliquer votre objection ?",
+          "Pourquoi tout est facile ?",
+          "Arrêtez de parler tout de suite."
+        ]
+      },
+      {
+        "id": "fr-b1-u07-q13",
+        "sourceStepId": "b1-phrases-b1-phrases-u7",
+        "prompt": "How do you identify common ground?",
+        "answers": [
+          "Nous sommes d’accord sur un point essentiel."
+        ],
+        "explanation": "Express common ground.",
+        "options": [
+          "Vous devez changer d’avis.",
+          "Nous sommes d’accord sur un point essentiel.",
+          "Nous sommes d’accord sur rien du tout."
+        ]
+      },
+      {
+        "id": "fr-b1-u07-q14",
+        "sourceStepId": "b1-phrases-b1-phrases-u7",
+        "prompt": "What acknowledges a real limitation?",
+        "answers": [
+          "Je reconnais que cette proposition a des limites."
+        ],
+        "explanation": "Balanced recognition of constraints.",
+        "options": [
+          "Je reconnais que cette proposition a des limites.",
+          "Personne n’a de questions.",
+          "Cette proposition est magique."
+        ]
+      },
+      {
+        "id": "fr-b1-u07-q15",
+        "sourceStepId": "b1-grammar-b1-g19",
+        "prompt": "Complete with conditional past: « Nous ___ pu organiser une visite. » (avoir, nous)",
+        "answers": [
+          "aurions"
+        ],
+        "explanation": "Aurions pu expresses a missed possibility."
+      },
+      {
+        "id": "fr-b1-u07-q16",
+        "sourceStepId": "b1-grammar-b1-g20",
+        "prompt": "Complete: « Il faut que vous ___ prêts. » (être, subjunctive)",
+        "answers": [
+          "soyez"
+        ],
+        "explanation": "Vous soyez is present subjunctive."
+      },
+      {
+        "id": "fr-b1-u07-q17",
+        "sourceStepId": "b1-grammar-b1-g21",
+        "prompt": "Complete the restriction: « Elle n’a lu ___ deux chapitres. »",
+        "answers": [
+          "que"
+        ],
+        "explanation": "Ne…que means only."
+      },
+      {
+        "id": "fr-b1-u07-q18",
+        "sourceStepId": "b1-grammar-b1-g19",
+        "prompt": "Complete: « Je propose que nous ___ un bilan. » (faire, subjunctive)",
+        "answers": [
+          "fassions"
+        ],
+        "explanation": "Nous fassions after proposer que."
+      }
+    ]
+  }
 ];
