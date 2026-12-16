@@ -1,365 +1,1285 @@
 import type { GrammarLesson } from '../../../types/lectures/grammar';
 
 export const grammarC1: GrammarLesson[] = [
-    {
-        level: "C1", unit: 1, id: "c1-mise-en-relief-et-clivage-de-linformation", title: "Mise en relief et clivage de l’information", description: "Cleft structures foreground a constituent and reorganize the old/new information balance.", icon: "📖", color: "#2563EB",
-        sections: [
-            { title: "Form and meaning", explanation: "Cleft structures foreground a constituent and reorganize the old/new information balance.", examples: [
-                { french: "C'est la méthode qui pose problème.", english: "It is the method that is problematic" },
-                { french: "Ce que nous contestons, c'est le calendrier.", english: "What we question is the timetable" },
-            ] },
-            { title: "Nuance and context", explanation: "What is presented as already accepted can be as important as what is explicitly asserted.", examples: [
-                { french: "C'est bien cette différence qui compte.", english: "It is precisely this difference that counts" },
-                { french: "Ce dont il s'agit, c'est de confiance.", english: "What this is about is trust" },
-            ] },
-        ],
-        exercises: [
-            { sentence: "C'est la méthode ___ pose problème.", answer: "qui", hint: "Expression étudiée : It is the method that is problematic" },
-            { sentence: "___ nous contestons, c'est le calendrier.", answer: "Ce que", hint: "Expression étudiée : What we question is the timetable" },
-            { sentence: "___ cette différence qui compte.", answer: "C'est bien", hint: "Expression étudiée : It is precisely this difference that counts" },
-            { sentence: "___ il s'agit, c'est de confiance.", answer: "Ce dont", hint: "Expression étudiée : What this is about is trust" },
-        ],
-    },
-    {
-        level: "C1", unit: 1, id: "c1-modaliser-une-affirmation", title: "Modaliser une affirmation", description: "Use il semble que, à première vue and sous réserve de to grade certainty.", icon: "📖", color: "#2563EB",
-        sections: [
-            { title: "Form and meaning", explanation: "Use il semble que, à première vue and sous réserve de to grade certainty.", examples: [
-                { french: "Il semble que les résultats soient cohérents.", english: "The results seem consistent" },
-                { french: "À première vue, la méthode paraît efficace.", english: "At first glance, the method seems effective" },
-            ] },
-            { title: "Nuance and context", explanation: "Nuanced modalities differentiate evidence, inference and tentative evaluation without withdrawing a claim.", examples: [
-                { french: "La conclusion vaut sous réserve de vérifications.", english: "The conclusion holds subject to verification" },
-                { french: "On peut raisonnablement supposer que le délai sera respecté.", english: "It is reasonable to suppose the deadline will be met" },
-            ] },
-        ],
-        exercises: [
-            { sentence: "___ les résultats soient cohérents.", answer: "Il semble que", hint: "Expression étudiée : The results seem consistent" },
-            { sentence: "___, la méthode paraît efficace.", answer: "À première vue", hint: "Expression étudiée : At first glance, the method seems effective" },
-            { sentence: "La conclusion vaut ___ vérifications.", answer: "sous réserve de", hint: "Expression étudiée : The conclusion holds subject to verification" },
-            { sentence: "On ___ que le délai sera respecté.", answer: "peut raisonnablement supposer", hint: "Expression étudiée : It is reasonable to suppose the deadline will be met" },
-        ],
-    },
-    {
-        level: "C1", unit: 1, id: "c1-presupposition-et-implicite", title: "Présupposition et implicite", description: "Presuppositions present a proposition as already shared, even when it is debatable.", icon: "📖", color: "#2563EB",
-        sections: [
-            { title: "Form and meaning", explanation: "Presuppositions present a proposition as already shared, even when it is debatable.", examples: [
-                { french: "Il a cessé de publier ces chiffres.", english: "He stopped publishing these figures" },
-                { french: "Elle regrette que le débat soit clos.", english: "She regrets that the debate is closed" },
-            ] },
-            { title: "Nuance and context", explanation: "Verbs such as cesser de or regretter may carry presupposed background meaning that merits scrutiny.", examples: [
-                { french: "La prétendue évidence mérite examen.", english: "The alleged obviousness deserves scrutiny" },
-                { french: "Cette réforme est encore contestée.", english: "This reform is still being contested" },
-            ] },
-        ],
-        exercises: [
-            { sentence: "Il a ___ publier ces chiffres.", answer: "cessé de", hint: "Expression étudiée : He stopped publishing these figures" },
-            { sentence: "Elle ___ le débat soit clos.", answer: "regrette que", hint: "Expression étudiée : She regrets that the debate is closed" },
-            { sentence: "La ___ évidence mérite examen.", answer: "prétendue", hint: "Expression étudiée : The alleged obviousness deserves scrutiny" },
-            { sentence: "Cette réforme est ___ contestée.", answer: "encore", hint: "Expression étudiée : This reform is still being contested" },
-        ],
-    },
-    {
-        level: "C1", unit: 2, id: "c1-concession-complexe-et-subjonctif", title: "Concession complexe et subjonctif", description: "Quoique, encore que and non que express more sophisticated concessions or corrections, with the subjunctive.", icon: "📖", color: "#2563EB",
-        sections: [
-            { title: "Form and meaning", explanation: "Quoique, encore que and non que express more sophisticated concessions or corrections, with the subjunctive.", examples: [
-                { french: "Quoique la mesure soit utile, elle demeure contestée.", english: "Although the measure is useful, it remains contested" },
-                { french: "Encore que ce point soit discutable.", english: "Although this point is debatable" },
-            ] },
-            { title: "Nuance and context", explanation: "Unlike même si, these constructions often evaluate a proposition rather than a mere possibility.", examples: [
-                { french: "Non que la décision soit illégale, elle manque de clarté.", english: "Not that the decision is illegal, but it lacks clarity" },
-                { french: "Bien que les avis divergent, un accord reste envisageable.", english: "Although views differ, agreement remains possible" },
-            ] },
-        ],
-        exercises: [
-            { sentence: "___ la mesure soit utile, elle demeure contestée.", answer: "Quoique", hint: "Expression étudiée : Although the measure is useful, it remains contested" },
-            { sentence: "___ ce point soit discutable.", answer: "Encore que", hint: "Expression étudiée : Although this point is debatable" },
-            { sentence: "___ la décision soit illégale, elle manque de clarté.", answer: "Non que", hint: "Expression étudiée : Not that the decision is illegal, but it lacks clarity" },
-            { sentence: "___ les avis divergent, un accord reste envisageable.", answer: "Bien que", hint: "Expression étudiée : Although views differ, agreement remains possible" },
-        ],
-    },
-    {
-        level: "C1", unit: 2, id: "c1-linterrogation-indirecte-elaboree", title: "L’interrogation indirecte élaborée", description: "Indirect questions retain interrogative sense without direct question word order or punctuation.", icon: "📖", color: "#2563EB",
-        sections: [
-            { title: "Form and meaning", explanation: "Indirect questions retain interrogative sense without direct question word order or punctuation.", examples: [
-                { french: "Nous ignorons ce qui a motivé ce choix.", english: "We do not know what motivated that choice" },
-                { french: "Elle demande dans quelle mesure le projet est viable.", english: "She asks to what extent the project is viable" },
-            ] },
-            { title: "Nuance and context", explanation: "Use ce qui, ce que and comment to identify unknown subjects, objects or methods.", examples: [
-                { french: "Il faut comprendre comment la règle s'applique.", english: "We must understand how the rule applies" },
-                { french: "La question est de savoir si la procédure est légitime.", english: "The question is whether the procedure is legitimate" },
-            ] },
-        ],
-        exercises: [
-            { sentence: "Nous ignorons ___ a motivé ce choix.", answer: "ce qui", hint: "Expression étudiée : We do not know what motivated that choice" },
-            { sentence: "Elle demande ___ le projet est viable.", answer: "dans quelle mesure", hint: "Expression étudiée : She asks to what extent the project is viable" },
-            { sentence: "Il faut comprendre ___ la règle s'applique.", answer: "comment", hint: "Expression étudiée : We must understand how the rule applies" },
-            { sentence: "La question est de savoir ___ la procédure est légitime.", answer: "si", hint: "Expression étudiée : The question is whether the procedure is legitimate" },
-        ],
-    },
-    {
-        level: "C1", unit: 2, id: "c1-exprimer-reserve-et-condition", title: "Exprimer réserve et condition", description: "À condition que and pourvu que take the subjunctive, whereas dans l’hypothèse où usually takes the conditional.", icon: "📖", color: "#2563EB",
-        sections: [
-            { title: "Form and meaning", explanation: "À condition que and pourvu que take the subjunctive, whereas dans l’hypothèse où usually takes the conditional.", examples: [
-                { french: "Le projet réussira à condition que chacun coopère.", english: "The project will succeed provided everyone cooperates" },
-                { french: "Pourvu que la consultation reste ouverte.", english: "Provided consultation remains open" },
-            ] },
-            { title: "Nuance and context", explanation: "Keep conditions distinct from reservations about evidence or implementation.", examples: [
-                { french: "Dans l'hypothèse où le budget diminuerait, il faudrait adapter le plan.", english: "If the budget were to shrink, the plan would need adapting" },
-                { french: "Nous approuvons la proposition sous réserve que le coût soit justifié.", english: "We approve provided the cost is justified" },
-            ] },
-        ],
-        exercises: [
-            { sentence: "Le projet réussira ___ chacun coopère.", answer: "à condition que", hint: "Expression étudiée : The project will succeed provided everyone cooperates" },
-            { sentence: "___ la consultation reste ouverte.", answer: "Pourvu que", hint: "Expression étudiée : Provided consultation remains open" },
-            { sentence: "___ le budget diminuerait, il faudrait adapter le plan.", answer: "Dans l'hypothèse où", hint: "Expression étudiée : If the budget were to shrink, the plan would need adapting" },
-            { sentence: "Nous approuvons la proposition ___ le coût soit justifié.", answer: "sous réserve que", hint: "Expression étudiée : We approve provided the cost is justified" },
-        ],
-    },
-    {
-        level: "C1", unit: 3, id: "c1-nominalisation-et-densite-argumentative", title: "Nominalisation et densité argumentative", description: "Nominalizations condense processes into abstract entities used in analysis.", icon: "📖", color: "#2563EB",
-        sections: [
-            { title: "Form and meaning", explanation: "Nominalizations condense processes into abstract entities used in analysis.", examples: [
-                { french: "La remise en question du modèle se poursuit.", english: "Questioning of the model continues" },
-                { french: "Cette mise en œuvre exige des moyens.", english: "This implementation requires resources" },
-            ] },
-            { title: "Nuance and context", explanation: "Balance nominal density with active clauses to identify causes, agents and responsibility.", examples: [
-                { french: "L'accroissement des écarts inquiète.", english: "The widening of gaps is worrying" },
-                { french: "La reconnaissance du problème reste tardive.", english: "Recognition of the problem remains late" },
-            ] },
-        ],
-        exercises: [
-            { sentence: "La ___ du modèle se poursuit.", answer: "remise en question", hint: "Expression étudiée : Questioning of the model continues" },
-            { sentence: "Cette ___ exige des moyens.", answer: "mise en œuvre", hint: "Expression étudiée : This implementation requires resources" },
-            { sentence: "L'___ des écarts inquiète.", answer: "accroissement", hint: "Expression étudiée : The widening of gaps is worrying" },
-            { sentence: "La ___ du problème reste tardive.", answer: "reconnaissance", hint: "Expression étudiée : Recognition of the problem remains late" },
-        ],
-    },
-    {
-        level: "C1", unit: 3, id: "c1-participes-et-propositions-reduites", title: "Participes et propositions réduites", description: "Present participial and past-participle adjuncts compress causal or temporal information in formal prose.", icon: "📖", color: "#2563EB",
-        sections: [
-            { title: "Form and meaning", explanation: "Present participial and past-participle adjuncts compress causal or temporal information in formal prose.", examples: [
-                { french: "Ayant analysé les données, l'équipe a révisé son avis.", english: "Having analyzed the data, the team revised its view" },
-                { french: "Le protocole validé hier sera publié.", english: "The protocol approved yesterday will be published" },
-            ] },
-            { title: "Nuance and context", explanation: "Ensure the implied subject is recoverable and avoid dangling modifiers.", examples: [
-                { french: "Faute de disposer des chiffres, nous différons la décision.", english: "Lacking the figures, we postpone the decision" },
-                { french: "Les auteurs, conscients des limites, restent prudents.", english: "The authors, aware of the limits, remain cautious" },
-            ] },
-        ],
-        exercises: [
-            { sentence: "___ les données, l'équipe a révisé son avis.", answer: "Ayant analysé", hint: "Expression étudiée : Having analyzed the data, the team revised its view" },
-            { sentence: "Le protocole ___ hier sera publié.", answer: "validé", hint: "Expression étudiée : The protocol approved yesterday will be published" },
-            { sentence: "___ des chiffres, nous différons la décision.", answer: "Faute de disposer", hint: "Expression étudiée : Lacking the figures, we postpone the decision" },
-            { sentence: "Les auteurs, ___ des limites, restent prudents.", answer: "conscients", hint: "Expression étudiée : The authors, aware of the limits, remain cautious" },
-        ],
-    },
-    {
-        level: "C1", unit: 3, id: "c1-valeurs-du-conditionnel-et-prudence", title: "Valeurs du conditionnel et prudence", description: "The conditional may express conjecture, reported information or hypothetical consequence.", icon: "📖", color: "#2563EB",
-        sections: [
-            { title: "Form and meaning", explanation: "The conditional may express conjecture, reported information or hypothetical consequence.", examples: [
-                { french: "Le résultat serait plus faible selon une source.", english: "The result is reportedly lower" },
-                { french: "Cette découverte pourrait modifier la méthode.", english: "This discovery could change the method" },
-            ] },
-            { title: "Nuance and context", explanation: "Interpret its value in context: the same form does not always signal the same degree of evidence.", examples: [
-                { french: "On aurait observé une baisse, sans confirmation.", english: "A decline was reportedly observed" },
-                { french: "À sa place, je réexaminerais l'hypothèse.", english: "In their place I would re-examine the hypothesis" },
-            ] },
-        ],
-        exercises: [
-            { sentence: "Le résultat ___ plus faible selon une source.", answer: "serait", hint: "Expression étudiée : The result is reportedly lower" },
-            { sentence: "Cette découverte ___ modifier la méthode.", answer: "pourrait", hint: "Expression étudiée : This discovery could change the method" },
-            { sentence: "On ___ une baisse, sans confirmation.", answer: "aurait observé", hint: "Expression étudiée : A decline was reportedly observed" },
-            { sentence: "À sa place, je ___ l'hypothèse.", answer: "réexaminerais", hint: "Expression étudiée : In their place I would re-examine the hypothesis" },
-        ],
-    },
-    {
-        level: "C1", unit: 4, id: "c1-relative-complexe-et-antecedent-abstrait", title: "Relative complexe et antécédent abstrait", description: "Dont and compound relatives connect abstract complements without repetition.", icon: "📖", color: "#2563EB",
-        sections: [
-            { title: "Form and meaning", explanation: "Dont and compound relatives connect abstract complements without repetition.", examples: [
-                { french: "Voici l'œuvre dont nous parlions.", english: "This is the work we spoke of" },
-                { french: "C'est le cadre dans lequel l'artiste travaille.", english: "That is the framework in which the artist works" },
-            ] },
-            { title: "Nuance and context", explanation: "The correct relative depends on the preposition required by the verb or noun.", examples: [
-                { french: "Les critères auxquels nous nous référons sont publics.", english: "The criteria to which we refer are public" },
-                { french: "L'époque à laquelle il fait allusion reste ambiguë.", english: "The period to which he alludes remains ambiguous" },
-            ] },
-        ],
-        exercises: [
-            { sentence: "Voici l'œuvre ___ nous parlions.", answer: "dont", hint: "Expression étudiée : This is the work we spoke of" },
-            { sentence: "C'est le cadre ___ l'artiste travaille.", answer: "dans lequel", hint: "Expression étudiée : That is the framework in which the artist works" },
-            { sentence: "Les critères ___ nous nous référons sont publics.", answer: "auxquels", hint: "Expression étudiée : The criteria to which we refer are public" },
-            { sentence: "L'époque ___ il fait allusion reste ambiguë.", answer: "à laquelle", hint: "Expression étudiée : The period to which he alludes remains ambiguous" },
-        ],
-    },
-    {
-        level: "C1", unit: 4, id: "c1-les-temps-du-recit-et-le-point-de-vue", title: "Les temps du récit et le point de vue", description: "Past tenses place foreground events, habitual context and anteriority at different temporal levels.", icon: "📖", color: "#2563EB",
-        sections: [
-            { title: "Form and meaning", explanation: "Past tenses place foreground events, habitual context and anteriority at different temporal levels.", examples: [
-                { french: "Il avait quitté la ville quand la lettre arriva.", english: "He had left the city when the letter arrived" },
-                { french: "Chaque soir, elle relisait ces pages.", english: "Every evening she reread these pages" },
-            ] },
-            { title: "Nuance and context", explanation: "Literary accounts may employ the passé simple in place of passé composé to advance a narrative.", examples: [
-                { french: "Le narrateur découvrit enfin le manuscrit.", english: "The narrator finally discovered the manuscript" },
-                { french: "Ce matin-là, tout semblait immobile.", english: "That morning everything seemed motionless" },
-            ] },
-        ],
-        exercises: [
-            { sentence: "Il ___ la ville quand la lettre arriva.", answer: "avait quitté", hint: "Expression étudiée : He had left the city when the letter arrived" },
-            { sentence: "Chaque soir, elle ___ ces pages.", answer: "relisait", hint: "Expression étudiée : Every evening she reread these pages" },
-            { sentence: "Le narrateur ___ enfin le manuscrit.", answer: "découvrit", hint: "Expression étudiée : The narrator finally discovered the manuscript" },
-            { sentence: "Ce matin-là, tout ___ immobile.", answer: "semblait", hint: "Expression étudiée : That morning everything seemed motionless" },
-        ],
-    },
-    {
-        level: "C1", unit: 4, id: "c1-jugement-critique-et-restriction", title: "Jugement critique et restriction", description: "À ceci près que, il n’en demeure pas moins que and force est de constater signal reservations.", icon: "📖", color: "#2563EB",
-        sections: [
-            { title: "Form and meaning", explanation: "À ceci près que, il n’en demeure pas moins que and force est de constater signal reservations.", examples: [
-                { french: "La thèse est convaincante, à ceci près que les sources manquent.", english: "The thesis is convincing, except that sources are lacking" },
-                { french: "Il n'en demeure pas moins que l'œuvre est singulière.", english: "Nonetheless the work remains distinctive" },
-            ] },
-            { title: "Nuance and context", explanation: "These forms frame disagreement without abandoning the main line of argument.", examples: [
-                { french: "Force est de constater que l'accueil fut mitigé.", english: "It must be acknowledged that reception was mixed" },
-                { french: "Cette lecture est stimulante, encore faut-il en vérifier les prémisses.", english: "This reading is stimulating, but its premises must be checked" },
-            ] },
-        ],
-        exercises: [
-            { sentence: "La thèse est convaincante, ___ les sources manquent.", answer: "à ceci près que", hint: "Expression étudiée : The thesis is convincing, except that sources are lacking" },
-            { sentence: "___ l'œuvre est singulière.", answer: "Il n'en demeure pas moins que", hint: "Expression étudiée : Nonetheless the work remains distinctive" },
-            { sentence: "___ l'accueil fut mitigé.", answer: "Force est de constater que", hint: "Expression étudiée : It must be acknowledged that reception was mixed" },
-            { sentence: "Cette lecture est stimulante, ___ en vérifier les prémisses.", answer: "encore faut-il", hint: "Expression étudiée : This reading is stimulating, but its premises must be checked" },
-        ],
-    },
-    {
-        level: "C1", unit: 5, id: "c1-enchainer-des-relations-logiques-complexes", title: "Enchaîner des relations logiques complexes", description: "Use pour autant, dès lors, en dépit de and à l’inverse to organize nuanced reasoning.", icon: "📖", color: "#2563EB",
-        sections: [
-            { title: "Form and meaning", explanation: "Use pour autant, dès lors, en dépit de and à l’inverse to organize nuanced reasoning.", examples: [
-                { french: "Le coût baisse. Pour autant, les risques subsistent.", english: "Costs fall. Nevertheless risks remain" },
-                { french: "Le contexte a changé. Dès lors, la mesure doit être revue.", english: "The context has changed. Therefore the measure must be revised" },
-            ] },
-            { title: "Nuance and context", explanation: "Connectors express specific logical relationships; do not treat them as interchangeable decorations.", examples: [
-                { french: "En dépit de ces réserves, le projet continue.", english: "Despite these reservations, the project continues" },
-                { french: "À l'inverse, certains quartiers progressent.", english: "Conversely some neighborhoods improve" },
-            ] },
-        ],
-        exercises: [
-            { sentence: "Le coût baisse. ___, les risques subsistent.", answer: "Pour autant", hint: "Expression étudiée : Costs fall. Nevertheless risks remain" },
-            { sentence: "Le contexte a changé. ___, la mesure doit être revue.", answer: "Dès lors", hint: "Expression étudiée : The context has changed. Therefore the measure must be revised" },
-            { sentence: "___ ces réserves, le projet continue.", answer: "En dépit de", hint: "Expression étudiée : Despite these reservations, the project continues" },
-            { sentence: "___, certains quartiers progressent.", answer: "À l'inverse", hint: "Expression étudiée : Conversely some neighborhoods improve" },
-        ],
-    },
-    {
-        level: "C1", unit: 5, id: "c1-la-voix-passive-et-leffacement-de-lagent", title: "La voix passive et l’effacement de l’agent", description: "Passive constructions can appropriately foreground processes or results.", icon: "📖", color: "#2563EB",
-        sections: [
-            { title: "Form and meaning", explanation: "Passive constructions can appropriately foreground processes or results.", examples: [
-                { french: "Les critères ont été modifiés hier.", english: "The criteria were modified yesterday" },
-                { french: "Des erreurs auraient été commises.", english: "Errors are alleged to have been made" },
-            ] },
-            { title: "Nuance and context", explanation: "Analyze whether suppressing the agent clarifies the account or obscures responsibility.", examples: [
-                { french: "La mesure sera évaluée en juin.", english: "The measure will be assessed in June" },
-                { french: "La décision fut annoncée sans explication.", english: "The decision was announced without explanation" },
-            ] },
-        ],
-        exercises: [
-            { sentence: "Les critères ___ hier.", answer: "ont été modifiés", hint: "Expression étudiée : The criteria were modified yesterday" },
-            { sentence: "Des erreurs ___.", answer: "auraient été commises", hint: "Expression étudiée : Errors are alleged to have been made" },
-            { sentence: "La mesure ___ en juin.", answer: "sera évaluée", hint: "Expression étudiée : The measure will be assessed in June" },
-            { sentence: "La décision ___ sans explication.", answer: "fut annoncée", hint: "Expression étudiée : The decision was announced without explanation" },
-        ],
-    },
-    {
-        level: "C1", unit: 5, id: "c1-exprimer-lhypothese-sous-plusieurs-formes", title: "Exprimer l’hypothèse sous plusieurs formes", description: "Au cas où takes the conditional; à supposer que and pour peu que take the subjunctive.", icon: "📖", color: "#2563EB",
-        sections: [
-            { title: "Form and meaning", explanation: "Au cas où takes the conditional; à supposer que and pour peu que take the subjunctive.", examples: [
-                { french: "Au cas où le budget serait réduit, prévoyons un plan B.", english: "In case the budget is cut, let us plan an alternative" },
-                { french: "À supposer que ce chiffre soit exact, la tendance demeure.", english: "Assuming the figure is correct, the trend remains" },
-            ] },
-            { title: "Nuance and context", explanation: "Choose a form that matches plausibility and rhetorical stance.", examples: [
-                { french: "Pour peu que les moyens suivent, le projet aboutira.", english: "Provided resources follow, the project will succeed" },
-                { french: "Si tant est que l'accord soit possible, il faudra négocier.", english: "If agreement is even possible, negotiation will be needed" },
-            ] },
-        ],
-        exercises: [
-            { sentence: "___ le budget serait réduit, prévoyons un plan B.", answer: "Au cas où", hint: "Expression étudiée : In case the budget is cut, let us plan an alternative" },
-            { sentence: "___ ce chiffre soit exact, la tendance demeure.", answer: "À supposer que", hint: "Expression étudiée : Assuming the figure is correct, the trend remains" },
-            { sentence: "___ les moyens suivent, le projet aboutira.", answer: "Pour peu que", hint: "Expression étudiée : Provided resources follow, the project will succeed" },
-            { sentence: "___ l'accord soit possible, il faudra négocier.", answer: "Si tant est que", hint: "Expression étudiée : If agreement is even possible, negotiation will be needed" },
-        ],
-    },
-    {
-        level: "C1", unit: 6, id: "c1-discours-rapporte-et-distance-enonciative", title: "Discours rapporté et distance énonciative", description: "Attribution verbs such as soutenir, prétendre and concéder signal different degrees of commitment.", icon: "📖", color: "#2563EB",
-        sections: [
-            { title: "Form and meaning", explanation: "Attribution verbs such as soutenir, prétendre and concéder signal different degrees of commitment.", examples: [
-                { french: "Le rapport soutient que le risque est limité.", english: "The report maintains that risk is limited" },
-                { french: "L'auteur prétend que le débat est clos.", english: "The author claims the debate is closed" },
-            ] },
-            { title: "Nuance and context", explanation: "Keep the cited speaker’s stance separate from the reporting author’s evaluation.", examples: [
-                { french: "Elle concède que des erreurs existent.", english: "She concedes that mistakes exist" },
-                { french: "Ils mettent en doute la fiabilité du chiffre.", english: "They question the reliability of the figure" },
-            ] },
-        ],
-        exercises: [
-            { sentence: "Le rapport ___ le risque est limité.", answer: "soutient que", hint: "Expression étudiée : The report maintains that risk is limited" },
-            { sentence: "L'auteur ___ le débat est clos.", answer: "prétend que", hint: "Expression étudiée : The author claims the debate is closed" },
-            { sentence: "Elle ___ des erreurs existent.", answer: "concède que", hint: "Expression étudiée : She concedes that mistakes exist" },
-            { sentence: "Ils ___ la fiabilité du chiffre.", answer: "mettent en doute", hint: "Expression étudiée : They question the reliability of the figure" },
-        ],
-    },
-    {
-        level: "C1", unit: 6, id: "c1-reformulation-et-cohesion-du-texte", title: "Reformulation et cohésion du texte", description: "Autrement dit, en d’autres termes and cela revient à recast a claim while maintaining logical links.", icon: "📖", color: "#2563EB",
-        sections: [
-            { title: "Form and meaning", explanation: "Autrement dit, en d’autres termes and cela revient à recast a claim while maintaining logical links.", examples: [
-                { french: "Autrement dit, le financement reste incertain.", english: "In other words funding remains uncertain" },
-                { french: "En d'autres termes, la règle doit être clarifiée.", english: "In other terms the rule must be clarified" },
-            ] },
-            { title: "Nuance and context", explanation: "Good reformulation changes expression without silently strengthening or weakening the source.", examples: [
-                { french: "Cela revient à déplacer le problème.", english: "That amounts to shifting the problem" },
-                { french: "Il s'agit moins de choisir que de justifier.", english: "It is less a matter of choosing than justifying" },
-            ] },
-        ],
-        exercises: [
-            { sentence: "___, le financement reste incertain.", answer: "Autrement dit", hint: "Expression étudiée : In other words funding remains uncertain" },
-            { sentence: "___, la règle doit être clarifiée.", answer: "En d'autres termes", hint: "Expression étudiée : In other terms the rule must be clarified" },
-            { sentence: "Cela ___ déplacer le problème.", answer: "revient à", hint: "Expression étudiée : That amounts to shifting the problem" },
-            { sentence: "___ choisir que de justifier.", answer: "Il s'agit moins de", hint: "Expression étudiée : It is less a matter of choosing than justifying" },
-        ],
-    },
-    {
-        level: "C1", unit: 7, id: "c1-construire-une-synthese-nuancee", title: "Construire une synthèse nuancée", description: "Selon, tandis que and quant à separate evidence and positions rather than flattening disagreement.", icon: "📖", color: "#2563EB",
-        sections: [
-            { title: "Form and meaning", explanation: "Selon, tandis que and quant à separate evidence and positions rather than flattening disagreement.", examples: [
-                { french: "Selon la première étude, l'effet est limité.", english: "According to the first study the effect is limited" },
-                { french: "Une source soutient le projet, tandis que l'autre le critique.", english: "One source supports the project while the other criticizes it" },
-            ] },
-            { title: "Nuance and context", explanation: "A synthesis should attribute claims and indicate the strength of available support.", examples: [
-                { french: "Quant à la troisième étude, elle reste prudente.", english: "As for the third study, it remains cautious" },
-                { french: "Les documents convergent sur plusieurs constats.", english: "The documents converge on several findings" },
-            ] },
-        ],
-        exercises: [
-            { sentence: "___ la première étude, l'effet est limité.", answer: "Selon", hint: "Expression étudiée : According to the first study the effect is limited" },
-            { sentence: "Une source soutient le projet, ___ l'autre le critique.", answer: "tandis que", hint: "Expression étudiée : One source supports the project while the other criticizes it" },
-            { sentence: "___ la troisième étude, elle reste prudente.", answer: "Quant à", hint: "Expression étudiée : As for the third study, it remains cautious" },
-            { sentence: "Les documents ___ plusieurs constats.", answer: "convergent sur", hint: "Expression étudiée : The documents converge on several findings" },
-        ],
-    },
-    {
-        level: "C1", unit: 7, id: "c1-anticiper-lobjection-et-y-repondre", title: "Anticiper l’objection et y répondre", description: "Certes... mais, on objectera que and il reste que grant or reframe objections while defending a position.", icon: "📖", color: "#2563EB",
-        sections: [
-            { title: "Form and meaning", explanation: "Certes... mais, on objectera que and il reste que grant or reframe objections while defending a position.", examples: [
-                { french: "Certes, le dispositif coûte cher, mais il est utile.", english: "Admittedly the scheme is costly, but it is useful" },
-                { french: "On objectera que les données sont partielles.", english: "One may object that the data are partial" },
-            ] },
-            { title: "Nuance and context", explanation: "Avoid token concessions that fail to engage with the opposing argument.", examples: [
-                { french: "Il reste que la demande existe.", english: "The fact remains that demand exists" },
-                { french: "Encore faut-il démontrer cet avantage.", english: "The advantage still needs to be demonstrated" },
-            ] },
-        ],
-        exercises: [
-            { sentence: "___, le dispositif coûte cher, mais il est utile.", answer: "Certes", hint: "Expression étudiée : Admittedly the scheme is costly, but it is useful" },
-            { sentence: "___ les données sont partielles.", answer: "On objectera que", hint: "Expression étudiée : One may object that the data are partial" },
-            { sentence: "___ la demande existe.", answer: "Il reste que", hint: "Expression étudiée : The fact remains that demand exists" },
-            { sentence: "___ démontrer cet avantage.", answer: "Encore faut-il", hint: "Expression étudiée : The advantage still needs to be demonstrated" },
-        ],
-    },
+  {
+    "level": "C1",
+    "unit": 1,
+    "id": "c1-g01",
+    "title": "Calibrating claims: apparent certainty and stance",
+    "description": "Advanced C1 grammar in authentic context: meaning, form, stylistic constraints and precise English explanations.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Evidence and distance",
+        "explanation": "Impersonal il semble que commonly takes the subjunctive when a claim is presented as an inference rather than a verified fact. In Il semble que les données soient incomplètes, the speaker withholds certainty; this is not the same as saying Les données sont incomplètes. Other markers such as selon, à ce stade and sous réserve de help locate responsibility for a proposition. Avoid treating every caution marker as interchangeable: their source and degree of commitment differ.",
+        "examples": [
+          {
+            "french": "Il semble que le document soit incomplet.",
+            "english": "The document appears to be incomplete."
+          },
+          {
+            "french": "À ce stade, la décision ne semble pas définitive.",
+            "english": "At present, the decision does not appear final."
+          }
+        ]
+      },
+      {
+        "title": "Speaker perspective and mood",
+        "explanation": "Il me semble que normally introduces a personal judgment and usually takes the indicative in affirmative statements; the choice may shift under negation or questioning. A clause with il est certain que generally takes the indicative in the affirmative. Mood selection is not a mechanical measure of truth: it also reflects syntactic construction and the speaker's stance. In formal argument, identify the evidence before escalating an inference into a statement of fact.",
+        "examples": [
+          {
+            "french": "Il me semble que le délai est trop court.",
+            "english": "It seems to me that the deadline is too short."
+          },
+          {
+            "french": "Je ne crois pas que la mesure soit suffisante.",
+            "english": "I do not believe the measure is sufficient."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Il semble, sans que nous puissions le confirmer, que les résultats ___ (être) provisoires.",
+        "answer": "soient",
+        "hint": "Subjunctive after impersonal il semble que."
+      },
+      {
+        "sentence": "Il me semble que votre conclusion ___ (reposer) sur deux sources.",
+        "answer": "repose",
+        "hint": "Indicative is usual in this affirmative personal-statement construction."
+      },
+      {
+        "sentence": "Je ne crois pas que cette information ___ (être) fiable.",
+        "answer": "soit",
+        "hint": "Negated belief ordinarily triggers the subjunctive."
+      },
+      {
+        "sentence": "Il est certain que le comité ___ (disposer) du rapport.",
+        "answer": "dispose",
+        "hint": "Affirmative certainty normally uses the indicative."
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 1,
+    "id": "c1-g02",
+    "title": "Complex relative reference: dont, auquel, duquel",
+    "description": "Advanced C1 grammar in authentic context: meaning, form, stylistic constraints and precise English explanations.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Verb government determines the relative",
+        "explanation": "A verb or adjective that governs à often calls for auquel, à laquelle, auxquels or auxquelles when the antecedent is a thing or institution. With a person, à qui is often more natural. Use dont when the antecedent supplies a de-complement: les données dont nous disposons. Do not double the preposition: *dont nous disposons de* is not standard. Distinguish whose relationship belongs to the noun and whose belongs to the relative verb.",
+        "examples": [
+          {
+            "french": "Les critères auxquels la décision répond sont publics.",
+            "english": "The criteria the decision meets are public."
+          },
+          {
+            "french": "Les témoignages dont elle se souvient sont précis.",
+            "english": "The testimonies she remembers are precise."
+          }
+        ]
+      },
+      {
+        "title": "Compound forms and clarity",
+        "explanation": "For de after complex prepositions such as à côté de or au sujet de, use duquel/de laquelle/desquels/desquelles where appropriate rather than automatically using dont. Sometimes a simpler sentence or two independent clauses is clearer than a heavily nested relative. Advanced control is the ability to manage reference without ambiguity, not merely to produce the longest possible clause.",
+        "examples": [
+          {
+            "french": "Le bâtiment à côté duquel nous travaillons est ancien.",
+            "english": "The building next to which we work is old."
+          },
+          {
+            "french": "La chercheuse à qui j’ai écrit a répondu.",
+            "english": "The researcher I wrote to replied."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Les documents ___ nous avons besoin sont archivés.",
+        "answer": "dont",
+        "hint": "Avoir besoin de takes de."
+      },
+      {
+        "sentence": "Voici les critères ___ cette grille répond.",
+        "answer": "auxquels",
+        "hint": "Répondre à + plural masculine criteria."
+      },
+      {
+        "sentence": "Le jardin à côté ___ se trouve la salle est ouvert.",
+        "answer": "duquel",
+        "hint": "À côté de + masculine singular antecedent."
+      },
+      {
+        "sentence": "Complétez avec un pronom relatif simple : La collègue à ___ nous avons confié le dossier est partie.",
+        "answer": "qui",
+        "hint": "Personal antecedent with à qui."
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 1,
+    "id": "c1-g03",
+    "title": "Focus structures and informational emphasis",
+    "description": "Advanced C1 grammar in authentic context: meaning, form, stylistic constraints and precise English explanations.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Cleft constructions",
+        "explanation": "C’est X qui/que separates the focused element from the background of an utterance. C’est le montage qui a suscité la réaction focuses the subject; C’est cette version que les auditeurs ont retenue focuses the direct object. Agreement and verb selection still follow the underlying syntax. This construction may correct an assumption without asserting that other factors are entirely irrelevant.",
+        "examples": [
+          {
+            "french": "C’est la date qui manque au dossier.",
+            "english": "It is the date that is missing from the file."
+          },
+          {
+            "french": "C’est cette hypothèse que nous contestons.",
+            "english": "It is this hypothesis that we dispute."
+          }
+        ]
+      },
+      {
+        "title": "Ce qui, ce que and discourse packaging",
+        "explanation": "Ce qui functions as the subject of its clause, while ce que functions as its object. Both can take an entire proposition as their reference: ce qui importe, c’est la méthode. The pattern ce dont introduces a de-complement. A sentence may use such framing to orient the reader to a criterion or contrast, but excessive repetition makes argumentation cumbersome.",
+        "examples": [
+          {
+            "french": "Ce qui importe, c’est la vérification.",
+            "english": "What matters is verification."
+          },
+          {
+            "french": "Ce dont nous avons besoin, c’est d’un calendrier.",
+            "english": "What we need is a timetable."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "C’est la méthode ___ garantit la fiabilité.",
+        "answer": "qui",
+        "hint": "Focuses the subject."
+      },
+      {
+        "sentence": "C’est ce passage ___ les lecteurs ont contesté.",
+        "answer": "que",
+        "hint": "Focuses the direct object."
+      },
+      {
+        "sentence": "Ce ___ surprend, c’est l’absence de date.",
+        "answer": "qui",
+        "hint": "Subject of surprend."
+      },
+      {
+        "sentence": "Ce ___ le rapport affirme reste discutable.",
+        "answer": "que",
+        "hint": "Object of affirme."
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 2,
+    "id": "c1-g04",
+    "title": "Nominalization and responsible institutional prose",
+    "description": "Advanced C1 grammar in authentic context: meaning, form, stylistic constraints and precise English explanations.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Information density and actor suppression",
+        "explanation": "Nominalization turns a process into a noun phrase: dématérialiser les demandes becomes la dématérialisation des demandes. This allows concise, cross-referenced administrative writing and precise topic management, but may suppress the actor, timeframe or affected group. A noun such as rationalisation does not itself tell the reader who will reduce what. When explaining consequences to non-specialists, restore agents and actions wherever possible.",
+        "examples": [
+          {
+            "french": "La modification du calendrier nécessite une consultation.",
+            "english": "Changing the timetable requires consultation."
+          },
+          {
+            "french": "La commission modifiera le calendrier après consultation.",
+            "english": "The committee will change the timetable after consultation."
+          }
+        ]
+      },
+      {
+        "title": "Packaging and unpacking information",
+        "explanation": "Use an infinitive clause, relative clause or finite verb to unpack an over-compressed noun phrase. Avoid implying that nominal style is intrinsically dishonest; its appropriateness depends on purpose, readership and the information omitted. Good C1 register control alternates between condensed technical terms and explicit clauses, making the implied relationships recoverable.",
+        "examples": [
+          {
+            "french": "La validation des candidatures aura lieu lundi.",
+            "english": "Applications will be validated on Monday."
+          },
+          {
+            "french": "L’équipe validera les candidatures lundi.",
+            "english": "The team will validate applications on Monday."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Transformer « la commission évalue les dossiers » en un groupe nominal : « l’___ des dossiers ».",
+        "answer": "évaluation",
+        "hint": "Nominalization of évaluer."
+      },
+      {
+        "sentence": "Qui agit dans « La décision sera notifiée » ? La forme est ___.",
+        "answer": "passive",
+        "hint": "It omits the agent unless a par phrase specifies one."
+      },
+      {
+        "sentence": "Reformuler « la réduction des horaires » avec un verbe : « La direction ___ les horaires ».",
+        "answer": "réduit",
+        "hint": "Name the decision-maker explicitly."
+      },
+      {
+        "sentence": "Dans « le lancement du programme », le noyau nominal est « ___ ».",
+        "answer": "lancement",
+        "hint": "The nominal head names an action as an entity."
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 2,
+    "id": "c1-g05",
+    "title": "Concession: bien que, quoique, encore que",
+    "description": "Advanced C1 grammar in authentic context: meaning, form, stylistic constraints and precise English explanations.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Concessive subordinators and mood",
+        "explanation": "Bien que and quoique take the subjunctive when introducing a circumstance which does not prevent the main-clause outcome. Use the subjunctive even for a conceded fact: Bien que le délai soit court, nous participerons. Do not confuse quoique (although) with quoi que (whatever). Concession is a rhetorical relationship between propositions, not a way of labeling information as doubtful.",
+        "examples": [
+          {
+            "french": "Bien que la mesure soit coûteuse, elle est nécessaire.",
+            "english": "Although the measure is expensive, it is necessary."
+          },
+          {
+            "french": "Quoique les avis divergent, la réunion continue.",
+            "english": "Although opinions differ, the meeting continues."
+          }
+        ]
+      },
+      {
+        "title": "Qualified reservations",
+        "explanation": "Encore que can introduce a reservation or self-correction and is more literary or carefully argued than bien que. French often prefers cependant, toutefois or cela dit when the writer is connecting independent sentences rather than subordinating a clause. Distinguish assertion from qualification and avoid automatically inserting concessive formulas in contexts that simply express cause.",
+        "examples": [
+          {
+            "french": "La proposition est acceptable, encore que son coût reste à préciser.",
+            "english": "The proposal is acceptable, although its cost remains to be clarified."
+          },
+          {
+            "french": "Le projet progresse. Toutefois, plusieurs risques subsistent.",
+            "english": "The project is making progress. However, several risks remain."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Bien que les analyses ___ (être) convergentes, nous poursuivons l’enquête.",
+        "answer": "soient",
+        "hint": "Subjunctive after bien que."
+      },
+      {
+        "sentence": "___ les délais soient contraignants, nous maintenons la consultation. (although)",
+        "answer": "Quoique / Bien que",
+        "hint": "A one-word concessive subordinator."
+      },
+      {
+        "sentence": "La réforme est utile ; ___, ses effets restent incertains. (however)",
+        "answer": "toutefois / néanmoins / cependant / pourtant",
+        "hint": "Independent-sentence contrast."
+      },
+      {
+        "sentence": "La proposition convient, encore que son coût ___ (rester) incertain.",
+        "answer": "reste",
+        "hint": "Subjunctive present of rester; same surface as indicative."
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 2,
+    "id": "c1-g06",
+    "title": "Institutional voice: passive and se faire",
+    "description": "Advanced C1 grammar in authentic context: meaning, form, stylistic constraints and precise English explanations.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Passive agency and accountability",
+        "explanation": "The passive shifts topical focus to an action or an affected party: Le dossier a été transmis. This does not erase the agent grammatically if par is supplied, but institutional prose frequently omits it. Compare La direction a transmis le dossier. The choice should reflect relevant information: who acted, who suffered the effect and which authority is answerable for correction.",
+        "examples": [
+          {
+            "french": "La décision a été signée par la directrice.",
+            "english": "The decision was signed by the director."
+          },
+          {
+            "french": "La directrice a signé la décision.",
+            "english": "The director signed the decision."
+          }
+        ]
+      },
+      {
+        "title": "Se faire + infinitive",
+        "explanation": "Se faire followed by an infinitive often presents an event from the affected person's standpoint, frequently in an unpleasant or unexpected context: elle s’est fait refuser l’accès. The participle fait remains invariable before an infinitive: elle s’est fait notifier, not *faite notifier*. Distinguish this from a true reflexive participle agreeing with a preceding direct object. Choose active voice when precise responsibility matters.",
+        "examples": [
+          {
+            "french": "Elle s’est fait refuser l’entrée.",
+            "english": "She was refused entry."
+          },
+          {
+            "french": "Ils se sont fait remettre une copie.",
+            "english": "They were given a copy."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Compléter : La décision ___ été rendue publique.",
+        "answer": "a",
+        "hint": "Passive in passé composé of être."
+      },
+      {
+        "sentence": "Elle s’est ___ expliquer la procédure.",
+        "answer": "fait",
+        "hint": "Fait is invariable before an infinitive."
+      },
+      {
+        "sentence": "Mettre à l’actif : « La demande a été examinée par le comité. » → « Le comité ___ la demande. »",
+        "answer": "a examiné",
+        "hint": "Restore the agent."
+      },
+      {
+        "sentence": "Dans « Les agents ont été informés », « informés » s’accorde avec « ___ ».",
+        "answer": "agents",
+        "hint": "The passive participle agrees with the subject."
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 3,
+    "id": "c1-g07",
+    "title": "Past counterfactuals and mixed consequences",
+    "description": "Advanced C1 grammar in authentic context: meaning, form, stylistic constraints and precise English explanations.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Si + pluperfect and conditional past",
+        "explanation": "For an unreal situation in the past, use si + plus-que-parfait in the condition and the conditional past in the result: Si nous avions anticipé, nous aurions évité le retard. Never write *si nous aurions anticipé* in this standard construction. The scenario evaluates what might have happened, not what did happen. Include caution when causal evidence is incomplete.",
+        "examples": [
+          {
+            "french": "Si elle avait relu le contrat, elle aurait vu la clause.",
+            "english": "If she had reread the contract, she would have seen the clause."
+          },
+          {
+            "french": "Si nous avions attendu, le coût aurait augmenté.",
+            "english": "If we had waited, the cost would have risen."
+          }
+        ]
+      },
+      {
+        "title": "Mixed time frames",
+        "explanation": "A past counterfactual can have a present consequence: Si le comité avait financé l’étude, nous disposerions aujourd’hui de données. Choose the conditional present for a current hypothetical result; do not mechanically make both clauses past. Use auraient pu or aurait probablement to avoid confusing a counterfactual explanation with an established cause.",
+        "examples": [
+          {
+            "french": "Si le dossier avait été conservé, nous pourrions le vérifier maintenant.",
+            "english": "If the file had been kept, we could check it now."
+          },
+          {
+            "french": "Ils auraient pu limiter les risques.",
+            "english": "They might have been able to limit the risks."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Si le rapport avait été publié, nous ___ (pouvoir) le consulter.",
+        "answer": "aurions pu",
+        "hint": "Past conditional result."
+      },
+      {
+        "sentence": "Si elle avait appelé, le bureau lui ___ (répondre).",
+        "answer": "aurait répondu",
+        "hint": "Past conditional with répondre."
+      },
+      {
+        "sentence": "Si nous avions conservé ces notes, nous les ___ (avoir) encore.",
+        "answer": "aurions",
+        "hint": "Present counterfactual consequence of a past condition."
+      },
+      {
+        "sentence": "Dans une condition passée non réalisée, quel temps suit si ?",
+        "answer": "plus-que-parfait",
+        "hint": "Not the conditional in the si clause."
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 3,
+    "id": "c1-g08",
+    "title": "Future perfect, retrospective judgment and completion",
+    "description": "Advanced C1 grammar in authentic context: meaning, form, stylistic constraints and precise English explanations.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Reference time in the future",
+        "explanation": "Futur antérieur describes completion before a later future reference point: D’ici lundi, le comité aura déposé son avis. It may also express an inference about a past situation in some discourse contexts; the intended reading depends on time adverbials and evidence. Do not conflate an announced deadline with a guarantee of success.",
+        "examples": [
+          {
+            "french": "Quand nous aurons vérifié les chiffres, nous publierons.",
+            "english": "Once we have checked the figures, we will publish."
+          },
+          {
+            "french": "D’ici juin, les équipes auront terminé la collecte.",
+            "english": "By June, teams will have completed collection."
+          }
+        ]
+      },
+      {
+        "title": "Contrasting posteriority and hindsight",
+        "explanation": "Conditional past can describe a result contingent on an unrealized condition, report an unverified claim or express regret. Context distinguishes Il aurait accepté si… from Selon un témoin, il aurait accepté. C1 learners must specify whether uncertainty is logical, evidential or emotional, rather than treating all conditional forms as vague synonyms.",
+        "examples": [
+          {
+            "french": "Il aurait signé, selon deux sources.",
+            "english": "He reportedly signed, according to two sources."
+          },
+          {
+            "french": "Nous aurions dû informer les usagers.",
+            "english": "We should have informed users."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "D’ici vendredi, ils ___ (finaliser) l’enquête.",
+        "answer": "auront finalisé",
+        "hint": "Future perfect, third-person plural."
+      },
+      {
+        "sentence": "Quand j’___ (relire) la note, je l’enverrai.",
+        "answer": "aurai relu",
+        "hint": "Future perfect, first-person singular."
+      },
+      {
+        "sentence": "Selon une information que la presse n’a pu confirmer, le président ___ (quitter) ses fonctions.",
+        "answer": "aurait quitté",
+        "hint": "Journalistic conditional for an unconfirmed report."
+      },
+      {
+        "sentence": "Nous ___ (devoir) consulter les riverains plus tôt.",
+        "answer": "aurions dû",
+        "hint": "Conditional past of devoir expresses retrospective obligation."
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 3,
+    "id": "c1-g09",
+    "title": "Conditional reporting and differentiated attribution",
+    "description": "Advanced C1 grammar in authentic context: meaning, form, stylistic constraints and precise English explanations.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "According to which perspective",
+        "explanation": "Selon que introduces alternatives with the indicative when the speaker contrasts observed or envisaged configurations: Selon que l’on compare les ménages ou les quartiers, le résultat change. It is not interchangeable with selon + noun, which attributes a claim to a source. C1 reporting must distinguish a speaker's words, the reporter's synthesis and the inference the reader is invited to make.",
+        "examples": [
+          {
+            "french": "Selon que l’on mesure le coût ou l’accès, les conclusions diffèrent.",
+            "english": "Depending on whether we measure cost or access, the conclusions differ."
+          },
+          {
+            "french": "Selon le rapport, les données restent provisoires.",
+            "english": "According to the report, the data remain provisional."
+          }
+        ]
+      },
+      {
+        "title": "Attribution and epistemic scope",
+        "explanation": "The conditional may signal an unconfirmed claim in journalistic language: la société aurait modifié les chiffres. It does not erase the need for an identifiable source and may sound evasive when used without one. Where possible, write selon deux responsables interrogés or describe what the documents show directly. Differentiate quotation, paraphrase and inference in the same paragraph.",
+        "examples": [
+          {
+            "french": "D’après deux témoins, le contrat aurait été modifié.",
+            "english": "According to two witnesses, the contract was reportedly altered."
+          },
+          {
+            "french": "Le compte rendu confirme que la réunion a eu lieu.",
+            "english": "The minutes confirm that the meeting took place."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "___ que l’on retienne les coûts ou les délais, la conclusion diffère.",
+        "answer": "Selon",
+        "hint": "Introduces contrasted criteria."
+      },
+      {
+        "sentence": "___ l’enquête, la méthode reste discutable.",
+        "answer": "Selon",
+        "hint": "Source attribution with a noun."
+      },
+      {
+        "sentence": "Le projet ___ (être) annulé, selon un média, mais rien n’est confirmé.",
+        "answer": "aurait été",
+        "hint": "Reported but unconfirmed event."
+      },
+      {
+        "sentence": "Le rapport ___ (confirmer) que la réunion s’est tenue.",
+        "answer": "confirme",
+        "hint": "Present reporting of a verified document."
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 4,
+    "id": "c1-g10",
+    "title": "Temporal subordination: avant que vs après que",
+    "description": "Advanced C1 grammar in authentic context: meaning, form, stylistic constraints and precise English explanations.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Before and after: prescribed moods",
+        "explanation": "Avant que introduces a prospective or not-yet-realized event relative to the main clause, and standard formal French uses the subjunctive. Après que describes an event treated as completed and standard grammar calls for the indicative, even though the subjunctive is widespread in contemporary usage. Write Après que les équipes ont terminé, non *aient terminé* in a formal norm-sensitive exercise.",
+        "examples": [
+          {
+            "french": "Avant que les portes ne ferment, consultez le programme.",
+            "english": "Before the doors close, consult the programme."
+          },
+          {
+            "french": "Après que la commission a voté, le rapport a paru.",
+            "english": "After the committee voted, the report appeared."
+          }
+        ]
+      },
+      {
+        "title": "Expletive ne and no-negation traps",
+        "explanation": "The optional ne in avant que ... ne is an expletive and does not negate the subordinate clause; ne...pas would. It is associated with elevated written register and is not compulsory. Temporal clauses can also be rewritten with avant de + infinitive when both clauses have the same understood subject. Do not use this infinitive shortcut when the subjects differ.",
+        "examples": [
+          {
+            "french": "Avant de publier, nous relisons les noms.",
+            "english": "Before publishing, we reread the names."
+          },
+          {
+            "french": "Avant qu’elle ne parte, nous la remercierons.",
+            "english": "Before she leaves, we will thank her."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Avant que vous ___ (partir), veuillez vérifier la liste.",
+        "answer": "partiez",
+        "hint": "Subjunctive after avant que."
+      },
+      {
+        "sentence": "Après qu’ils ___ (terminer) l’étude, ils ont publié le bilan.",
+        "answer": "ont terminé",
+        "hint": "Indicative compound past after après que."
+      },
+      {
+        "sentence": "Le ne de « avant qu’il ne vienne » est dit ___.",
+        "answer": "explétif",
+        "hint": "It is not a negative marker."
+      },
+      {
+        "sentence": "Même sujet : « Avant ___ (envoyer) le message, je le relis ».",
+        "answer": "d’envoyer",
+        "hint": "Avant de + infinitive when subject is shared."
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 4,
+    "id": "c1-g11",
+    "title": "Retrospective modality: duty, possibility and regret",
+    "description": "Advanced C1 grammar in authentic context: meaning, form, stylistic constraints and precise English explanations.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Evaluating unrealized obligations",
+        "explanation": "Conditional past with devoir expresses a retrospective duty not fulfilled: Nous aurions dû prévenir les habitants. With pouvoir, it evokes an opportunity or possibility: nous aurions pu demander une expertise. Vouloir often expresses a wish whose fulfillment is uncertain or denied. Always identify what actually happened before interpreting an unrealized alternative.",
+        "examples": [
+          {
+            "french": "Elle aurait dû préciser la date.",
+            "english": "She should have specified the date."
+          },
+          {
+            "french": "Nous aurions pu différer la réunion.",
+            "english": "We could have postponed the meeting."
+          }
+        ]
+      },
+      {
+        "title": "Keeping evaluation proportionate",
+        "explanation": "Regret constructions such as J’aurais aimé que ... take the subjunctive in the subordinate clause: J’aurais aimé qu’ils répondent. The form does not establish that the imagined action would have solved the problem. A C1 argument distinguishes a warranted criticism from hindsight bias and from unsupported speculation about motives.",
+        "examples": [
+          {
+            "french": "J’aurais aimé que vous puissiez venir.",
+            "english": "I would have liked you to be able to come."
+          },
+          {
+            "french": "Il aurait mieux valu consulter les personnes concernées.",
+            "english": "It would have been better to consult those concerned."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Nous ___ (devoir) informer le public plus tôt.",
+        "answer": "aurions dû",
+        "hint": "Retrospective obligation, nous."
+      },
+      {
+        "sentence": "Elle ___ (pouvoir) contacter le service directement.",
+        "answer": "aurait pu",
+        "hint": "Missed possibility."
+      },
+      {
+        "sentence": "J’aurais aimé qu’ils ___ (répondre) avant lundi. (subjonctif présent)",
+        "answer": "répondent",
+        "hint": "Subjunctive after a wish."
+      },
+      {
+        "sentence": "Il ___ (valoir) mieux préciser les conditions.",
+        "answer": "aurait",
+        "hint": "Il aurait mieux valu, conditional past."
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 4,
+    "id": "c1-g12",
+    "title": "Restriction, omission and sans que",
+    "description": "Advanced C1 grammar in authentic context: meaning, form, stylistic constraints and precise English explanations.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Restrictive ne ... que",
+        "explanation": "Ne ... que means only and is not a negation equivalent to ne ... pas. It restricts an element of the clause: Je ne retiens que deux témoignages. Its position matters: Je n’ai vu que Marie identifies the only person seen, not the only action. In speech, ne may disappear, but keep the full form in formal writing. Avoid combining a restrictive formula with a contradictory claim of total absence.",
+        "examples": [
+          {
+            "french": "Je ne possède que deux versions.",
+            "english": "I have only two versions."
+          },
+          {
+            "french": "Elle n’a consulté que les archives publiques.",
+            "english": "She consulted only the public archives."
+          }
+        ]
+      },
+      {
+        "title": "Without an event occurring",
+        "explanation": "Sans que introduces a subordinate event that does not take place, and the verb normally takes the subjunctive: sans que personne le sache. It differs from sans + infinitive, used when the subject is shared: elle est partie sans prévenir. Certain writers add an expletive ne in the sans que clause; it is unnecessary in current neutral French and can obscure meaning.",
+        "examples": [
+          {
+            "french": "La note a circulé sans que le comité soit informé.",
+            "english": "The note circulated without the committee being informed."
+          },
+          {
+            "french": "Il est parti sans expliquer sa décision.",
+            "english": "He left without explaining his decision."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Le musée ne présente ___ trois objets de cette époque.",
+        "answer": "que",
+        "hint": "Restrictive ne...que."
+      },
+      {
+        "sentence": "Elle a publié le rapport sans que nous ___ (savoir) pourquoi.",
+        "answer": "sachions",
+        "hint": "Subjunctive after sans que."
+      },
+      {
+        "sentence": "Sujet identique : « Il est parti sans ___ ». (prévenir)",
+        "answer": "prévenir",
+        "hint": "Use infinitive after sans when the subject is shared."
+      },
+      {
+        "sentence": "Dans « Nous ne retenons que cette hypothèse », « que » signifie ___.",
+        "answer": "seulement",
+        "hint": "Restrictive meaning, not a full negation."
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 5,
+    "id": "c1-g13",
+    "title": "Layered causality and stated consequences",
+    "description": "Advanced C1 grammar in authentic context: meaning, form, stylistic constraints and precise English explanations.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Causation with responsible scope",
+        "explanation": "À force de + infinitive/noun implies a cumulative process, often through repetition; faute de + noun/infinitive foregrounds the lack of a condition or resource. These are not neutral synonyms for parce que. The former emphasizes accumulation and the latter a missing prerequisite. In public policy, check whether the evidence actually supports the causal interpretation before making a rhetorical chain sound inevitable.",
+        "examples": [
+          {
+            "french": "À force de reporter les réparations, le coût a augmenté.",
+            "english": "Through repeatedly postponing repairs, the cost rose."
+          },
+          {
+            "french": "Faute de moyens, le service a fermé plus tôt.",
+            "english": "For lack of resources, the service closed earlier."
+          }
+        ]
+      },
+      {
+        "title": "Result clauses and intended purpose",
+        "explanation": "De sorte que may express an observed consequence with the indicative or an intended result with the subjunctive in a purposive context. To avoid ambiguity, use de manière à + infinitive for an intended action when subjects align. C1 prose should clarify whether a policy produced a consequence or was designed to produce one.",
+        "examples": [
+          {
+            "french": "Les données sont publiées, de sorte que chacun peut les vérifier.",
+            "english": "The data are published, so everyone can verify them."
+          },
+          {
+            "french": "Publiez les tableaux de sorte que chacun puisse comparer.",
+            "english": "Publish the tables so that everyone can compare."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "___ de financement, l’équipe a réduit le projet.",
+        "answer": "Faute",
+        "hint": "Absence of a needed resource."
+      },
+      {
+        "sentence": "___ de remettre la décision, les risques se sont aggravés.",
+        "answer": "À force",
+        "hint": "Repeated postponement."
+      },
+      {
+        "sentence": "Les critères sont transparents, de sorte que les membres ___ (pouvoir) les vérifier.",
+        "answer": "peuvent",
+        "hint": "Indicative for an actual consequence."
+      },
+      {
+        "sentence": "Organisons une réunion de sorte que chacun ___ (pouvoir) répondre.",
+        "answer": "puisse",
+        "hint": "Subjunctive for intended purpose."
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 5,
+    "id": "c1-g14",
+    "title": "Hypothetical prerequisites and conditional clauses",
+    "description": "Advanced C1 grammar in authentic context: meaning, form, stylistic constraints and precise English explanations.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "A condition is not a prediction",
+        "explanation": "À supposer que normally takes the subjunctive, introducing a condition one is willing to grant for argument's sake. Pourvu que also takes the subjunctive, emphasizing a sufficient or desirable condition. These are distinct from si + indicative, where tense choice interacts with likelihood and time. Conditional planning should identify the prerequisites whose failure would change the decision.",
+        "examples": [
+          {
+            "french": "À supposer que le budget soit voté, le chantier pourrait commencer.",
+            "english": "Supposing the budget is approved, work could begin."
+          },
+          {
+            "french": "Pourvu que la liaison soit fiable, le trajet restera possible.",
+            "english": "Provided the connection is reliable, the trip will remain possible."
+          }
+        ]
+      },
+      {
+        "title": "Responsibility in conditional planning",
+        "explanation": "A formal plan may attach a clause suspensive or review mechanism to a proposed date. Connect the grammatical conditional to measurable criteria rather than writing impossible-to-test assurances. Avoid pourvu que with indicative in formal edited French; use provided evidence and explain whether a stated prerequisite is likely to be satisfied.",
+        "examples": [
+          {
+            "french": "Si les délais sont respectés, l’ouverture aura lieu en juin.",
+            "english": "If deadlines are met, the opening will be in June."
+          },
+          {
+            "french": "À supposer que les données soient exactes, la conclusion reste fragile.",
+            "english": "Even assuming the data are correct, the conclusion remains fragile."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "À supposer que l’étude ___ (être) concluante, nous poursuivrons.",
+        "answer": "soit",
+        "hint": "Subjunctive after à supposer que."
+      },
+      {
+        "sentence": "Pourvu que les usagers ___ (avoir) un accès réel, la mesure sera utile.",
+        "answer": "aient",
+        "hint": "Subjunctive after pourvu que."
+      },
+      {
+        "sentence": "Si les tarifs ___ (baisser), davantage de personnes viendront.",
+        "answer": "baissent",
+        "hint": "Indicative present after si for a real future possibility."
+      },
+      {
+        "sentence": "À supposer que vous ___ (pouvoir) participer, quel serait votre rôle ?",
+        "answer": "puissiez",
+        "hint": "Subjunctive present of pouvoir."
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 5,
+    "id": "c1-g15",
+    "title": "Scalar and symmetrical comparison in argument",
+    "description": "Advanced C1 grammar in authentic context: meaning, form, stylistic constraints and precise English explanations.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "D’autant plus... que",
+        "explanation": "D’autant plus + adjective/adverb + que signals that a fact is especially significant because of another fact. It sets a scale and a justification: la mesure est d’autant plus contestée qu’elle touche les plus fragiles. Avoid using it for an unrelated second point. The structure helps a C1 writer articulate proportion or increased salience without overstating causality.",
+        "examples": [
+          {
+            "french": "La baisse est d’autant plus inquiétante qu’elle dure depuis deux ans.",
+            "english": "The decline is all the more worrying because it has lasted two years."
+          },
+          {
+            "french": "Cette erreur est d’autant moins excusable qu’elle était signalée.",
+            "english": "This error is all the less excusable because it had been flagged."
+          }
+        ]
+      },
+      {
+        "title": "Autant... autant contrasts",
+        "explanation": "Autant A..., autant B... highlights a contrast between two ways of judging, not a mathematically balanced comparison. It often carries parallel clauses: Autant je comprends la nécessité d’agir, autant je conteste cette méthode. Do not collapse it into simple aussi... que, which expresses equality. In formal writing, make the two poles genuinely comparable.",
+        "examples": [
+          {
+            "french": "Autant le projet est ambitieux, autant son calendrier reste vague.",
+            "english": "The project is ambitious, but its timetable is just as vague."
+          },
+          {
+            "french": "Autant l’idée séduit, autant sa mise en œuvre inquiète.",
+            "english": "As appealing as the idea is, its implementation raises concerns."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "La mesure est d’autant plus urgente ___ les délais raccourcissent.",
+        "answer": "que",
+        "hint": "Justification of scalar evaluation."
+      },
+      {
+        "sentence": "___ la solution séduit, autant son coût inquiète.",
+        "answer": "Autant",
+        "hint": "Paired contrast."
+      },
+      {
+        "sentence": "Le risque est d’autant ___ sérieux que les contrôles sont réguliers. (negative scalar)",
+        "answer": "moins",
+        "hint": "Less serious when checks are regular."
+      },
+      {
+        "sentence": "Cette proposition est d’autant plus plausible ___ les observations convergent.",
+        "answer": "que",
+        "hint": "Completes explanatory comparison."
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 6,
+    "id": "c1-g16",
+    "title": "Gerundive participation and shared agency",
+    "description": "Advanced C1 grammar in authentic context: meaning, form, stylistic constraints and precise English explanations.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "En + present participle",
+        "explanation": "The gérondif en + participe présent can express simultaneity, manner, condition or means: En comparant les sources, nous avons repéré l’écart. Its implied subject normally matches the subject of the main verb. Avoid *En lisant le rapport, la conclusion apparaît évidente* if it makes the conclusion the implied reader. Repair by naming the perceiver: En lisant le rapport, nous voyons...",
+        "examples": [
+          {
+            "french": "En relisant les chiffres, nous avons découvert une erreur.",
+            "english": "By rereading the figures, we found an error."
+          },
+          {
+            "french": "En parlant trop vite, elle risque de brouiller le message.",
+            "english": "By speaking too quickly, she risks blurring the message."
+          }
+        ]
+      },
+      {
+        "title": "Participial cohesion and register",
+        "explanation": "Present participles without en can modify a noun or develop an explanatory phrase in formal prose; their use requires attention to attachment. A participial phrase should not float without a clear actor. An elegant C1 sentence is not one that maximizes subordination: prefer a finite relative when the referent could be misread.",
+        "examples": [
+          {
+            "french": "Les personnes participant à l’atelier recevront un compte rendu.",
+            "english": "People taking part in the workshop will receive minutes."
+          },
+          {
+            "french": "Les arguments, qui reposent sur deux enquêtes, sont solides.",
+            "english": "The arguments, which are based on two surveys, are sound."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "___ (comparer) les versions, nous avons précisé les écarts.",
+        "answer": "En comparant",
+        "hint": "Gérondif, same subject."
+      },
+      {
+        "sentence": "Les habitants ___ (participer) au débat ont reçu les documents.",
+        "answer": "participant",
+        "hint": "Present participle describing inhabitants."
+      },
+      {
+        "sentence": "Corrigez le sujet : « En analysant les chiffres, l’erreur est visible » → « En analysant les chiffres, ___ voyons l’erreur ».",
+        "answer": "nous",
+        "hint": "Restore the actual perceiving subject."
+      },
+      {
+        "sentence": "En ___ (relire) la lettre, elle a changé d’avis.",
+        "answer": "relisant",
+        "hint": "Present participle stem after en."
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 6,
+    "id": "c1-g17",
+    "title": "Narrative present vs journalistic conditional",
+    "description": "Advanced C1 grammar in authentic context: meaning, form, stylistic constraints and precise English explanations.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Evidential conditional",
+        "explanation": "French news prose may use the conditional for a claim that has been reported but not independently established: des personnes auraient quitté la région. Readers need a named source or a clear account of missing confirmation. This is different from the hypothetical conditional used after an unrealized si clause. A cautious form does not authorize an unfounded rumor.",
+        "examples": [
+          {
+            "french": "Selon deux associations, plusieurs familles auraient déménagé.",
+            "english": "According to two associations, several families reportedly moved."
+          },
+          {
+            "french": "Si les services avaient fermé, la situation aurait empiré.",
+            "english": "If the services had closed, the situation would have worsened."
+          }
+        ]
+      },
+      {
+        "title": "Present of narration",
+        "explanation": "A récit can shift to the present to render a remembered scene vivid: Elle ouvre la porte, regarde la cour et s’en va. The technique does not change the actual date of the events; temporal markers must keep the chronology intelligible. In an academic synthesis, use it sparingly and avoid sliding between narrative present and verifiable current fact without signaling the change.",
+        "examples": [
+          {
+            "french": "En 1984, la famille arrive à la gare et découvre la ville.",
+            "english": "In 1984, the family arrives at the station and discovers the town."
+          },
+          {
+            "french": "Aujourd’hui, le bâtiment accueille un centre social.",
+            "english": "Today, the building houses a community center."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Selon un communiqué qui n’a pas été vérifié, trois bâtiments ___ (être) évacués.",
+        "answer": "auraient été",
+        "hint": "Conditional past for unconfirmed report."
+      },
+      {
+        "sentence": "Dans le récit historique : « En 1970, il ___ (entrer) dans l’atelier ».",
+        "answer": "entre",
+        "hint": "Narrative present."
+      },
+      {
+        "sentence": "Pour que l’on sache à qui attribuer « il aurait perdu le dossier », la source doit être ___.",
+        "answer": "précisée / nommée / indiquée / identifiée",
+        "hint": "Evidence attribution should be explicit."
+      },
+      {
+        "sentence": "Si elle avait insisté, il ___ (répondre).",
+        "answer": "aurait répondu",
+        "hint": "Counterfactual, not journalistic, conditional."
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 6,
+    "id": "c1-g18",
+    "title": "Polite distance, institutional advice and social meaning",
+    "description": "Advanced C1 grammar in authentic context: meaning, form, stylistic constraints and precise English explanations.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Advice without coercion",
+        "explanation": "Institutional recommendations often use conditional framing: Il serait souhaitable que les équipes soient consultées. The conditional mitigates the main assertion, while the subordinate subjunctive follows the evaluative construction. This can open dialogue, but excessive distancing may obscure who must act. Distinguish a courteous suggestion from a binding requirement in both wording and accountability.",
+        "examples": [
+          {
+            "french": "Il serait souhaitable que chacun puisse répondre.",
+            "english": "It would be desirable for everyone to be able to respond."
+          },
+          {
+            "french": "Nous vous saurions gré de préciser les délais.",
+            "english": "We would be grateful if you specified the deadlines."
+          }
+        ]
+      },
+      {
+        "title": "Register, face and reformulation",
+        "explanation": "A reformulation can preserve disagreement without sharpening the attack: Si je vous comprends bien, vous contestez la procédure plutôt que l’objectif. Avoid attributing motives the speaker did not state. C1 mediation involves tracking pragmatic force: a direct objection should not be softened into agreement, and a polite formula should not hide a factual correction.",
+        "examples": [
+          {
+            "french": "Si je vous comprends bien, vous contestez le calendrier.",
+            "english": "If I understand you correctly, you contest the timetable."
+          },
+          {
+            "french": "Je voudrais nuancer cette formulation sans en nier l’enjeu.",
+            "english": "I would like to qualify that wording without denying its importance."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Il serait souhaitable que la commission ___ (répondre).",
+        "answer": "réponde",
+        "hint": "Subjunctive after desirable evaluation."
+      },
+      {
+        "sentence": "Nous vous ___ (savoir) gré de transmettre le dossier.",
+        "answer": "saurions",
+        "hint": "Conditional present in a formal request."
+      },
+      {
+        "sentence": "Si je vous ___ (comprendre) bien, vous contestez la procédure.",
+        "answer": "comprends",
+        "hint": "Fixed polite reformulation with present."
+      },
+      {
+        "sentence": "Je voudrais ___ cette affirmation sans nier son importance.",
+        "answer": "nuancer",
+        "hint": "Infinitive after voudrais."
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 7,
+    "id": "c1-g19",
+    "title": "Anaphoric reference across complex arguments",
+    "description": "Advanced C1 grammar in authentic context: meaning, form, stylistic constraints and precise English explanations.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Avoiding unclear reference chains",
+        "explanation": "Demonstratives such as celle-ci, celui-là and cette dernière track entities introduced in an argument. With two feminine noun phrases, cette dernière ordinarily points to the second; the antecedent must still be clear in context. Reference choices can distort the logic of a synthesis even when the factual sentences are correct. Repeat the noun when two plausible antecedents would confuse a reader.",
+        "examples": [
+          {
+            "french": "L’étude et l’enquête diffèrent ; cette dernière porte sur les usages.",
+            "english": "The study and the survey differ; the latter concerns usage."
+          },
+          {
+            "french": "Les données sont récentes ; celles-ci restent néanmoins limitées.",
+            "english": "The data are recent; these nevertheless remain limited."
+          }
+        ]
+      },
+      {
+        "title": "Recasting rather than copying source text",
+        "explanation": "A critical synthesis does not simply reproduce quotations. It uses controlled anaphora and precise reporting verbs to show what each source contributes and where their scopes differ. Replace vague pronouns like cela with an explicit noun phrase when the conclusion depends on a specific preceding proposition. Alternating repetition and anaphora is a reader-oriented skill, not a ban on repeating words.",
+        "examples": [
+          {
+            "french": "Cette hypothèse ne suffit pas à expliquer les résultats.",
+            "english": "That hypothesis is not sufficient to explain the results."
+          },
+          {
+            "french": "La seconde étude contredit la première sur ce point précis.",
+            "english": "The second study contradicts the first on this precise point."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Une enquête et une analyse ont paru ; ___ dernière repose sur des entretiens.",
+        "answer": "cette",
+        "hint": "Cette dernière references the second feminine antecedent."
+      },
+      {
+        "sentence": "Deux articles ont paru ; ___ de mars est plus détaillé.",
+        "answer": "celui",
+        "hint": "Masculine singular demonstrative pronoun."
+      },
+      {
+        "sentence": "Les deux conclusions divergent ; ___ ne doivent pas être confondues.",
+        "answer": "elles",
+        "hint": "Plain pronoun with plural antecedent."
+      },
+      {
+        "sentence": "Pour lever une ambiguïté, mieux vaut répéter le ___ concerné.",
+        "answer": "nom",
+        "hint": "Explicit noun is often clearer than a pronoun."
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 7,
+    "id": "c1-g20",
+    "title": "Subjunctive in concession and minimal conditions",
+    "description": "Advanced C1 grammar in authentic context: meaning, form, stylistic constraints and precise English explanations.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Concession beyond mechanical doubt",
+        "explanation": "Quoique and bien que require the subjunctive to frame a conceded state: Quoique cette hypothèse soit plausible, elle reste insuffisamment testée. This mood does not indicate that the conceded state is false. At C1, make the logical relation visible: a real counterargument can be granted without being treated as decisive.",
+        "examples": [
+          {
+            "french": "Quoique le programme soit utile, son coût doit être évalué.",
+            "english": "Although the programme is useful, its cost must be evaluated."
+          },
+          {
+            "french": "Bien que les mesures aient été prises, le problème subsiste.",
+            "english": "Although the measures were taken, the problem remains."
+          }
+        ]
+      },
+      {
+        "title": "Pour peu que and threshold conditions",
+        "explanation": "Pour peu que often takes the subjunctive and presents a relatively small condition as enough to produce an outcome: Pour peu qu’on vérifie les sources, les contradictions apparaissent. It may suggest the speaker considers that condition readily fulfilled. This is not the same as pourvu que, which stresses a sufficient or desired condition without necessarily minimizing its size.",
+        "examples": [
+          {
+            "french": "Pour peu qu’on compare les deux textes, l’écart saute aux yeux.",
+            "english": "If one so much as compares the two texts, the difference is obvious."
+          },
+          {
+            "french": "Pourvu que les documents soient disponibles, l’analyse reste possible.",
+            "english": "Provided the documents are available, analysis remains possible."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "Quoique la réforme ___ (présenter) des atouts, elle reste coûteuse.",
+        "answer": "présente",
+        "hint": "Subjunctive after quoique."
+      },
+      {
+        "sentence": "Pour peu que nous ___ (relire) le dossier, l’erreur apparaît.",
+        "answer": "relisions",
+        "hint": "Subjunctive after pour peu que."
+      },
+      {
+        "sentence": "Bien que les votes ___ (avoir) lieu, la décision reste contestée.",
+        "answer": "aient eu",
+        "hint": "Past subjunctive of avoir lieu."
+      },
+      {
+        "sentence": "Pourvu que les documents ___ (être) accessibles, chacun pourra vérifier.",
+        "answer": "soient",
+        "hint": "Subjunctive after pourvu que."
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 7,
+    "id": "c1-g21",
+    "title": "Rhetorical restriction: encore faut-il que",
+    "description": "Advanced C1 grammar in authentic context: meaning, form, stylistic constraints and precise English explanations.",
+    "icon": "📖",
+    "color": "#0F766E",
+    "sections": [
+      {
+        "title": "Inverted qualifying condition",
+        "explanation": "Encore faut-il que introduces a necessary qualification after an apparently sufficient claim: Le principe est juste ; encore faut-il qu’il soit appliqué. The inversion is lexicalized and the following verb usually takes the subjunctive. It is a useful rhetorical pivot, not a decorative marker to attach to every conclusion. Specify exactly what condition remains unmet.",
+        "examples": [
+          {
+            "french": "La solution paraît simple ; encore faut-il qu’elle soit financée.",
+            "english": "The solution looks simple; it still has to be funded."
+          },
+          {
+            "french": "L’accord est possible, à condition que chacun puisse s’exprimer.",
+            "english": "An agreement is possible, provided everyone can speak."
+          }
+        ]
+      },
+      {
+        "title": "Putting objections to work",
+        "explanation": "An effective rebuttal identifies the strongest objection, grants what is valid in it and explains why a preferred conclusion survives. Prefer explicit scope markers — sur ce point, dans ces conditions, à cette réserve près — to a sequence of generic toutefois. C1 fluency involves proportionate concession and a conclusion whose strength matches the evidence.",
+        "examples": [
+          {
+            "french": "Cette objection est recevable sur le principe.",
+            "english": "This objection is valid in principle."
+          },
+          {
+            "french": "À cette réserve près, nous pouvons approuver le calendrier.",
+            "english": "Subject to that reservation, we can approve the timetable."
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "sentence": "La mesure est ambitieuse ; encore faut-il qu’elle ___ (être) applicable.",
+        "answer": "soit",
+        "hint": "Subjunctive after encore faut-il que."
+      },
+      {
+        "sentence": "Complétez avec l’adjectif qui signifie « digne d’être examinée » : « Sur ce point, votre objection est ___ ».",
+        "answer": "recevable",
+        "hint": "A valid objection."
+      },
+      {
+        "sentence": "Le financement est obtenu, à condition que les dépenses ___ (rester) contrôlées.",
+        "answer": "restent",
+        "hint": "Subjunctive after à condition que, surface same as indicative."
+      },
+      {
+        "sentence": "À cette réserve ___, nous acceptons la proposition.",
+        "answer": "près",
+        "hint": "Fixed concessive phrase."
+      }
+    ]
+  }
 ];

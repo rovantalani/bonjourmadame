@@ -1,456 +1,1890 @@
 import type { VocabularyModule, VocabularyData, VocabularyWord } from '../../../types/vocabulary';
 
 export const modulesC1: (VocabularyModule & { words: VocabularyWord[] })[] = [
-    { level: "C1", unit: 1, id: "c1-ce-que-les-mots-rendent-visible", title: "Reading Vocabulary: Ce que les mots rendent visible", titleFR: "Vocabulaire de lecture : Ce que les mots rendent visible", description: "Terms found in Ce que les mots rendent visible", descriptionFR: "Lexique du texte Ce que les mots rendent visible", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "cosmétique", english: "cosmetic" },
-        { id: 2, french: "une catégorie", english: "a category" },
-        { id: 3, french: "orienter", english: "to frame" },
-        { id: 4, french: "un bénéficiaire", english: "a beneficiary" },
-        { id: 5, french: "hâtif", english: "hasty" },
-        { id: 6, french: "une étiquette", english: "a label" },
-        { id: 7, french: "un rapport de pouvoir", english: "a power relationship" },
-        { id: 8, french: "une formulation", english: "a wording" },
-    ] },
-    { level: "C1", unit: 1, id: "c1-la-fatigue-des-discours-exemplaires", title: "Reading Vocabulary: La fatigue des discours exemplaires", titleFR: "Vocabulaire de lecture : La fatigue des discours exemplaires", description: "Terms found in La fatigue des discours exemplaires", descriptionFR: "Lexique du texte La fatigue des discours exemplaires", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "la sensibilisation", english: "awareness-raising" },
-        { id: 2, french: "impeccablement", english: "perfectly" },
-        { id: 3, french: "louable", english: "commendable" },
-        { id: 4, french: "une ressource", english: "a resource" },
-        { id: 5, french: "une épreuve de vertu", english: "a moral test" },
-        { id: 6, french: "un compromis", english: "a compromise" },
-        { id: 7, french: "la crédibilité", english: "credibility" },
-        { id: 8, french: "assumer", english: "to acknowledge" },
-    ] },
-    { level: "C1", unit: 1, id: "c1-les-graphiques-ont-aussi-un-point-de-vue", title: "Reading Vocabulary: Les graphiques ont aussi un point de vue", titleFR: "Vocabulaire de lecture : Les graphiques ont aussi un point de vue", description: "Terms found in Les graphiques ont aussi un point de vue", descriptionFR: "Lexique du texte Les graphiques ont aussi un point de vue", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "un indicateur", english: "an indicator" },
-        { id: 2, french: "une échelle", english: "a scale" },
-        { id: 3, french: "un axe vertical", english: "a vertical axis" },
-        { id: 4, french: "minimiser", english: "to downplay" },
-        { id: 5, french: "une visualisation", english: "a visualization" },
-        { id: 6, french: "expliciter", english: "to make explicit" },
-        { id: 7, french: "une tendance", english: "a trend" },
-        { id: 8, french: "interroger", english: "to question" },
-    ] },
-    { level: "C1", unit: 1, id: "c1-la-parole-experte-et-ses-frontieres", title: "Reading Vocabulary: La parole experte et ses frontières", titleFR: "Vocabulaire de lecture : La parole experte et ses frontières", description: "Terms found in La parole experte et ses frontières", descriptionFR: "Lexique du texte La parole experte et ses frontières", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "un champ de recherche", english: "a research field" },
-        { id: 2, french: "une autorité", english: "authority" },
-        { id: 3, french: "trompeur", english: "misleading" },
-        { id: 4, french: "une compétence", english: "expertise" },
-        { id: 5, french: "une conviction", english: "a belief" },
-        { id: 6, french: "une rédaction", english: "an editorial staff" },
-        { id: 7, french: "une précaution", english: "a precaution" },
-        { id: 8, french: "une prise de position", english: "a stance" },
-    ] },
-    { level: "C1", unit: 2, id: "c1-les-procedures-et-la-confiance-democratique", title: "Reading Vocabulary: Les procédures et la confiance démocratique", titleFR: "Vocabulaire de lecture : Les procédures et la confiance démocratique", description: "Terms found in Les procédures et la confiance démocratique", descriptionFR: "Lexique du texte Les procédures et la confiance démocratique", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "la légitimité", english: "legitimacy" },
-        { id: 2, french: "une contribution", english: "a contribution" },
-        { id: 3, french: "une formalité", english: "a formality" },
-        { id: 4, french: "cautionner", english: "to endorse" },
-        { id: 5, french: "un arbitrage", english: "a trade-off" },
-        { id: 6, french: "opaque", english: "opaque" },
-        { id: 7, french: "une procédure", english: "a procedure" },
-        { id: 8, french: "un résultat", english: "an outcome" },
-    ] },
-    { level: "C1", unit: 2, id: "c1-qui-parle-au-nom-de-linteret-general", title: "Reading Vocabulary: Qui parle au nom de l’intérêt général ?", titleFR: "Vocabulaire de lecture : Qui parle au nom de l’intérêt général ?", description: "Terms found in Qui parle au nom de l’intérêt général ?", descriptionFR: "Lexique du texte Qui parle au nom de l’intérêt général ?", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "départager", english: "to adjudicate" },
-        { id: 2, french: "une revendication", english: "a demand" },
-        { id: 3, french: "une nuisance", english: "a nuisance" },
-        { id: 4, french: "une concertation", english: "consultation" },
-        { id: 5, french: "le bien commun", english: "the common good" },
-        { id: 6, french: "une compensation", english: "compensation" },
-        { id: 7, french: "provisoire", english: "provisional" },
-        { id: 8, french: "une justification", english: "a justification" },
-    ] },
-    { level: "C1", unit: 2, id: "c1-ladministration-et-le-droit-a-lexplication", title: "Reading Vocabulary: L’administration et le droit à l’explication", titleFR: "Vocabulaire de lecture : L’administration et le droit à l’explication", description: "Terms found in L’administration et le droit à l’explication", descriptionFR: "Lexique du texte L’administration et le droit à l’explication", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "défavorable", english: "unfavorable" },
-        { id: 2, french: "une référence juridique", english: "a legal reference" },
-        { id: 3, french: "irréprochable", english: "flawless" },
-        { id: 4, french: "une voie de recours", english: "an appeal route" },
-        { id: 5, french: "effacer", english: "to erase" },
-        { id: 6, french: "une concession", english: "a concession" },
-        { id: 7, french: "effectif", english: "effective" },
-        { id: 8, french: "un destinataire", english: "a recipient" },
-    ] },
-    { level: "C1", unit: 2, id: "c1-lurgence-modifie-t-elle-les-regles-du-debat", title: "Reading Vocabulary: L’urgence modifie-t-elle les règles du débat ?", titleFR: "Vocabulaire de lecture : L’urgence modifie-t-elle les règles du débat ?", description: "Terms found in L’urgence modifie-t-elle les règles du débat ?", descriptionFR: "Lexique du texte L’urgence modifie-t-elle les règles du débat ?", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "une délibération", english: "deliberation" },
-        { id: 2, french: "aggraver", english: "to worsen" },
-        { id: 3, french: "parlementaire", english: "parliamentary" },
-        { id: 4, french: "exceptionnel", english: "exceptional" },
-        { id: 5, french: "une évaluation indépendante", english: "independent evaluation" },
-        { id: 6, french: "révisable", english: "revisable" },
-        { id: 7, french: "une légitimité", english: "legitimacy" },
-        { id: 8, french: "abandonner", english: "to abandon" },
-    ] },
-    { level: "C1", unit: 3, id: "c1-une-decouverte-ne-nait-jamais-seule", title: "Reading Vocabulary: Une découverte ne naît jamais seule", titleFR: "Vocabulaire de lecture : Une découverte ne naît jamais seule", description: "Terms found in Une découverte ne naît jamais seule", descriptionFR: "Lexique du texte Une découverte ne naît jamais seule", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "une intuition", english: "an insight" },
-        { id: 2, french: "un instrument", english: "an instrument" },
-        { id: 3, french: "une archive", english: "an archive" },
-        { id: 4, french: "mettre au point", english: "to develop" },
-        { id: 5, french: "une contribution", english: "a contribution" },
-        { id: 6, french: "un écosystème", english: "an ecosystem" },
-        { id: 7, french: "une avancée", english: "a breakthrough" },
-        { id: 8, french: "la circulation des critiques", english: "the circulation of criticism" },
-    ] },
-    { level: "C1", unit: 3, id: "c1-peut-on-mesurer-la-creativite", title: "Reading Vocabulary: Peut-on mesurer la créativité ?", titleFR: "Vocabulaire de lecture : Peut-on mesurer la créativité ?", description: "Terms found in Peut-on mesurer la créativité ?", descriptionFR: "Lexique du texte Peut-on mesurer la créativité ?", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "un financement", english: "funding" },
-        { id: 2, french: "un brevet", english: "a patent" },
-        { id: 3, french: "audacieux", english: "bold" },
-        { id: 4, french: "fécond", english: "fruitful" },
-        { id: 5, french: "quantitatif", english: "quantitative" },
-        { id: 6, french: "un critère", english: "a criterion" },
-        { id: 7, french: "un score", english: "a score" },
-        { id: 8, french: "une trace administrative", english: "an administrative record" },
-    ] },
-    { level: "C1", unit: 3, id: "c1-des-donnees-sans-contexte", title: "Reading Vocabulary: Des données sans contexte", titleFR: "Vocabulaire de lecture : Des données sans contexte", description: "Terms found in Des données sans contexte", descriptionFR: "Lexique du texte Des données sans contexte", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "un observatoire", english: "a research observatory" },
-        { id: 2, french: "agréger", english: "to aggregate" },
-        { id: 3, french: "un indicateur", english: "an indicator" },
-        { id: 4, french: "le poids", english: "weight" },
-        { id: 5, french: "un palmarès", english: "a ranking" },
-        { id: 6, french: "pondérer", english: "to weight" },
-        { id: 7, french: "un critère", english: "a criterion" },
-        { id: 8, french: "modeste", english: "modest" },
-    ] },
-    { level: "C1", unit: 3, id: "c1-la-prudence-scientifique-comme-force", title: "Reading Vocabulary: La prudence scientifique comme force", titleFR: "Vocabulaire de lecture : La prudence scientifique comme force", description: "Terms found in La prudence scientifique comme force", descriptionFR: "Lexique du texte La prudence scientifique comme force", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "une réserve", english: "a reservation" },
-        { id: 2, french: "un aveu", english: "an admission" },
-        { id: 3, french: "une démarche", english: "a method" },
-        { id: 4, french: "résister à", english: "to withstand" },
-        { id: 5, french: "indépendant", english: "independent" },
-        { id: 6, french: "une hypothèse", english: "a hypothesis" },
-        { id: 7, french: "une observation", english: "an observation" },
-        { id: 8, french: "révisable", english: "revisable" },
-    ] },
-    { level: "C1", unit: 4, id: "c1-le-musee-et-ses-absences", title: "Reading Vocabulary: Le musée et ses absences", titleFR: "Vocabulaire de lecture : Le musée et ses absences", description: "Terms found in Le musée et ses absences", descriptionFR: "Lexique du texte Le musée et ses absences", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "écarter", english: "to exclude" },
-        { id: 2, french: "une commissaire", english: "a curator" },
-        { id: 3, french: "un artisan", english: "a craftsperson" },
-        { id: 4, french: "une réorientation", english: "a shift" },
-        { id: 5, french: "détourner", english: "to divert" },
-        { id: 6, french: "esthétique", english: "aesthetic" },
-        { id: 7, french: "anonyme", english: "anonymous" },
-        { id: 8, french: "un patrimoine", english: "heritage" },
-    ] },
-    { level: "C1", unit: 4, id: "c1-la-traduction-comme-interpretation", title: "Reading Vocabulary: La traduction comme interprétation", titleFR: "Vocabulaire de lecture : La traduction comme interprétation", description: "Terms found in La traduction comme interprétation", descriptionFR: "Lexique du texte La traduction comme interprétation", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "un sous-entendu", english: "an implication" },
-        { id: 2, french: "une connivence", english: "a sense of intimacy" },
-        { id: 3, french: "littéralement", english: "literally" },
-        { id: 4, french: "le langage soutenu", english: "formal language" },
-        { id: 5, french: "l’argot", english: "slang" },
-        { id: 6, french: "une correspondance", english: "an equivalence" },
-        { id: 7, french: "une fidélité", english: "faithfulness" },
-        { id: 8, french: "un effet", english: "an effect" },
-    ] },
-    { level: "C1", unit: 4, id: "c1-le-patrimoine-vivant-nest-pas-immobile", title: "Reading Vocabulary: Le patrimoine vivant n’est pas immobile", titleFR: "Vocabulaire de lecture : Le patrimoine vivant n’est pas immobile", description: "Terms found in Le patrimoine vivant n’est pas immobile", descriptionFR: "Lexique du texte Le patrimoine vivant n’est pas immobile", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "un inventaire", english: "a register" },
-        { id: 2, french: "figé", english: "frozen" },
-        { id: 3, french: "authentique", english: "authentic" },
-        { id: 4, french: "la transmission", english: "transmission" },
-        { id: 5, french: "un geste", english: "a practice" },
-        { id: 6, french: "un savoir-faire", english: "a craft skill" },
-        { id: 7, french: "la conservation", english: "preservation" },
-        { id: 8, french: "la vitalité", english: "vitality" },
-    ] },
-    { level: "C1", unit: 4, id: "c1-critiquer-une-uvre-sans-la-reduire", title: "Reading Vocabulary: Critiquer une œuvre sans la réduire", titleFR: "Vocabulaire de lecture : Critiquer une œuvre sans la réduire", description: "Terms found in Critiquer une œuvre sans la réduire", descriptionFR: "Lexique du texte Critiquer une œuvre sans la réduire", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "une intrigue", english: "a plot" },
-        { id: 2, french: "une vision du monde", english: "a worldview" },
-        { id: 3, french: "exclusivement", english: "exclusively" },
-        { id: 4, french: "un compte rendu", english: "a review" },
-        { id: 5, french: "une attente", english: "an expectation" },
-        { id: 6, french: "nuancé", english: "nuanced" },
-        { id: 7, french: "une appréciation", english: "an assessment" },
-        { id: 8, french: "un critère", english: "a criterion" },
-    ] },
-    { level: "C1", unit: 5, id: "c1-croitre-autrement", title: "Reading Vocabulary: Croître autrement ?", titleFR: "Vocabulaire de lecture : Croître autrement ?", description: "Terms found in Croître autrement ?", descriptionFR: "Lexique du texte Croître autrement ?", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "une croissance", english: "growth" },
-        { id: 2, french: "une dégradation", english: "deterioration" },
-        { id: 3, french: "une biodiversité", english: "biodiversity" },
-        { id: 4, french: "un tableau de bord", english: "a dashboard" },
-        { id: 5, french: "un contradicteur", english: "an opponent" },
-        { id: 6, french: "lisible", english: "understandable" },
-        { id: 7, french: "une richesse", english: "wealth" },
-        { id: 8, french: "accorder de la valeur", english: "to assign value" },
-    ] },
-    { level: "C1", unit: 5, id: "c1-la-transition-et-ses-perdants-possibles", title: "Reading Vocabulary: La transition et ses perdants possibles", titleFR: "Vocabulaire de lecture : La transition et ses perdants possibles", description: "Terms found in La transition et ses perdants possibles", descriptionFR: "Lexique du texte La transition et ses perdants possibles", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "un secteur", english: "an industry sector" },
-        { id: 2, french: "se reconvertir", english: "to retrain" },
-        { id: 3, french: "contraignant", english: "restrictive" },
-        { id: 4, french: "une mise en œuvre", english: "implementation" },
-        { id: 5, french: "un territoire", english: "a region" },
-        { id: 6, french: "discréditer", english: "to discredit" },
-        { id: 7, french: "accentuer", english: "to exacerbate" },
-        { id: 8, french: "une transition juste", english: "a just transition" },
-    ] },
-    { level: "C1", unit: 5, id: "c1-la-valeur-cachee-du-temps", title: "Reading Vocabulary: La valeur cachée du temps", titleFR: "Vocabulaire de lecture : La valeur cachée du temps", description: "Terms found in La valeur cachée du temps", descriptionFR: "Lexique du texte La valeur cachée du temps", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "une démarche", english: "a procedure" },
-        { id: 2, french: "monétaire", english: "monetary" },
-        { id: 3, french: "une contrainte", english: "a constraint" },
-        { id: 4, french: "un dispositif", english: "a scheme" },
-        { id: 5, french: "un usager", english: "a service user" },
-        { id: 6, french: "une efficacité", english: "efficiency" },
-        { id: 7, french: "une transaction", english: "a transaction" },
-        { id: 8, french: "destiné à", english: "intended for" },
-    ] },
-    { level: "C1", unit: 5, id: "c1-la-sobriete-entre-choix-et-contrainte", title: "Reading Vocabulary: La sobriété, entre choix et contrainte", titleFR: "Vocabulaire de lecture : La sobriété, entre choix et contrainte", description: "Terms found in La sobriété, entre choix et contrainte", descriptionFR: "Lexique du texte La sobriété, entre choix et contrainte", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "la sobriété", english: "moderation" },
-        { id: 2, french: "superflu", english: "unnecessary" },
-        { id: 3, french: "une marge de manœuvre", english: "room for maneuver" },
-        { id: 4, french: "un ménage", english: "a household" },
-        { id: 5, french: "une privation", english: "deprivation" },
-        { id: 6, french: "une infrastructure", english: "infrastructure" },
-        { id: 7, french: "renoncer à", english: "to forgo" },
-        { id: 8, french: "une nécessité", english: "necessity" },
-    ] },
-    { level: "C1", unit: 6, id: "c1-les-identites-a-lepreuve-des-categories", title: "Reading Vocabulary: Les identités à l’épreuve des catégories", titleFR: "Vocabulaire de lecture : Les identités à l’épreuve des catégories", description: "Terms found in Les identités à l’épreuve des catégories", descriptionFR: "Lexique du texte Les identités à l’épreuve des catégories", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "une catégorie", english: "a category" },
-        { id: 2, french: "une trajectoire", english: "a trajectory" },
-        { id: 3, french: "mouvant", english: "shifting" },
-        { id: 4, french: "une propriété", english: "a property" },
-        { id: 5, french: "une mobilité", english: "mobility" },
-        { id: 6, french: "une classification", english: "a classification" },
-        { id: 7, french: "une mesure", english: "a measurement" },
-        { id: 8, french: "une appartenance", english: "a sense of belonging" },
-    ] },
-    { level: "C1", unit: 6, id: "c1-circuler-ne-signifie-pas-appartenir", title: "Reading Vocabulary: Circuler ne signifie pas appartenir", titleFR: "Vocabulaire de lecture : Circuler ne signifie pas appartenir", description: "Terms found in Circuler ne signifie pas appartenir", descriptionFR: "Lexique du texte Circuler ne signifie pas appartenir", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "une circulation", english: "movement" },
-        { id: 2, french: "une ouverture", english: "openness" },
-        { id: 3, french: "une précarité", english: "precariousness" },
-        { id: 4, french: "un réseau de soutien", english: "a support network" },
-        { id: 5, french: "une insertion", english: "integration" },
-        { id: 6, french: "émancipateur", english: "emancipatory" },
-        { id: 7, french: "une capacité", english: "a capability" },
-        { id: 8, french: "disproportionné", english: "disproportionate" },
-    ] },
-    { level: "C1", unit: 6, id: "c1-une-langue-plusieurs-publics", title: "Reading Vocabulary: Une langue, plusieurs publics", titleFR: "Vocabulaire de lecture : Une langue, plusieurs publics", description: "Terms found in Une langue, plusieurs publics", descriptionFR: "Lexique du texte Une langue, plusieurs publics", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "un implicite", english: "an implication" },
-        { id: 2, french: "abrupt", english: "abrupt" },
-        { id: 3, french: "une ambiguïté", english: "an ambiguity" },
-        { id: 4, french: "un malentendu", english: "a misunderstanding" },
-        { id: 5, french: "une hiérarchie", english: "a hierarchy" },
-        { id: 6, french: "un ajustement", english: "an adjustment" },
-        { id: 7, french: "mutuel", english: "mutual" },
-        { id: 8, french: "légitime", english: "legitimate" },
-    ] },
-    { level: "C1", unit: 6, id: "c1-le-savoir-circule-t-il-librement", title: "Reading Vocabulary: Le savoir circule-t-il librement ?", titleFR: "Vocabulaire de lecture : Le savoir circule-t-il librement ?", description: "Terms found in Le savoir circule-t-il librement ?", descriptionFR: "Lexique du texte Le savoir circule-t-il librement ?", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "un frais de publication", english: "a publication fee" },
-        { id: 2, french: "une domination", english: "dominance" },
-        { id: 3, french: "une revue", english: "a journal" },
-        { id: 4, french: "une infrastructure", english: "infrastructure" },
-        { id: 5, french: "un standard", english: "a standard" },
-        { id: 6, french: "implicite", english: "implicit" },
-        { id: 7, french: "marginalisé", english: "marginalized" },
-        { id: 8, french: "une diffusion", english: "dissemination" },
-    ] },
-    { level: "C1", unit: 7, id: "c1-synthetiser-sans-effacer-les-desaccords", title: "Reading Vocabulary: Synthétiser sans effacer les désaccords", titleFR: "Vocabulaire de lecture : Synthétiser sans effacer les désaccords", description: "Terms found in Synthétiser sans effacer les désaccords", descriptionFR: "Lexique du texte Synthétiser sans effacer les désaccords", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "un accord de façade", english: "a superficial agreement" },
-        { id: 2, french: "un constat", english: "a finding" },
-        { id: 3, french: "un degré de solidité", english: "strength of evidence" },
-        { id: 4, french: "raisonné", english: "reasoned" },
-        { id: 5, french: "converger", english: "to converge" },
-        { id: 6, french: "une synthèse", english: "a synthesis" },
-        { id: 7, french: "une contradiction", english: "a contradiction" },
-        { id: 8, french: "un rapport", english: "a report" },
-    ] },
-    { level: "C1", unit: 7, id: "c1-convaincre-sans-simplifier-abusivement", title: "Reading Vocabulary: Convaincre sans simplifier abusivement", titleFR: "Vocabulaire de lecture : Convaincre sans simplifier abusivement", description: "Terms found in Convaincre sans simplifier abusivement", descriptionFR: "Lexique du texte Convaincre sans simplifier abusivement", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "une tribune", english: "an opinion piece" },
-        { id: 2, french: "une thèse", english: "a thesis" },
-        { id: 3, french: "frappant", english: "striking" },
-        { id: 4, french: "fragiliser", english: "to weaken" },
-        { id: 5, french: "une objection", english: "an objection" },
-        { id: 6, french: "une supposition", english: "an assumption" },
-        { id: 7, french: "une nuance", english: "a nuance" },
-        { id: 8, french: "résistant à", english: "robust against" },
-    ] },
-    { level: "C1", unit: 7, id: "c1-lart-de-reformuler-un-conflit", title: "Reading Vocabulary: L’art de reformuler un conflit", titleFR: "Vocabulaire de lecture : L’art de reformuler un conflit", description: "Terms found in L’art de reformuler un conflit", descriptionFR: "Lexique du texte L’art de reformuler un conflit", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "une répétition musicale", english: "a rehearsal" },
-        { id: 2, french: "se durcir", english: "to intensify" },
-        { id: 3, french: "une médiatrice", english: "a mediator" },
-        { id: 4, french: "provisoirement", english: "temporarily" },
-        { id: 5, french: "une isolation sonore", english: "soundproofing" },
-        { id: 6, french: "un obstacle", english: "an obstacle" },
-        { id: 7, french: "un intérêt divergent", english: "a conflicting interest" },
-        { id: 8, french: "négocier", english: "to negotiate" },
-    ] },
-    { level: "C1", unit: 7, id: "c1-de-largument-a-la-decision", title: "Reading Vocabulary: De l’argument à la décision", titleFR: "Vocabulaire de lecture : De l’argument à la décision", description: "Terms found in De l’argument à la décision", descriptionFR: "Lexique du texte De l’argument à la décision", icon: "📚", color: "#2563EB", wordCount: 8, words: [
-        { id: 1, french: "défendable", english: "defensible" },
-        { id: 2, french: "une pratique rare", english: "a rare practice" },
-        { id: 3, french: "un dossier", english: "an application" },
-        { id: 4, french: "un arbitrage", english: "a trade-off" },
-        { id: 5, french: "sacrifier", english: "to sacrifice" },
-        { id: 6, french: "une incertitude", english: "an uncertainty" },
-        { id: 7, french: "explicite", english: "explicit" },
-        { id: 8, french: "une procédure", english: "a procedure" },
-    ] },
-    { level: "C1", unit: 1, id: "c1-analyse-du-discours", title: "Analyse du discours", titleFR: "Analyse du discours", description: "Key thematic vocabulary: Analyse du discours", descriptionFR: "Lexique thématique : Analyse du discours", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "cosmétique", english: "cosmetic" },
-        { id: 2, french: "une catégorie", english: "a category" },
-        { id: 3, french: "orienter", english: "to frame" },
-        { id: 4, french: "un bénéficiaire", english: "a beneficiary" },
-        { id: 5, french: "hâtif", english: "hasty" },
-        { id: 6, french: "une étiquette", english: "a label" },
-        { id: 7, french: "un rapport de pouvoir", english: "a power relationship" },
-        { id: 8, french: "une formulation", english: "a wording" },
-        { id: 9, french: "la sensibilisation", english: "awareness-raising" },
-        { id: 10, french: "impeccablement", english: "perfectly" },
-    ] },
-    { level: "C1", unit: 1, id: "c1-representations-et-medias", title: "Représentations et médias", titleFR: "Représentations et médias", description: "Key thematic vocabulary: Représentations et médias", descriptionFR: "Lexique thématique : Représentations et médias", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "louable", english: "commendable" },
-        { id: 2, french: "une ressource", english: "a resource" },
-        { id: 3, french: "une épreuve de vertu", english: "a moral test" },
-        { id: 4, french: "un compromis", english: "a compromise" },
-        { id: 5, french: "la crédibilité", english: "credibility" },
-        { id: 6, french: "assumer", english: "to acknowledge" },
-        { id: 7, french: "un indicateur", english: "an indicator" },
-        { id: 8, french: "une échelle", english: "a scale" },
-        { id: 9, french: "un axe vertical", english: "a vertical axis" },
-        { id: 10, french: "minimiser", english: "to downplay" },
-    ] },
-    { level: "C1", unit: 2, id: "c1-democratie-et-institutions", title: "Démocratie et institutions", titleFR: "Démocratie et institutions", description: "Key thematic vocabulary: Démocratie et institutions", descriptionFR: "Lexique thématique : Démocratie et institutions", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "la légitimité", english: "legitimacy" },
-        { id: 2, french: "une contribution", english: "a contribution" },
-        { id: 3, french: "une formalité", english: "a formality" },
-        { id: 4, french: "cautionner", english: "to endorse" },
-        { id: 5, french: "un arbitrage", english: "a trade-off" },
-        { id: 6, french: "opaque", english: "opaque" },
-        { id: 7, french: "une procédure", english: "a procedure" },
-        { id: 8, french: "un résultat", english: "an outcome" },
-        { id: 9, french: "départager", english: "to adjudicate" },
-        { id: 10, french: "une revendication", english: "a demand" },
-    ] },
-    { level: "C1", unit: 2, id: "c1-deliberation-et-droits", title: "Délibération et droits", titleFR: "Délibération et droits", description: "Key thematic vocabulary: Délibération et droits", descriptionFR: "Lexique thématique : Délibération et droits", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "une nuisance", english: "a nuisance" },
-        { id: 2, french: "une concertation", english: "consultation" },
-        { id: 3, french: "le bien commun", english: "the common good" },
-        { id: 4, french: "une compensation", english: "compensation" },
-        { id: 5, french: "provisoire", english: "provisional" },
-        { id: 6, french: "une justification", english: "a justification" },
-        { id: 7, french: "défavorable", english: "unfavorable" },
-        { id: 8, french: "une référence juridique", english: "a legal reference" },
-        { id: 9, french: "irréprochable", english: "flawless" },
-        { id: 10, french: "une voie de recours", english: "an appeal route" },
-    ] },
-    { level: "C1", unit: 3, id: "c1-methodologie-scientifique", title: "Méthodologie scientifique", titleFR: "Méthodologie scientifique", description: "Key thematic vocabulary: Méthodologie scientifique", descriptionFR: "Lexique thématique : Méthodologie scientifique", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "une intuition", english: "an insight" },
-        { id: 2, french: "un instrument", english: "an instrument" },
-        { id: 3, french: "une archive", english: "an archive" },
-        { id: 4, french: "mettre au point", english: "to develop" },
-        { id: 5, french: "une contribution", english: "a contribution" },
-        { id: 6, french: "un écosystème", english: "an ecosystem" },
-        { id: 7, french: "une avancée", english: "a breakthrough" },
-        { id: 8, french: "la circulation des critiques", english: "the circulation of criticism" },
-        { id: 9, french: "un financement", english: "funding" },
-        { id: 10, french: "un brevet", english: "a patent" },
-    ] },
-    { level: "C1", unit: 3, id: "c1-innovation-et-resultats", title: "Innovation et résultats", titleFR: "Innovation et résultats", description: "Key thematic vocabulary: Innovation et résultats", descriptionFR: "Lexique thématique : Innovation et résultats", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "audacieux", english: "bold" },
-        { id: 2, french: "fécond", english: "fruitful" },
-        { id: 3, french: "quantitatif", english: "quantitative" },
-        { id: 4, french: "un critère", english: "a criterion" },
-        { id: 5, french: "un score", english: "a score" },
-        { id: 6, french: "une trace administrative", english: "an administrative record" },
-        { id: 7, french: "un observatoire", english: "a research observatory" },
-        { id: 8, french: "agréger", english: "to aggregate" },
-        { id: 9, french: "un indicateur", english: "an indicator" },
-        { id: 10, french: "le poids", english: "weight" },
-    ] },
-    { level: "C1", unit: 4, id: "c1-patrimoine-et-creation", title: "Patrimoine et création", titleFR: "Patrimoine et création", description: "Key thematic vocabulary: Patrimoine et création", descriptionFR: "Lexique thématique : Patrimoine et création", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "écarter", english: "to exclude" },
-        { id: 2, french: "une commissaire", english: "a curator" },
-        { id: 3, french: "un artisan", english: "a craftsperson" },
-        { id: 4, french: "une réorientation", english: "a shift" },
-        { id: 5, french: "détourner", english: "to divert" },
-        { id: 6, french: "esthétique", english: "aesthetic" },
-        { id: 7, french: "anonyme", english: "anonymous" },
-        { id: 8, french: "un patrimoine", english: "heritage" },
-        { id: 9, french: "un sous-entendu", english: "an implication" },
-        { id: 10, french: "une connivence", english: "a sense of intimacy" },
-    ] },
-    { level: "C1", unit: 4, id: "c1-critique-esthetique", title: "Critique esthétique", titleFR: "Critique esthétique", description: "Key thematic vocabulary: Critique esthétique", descriptionFR: "Lexique thématique : Critique esthétique", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "littéralement", english: "literally" },
-        { id: 2, french: "le langage soutenu", english: "formal language" },
-        { id: 3, french: "l’argot", english: "slang" },
-        { id: 4, french: "une correspondance", english: "an equivalence" },
-        { id: 5, french: "une fidélité", english: "faithfulness" },
-        { id: 6, french: "un effet", english: "an effect" },
-        { id: 7, french: "un inventaire", english: "a register" },
-        { id: 8, french: "figé", english: "frozen" },
-        { id: 9, french: "authentique", english: "authentic" },
-        { id: 10, french: "la transmission", english: "transmission" },
-    ] },
-    { level: "C1", unit: 5, id: "c1-transitions-economiques", title: "Transitions économiques", titleFR: "Transitions économiques", description: "Key thematic vocabulary: Transitions économiques", descriptionFR: "Lexique thématique : Transitions économiques", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "une croissance", english: "growth" },
-        { id: 2, french: "une dégradation", english: "deterioration" },
-        { id: 3, french: "une biodiversité", english: "biodiversity" },
-        { id: 4, french: "un tableau de bord", english: "a dashboard" },
-        { id: 5, french: "un contradicteur", english: "an opponent" },
-        { id: 6, french: "lisible", english: "understandable" },
-        { id: 7, french: "une richesse", english: "wealth" },
-        { id: 8, french: "accorder de la valeur", english: "to assign value" },
-        { id: 9, french: "un secteur", english: "an industry sector" },
-        { id: 10, french: "se reconvertir", english: "to retrain" },
-    ] },
-    { level: "C1", unit: 5, id: "c1-justice-et-sobriete", title: "Justice et sobriété", titleFR: "Justice et sobriété", description: "Key thematic vocabulary: Justice et sobriété", descriptionFR: "Lexique thématique : Justice et sobriété", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "contraignant", english: "restrictive" },
-        { id: 2, french: "une mise en œuvre", english: "implementation" },
-        { id: 3, french: "un territoire", english: "a region" },
-        { id: 4, french: "discréditer", english: "to discredit" },
-        { id: 5, french: "accentuer", english: "to exacerbate" },
-        { id: 6, french: "une transition juste", english: "a just transition" },
-        { id: 7, french: "une démarche", english: "a procedure" },
-        { id: 8, french: "monétaire", english: "monetary" },
-        { id: 9, french: "une contrainte", english: "a constraint" },
-        { id: 10, french: "un dispositif", english: "a scheme" },
-    ] },
-    { level: "C1", unit: 6, id: "c1-identites-et-langues", title: "Identités et langues", titleFR: "Identités et langues", description: "Key thematic vocabulary: Identités et langues", descriptionFR: "Lexique thématique : Identités et langues", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "une catégorie", english: "a category" },
-        { id: 2, french: "une trajectoire", english: "a trajectory" },
-        { id: 3, french: "mouvant", english: "shifting" },
-        { id: 4, french: "une propriété", english: "a property" },
-        { id: 5, french: "une mobilité", english: "mobility" },
-        { id: 6, french: "une classification", english: "a classification" },
-        { id: 7, french: "une mesure", english: "a measurement" },
-        { id: 8, french: "une appartenance", english: "a sense of belonging" },
-        { id: 9, french: "une circulation", english: "movement" },
-        { id: 10, french: "une ouverture", english: "openness" },
-    ] },
-    { level: "C1", unit: 6, id: "c1-mobilite-des-savoirs", title: "Mobilité des savoirs", titleFR: "Mobilité des savoirs", description: "Key thematic vocabulary: Mobilité des savoirs", descriptionFR: "Lexique thématique : Mobilité des savoirs", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "une précarité", english: "precariousness" },
-        { id: 2, french: "un réseau de soutien", english: "a support network" },
-        { id: 3, french: "une insertion", english: "integration" },
-        { id: 4, french: "émancipateur", english: "emancipatory" },
-        { id: 5, french: "une capacité", english: "a capability" },
-        { id: 6, french: "disproportionné", english: "disproportionate" },
-        { id: 7, french: "un implicite", english: "an implication" },
-        { id: 8, french: "abrupt", english: "abrupt" },
-        { id: 9, french: "une ambiguïté", english: "an ambiguity" },
-        { id: 10, french: "un malentendu", english: "a misunderstanding" },
-    ] },
-    { level: "C1", unit: 7, id: "c1-synthese-des-sources", title: "Synthèse des sources", titleFR: "Synthèse des sources", description: "Key thematic vocabulary: Synthèse des sources", descriptionFR: "Lexique thématique : Synthèse des sources", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "un accord de façade", english: "a superficial agreement" },
-        { id: 2, french: "un constat", english: "a finding" },
-        { id: 3, french: "un degré de solidité", english: "strength of evidence" },
-        { id: 4, french: "raisonné", english: "reasoned" },
-        { id: 5, french: "converger", english: "to converge" },
-        { id: 6, french: "une synthèse", english: "a synthesis" },
-        { id: 7, french: "une contradiction", english: "a contradiction" },
-        { id: 8, french: "un rapport", english: "a report" },
-        { id: 9, french: "une tribune", english: "an opinion piece" },
-        { id: 10, french: "une thèse", english: "a thesis" },
-    ] },
-    { level: "C1", unit: 7, id: "c1-objections-et-mediation", title: "Objections et médiation", titleFR: "Objections et médiation", description: "Key thematic vocabulary: Objections et médiation", descriptionFR: "Lexique thématique : Objections et médiation", icon: "📘", color: "#0891B2", wordCount: 10, words: [
-        { id: 1, french: "frappant", english: "striking" },
-        { id: 2, french: "fragiliser", english: "to weaken" },
-        { id: 3, french: "une objection", english: "an objection" },
-        { id: 4, french: "une supposition", english: "an assumption" },
-        { id: 5, french: "une nuance", english: "a nuance" },
-        { id: 6, french: "résistant à", english: "robust against" },
-        { id: 7, french: "une répétition musicale", english: "a rehearsal" },
-        { id: 8, french: "se durcir", english: "to intensify" },
-        { id: 9, french: "une médiatrice", english: "a mediator" },
-        { id: 10, french: "provisoirement", english: "temporarily" },
-    ] },
+  {
+    "level": "C1",
+    "unit": 1,
+    "id": "c1-general-u1-1",
+    "title": "Epistemic caution",
+    "titleFR": "Vocabulaire thématique : Epistemic caution",
+    "description": "Advanced lexical targets for precise interpretation and communication.",
+    "descriptionFR": "Lexique pour communiquer avec précision au niveau C1.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une réserve de méthode",
+        "english": "a methodological reservation"
+      },
+      {
+        "id": 2,
+        "french": "une attribution incertaine",
+        "english": "uncertain attribution"
+      },
+      {
+        "id": 3,
+        "french": "un soupçon non confirmé",
+        "english": "an unconfirmed suspicion"
+      },
+      {
+        "id": 4,
+        "french": "une trace vérifiable",
+        "english": "a verifiable trace"
+      },
+      {
+        "id": 5,
+        "french": "une prudence interprétative",
+        "english": "interpretative caution"
+      },
+      {
+        "id": 6,
+        "french": "un récit à charge",
+        "english": "a one-sided accusatory account"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 1,
+    "id": "c1-r01",
+    "title": "Reading vocabulary: La chronologie d’une correction",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: La chronologie d’une correction",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "une version provisoire",
+        "english": "a provisional version"
+      },
+      {
+        "id": 2,
+        "french": "un angle mort",
+        "english": "a blind spot"
+      },
+      {
+        "id": 3,
+        "french": "une enquête contradictoire",
+        "english": "an investigation allowing opposing evidence"
+      },
+      {
+        "id": 4,
+        "french": "une traçabilité éditoriale",
+        "english": "editorial traceability"
+      },
+      {
+        "id": 5,
+        "french": "une rectification publique",
+        "english": "a public correction"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 1,
+    "id": "c1-general-u1-2",
+    "title": "Evidence and public argument",
+    "titleFR": "Vocabulaire thématique : Evidence and public argument",
+    "description": "Advanced lexical targets for precise interpretation and communication.",
+    "descriptionFR": "Lexique pour communiquer avec précision au niveau C1.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une prémisse discutable",
+        "english": "a debatable premise"
+      },
+      {
+        "id": 2,
+        "french": "un argument par analogie",
+        "english": "an argument by analogy"
+      },
+      {
+        "id": 3,
+        "french": "un raisonnement contrefactuel",
+        "english": "a counterfactual line of reasoning"
+      },
+      {
+        "id": 4,
+        "french": "une omission significative",
+        "english": "a significant omission"
+      },
+      {
+        "id": 5,
+        "french": "une justification a posteriori",
+        "english": "an ex-post justification"
+      },
+      {
+        "id": 6,
+        "french": "un effet de cadrage",
+        "english": "a framing effect"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 1,
+    "id": "c1-r02",
+    "title": "Reading vocabulary: Les chiffres qui résistent à la lecture",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Les chiffres qui résistent à la lecture",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "le protocole d’échantillonnage",
+        "english": "a sampling protocol"
+      },
+      {
+        "id": 2,
+        "french": "une variable confondante",
+        "english": "a confounding variable"
+      },
+      {
+        "id": 3,
+        "french": "une comparabilité limitée",
+        "english": "limited comparability"
+      },
+      {
+        "id": 4,
+        "french": "le périmètre d’observation",
+        "english": "a scope of observation"
+      },
+      {
+        "id": 5,
+        "french": "le résultat contre-intuitif",
+        "english": "a counterintuitive result"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 1,
+    "id": "c1-general-u1-3",
+    "title": "Complex media discourse",
+    "titleFR": "Vocabulaire thématique : Complex media discourse",
+    "description": "Advanced lexical targets for precise interpretation and communication.",
+    "descriptionFR": "Lexique pour communiquer avec précision au niveau C1.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une lecture à rebours",
+        "english": "a retrospective reading"
+      },
+      {
+        "id": 2,
+        "french": "une reprise sans vérification",
+        "english": "unverified reproduction"
+      },
+      {
+        "id": 3,
+        "french": "un désaccord de fond",
+        "english": "a substantive disagreement"
+      },
+      {
+        "id": 4,
+        "french": "une information sous réserve",
+        "english": "information subject to qualification"
+      },
+      {
+        "id": 5,
+        "french": "un argument de bonne foi",
+        "english": "a good-faith argument"
+      },
+      {
+        "id": 6,
+        "french": "une hiérarchie des preuves",
+        "english": "a hierarchy of evidence"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 1,
+    "id": "c1-r03",
+    "title": "Reading vocabulary: Quand la voix change de sens",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Quand la voix change de sens",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "l’exactitude des citations",
+        "english": "accuracy of quotations"
+      },
+      {
+        "id": 2,
+        "french": "le montage elliptique",
+        "english": "elliptical editing"
+      },
+      {
+        "id": 3,
+        "french": "la mise en récit",
+        "english": "narrative framing"
+      },
+      {
+        "id": 4,
+        "french": "un témoignage décontextualisé",
+        "english": "testimony stripped of context"
+      },
+      {
+        "id": 5,
+        "french": "une controverse durable",
+        "english": "a lasting controversy"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 1,
+    "id": "c1-r04",
+    "title": "Reading vocabulary: Qui porte la responsabilité d’une plateforme ?",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Qui porte la responsabilité d’une plateforme ?",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "la contestation de bonne foi",
+        "english": "a challenge made in good faith"
+      },
+      {
+        "id": 2,
+        "french": "l’accusation inventée",
+        "english": "a fabricated accusation"
+      },
+      {
+        "id": 3,
+        "french": "une politique opaque",
+        "english": "an opaque policy"
+      },
+      {
+        "id": 4,
+        "french": "des voies de recours accessibles",
+        "english": "a route for appeal"
+      },
+      {
+        "id": 5,
+        "french": "une solution miraculeuse",
+        "english": "a supposed miracle solution"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 2,
+    "id": "c1-general-u2-1",
+    "title": "Organisational accountability",
+    "titleFR": "Vocabulaire thématique : Organisational accountability",
+    "description": "Advanced lexical targets for precise interpretation and communication.",
+    "descriptionFR": "Lexique pour communiquer avec précision au niveau C1.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une chaîne de validation",
+        "english": "an approval chain"
+      },
+      {
+        "id": 2,
+        "french": "une délégation de signature",
+        "english": "delegated signing authority"
+      },
+      {
+        "id": 3,
+        "french": "un périmètre de responsabilité",
+        "english": "a scope of responsibility"
+      },
+      {
+        "id": 4,
+        "french": "une reddition de comptes",
+        "english": "accountability or reporting back"
+      },
+      {
+        "id": 5,
+        "french": "une obligation de consultation",
+        "english": "a duty to consult"
+      },
+      {
+        "id": 6,
+        "french": "un mandat tacite",
+        "english": "an implicit mandate"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 2,
+    "id": "c1-r05",
+    "title": "Reading vocabulary: Ce que cache un compte rendu",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Ce que cache un compte rendu",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "la dématérialisation des procédures",
+        "english": "the digitization of procedures"
+      },
+      {
+        "id": 2,
+        "french": "l’harmonisation des critères",
+        "english": "the harmonization of criteria"
+      },
+      {
+        "id": 3,
+        "french": "la rationalisation des dépenses",
+        "english": "the rationalization of spending"
+      },
+      {
+        "id": 4,
+        "french": "l’alourdissement des démarches",
+        "english": "the increased burden of procedures"
+      },
+      {
+        "id": 5,
+        "french": "la même grille pour chaque candidature",
+        "english": "the same assessment grid for each application"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 2,
+    "id": "c1-general-u2-2",
+    "title": "Negotiation and worker representation",
+    "titleFR": "Vocabulaire thématique : Negotiation and worker representation",
+    "description": "Advanced lexical targets for precise interpretation and communication.",
+    "descriptionFR": "Lexique pour communiquer avec précision au niveau C1.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une marge de négociation",
+        "english": "room for negotiation"
+      },
+      {
+        "id": 2,
+        "french": "une réserve expresse",
+        "english": "an explicit reservation"
+      },
+      {
+        "id": 3,
+        "french": "un calendrier opposable",
+        "english": "an enforceable timetable"
+      },
+      {
+        "id": 4,
+        "french": "une demande motivée",
+        "english": "a reasoned request"
+      },
+      {
+        "id": 5,
+        "french": "une clause de réciprocité",
+        "english": "a reciprocity clause"
+      },
+      {
+        "id": 6,
+        "french": "un mandat négocié",
+        "english": "a negotiated mandate"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 2,
+    "id": "c1-r06",
+    "title": "Reading vocabulary: Un accord qui laisse des questions",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Un accord qui laisse des questions",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "une période d’expérimentation",
+        "english": "a trial period"
+      },
+      {
+        "id": 2,
+        "french": "un réexamen du calendrier",
+        "english": "a reassessment of the schedule"
+      },
+      {
+        "id": 3,
+        "french": "une clause de révision",
+        "english": "a review clause"
+      },
+      {
+        "id": 4,
+        "french": "un accord de principe",
+        "english": "agreement in principle"
+      },
+      {
+        "id": 5,
+        "french": "un compromis vérifiable",
+        "english": "a verifiable compromise"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 2,
+    "id": "c1-general-u2-3",
+    "title": "Governance and policy register",
+    "titleFR": "Vocabulaire thématique : Governance and policy register",
+    "description": "Advanced lexical targets for precise interpretation and communication.",
+    "descriptionFR": "Lexique pour communiquer avec précision au niveau C1.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une protection statutaire",
+        "english": "a statutory protection"
+      },
+      {
+        "id": 2,
+        "french": "un arbitrage institutionnel",
+        "english": "an institutional trade-off"
+      },
+      {
+        "id": 3,
+        "french": "une règle de subsidiarité",
+        "english": "a subsidiarity rule"
+      },
+      {
+        "id": 4,
+        "french": "une décision collégiale",
+        "english": "a decision made by a collective body"
+      },
+      {
+        "id": 5,
+        "french": "un contrôle a posteriori",
+        "english": "a review after the decision"
+      },
+      {
+        "id": 6,
+        "french": "une chaîne de responsabilité",
+        "english": "a chain of responsibility"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 2,
+    "id": "c1-r07",
+    "title": "Reading vocabulary: La décision qui ne dit pas son nom",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: La décision qui ne dit pas son nom",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "changement d’affectation",
+        "english": "a change of assignment"
+      },
+      {
+        "id": 2,
+        "french": "l’effacement de l’agent décisionnaire",
+        "english": "the erasure of the decision-maker"
+      },
+      {
+        "id": 3,
+        "french": "un droit au recours",
+        "english": "a right to appeal"
+      },
+      {
+        "id": 4,
+        "french": "une délibération collective",
+        "english": "a collective deliberation"
+      },
+      {
+        "id": 5,
+        "french": "une responsabilité institutionnelle",
+        "english": "institutional responsibility"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 2,
+    "id": "c1-r08",
+    "title": "Reading vocabulary: À qui appartient le temps des autres ?",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: À qui appartient le temps des autres ?",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "une extension silencieuse",
+        "english": "an unspoken expansion"
+      },
+      {
+        "id": 2,
+        "french": "les tâches invisibles",
+        "english": "unseen tasks"
+      },
+      {
+        "id": 3,
+        "french": "des récupérations",
+        "english": "time off in lieu"
+      },
+      {
+        "id": 4,
+        "french": "un accueil à distance",
+        "english": "remote reception or support"
+      },
+      {
+        "id": 5,
+        "french": "critères mesurables",
+        "english": "measurable criteria"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 3,
+    "id": "c1-general-u3-1",
+    "title": "Scientific uncertainty",
+    "titleFR": "Vocabulaire thématique : Scientific uncertainty",
+    "description": "Advanced lexical targets for precise interpretation and communication.",
+    "descriptionFR": "Lexique pour communiquer avec précision au niveau C1.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une robustesse statistique",
+        "english": "statistical robustness"
+      },
+      {
+        "id": 2,
+        "french": "une inférence causale",
+        "english": "causal inference"
+      },
+      {
+        "id": 3,
+        "french": "une erreur de mesure",
+        "english": "measurement error"
+      },
+      {
+        "id": 4,
+        "french": "une variable latente",
+        "english": "a latent variable inferred from observed indicators"
+      },
+      {
+        "id": 5,
+        "french": "un effet de seuil",
+        "english": "a threshold effect"
+      },
+      {
+        "id": 6,
+        "french": "une incertitude résiduelle",
+        "english": "residual uncertainty"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 3,
+    "id": "c1-r09",
+    "title": "Reading vocabulary: Ce que le modèle aurait dû prévoir",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Ce que le modèle aurait dû prévoir",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "une hypothèse rétrospective",
+        "english": "a retrospective hypothesis"
+      },
+      {
+        "id": 2,
+        "french": "une chaîne d’hypothèses",
+        "english": "a chain of assumptions"
+      },
+      {
+        "id": 3,
+        "french": "un biais systématique",
+        "english": "a systematic bias"
+      },
+      {
+        "id": 4,
+        "french": "une réanalyse documentée",
+        "english": "a documented reanalysis"
+      },
+      {
+        "id": 5,
+        "french": "outils exploratoires",
+        "english": "exploratory tools"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 3,
+    "id": "c1-general-u3-2",
+    "title": "Method and replication",
+    "titleFR": "Vocabulaire thématique : Method and replication",
+    "description": "Advanced lexical targets for precise interpretation and communication.",
+    "descriptionFR": "Lexique pour communiquer avec précision au niveau C1.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "un protocole reproductible",
+        "english": "a replicable protocol"
+      },
+      {
+        "id": 2,
+        "french": "une publication en accès ouvert",
+        "english": "an open-access publication"
+      },
+      {
+        "id": 3,
+        "french": "une validation externe",
+        "english": "external validation"
+      },
+      {
+        "id": 4,
+        "french": "une réplication en aveugle",
+        "english": "a blinded replication"
+      },
+      {
+        "id": 5,
+        "french": "un groupe témoin",
+        "english": "a control group"
+      },
+      {
+        "id": 6,
+        "french": "un jeu de données sensible",
+        "english": "a sensitive dataset"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 3,
+    "id": "c1-r10",
+    "title": "Reading vocabulary: Au terme de l’expérimentation",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Au terme de l’expérimentation",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un consentement renouvelé",
+        "english": "renewed consent"
+      },
+      {
+        "id": 2,
+        "french": "la prévisibilité des risques",
+        "english": "predictability of risks"
+      },
+      {
+        "id": 3,
+        "french": "anonymisé les métadonnées",
+        "english": "anonymized the metadata"
+      },
+      {
+        "id": 4,
+        "french": "maintenance durable",
+        "english": "sustainable maintenance"
+      },
+      {
+        "id": 5,
+        "french": "une infrastructure de confiance",
+        "english": "an infrastructure of trust"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 3,
+    "id": "c1-general-u3-3",
+    "title": "Research ethics",
+    "titleFR": "Vocabulaire thématique : Research ethics",
+    "description": "Advanced lexical targets for precise interpretation and communication.",
+    "descriptionFR": "Lexique pour communiquer avec précision au niveau C1.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une asymétrie de pouvoir",
+        "english": "a power imbalance"
+      },
+      {
+        "id": 2,
+        "french": "un consentement révocable",
+        "english": "revocable consent"
+      },
+      {
+        "id": 3,
+        "french": "un principe de proportionnalité",
+        "english": "a principle of proportionality"
+      },
+      {
+        "id": 4,
+        "french": "une dérogation encadrée",
+        "english": "a regulated exemption"
+      },
+      {
+        "id": 5,
+        "french": "une garantie de confidentialité",
+        "english": "a confidentiality guarantee"
+      },
+      {
+        "id": 6,
+        "french": "un intérêt collectif légitime",
+        "english": "a legitimate collective interest"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 3,
+    "id": "c1-r11",
+    "title": "Reading vocabulary: Trois versions d’une même découverte",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Trois versions d’une même découverte",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "les essais préliminaires",
+        "english": "preliminary trials"
+      },
+      {
+        "id": 2,
+        "french": "une lecture excessive",
+        "english": "an overstated reading"
+      },
+      {
+        "id": 3,
+        "french": "les hypothèses concurrentes",
+        "english": "competing hypotheses"
+      },
+      {
+        "id": 4,
+        "french": "le degré de preuve",
+        "english": "a level of evidence"
+      },
+      {
+        "id": 5,
+        "french": "promesse personnelle",
+        "english": "an individual promise"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 3,
+    "id": "c1-r12",
+    "title": "Reading vocabulary: Publier ou retenir les données ?",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Publier ou retenir les données ?",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un accès gradué",
+        "english": "tiered access"
+      },
+      {
+        "id": 2,
+        "french": "transcription restreinte",
+        "english": "a restricted transcript"
+      },
+      {
+        "id": 3,
+        "french": "une restriction excessive",
+        "english": "an excessive restriction"
+      },
+      {
+        "id": 4,
+        "french": "des droits proportionnés",
+        "english": "proportionate rights"
+      },
+      {
+        "id": 5,
+        "french": "pouvoir de définir leur usage",
+        "english": "the power to determine their use"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 4,
+    "id": "c1-general-u4-1",
+    "title": "Memory and historiography",
+    "titleFR": "Vocabulaire thématique : Memory and historiography",
+    "description": "Advanced lexical targets for precise interpretation and communication.",
+    "descriptionFR": "Lexique pour communiquer avec précision au niveau C1.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une mémoire sélective",
+        "english": "a selective memory"
+      },
+      {
+        "id": 2,
+        "french": "un récit rétrospectif",
+        "english": "a retrospective narrative"
+      },
+      {
+        "id": 3,
+        "french": "une source de première main",
+        "english": "a first-hand source"
+      },
+      {
+        "id": 4,
+        "french": "une mémoire diachronique",
+        "english": "memory across historical periods"
+      },
+      {
+        "id": 5,
+        "french": "une relecture critique",
+        "english": "a critical rereading"
+      },
+      {
+        "id": 6,
+        "french": "une représentation partielle",
+        "english": "a partial representation"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 4,
+    "id": "c1-r13",
+    "title": "Reading vocabulary: Avant que les vitrines ne parlent",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Avant que les vitrines ne parlent",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "conditions de leur acquisition",
+        "english": "the circumstances of their acquisition"
+      },
+      {
+        "id": 2,
+        "french": "un cartel",
+        "english": "a museum display label"
+      },
+      {
+        "id": 3,
+        "french": "zone d’ombre",
+        "english": "an area of uncertainty"
+      },
+      {
+        "id": 4,
+        "french": "le retour matériel d’une pièce",
+        "english": "the physical return of an object"
+      },
+      {
+        "id": 5,
+        "french": "une attribution révisée",
+        "english": "a revised attribution"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 4,
+    "id": "c1-general-u4-2",
+    "title": "Museum and cultural institutions",
+    "titleFR": "Vocabulaire thématique : Museum and cultural institutions",
+    "description": "Advanced lexical targets for precise interpretation and communication.",
+    "descriptionFR": "Lexique pour communiquer avec précision au niveau C1.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une médiation patrimoniale",
+        "english": "heritage mediation"
+      },
+      {
+        "id": 2,
+        "french": "une chaîne de provenance",
+        "english": "a provenance chain"
+      },
+      {
+        "id": 3,
+        "french": "un droit de regard",
+        "english": "a right of oversight"
+      },
+      {
+        "id": 4,
+        "french": "une politique d’acquisition",
+        "english": "an acquisition policy"
+      },
+      {
+        "id": 5,
+        "french": "une interprétation contextualisée",
+        "english": "a contextualized interpretation"
+      },
+      {
+        "id": 6,
+        "french": "un inventaire raisonné",
+        "english": "an annotated inventory"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 4,
+    "id": "c1-r14",
+    "title": "Reading vocabulary: La lettre qu’on n’a jamais envoyée",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: La lettre qu’on n’a jamais envoyée",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "notre silence",
+        "english": "our silence"
+      },
+      {
+        "id": 2,
+        "french": "une erreur de jeunesse",
+        "english": "a youthful mistake"
+      },
+      {
+        "id": 3,
+        "french": "nostalgie confortable",
+        "english": "comforting nostalgia"
+      },
+      {
+        "id": 4,
+        "french": "la disparition d’un commerce",
+        "english": "the disappearance of a local shop"
+      },
+      {
+        "id": 5,
+        "french": "fragiliser des personnes",
+        "english": "to make people vulnerable"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 4,
+    "id": "c1-general-u4-3",
+    "title": "Narrative ethics",
+    "titleFR": "Vocabulaire thématique : Narrative ethics",
+    "description": "Advanced lexical targets for precise interpretation and communication.",
+    "descriptionFR": "Lexique pour communiquer avec précision au niveau C1.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "un effacement symbolique",
+        "english": "a symbolic erasure"
+      },
+      {
+        "id": 2,
+        "french": "une mémoire blessée",
+        "english": "a wounded collective memory"
+      },
+      {
+        "id": 3,
+        "french": "un geste de réparation",
+        "english": "a reparative gesture"
+      },
+      {
+        "id": 4,
+        "french": "un témoin indirect",
+        "english": "an indirect witness"
+      },
+      {
+        "id": 5,
+        "french": "une parole empêchée",
+        "english": "speech that has been suppressed"
+      },
+      {
+        "id": 6,
+        "french": "une réserve historiographique",
+        "english": "a historiographical caveat"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 4,
+    "id": "c1-r15",
+    "title": "Reading vocabulary: Le droit aux silences",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Le droit aux silences",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un témoignage lacunaire",
+        "english": "fragmentary testimony"
+      },
+      {
+        "id": 2,
+        "french": "une déclaration contradictoire",
+        "english": "a contradictory statement"
+      },
+      {
+        "id": 3,
+        "french": "un silence volontaire",
+        "english": "a deliberate silence"
+      },
+      {
+        "id": 4,
+        "french": "une mémoire totale",
+        "english": "a complete memory"
+      },
+      {
+        "id": 5,
+        "french": "une note méthodologique",
+        "english": "a methodological note"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 4,
+    "id": "c1-r16",
+    "title": "Reading vocabulary: Qui écrit la ville dans les archives ?",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Qui écrit la ville dans les archives ?",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "asymétrie documentaire",
+        "english": "documentary asymmetry"
+      },
+      {
+        "id": 2,
+        "french": "usages informels",
+        "english": "informal uses"
+      },
+      {
+        "id": 3,
+        "french": "un récit linéaire",
+        "english": "a linear narrative"
+      },
+      {
+        "id": 4,
+        "french": "une hiérarchie des regards",
+        "english": "a hierarchy of perspectives"
+      },
+      {
+        "id": 5,
+        "french": "commissariat d’exposition",
+        "english": "exhibition curatorship"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 5,
+    "id": "c1-general-u5-1",
+    "title": "Climate justice",
+    "titleFR": "Vocabulaire thématique : Climate justice",
+    "description": "Advanced lexical targets for precise interpretation and communication.",
+    "descriptionFR": "Lexique pour communiquer avec précision au niveau C1.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une exposition différenciée",
+        "english": "unequal exposure"
+      },
+      {
+        "id": 2,
+        "french": "une adaptation territoriale",
+        "english": "place-based adaptation"
+      },
+      {
+        "id": 3,
+        "french": "une charge disproportionnée",
+        "english": "a disproportionate burden"
+      },
+      {
+        "id": 4,
+        "french": "une capacité de résilience",
+        "english": "resilience capacity"
+      },
+      {
+        "id": 5,
+        "french": "une justice distributive",
+        "english": "distributive justice"
+      },
+      {
+        "id": 6,
+        "french": "un effet de rebond",
+        "english": "a rebound effect"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 5,
+    "id": "c1-r17",
+    "title": "Reading vocabulary: Une digue, plusieurs responsabilités",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Une digue, plusieurs responsabilités",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "capacité d’absorption",
+        "english": "absorption capacity"
+      },
+      {
+        "id": 2,
+        "french": "un diagnostic territorialisé",
+        "english": "a geographically targeted assessment"
+      },
+      {
+        "id": 3,
+        "french": "indicateurs de vulnérabilité",
+        "english": "vulnerability indicators"
+      },
+      {
+        "id": 4,
+        "french": "égalité formelle",
+        "english": "formal equality"
+      },
+      {
+        "id": 5,
+        "french": "un fonds d’accompagnement",
+        "english": "a support fund"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 5,
+    "id": "c1-general-u5-2",
+    "title": "Public-policy instruments",
+    "titleFR": "Vocabulaire thématique : Public-policy instruments",
+    "description": "Advanced lexical targets for precise interpretation and communication.",
+    "descriptionFR": "Lexique pour communiquer avec précision au niveau C1.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "un audit d’impact",
+        "english": "an impact audit"
+      },
+      {
+        "id": 2,
+        "french": "une condition de réversibilité",
+        "english": "a reversibility condition"
+      },
+      {
+        "id": 3,
+        "french": "une trajectoire de financement",
+        "english": "a financing trajectory"
+      },
+      {
+        "id": 4,
+        "french": "une évaluation contradictoire",
+        "english": "an adversarial evaluation"
+      },
+      {
+        "id": 5,
+        "french": "un mécanisme correctif",
+        "english": "a corrective mechanism"
+      },
+      {
+        "id": 6,
+        "french": "une gouvernance multiniveaux",
+        "english": "multilevel governance"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 5,
+    "id": "c1-r18",
+    "title": "Reading vocabulary: Conditions d’une transition acceptable",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Conditions d’une transition acceptable",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "une montée en charge progressive",
+        "english": "a gradual ramp-up"
+      },
+      {
+        "id": 2,
+        "french": "une clause suspensive",
+        "english": "a suspensive condition"
+      },
+      {
+        "id": 3,
+        "french": "un calendrier conditionnel",
+        "english": "a conditional timetable"
+      },
+      {
+        "id": 4,
+        "french": "un droit de suivi citoyen",
+        "english": "a citizen right to monitor"
+      },
+      {
+        "id": 5,
+        "french": "alternatives crédibles",
+        "english": "credible alternatives"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 5,
+    "id": "c1-r19",
+    "title": "Reading vocabulary: Pourquoi la moyenne ne suffit pas",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Pourquoi la moyenne ne suffit pas",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "une analyse distributive",
+        "english": "distributional analysis"
+      },
+      {
+        "id": 2,
+        "french": "un indicateur global",
+        "english": "an aggregate indicator"
+      },
+      {
+        "id": 3,
+        "french": "un bénéfice uniforme",
+        "english": "a uniform benefit"
+      },
+      {
+        "id": 4,
+        "french": "des difficultés extrêmes",
+        "english": "extreme hardships"
+      },
+      {
+        "id": 5,
+        "french": "d’autant plus préoccupant que",
+        "english": "all the more worrying because"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 5,
+    "id": "c1-r20",
+    "title": "Reading vocabulary: La forêt comme argument public",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: La forêt comme argument public",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "plantation compensatoire",
+        "english": "compensatory planting"
+      },
+      {
+        "id": 2,
+        "french": "restauration des milieux",
+        "english": "ecosystem restoration"
+      },
+      {
+        "id": 3,
+        "french": "une expérimentation suivie",
+        "english": "a monitored experiment"
+      },
+      {
+        "id": 4,
+        "french": "un geste visible",
+        "english": "a visible gesture"
+      },
+      {
+        "id": 5,
+        "french": "une action symboliquement forte",
+        "english": "a symbolically powerful action"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 6,
+    "id": "c1-general-u6-1",
+    "title": "Translation and register",
+    "titleFR": "Vocabulaire thématique : Translation and register",
+    "description": "Advanced lexical targets for precise interpretation and communication.",
+    "descriptionFR": "Lexique pour communiquer avec précision au niveau C1.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une équivalence fonctionnelle",
+        "english": "functional equivalence"
+      },
+      {
+        "id": 2,
+        "french": "une portée illocutoire",
+        "english": "illocutionary force"
+      },
+      {
+        "id": 3,
+        "french": "une reformulation atténuée",
+        "english": "a softened reformulation"
+      },
+      {
+        "id": 4,
+        "french": "une traduction de proximité",
+        "english": "a translation shaped for the local audience"
+      },
+      {
+        "id": 5,
+        "french": "un décalage pragmatique",
+        "english": "a pragmatic mismatch"
+      },
+      {
+        "id": 6,
+        "french": "une voix minorisée",
+        "english": "a marginalized voice"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 6,
+    "id": "c1-r21",
+    "title": "Reading vocabulary: Traduire sans confisquer la parole",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Traduire sans confisquer la parole",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "une fidélité pragmatique",
+        "english": "pragmatic fidelity"
+      },
+      {
+        "id": 2,
+        "french": "des effets de voix",
+        "english": "effects of voice"
+      },
+      {
+        "id": 3,
+        "french": "la rupture de ton",
+        "english": "a shift in tone"
+      },
+      {
+        "id": 4,
+        "french": "versions commentées",
+        "english": "annotated versions"
+      },
+      {
+        "id": 5,
+        "french": "une décision éditoriale",
+        "english": "an editorial decision"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 6,
+    "id": "c1-general-u6-2",
+    "title": "Mediation and participation",
+    "titleFR": "Vocabulaire thématique : Mediation and participation",
+    "description": "Advanced lexical targets for precise interpretation and communication.",
+    "descriptionFR": "Lexique pour communiquer avec précision au niveau C1.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une médiation interculturelle",
+        "english": "intercultural mediation"
+      },
+      {
+        "id": 2,
+        "french": "une prise de parole asymétrique",
+        "english": "unequal turn-taking"
+      },
+      {
+        "id": 3,
+        "french": "un malentendu institutionnel",
+        "english": "an institutional misunderstanding"
+      },
+      {
+        "id": 4,
+        "french": "une négociation de sens",
+        "english": "negotiation of meaning"
+      },
+      {
+        "id": 5,
+        "french": "une participation effective",
+        "english": "effective participation"
+      },
+      {
+        "id": 6,
+        "french": "une légitimité de parole",
+        "english": "legitimacy to speak"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 6,
+    "id": "c1-r22",
+    "title": "Reading vocabulary: Ce qu’un récit de déplacement omet",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Ce qu’un récit de déplacement omet",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "une certitude apparente",
+        "english": "apparent certainty"
+      },
+      {
+        "id": 2,
+        "french": "un départ subi",
+        "english": "a forced departure"
+      },
+      {
+        "id": 3,
+        "french": "choix narratifs",
+        "english": "narrative choices"
+      },
+      {
+        "id": 4,
+        "french": "les transformations lentes",
+        "english": "gradual changes"
+      },
+      {
+        "id": 5,
+        "french": "la force d’un témoignage",
+        "english": "the power of an individual testimony"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 6,
+    "id": "c1-r23",
+    "title": "Reading vocabulary: Une médiation qui respecte les désaccords",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Une médiation qui respecte les désaccords",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "une équivalence de participation",
+        "english": "equivalence of participation"
+      },
+      {
+        "id": 2,
+        "french": "purement formelle",
+        "english": "merely formal"
+      },
+      {
+        "id": 3,
+        "french": "corriger sa restitution",
+        "english": "to correct one’s rendering of a statement"
+      },
+      {
+        "id": 4,
+        "french": "une unanimité de façade",
+        "english": "a superficial unanimity"
+      },
+      {
+        "id": 5,
+        "french": "un désaccord intelligible",
+        "english": "an intelligible disagreement"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 6,
+    "id": "c1-r24",
+    "title": "Reading vocabulary: Le mot qui n’avait pas d’équivalent",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Le mot qui n’avait pas d’équivalent",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un réseau d’expériences",
+        "english": "a network of experiences"
+      },
+      {
+        "id": 2,
+        "french": "une curiosité exotique",
+        "english": "an exotic curiosity"
+      },
+      {
+        "id": 3,
+        "french": "un espace d’interprétation",
+        "english": "a space for interpretation"
+      },
+      {
+        "id": 4,
+        "french": "définition figée",
+        "english": "a fixed definition"
+      },
+      {
+        "id": 5,
+        "french": "une opération de remplacement",
+        "english": "an act of replacement"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 7,
+    "id": "c1-general-u7-1",
+    "title": "Synthesis and rhetoric",
+    "titleFR": "Vocabulaire thématique : Synthesis and rhetoric",
+    "description": "Advanced lexical targets for precise interpretation and communication.",
+    "descriptionFR": "Lexique pour communiquer avec précision au niveau C1.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "une articulation argumentative",
+        "english": "an argumentative linkage"
+      },
+      {
+        "id": 2,
+        "french": "une concession stratégique",
+        "english": "a strategic concession"
+      },
+      {
+        "id": 3,
+        "french": "une réfutation étayée",
+        "english": "a supported refutation"
+      },
+      {
+        "id": 4,
+        "french": "une objection recevable",
+        "english": "a valid objection"
+      },
+      {
+        "id": 5,
+        "french": "une portée limitée",
+        "english": "limited scope"
+      },
+      {
+        "id": 6,
+        "french": "une conclusion provisoire",
+        "english": "a tentative conclusion"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 7,
+    "id": "c1-r25",
+    "title": "Reading vocabulary: Une synthèse qui ne gomme pas les écarts",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Une synthèse qui ne gomme pas les écarts",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "l’étude ethnographique",
+        "english": "an ethnographic study"
+      },
+      {
+        "id": 2,
+        "french": "des constats conditionnels",
+        "english": "conditional findings"
+      },
+      {
+        "id": 3,
+        "french": "stabilité matérielle",
+        "english": "material stability"
+      },
+      {
+        "id": 4,
+        "french": "les convergences",
+        "english": "areas of agreement"
+      },
+      {
+        "id": 5,
+        "french": "propositions de recherche",
+        "english": "research proposals"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 7,
+    "id": "c1-general-u7-2",
+    "title": "Advanced discourse organisation",
+    "titleFR": "Vocabulaire thématique : Advanced discourse organisation",
+    "description": "Advanced lexical targets for precise interpretation and communication.",
+    "descriptionFR": "Lexique pour communiquer avec précision au niveau C1.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 6,
+    "words": [
+      {
+        "id": 1,
+        "french": "un fil directeur explicite",
+        "english": "an explicit central thread"
+      },
+      {
+        "id": 2,
+        "french": "une transition problématisée",
+        "english": "a transition framed around an issue"
+      },
+      {
+        "id": 3,
+        "french": "une source convergente",
+        "english": "a converging source"
+      },
+      {
+        "id": 4,
+        "french": "un point de friction",
+        "english": "a point of friction"
+      },
+      {
+        "id": 5,
+        "french": "une synthèse transversale",
+        "english": "a cross-cutting synthesis"
+      },
+      {
+        "id": 6,
+        "french": "une recommandation conditionnelle",
+        "english": "a conditional recommendation"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 7,
+    "id": "c1-r26",
+    "title": "Reading vocabulary: Convaincre sans caricaturer",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Convaincre sans caricaturer",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "un modèle hybride",
+        "english": "a hybrid model"
+      },
+      {
+        "id": 2,
+        "french": "acquisition des connaissances",
+        "english": "acquisition of knowledge"
+      },
+      {
+        "id": 3,
+        "french": "une délibération informée",
+        "english": "an informed deliberation"
+      },
+      {
+        "id": 4,
+        "french": "un contradicteur",
+        "english": "an opponent in debate"
+      },
+      {
+        "id": 5,
+        "french": "repères communs",
+        "english": "shared points of reference"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 7,
+    "id": "c1-r27",
+    "title": "Reading vocabulary: L’art de poser la bonne objection",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: L’art de poser la bonne objection",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "une critique de méthode",
+        "english": "a methodological objection"
+      },
+      {
+        "id": 2,
+        "french": "un rejet du but",
+        "english": "rejection of the goal"
+      },
+      {
+        "id": 3,
+        "french": "un lancement limité",
+        "english": "a limited rollout"
+      },
+      {
+        "id": 4,
+        "french": "critères de suspension",
+        "english": "criteria for suspension"
+      },
+      {
+        "id": 5,
+        "french": "intentions supposées",
+        "english": "assumed intentions"
+      }
+    ]
+  },
+  {
+    "level": "C1",
+    "unit": 7,
+    "id": "c1-r28",
+    "title": "Reading vocabulary: Une tribune à plusieurs voix",
+    "titleFR": "Vocabulaire de lecture : Reading vocabulary: Une tribune à plusieurs voix",
+    "description": "New lexical targets drawn from the immediately preceding original reading.",
+    "descriptionFR": "Mots et expressions attestés dans le texte précédent.",
+    "icon": "📚",
+    "color": "#0F766E",
+    "wordCount": 5,
+    "words": [
+      {
+        "id": 1,
+        "french": "six mois de concertation",
+        "english": "six months of consultation"
+      },
+      {
+        "id": 2,
+        "french": "une rénovation par étapes",
+        "english": "a phased renovation"
+      },
+      {
+        "id": 3,
+        "french": "une publication lisible",
+        "english": "an accessible publication"
+      },
+      {
+        "id": 4,
+        "french": "une expertise indépendante",
+        "english": "an independent expert assessment"
+      },
+      {
+        "id": 5,
+        "french": "gagnera en légitimité",
+        "english": "will gain legitimacy"
+      }
+    ]
+  }
 ];
 
-// Reading vocabulary is authored as standalone modules above.
-// Keep the companion mapping present for index-file compatibility.
 export const readingWordsC1: VocabularyData = {};

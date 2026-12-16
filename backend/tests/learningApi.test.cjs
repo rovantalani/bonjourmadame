@@ -240,3 +240,21 @@ test('French B2 verb lessons and exam practice resolve through the live content 
     assert.equal(final.questions.length, 42);
     assert.ok(final.productivePractice.speaking.partnerPrompt);
 });
+
+test('French C1 resolves verb usage notes and the final exam synthesis references', async () => {
+    const prefix = '/api/learning/fr';
+    const course = await get(`${prefix}/courses/c1`);
+    const steps = course.steps.filter(step => step.type === 'verbs');
+    assert.equal(steps.length, 9);
+    for (const step of steps) {
+        assert.equal(step.path, `/verbs/${step.contentId}/learn`);
+        const verb = await get(`${prefix}/verbs/conjugation/${step.contentId}`);
+        assert.equal(verb.level, 'C1');
+        assert.equal(verb.rows.length, 6);
+        assert.equal(verb.usageNotes.length, 2);
+    }
+    const final = await get(`${prefix}/exams/c1/final`);
+    assert.equal(final.progressVersion, 2);
+    assert.equal(final.questions.length, 49);
+    assert.equal(final.productivePractice.sources.length, 3);
+});

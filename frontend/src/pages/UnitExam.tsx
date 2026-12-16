@@ -24,10 +24,14 @@ function QuestionContext({ context, repeated, french }: { context?: string; repe
         : passage;
 }
 
-function ProductivePractice({ speaking, writing }: ExamProductivePractice) {
+function ProductivePractice({ speaking, writing, sources }: ExamProductivePractice) {
     return <details className="exam-notice">
         <summary>Speaking and writing practice</summary>
         <p>Use these tasks with a teacher or practice partner. They are separate from the quiz score.</p>
+        {sources?.map(source => <details className="exam-repeat-context" key={source.title}>
+            <summary>{source.title}</summary>
+            <blockquote lang="fr">{source.text}</blockquote>
+        </details>)}
         <h2>Speaking · {speaking.target}</h2>
         <p>{speaking.prompt}</p>
         <details><summary>Prompt for your practice partner</summary><p>{speaking.partnerPrompt}</p></details>
