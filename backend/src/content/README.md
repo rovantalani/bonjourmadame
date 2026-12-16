@@ -104,6 +104,28 @@ answer keys and accepts valid alternatives for open connectors. The 241 B1
 vocabulary entries have distinct normalized quiz keys within B1 and against
 the rebuilt A1 and A2. Existing exam URLs use versioned progress for new passes.
 
+## French B2 rebuild
+
+The `French_B2_Complete_Course.zip` package replaces the earlier B2 curriculum.
+Its 119 roadmap steps cover seven teaching units and a final exam, including
+28 readings paired with vocabulary quizzes, 18 standalone vocabulary quizzes,
+21 grammar lessons, nine verb lessons with usage notes, seven phrase lessons
+and eight exams. The unit exams contain 126 questions and the final contains 42.
+The 248 vocabulary quiz entries have distinct normalized keys within B2 and
+against the rebuilt A1–B1 courses.
+
+The archive’s 21 listening briefs now have French scripts, comprehension questions
+and model answers, using browser speech synthesis. The course includes seven
+speaking and seven writing activities with source material, including fictional
+energy-use figures for one unit. Each exam also offers optional speaking and
+writing practice for a teacher or partner, separately from the quiz score.
+
+Integration corrects grammar prompts, improves ambiguous answer keys and replaces
+short-answer comprehension prompts with evidence-based choices so paraphrases
+can be assessed fairly. Repeated exam passages are expanded on first use and
+available on demand beside later questions. Existing exam URLs use versioned
+progress for new passes.
+
 ## Original French B1–C2 replacement
 
 The supplied `French_B1_to_C2_Complete` content replaces the four advanced French

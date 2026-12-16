@@ -1,38 +1,642 @@
 import type { UnitExam } from '../../../types/exams';
 
-export const finalExamB2: UnitExam = {
-    level: "B2",
-    unit: 'final',
-    isDemo: false,
-    passPercent: 80,
-    questions: [
-        { id: "b2-final-u1-reading-la-diversite-dans-lespace-public", sourceStepId: "b2-reading-la-diversite-dans-lespace-public", context: "Dans plusieurs villes, des associations plaident pour que les espaces publics reflètent davantage la diversité de leurs habitants. Elles évoquent notamment la signalétique, les événements culturels et l'accès aux équipements pour les personnes en situation de handicap. À leurs yeux, l'égalité ne consiste pas seulement à offrir les mêmes services, mais aussi à identifier les obstacles qui empêchent certains groupes d'en profiter.\n\nDes élus soulignent cependant que chaque aménagement représente un coût et qu'il faut déterminer les priorités de façon transparente. Un débat public a donc été organisé pour recueillir les propositions des habitants. Plutôt que d'opposer inclusion et contraintes budgétaires, la ville souhaite évaluer les mesures selon leur utilité réelle et leur faisabilité.", prompt: "Quel est l’objectif du débat public ?", answers: ["recueillir les propositions des habitants"], options: ["la médiation","la durée du déplacement","trois","recueillir les propositions des habitants"], explanation: "Réponse suggérée : recueillir les propositions des habitants. La justification figure dans le texte." },
-        { id: "b2-final-u1-reading-le-sentiment-dappartenance", sourceStepId: "b2-reading-le-sentiment-dappartenance", context: "Une personne peut se sentir attachée à plusieurs lieux sans considérer ces appartenances comme contradictoires. C'est ce qu'illustre le parcours de Nadia, née au Maroc, élevée à Toulouse et installée depuis dix ans en Belgique. Elle parle de ces trois espaces comme de références qui se complètent plutôt que comme des identités concurrentes.\n\nLe débat public demande souvent aux citoyens de choisir une seule définition d'eux-mêmes. Or les expériences personnelles montrent que l'identité évolue en fonction des rencontres, des langues et des étapes de la vie. Reconnaître cette complexité ne signifie pas supprimer les différences ; cela consiste à éviter qu'elles deviennent des catégories rigides dans lesquelles chacun serait enfermé.", prompt: "Combien de pays nourrissent le sentiment d’appartenance de Nadia ?", answers: ["trois"], options: ["recueillir les propositions des habitants","la médiation","la durée du déplacement","trois"], explanation: "Réponse suggérée : trois. La justification figure dans le texte." },
-        { id: "b2-final-u1-grammar-la-mise-en-relief-cest-qui-que-1", sourceStepId: "b2-grammar-la-mise-en-relief-cest-qui-que", prompt: "Retrouvez la forme ou l’expression de la leçon : C'est Léa ___ a proposé la solution.", answers: ["qui"], explanation: "La forme attendue est : qui." },
-        { id: "b2-final-u1-vocabulary-inclusion-et-societe", sourceStepId: "b2-vocabulary-inclusion-et-societe", prompt: "Traduisez en français : a barrier", answers: ["un obstacle"], explanation: "Traduction proposée : un obstacle." },
-        { id: "b2-final-u2-reading-la-semaine-de-quatre-jours-en-debat", sourceStepId: "b2-reading-la-semaine-de-quatre-jours-en-debat", context: "Une entreprise de conseil expérimente une semaine de quatre jours sans réduction de salaire. La direction espère attirer des candidats et limiter l'épuisement des équipes. Pour maintenir le service client, les salariés ne prennent toutefois pas tous leur jour de repos au même moment.\n\nLes premiers résultats semblent encourageants : plusieurs employés déclarent mieux se concentrer et consacrer davantage de temps à leur famille. Néanmoins, certains responsables craignent une intensification du travail sur les journées restantes. Avant de généraliser la mesure, l'entreprise prévoit d'examiner non seulement la productivité, mais aussi les absences, la qualité du service et le ressenti des équipes.", prompt: "Quel élément n’est pas réduit pendant l’expérimentation ?", answers: ["le salaire"], options: ["un diagnostic initial","le diagnostic","le salaire","une personne responsable"], explanation: "Réponse suggérée : le salaire. La justification figure dans le texte." },
-        { id: "b2-final-u2-reading-quand-le-metier-evolue-plus-vite-que-le-diplome", sourceStepId: "b2-reading-quand-le-metier-evolue-plus-vite-que-le-diplome", context: "Dans certains secteurs, les techniques se renouvellent si vite qu'un diplôme obtenu dix ans auparavant ne garantit plus la maîtrise des outils actuels. Pour autant, les compétences acquises au fil de l'expérience ne deviennent pas inutiles. Un réparateur d'équipements électroniques explique que son sens du diagnostic reste précieux, même lorsqu'il doit apprendre à intervenir sur de nouveaux appareils.\n\nCe constat relance le débat sur la formation continue. Faut-il multiplier les certificats courts ou renforcer les apprentissages de longue durée ? Les spécialistes consultés soulignent que les deux approches peuvent se compléter, à condition de reconnaître également les compétences développées en dehors des salles de classe.", prompt: "Quelle compétence le réparateur juge-t-il toujours précieuse ?", answers: ["le diagnostic"], options: ["une personne responsable","un diagnostic initial","le diagnostic","le salaire"], explanation: "Réponse suggérée : le diagnostic. La justification figure dans le texte." },
-        { id: "b2-final-u2-grammar-hypothese-irreelle-au-present-1", sourceStepId: "b2-grammar-hypothese-irreelle-au-present", prompt: "Retrouvez la forme ou l’expression de la leçon : Si l'entreprise embauchait, elle ___ la charge.", answers: ["réduirait"], explanation: "La forme attendue est : réduirait." },
-        { id: "b2-final-u2-phrases", sourceStepId: "b2-phrases-negocier-une-organisation-du-travail", prompt: "Exprimez en français : We could consider a pilot scheme", answers: ["Nous pourrions envisager un dispositif pilote."], explanation: "Expression utile : Nous pourrions envisager un dispositif pilote.." },
-        { id: "b2-final-u3-reading-limage-qui-change-le-sens-dun-article", sourceStepId: "b2-reading-limage-qui-change-le-sens-dun-article", context: "Un même article peut susciter des réactions différentes selon la photographie qui l'accompagne. Une étude menée en classe a montré que les lecteurs jugeaient une manifestation plus inquiétante lorsque l'image choisie représentait une altercation plutôt qu'une foule calme, alors que le texte restait strictement identique.\n\nLes élèves ont ensuite comparé les légendes et les cadrages de plusieurs journaux. Ils ont constaté qu'une photographie n'est pas forcément fausse pour orienter l'interprétation. Choisir un instant, un angle ou un détail revient déjà à privilégier certains aspects de la réalité. L'exercice ne visait pas à discréditer les médias, mais à apprendre à distinguer document et mise en scène éditoriale.", prompt: "Qu’est-ce qui est resté identique dans l’expérience ?", answers: ["le texte de l’article"], options: ["les locataires","le texte de l’article","un petit groupe de volontaires","renforcer l’autonomie des citoyens face à l’information"], explanation: "Réponse suggérée : le texte de l’article. La justification figure dans le texte." },
-        { id: "b2-final-u3-reading-entendre-toutes-les-voix", sourceStepId: "b2-reading-entendre-toutes-les-voix", context: "Dans une émission consacrée au logement, les invités représentaient surtout des propriétaires et des spécialistes du marché. Une association de locataires a regretté que ceux qui rencontrent les difficultés quotidiennes soient si peu entendus. La rédaction a alors consacré un second programme aux témoignages de familles et de travailleurs sociaux.\n\nCette modification a enrichi le débat sans résoudre toutes les questions. Elle rappelle qu'un sujet peut être présenté avec des données exactes tout en laissant de côté certaines expériences. L'équilibre journalistique ne consiste donc pas seulement à opposer deux opinions, mais à se demander qui a la possibilité de décrire la réalité et quelles perspectives demeurent absentes.", prompt: "Quel groupe a demandé à être davantage entendu ?", answers: ["les locataires"], options: ["renforcer l’autonomie des citoyens face à l’information","les locataires","le texte de l’article","un petit groupe de volontaires"], explanation: "Réponse suggérée : les locataires. La justification figure dans le texte." },
-        { id: "b2-final-u3-grammar-discours-indirect-et-concordance-1", sourceStepId: "b2-grammar-discours-indirect-et-concordance", prompt: "Retrouvez la forme ou l’expression de la leçon : Elle a déclaré qu'elle ___ prête.", answers: ["était"], explanation: "La forme attendue est : était." },
-        { id: "b2-final-u3-vocabulary-medias-et-sources", sourceStepId: "b2-vocabulary-medias-et-sources", prompt: "Traduisez en français : a caption", answers: ["une légende"], explanation: "Traduction proposée : une légende." },
-        { id: "b2-final-u4-reading-des-arbres-contre-la-chaleur", sourceStepId: "b2-reading-des-arbres-contre-la-chaleur", context: "À la suite d'étés particulièrement chauds, une ville a entrepris de planter des arbres dans plusieurs rues. Les habitants accueillent favorablement ce projet, mais certains commerçants s'inquiètent de la suppression temporaire de places de stationnement pendant les travaux.\n\nLes urbanistes expliquent que l'ombre des arbres peut atténuer la chaleur ressentie, à condition de choisir des espèces adaptées au climat et de prévoir suffisamment d'eau pendant les premières années. La municipalité propose donc un calendrier progressif et des réunions par quartier. Le projet illustre la difficulté de concilier une amélioration environnementale de long terme avec des contraintes immédiates pour les riverains.", prompt: "Quel bénéfice des arbres les urbanistes mettent-ils en avant ?", answers: ["l’ombre et la réduction de la chaleur"], options: ["l’ombre et la réduction de la chaleur","leur rémunération","à la fin du semestre","des réparations, ateliers et prêts d’outils"], explanation: "Réponse suggérée : l’ombre et la réduction de la chaleur. La justification figure dans le texte." },
-        { id: "b2-final-u4-reading-la-seconde-vie-des-objets", sourceStepId: "b2-reading-la-seconde-vie-des-objets", context: "Les plateformes de seconde main présentent la revente d'objets comme une solution écologique. Pourtant, des chercheurs soulignent un phénomène paradoxal : l'argent récupéré grâce à une vente peut parfois servir à acheter davantage de produits neufs. Le bénéfice environnemental dépend donc aussi du comportement global des consommateurs.\n\nUne ressourcerie locale tente de dépasser cette logique en proposant des réparations, des ateliers et des prêts d'outils. Son équipe considère que le meilleur déchet est souvent celui qu'on évite de produire. Sans condamner les achats d'occasion, elle encourage surtout à réfléchir au besoin réel avant toute nouvelle acquisition.", prompt: "Que propose la ressourcerie en plus de la revente ?", answers: ["des réparations, ateliers et prêts d’outils"], options: ["des réparations, ateliers et prêts d’outils","l’ombre et la réduction de la chaleur","leur rémunération","à la fin du semestre"], explanation: "Réponse suggérée : des réparations, ateliers et prêts d’outils. La justification figure dans le texte." },
-        { id: "b2-final-u4-grammar-concession-bien-que-malgre-meme-si-1", sourceStepId: "b2-grammar-concession-bien-que-malgre-meme-si", prompt: "Retrouvez la forme ou l’expression de la leçon : ___ le projet soit utile, il coûte cher.", answers: ["Bien que"], explanation: "La forme attendue est : Bien que." },
-        { id: "b2-final-u4-phrases", sourceStepId: "b2-phrases-discuter-de-choix-environnementaux", prompt: "Exprimez en français : Benefits must be weighed against costs", answers: ["Les bénéfices doivent être mis en balance avec les coûts."], explanation: "Expression utile : Les bénéfices doivent être mis en balance avec les coûts.." },
-        { id: "b2-final-u5-reading-lecole-face-aux-nouvelles-evaluations", sourceStepId: "b2-reading-lecole-face-aux-nouvelles-evaluations", context: "Dans un lycée, certains enseignants expérimentent des évaluations sans notes chiffrées. Ils espèrent que les élèves se concentreront davantage sur leurs progrès que sur leur classement. Les familles ont cependant demandé comment comparer les résultats et préparer les examens nationaux.\n\nL'équipe pédagogique a décidé de conserver des bilans détaillés indiquant les compétences acquises et celles à renforcer. Elle affirme qu'une évaluation doit être compréhensible pour ceux qui la reçoivent, sans pour autant réduire les apprentissages à un seul chiffre. Après une année, une consultation permettra d'ajuster le dispositif selon les difficultés constatées et les retours des élèves.", prompt: "Que contiennent les nouveaux bilans ?", answers: ["les compétences acquises et à renforcer"], options: ["pour préserver le calme","contextualiser les œuvres","les participants","les compétences acquises et à renforcer"], explanation: "Réponse suggérée : les compétences acquises et à renforcer. La justification figure dans le texte." },
-        { id: "b2-final-u5-reading-creer-a-plusieurs-voix", sourceStepId: "b2-reading-creer-a-plusieurs-voix", context: "Un collectif de jeunes musiciens compose des spectacles avec des habitants qui n'ont jamais suivi de formation artistique. Les professionnels assurent la direction musicale, mais les participants choisissent les thèmes et proposent des textes inspirés de leur quotidien.\n\nLe travail collectif peut ralentir la création, car les idées sont discutées avant d'être retenues. Toutefois, les organisateurs considèrent que cette étape fait partie du projet : l'objectif n'est pas seulement de produire un concert, mais de permettre à des personnes différentes de s'exprimer. Le résultat final est parfois moins prévisible qu'un spectacle traditionnel, mais il reflète davantage la diversité du groupe.", prompt: "Qui choisit les thèmes des spectacles ?", answers: ["les participants"], options: ["les compétences acquises et à renforcer","pour préserver le calme","contextualiser les œuvres","les participants"], explanation: "Réponse suggérée : les participants. La justification figure dans le texte." },
-        { id: "b2-final-u5-grammar-subjonctif-et-jugement-1", sourceStepId: "b2-grammar-subjonctif-et-jugement", prompt: "Retrouvez la forme ou l’expression de la leçon : Il est essentiel que chacun ___.", answers: ["participe"], explanation: "La forme attendue est : participe." },
-        { id: "b2-final-u5-vocabulary-culture-et-institutions", sourceStepId: "b2-vocabulary-culture-et-institutions", prompt: "Traduisez en français : an appraisal", answers: ["un bilan"], explanation: "Traduction proposée : un bilan." },
-        { id: "b2-final-u6-reading-les-applications-de-sante-et-la-vie-privee", sourceStepId: "b2-reading-les-applications-de-sante-et-la-vie-privee", context: "Les applications de suivi de santé promettent d'aider chacun à mieux connaître son activité physique et ses habitudes de sommeil. Pour fonctionner, elles collectent souvent des informations très personnelles. Les utilisateurs savent-ils réellement à quoi ils consentent lorsqu'ils acceptent de longues conditions d'utilisation ?\n\nUne association de consommateurs demande des explications plus claires sur la conservation des données et leur éventuel partage avec des partenaires commerciaux. Les concepteurs répondent que certaines informations sont nécessaires pour personnaliser les conseils. La question n'est donc pas simplement de choisir entre technologie et vie privée, mais de définir les limites d'une utilisation proportionnée et contrôlable.", prompt: "Que réclame l’association de consommateurs ?", answers: ["des explications claires sur les données"], options: ["il doit être confronté à d’autres travaux","examiner les erreurs possibles","des explications claires sur les données","les possibilités d’erreur des tests"], explanation: "Réponse suggérée : des explications claires sur les données. La justification figure dans le texte." },
-        { id: "b2-final-u6-reading-qui-decide-pour-les-technologies-medicales", sourceStepId: "b2-reading-qui-decide-pour-les-technologies-medicales", context: "Un hôpital souhaite expérimenter un logiciel aidant à repérer des anomalies sur certaines images médicales. Les médecins espèrent gagner du temps, mais ils refusent que les décisions soient prises sans contrôle humain. Des représentants des patients souhaitent également savoir comment le dispositif a été évalué.\n\nUn comité réunissant soignants, spécialistes des données et usagers a donc été créé. Il devra examiner les erreurs possibles, les conditions de sécurité et les procédures permettant de contester un résultat. Cette démarche ne garantit pas l'absence de problème. Elle vise plutôt à rendre les responsabilités visibles avant que la technologie soit utilisée à grande échelle.", prompt: "Quel rôle le comité devra-t-il notamment assurer ?", answers: ["examiner les erreurs possibles"], options: ["les possibilités d’erreur des tests","il doit être confronté à d’autres travaux","examiner les erreurs possibles","des explications claires sur les données"], explanation: "Réponse suggérée : examiner les erreurs possibles. La justification figure dans le texte." },
-        { id: "b2-final-u6-grammar-le-subjonctif-passe-1", sourceStepId: "b2-grammar-le-subjonctif-passe", prompt: "Retrouvez la forme ou l’expression de la leçon : Je suis content qu'elle ___.", answers: ["ait réussi"], explanation: "La forme attendue est : ait réussi." },
-        { id: "b2-final-u6-phrases", sourceStepId: "b2-phrases-discuter-des-risques-et-des-preuves", prompt: "Exprimez en français : The results must be interpreted cautiously", answers: ["Les résultats doivent être interprétés avec prudence."], explanation: "Expression utile : Les résultats doivent être interprétés avec prudence.." },
-        { id: "b2-final-u7-reading-une-consultation-citoyenne-utile", sourceStepId: "b2-reading-une-consultation-citoyenne-utile", context: "Dans une ville moyenne, la municipalité a invité les habitants à proposer des projets financés par un budget participatif. Les idées ont été publiées en ligne, puis examinées par des agents chargés d'en vérifier le coût et la légalité. Enfin, un vote a permis de sélectionner plusieurs initiatives.\n\nCertains participants saluent cette possibilité d'agir concrètement. D'autres regrettent que les projets les plus visibles sur les réseaux sociaux aient reçu davantage de soutien. Pour améliorer la prochaine édition, la ville prévoit des réunions dans différents quartiers et une présentation simplifiée des contraintes financières. L'enjeu est de rendre la participation accessible au-delà des citoyens déjà très engagés.", prompt: "Quel problème de visibilité a été signalé ?", answers: ["les projets populaires sur les réseaux sociaux étaient favorisés"], options: ["des horaires de bus plus adaptés","les projets populaires sur les réseaux sociaux étaient favorisés","les horaires de livraison","la réduction réelle des trajets en voiture"], explanation: "Réponse suggérée : les projets populaires sur les réseaux sociaux étaient favorisés. La justification figure dans le texte." },
-        { id: "b2-final-u7-reading-sengager-sans-convaincre-tout-le-monde", sourceStepId: "b2-reading-sengager-sans-convaincre-tout-le-monde", context: "Élise participe à un collectif qui défend l'accès à la culture pour les jeunes des quartiers éloignés du centre-ville. Elle organise des rencontres avec des élus, prépare des dossiers et cherche des partenaires associatifs. Son équipe a obtenu des horaires de bus plus adaptés à certaines activités.\n\nPourtant, tout le monde ne partage pas ses priorités. Certains habitants souhaiteraient consacrer les mêmes moyens à la rénovation des écoles. Élise reconnaît la légitimité de cette demande et refuse de présenter le désaccord comme un manque de solidarité. À ses yeux, l'engagement démocratique consiste aussi à défendre une proposition sans prétendre qu'elle répond à tous les besoins.", prompt: "Quelle amélioration concrète le collectif a-t-il obtenue ?", answers: ["des horaires de bus plus adaptés"], options: ["la réduction réelle des trajets en voiture","des horaires de bus plus adaptés","les projets populaires sur les réseaux sociaux étaient favorisés","les horaires de livraison"], explanation: "Réponse suggérée : des horaires de bus plus adaptés. La justification figure dans le texte." },
-        { id: "b2-final-u7-grammar-structurer-une-argumentation-1", sourceStepId: "b2-grammar-structurer-une-argumentation", prompt: "Retrouvez la forme ou l’expression de la leçon : ___, examinons les faits.", answers: ["En premier lieu"], explanation: "La forme attendue est : En premier lieu." },
-        { id: "b2-final-u7-vocabulary-decisions-publiques", sourceStepId: "b2-vocabulary-decisions-publiques", prompt: "Traduisez en français : to welcome", answers: ["salu­er"], explanation: "Traduction proposée : salu­er." },
-    ],
-};
+export const finalExamsB2: UnitExam[] = [
+  {
+    "level": "B2",
+    "unit": "final",
+    "isDemo": false,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "fr-b2-final-q01",
+        "sourceStepId": "b2-reading-b2-r01",
+        "prompt": "What was the original allegation?",
+        "answers": [
+          "That a workshop had been cancelled"
+        ],
+        "explanation": "The accusation concerned a supposedly cancelled workshop.",
+        "options": [
+          "That a hall had been sold",
+          "That a workshop had been cancelled",
+          "That tickets were free"
+        ],
+        "context": "Une association théâtrale a été accusée d'avoir supprimé un atelier. Son président a expliqué que la séance avait seulement été déplacée. Une photographie, prise l'année précédente, avait contribué à la confusion. Le journal de quartier a publié une correction visible et présenté ses sources. L'association demande maintenant que les participants puissent consulter les dates de toutes les prochaines séances."
+      },
+      {
+        "id": "fr-b2-final-q02",
+        "sourceStepId": "b2-reading-b2-r02",
+        "prompt": "What actually happened?",
+        "answers": [
+          "The session was moved"
+        ],
+        "explanation": "The president clarified that the session had been rescheduled.",
+        "options": [
+          "The tutor resigned",
+          "The session was moved",
+          "The theatre closed forever"
+        ],
+        "context": "Une association théâtrale a été accusée d'avoir supprimé un atelier. Son président a expliqué que la séance avait seulement été déplacée. Une photographie, prise l'année précédente, avait contribué à la confusion. Le journal de quartier a publié une correction visible et présenté ses sources. L'association demande maintenant que les participants puissent consulter les dates de toutes les prochaines séances."
+      },
+      {
+        "id": "fr-b2-final-q03",
+        "sourceStepId": "b2-reading-b2-r03",
+        "prompt": "Why was the photograph misleading?",
+        "answers": [
+          "It came from the previous year"
+        ],
+        "explanation": "The image was not current.",
+        "options": [
+          "It came from the previous year",
+          "It had been taken abroad",
+          "It had no subjects"
+        ],
+        "context": "Une association théâtrale a été accusée d'avoir supprimé un atelier. Son président a expliqué que la séance avait seulement été déplacée. Une photographie, prise l'année précédente, avait contribué à la confusion. Le journal de quartier a publié une correction visible et présenté ses sources. L'association demande maintenant que les participants puissent consulter les dates de toutes les prochaines séances."
+      },
+      {
+        "id": "fr-b2-final-q04",
+        "sourceStepId": "b2-reading-b2-r04",
+        "prompt": "What did the local paper do?",
+        "answers": [
+          "Published a prominent correction with sources"
+        ],
+        "explanation": "The correction and sources were made visible.",
+        "options": [
+          "Closed its website",
+          "Published a prominent correction with sources",
+          "Silenced the participants"
+        ],
+        "context": "Une association théâtrale a été accusée d'avoir supprimé un atelier. Son président a expliqué que la séance avait seulement été déplacée. Une photographie, prise l'année précédente, avait contribué à la confusion. Le journal de quartier a publié une correction visible et présenté ses sources. L'association demande maintenant que les participants puissent consulter les dates de toutes les prochaines séances."
+      },
+      {
+        "id": "fr-b2-final-q05",
+        "sourceStepId": "b2-reading-b2-r01",
+        "prompt": "What information does the association want available?",
+        "answers": [
+          "Dates of upcoming sessions"
+        ],
+        "explanation": "It wants future session dates available.",
+        "options": [
+          "An unrelated survey",
+          "The budget of all theatres",
+          "Dates of upcoming sessions"
+        ],
+        "context": "Une association théâtrale a été accusée d'avoir supprimé un atelier. Son président a expliqué que la séance avait seulement été déplacée. Une photographie, prise l'année précédente, avait contribué à la confusion. Le journal de quartier a publié une correction visible et présenté ses sources. L'association demande maintenant que les participants puissent consulter les dates de toutes les prochaines séances."
+      },
+      {
+        "id": "fr-b2-final-q06",
+        "sourceStepId": "b2-grammar-b2-g03",
+        "prompt": "Which cautious report fits a claim not yet checked?",
+        "answers": [
+          "L’atelier aurait été supprimé."
+        ],
+        "explanation": "The conditional signals an unverified allegation.",
+        "options": [
+          "L’atelier aurait été supprimé.",
+          "L’atelier sera supprimé hier.",
+          "L’atelier a été supprimé, c’est certain."
+        ],
+        "context": "Une association théâtrale a été accusée d'avoir supprimé un atelier. Son président a expliqué que la séance avait seulement été déplacée. Une photographie, prise l'année précédente, avait contribué à la confusion. Le journal de quartier a publié une correction visible et présenté ses sources. L'association demande maintenant que les participants puissent consulter les dates de toutes les prochaines séances."
+      },
+      {
+        "id": "fr-b2-final-q07",
+        "sourceStepId": "b2-reading-b2-r05",
+        "prompt": "What was proposed?",
+        "answers": [
+          "Weekly evening availability"
+        ],
+        "explanation": "The proposal concerns an evening duty.",
+        "options": [
+          "Eliminating translations",
+          "Closing the association",
+          "Weekly evening availability"
+        ],
+        "context": "Une association d'aide linguistique a proposé que ses salariés assurent une permanence hebdomadaire en soirée. Un représentant a demandé que le temps supplémentaire soit rémunéré, car plusieurs personnes travaillaient déjà à temps partiel. La direction a convenu d'une période d'essai et d'un bilan après huit semaines. Les membres auxquels le dispositif s'adresse pourront signaler leurs difficultés par écrit. Aucune décision définitive ne sera prise avant la publication du bilan."
+      },
+      {
+        "id": "fr-b2-final-q08",
+        "sourceStepId": "b2-reading-b2-r06",
+        "prompt": "What compensation was requested?",
+        "answers": [
+          "Payment for additional hours"
+        ],
+        "explanation": "The representative asked that the extra time be paid.",
+        "options": [
+          "Travel abroad",
+          "Payment for additional hours",
+          "Free meals only"
+        ],
+        "context": "Une association d'aide linguistique a proposé que ses salariés assurent une permanence hebdomadaire en soirée. Un représentant a demandé que le temps supplémentaire soit rémunéré, car plusieurs personnes travaillaient déjà à temps partiel. La direction a convenu d'une période d'essai et d'un bilan après huit semaines. Les membres auxquels le dispositif s'adresse pourront signaler leurs difficultés par écrit. Aucune décision définitive ne sera prise avant la publication du bilan."
+      },
+      {
+        "id": "fr-b2-final-q09",
+        "sourceStepId": "b2-reading-b2-r07",
+        "prompt": "Why was the proposal sensitive?",
+        "answers": [
+          "Some staff already worked part-time"
+        ],
+        "explanation": "Several people were part-time.",
+        "options": [
+          "Some staff already worked part-time",
+          "The office was new",
+          "All staff lived nearby"
+        ],
+        "context": "Une association d'aide linguistique a proposé que ses salariés assurent une permanence hebdomadaire en soirée. Un représentant a demandé que le temps supplémentaire soit rémunéré, car plusieurs personnes travaillaient déjà à temps partiel. La direction a convenu d'une période d'essai et d'un bilan après huit semaines. Les membres auxquels le dispositif s'adresse pourront signaler leurs difficultés par écrit. Aucune décision définitive ne sera prise avant la publication du bilan."
+      },
+      {
+        "id": "fr-b2-final-q10",
+        "sourceStepId": "b2-reading-b2-r08",
+        "prompt": "How long is the trial?",
+        "answers": [
+          "Eight weeks"
+        ],
+        "explanation": "The review is planned after eight weeks.",
+        "options": [
+          "Eight days",
+          "Eight weeks",
+          "Eight months"
+        ],
+        "context": "Une association d'aide linguistique a proposé que ses salariés assurent une permanence hebdomadaire en soirée. Un représentant a demandé que le temps supplémentaire soit rémunéré, car plusieurs personnes travaillaient déjà à temps partiel. La direction a convenu d'une période d'essai et d'un bilan après huit semaines. Les membres auxquels le dispositif s'adresse pourront signaler leurs difficultés par écrit. Aucune décision définitive ne sera prise avant la publication du bilan."
+      },
+      {
+        "id": "fr-b2-final-q11",
+        "sourceStepId": "b2-reading-b2-r05",
+        "prompt": "How can participants report difficulties?",
+        "answers": [
+          "In writing"
+        ],
+        "explanation": "They may report problems in writing.",
+        "options": [
+          "In writing",
+          "Only after a year",
+          "Only by anonymous radio"
+        ],
+        "context": "Une association d'aide linguistique a proposé que ses salariés assurent une permanence hebdomadaire en soirée. Un représentant a demandé que le temps supplémentaire soit rémunéré, car plusieurs personnes travaillaient déjà à temps partiel. La direction a convenu d'une période d'essai et d'un bilan après huit semaines. Les membres auxquels le dispositif s'adresse pourront signaler leurs difficultés par écrit. Aucune décision définitive ne sera prise avant la publication du bilan."
+      },
+      {
+        "id": "fr-b2-final-q12",
+        "sourceStepId": "b2-grammar-b2-g06",
+        "prompt": "Which completion is correct: Il est important que le bilan ___ publié.",
+        "answers": [
+          "soit"
+        ],
+        "explanation": "Important que takes the subjunctive.",
+        "options": [
+          "soit",
+          "est",
+          "sera"
+        ],
+        "context": "Une association d'aide linguistique a proposé que ses salariés assurent une permanence hebdomadaire en soirée. Un représentant a demandé que le temps supplémentaire soit rémunéré, car plusieurs personnes travaillaient déjà à temps partiel. La direction a convenu d'une période d'essai et d'un bilan après huit semaines. Les membres auxquels le dispositif s'adresse pourront signaler leurs difficultés par écrit. Aucune décision définitive ne sera prise avant la publication du bilan."
+      },
+      {
+        "id": "fr-b2-final-q13",
+        "sourceStepId": "b2-reading-b2-r09",
+        "prompt": "What is being redesigned?",
+        "answers": [
+          "A bridge"
+        ],
+        "explanation": "The subject is a bridge.",
+        "options": [
+          "A bridge",
+          "A railway station",
+          "A cinema"
+        ],
+        "context": "Dans une commune de montagne, le conseil a envisagé de reconstruire un pont réservé aux voitures. Si des voies cyclables étaient intégrées, les élèves pourraient rejoindre le collège plus facilement. Un élu reconnaît que si les habitants avaient été consultés dès la première étape, le plan initial aurait probablement été différent. Bien que les dépenses soient élevées, plusieurs associations soutiennent le projet à condition qu'il conserve un cheminement piéton."
+      },
+      {
+        "id": "fr-b2-final-q14",
+        "sourceStepId": "b2-reading-b2-r10",
+        "prompt": "What alternative is considered?",
+        "answers": [
+          "Adding cycle lanes"
+        ],
+        "explanation": "Cycle lanes could improve school journeys.",
+        "options": [
+          "Opening a shopping centre",
+          "Adding cycle lanes",
+          "Removing all footpaths"
+        ],
+        "context": "Dans une commune de montagne, le conseil a envisagé de reconstruire un pont réservé aux voitures. Si des voies cyclables étaient intégrées, les élèves pourraient rejoindre le collège plus facilement. Un élu reconnaît que si les habitants avaient été consultés dès la première étape, le plan initial aurait probablement été différent. Bien que les dépenses soient élevées, plusieurs associations soutiennent le projet à condition qu'il conserve un cheminement piéton."
+      },
+      {
+        "id": "fr-b2-final-q15",
+        "sourceStepId": "b2-reading-b2-r11",
+        "prompt": "Who might benefit?",
+        "answers": [
+          "Pupils travelling to school"
+        ],
+        "explanation": "Students would have an easier way to school.",
+        "options": [
+          "Only airline passengers",
+          "Pupils travelling to school",
+          "Only hotel owners"
+        ],
+        "context": "Dans une commune de montagne, le conseil a envisagé de reconstruire un pont réservé aux voitures. Si des voies cyclables étaient intégrées, les élèves pourraient rejoindre le collège plus facilement. Un élu reconnaît que si les habitants avaient été consultés dès la première étape, le plan initial aurait probablement été différent. Bien que les dépenses soient élevées, plusieurs associations soutiennent le projet à condition qu'il conserve un cheminement piéton."
+      },
+      {
+        "id": "fr-b2-final-q16",
+        "sourceStepId": "b2-reading-b2-r12",
+        "prompt": "What earlier step does an elected official regret missing?",
+        "answers": [
+          "Consulting residents at the start"
+        ],
+        "explanation": "Earlier consultation might have changed the initial plan.",
+        "options": [
+          "Painting the railings",
+          "Consulting residents at the start",
+          "Printing more brochures"
+        ],
+        "context": "Dans une commune de montagne, le conseil a envisagé de reconstruire un pont réservé aux voitures. Si des voies cyclables étaient intégrées, les élèves pourraient rejoindre le collège plus facilement. Un élu reconnaît que si les habitants avaient été consultés dès la première étape, le plan initial aurait probablement été différent. Bien que les dépenses soient élevées, plusieurs associations soutiennent le projet à condition qu'il conserve un cheminement piéton."
+      },
+      {
+        "id": "fr-b2-final-q17",
+        "sourceStepId": "b2-reading-b2-r09",
+        "prompt": "What condition is set by supporting associations?",
+        "answers": [
+          "Preserve a pedestrian path"
+        ],
+        "explanation": "They support only if a pedestrian passage is maintained.",
+        "options": [
+          "Remove every tree",
+          "Close the school",
+          "Preserve a pedestrian path"
+        ],
+        "context": "Dans une commune de montagne, le conseil a envisagé de reconstruire un pont réservé aux voitures. Si des voies cyclables étaient intégrées, les élèves pourraient rejoindre le collège plus facilement. Un élu reconnaît que si les habitants avaient été consultés dès la première étape, le plan initial aurait probablement été différent. Bien que les dépenses soient élevées, plusieurs associations soutiennent le projet à condition qu'il conserve un cheminement piéton."
+      },
+      {
+        "id": "fr-b2-final-q18",
+        "sourceStepId": "b2-grammar-b2-g09",
+        "prompt": "Which hypothetical completion is correct: Si la commune avait écouté les riverains, elle ___ le tracé.",
+        "answers": [
+          "aurait modifié"
+        ],
+        "explanation": "Counterfactual past requires conditional past.",
+        "options": [
+          "modifiait",
+          "modifiera",
+          "aurait modifié"
+        ],
+        "context": "Dans une commune de montagne, le conseil a envisagé de reconstruire un pont réservé aux voitures. Si des voies cyclables étaient intégrées, les élèves pourraient rejoindre le collège plus facilement. Un élu reconnaît que si les habitants avaient été consultés dès la première étape, le plan initial aurait probablement été différent. Bien que les dépenses soient élevées, plusieurs associations soutiennent le projet à condition qu'il conserve un cheminement piéton."
+      },
+      {
+        "id": "fr-b2-final-q19",
+        "sourceStepId": "b2-reading-b2-r13",
+        "prompt": "What is the claimed improvement?",
+        "answers": [
+          "Lower river pollution"
+        ],
+        "explanation": "The council announces a reduction in river pollution.",
+        "options": [
+          "Higher car sales",
+          "Lower river pollution",
+          "Faster internet"
+        ],
+        "context": "Après la restauration d'une rivière, une commune annonce une baisse de la pollution. Cependant, le service scientifique explique qu'un printemps très pluvieux a pu modifier les concentrations mesurées. Pour que la comparaison soit fiable, plusieurs prélèvements seront effectués à des périodes différentes. Les résultats seront examinés par une équipe extérieure avant que le conseil ne vote de nouveaux travaux. Le rapport distingue explicitement les mesures observées des explications possibles."
+      },
+      {
+        "id": "fr-b2-final-q20",
+        "sourceStepId": "b2-reading-b2-r14",
+        "prompt": "What may complicate interpretation?",
+        "answers": [
+          "A very rainy spring"
+        ],
+        "explanation": "Heavy rainfall may affect measured concentrations.",
+        "options": [
+          "School holidays",
+          "An unusual election",
+          "A very rainy spring"
+        ],
+        "context": "Après la restauration d'une rivière, une commune annonce une baisse de la pollution. Cependant, le service scientifique explique qu'un printemps très pluvieux a pu modifier les concentrations mesurées. Pour que la comparaison soit fiable, plusieurs prélèvements seront effectués à des périodes différentes. Les résultats seront examinés par une équipe extérieure avant que le conseil ne vote de nouveaux travaux. Le rapport distingue explicitement les mesures observées des explications possibles."
+      },
+      {
+        "id": "fr-b2-final-q21",
+        "sourceStepId": "b2-reading-b2-r15",
+        "prompt": "What additional evidence is planned?",
+        "answers": [
+          "Samples across different periods"
+        ],
+        "explanation": "Multiple time-based samples are planned.",
+        "options": [
+          "An unrelated questionnaire",
+          "Only one further photograph",
+          "Samples across different periods"
+        ],
+        "context": "Après la restauration d'une rivière, une commune annonce une baisse de la pollution. Cependant, le service scientifique explique qu'un printemps très pluvieux a pu modifier les concentrations mesurées. Pour que la comparaison soit fiable, plusieurs prélèvements seront effectués à des périodes différentes. Les résultats seront examinés par une équipe extérieure avant que le conseil ne vote de nouveaux travaux. Le rapport distingue explicitement les mesures observées des explications possibles."
+      },
+      {
+        "id": "fr-b2-final-q22",
+        "sourceStepId": "b2-reading-b2-r16",
+        "prompt": "Who will review the results?",
+        "answers": [
+          "An external team"
+        ],
+        "explanation": "An outside team will review them.",
+        "options": [
+          "An external team",
+          "The nearest shop",
+          "Only a press office"
+        ],
+        "context": "Après la restauration d'une rivière, une commune annonce une baisse de la pollution. Cependant, le service scientifique explique qu'un printemps très pluvieux a pu modifier les concentrations mesurées. Pour que la comparaison soit fiable, plusieurs prélèvements seront effectués à des périodes différentes. Les résultats seront examinés par une équipe extérieure avant que le conseil ne vote de nouveaux travaux. Le rapport distingue explicitement les mesures observées des explications possibles."
+      },
+      {
+        "id": "fr-b2-final-q23",
+        "sourceStepId": "b2-reading-b2-r13",
+        "prompt": "When does review happen?",
+        "answers": [
+          "Before the next council vote"
+        ],
+        "explanation": "The report is reviewed before a vote.",
+        "options": [
+          "Only in ten years",
+          "After all future works",
+          "Before the next council vote"
+        ],
+        "context": "Après la restauration d'une rivière, une commune annonce une baisse de la pollution. Cependant, le service scientifique explique qu'un printemps très pluvieux a pu modifier les concentrations mesurées. Pour que la comparaison soit fiable, plusieurs prélèvements seront effectués à des périodes différentes. Les résultats seront examinés par une équipe extérieure avant que le conseil ne vote de nouveaux travaux. Le rapport distingue explicitement les mesures observées des explications possibles."
+      },
+      {
+        "id": "fr-b2-final-q24",
+        "sourceStepId": "b2-grammar-b2-g12",
+        "prompt": "Which connector expresses lack of resources?",
+        "answers": [
+          "Faute de données suffisantes"
+        ],
+        "explanation": "Faute de expresses a shortage or absence.",
+        "options": [
+          "Tandis que toutes les données",
+          "Faute de données suffisantes",
+          "Bien que des données"
+        ],
+        "context": "Après la restauration d'une rivière, une commune annonce une baisse de la pollution. Cependant, le service scientifique explique qu'un printemps très pluvieux a pu modifier les concentrations mesurées. Pour que la comparaison soit fiable, plusieurs prélèvements seront effectués à des périodes différentes. Les résultats seront examinés par une équipe extérieure avant que le conseil ne vote de nouveaux travaux. Le rapport distingue explicitement les mesures observées des explications possibles."
+      },
+      {
+        "id": "fr-b2-final-q25",
+        "sourceStepId": "b2-reading-b2-r17",
+        "prompt": "What was tested?",
+        "answers": [
+          "A book recommendation system"
+        ],
+        "explanation": "The experiment concerns book suggestions.",
+        "options": [
+          "A book recommendation system",
+          "A new cafeteria",
+          "A museum pass"
+        ],
+        "context": "Une bibliothèque universitaire a testé un système de suggestions de livres. L'outil peut être utile, mais plusieurs étudiants ne comprennent pas pourquoi certaines œuvres leur sont proposées. Le comité a demandé que les données soient conservées pendant une durée limitée. En comparant les résultats de plusieurs groupes, l'équipe a découvert que les conseils variaient selon les parcours antérieurs. Un bibliothécaire reste disponible pour expliquer ou corriger les choix de l'outil."
+      },
+      {
+        "id": "fr-b2-final-q26",
+        "sourceStepId": "b2-reading-b2-r18",
+        "prompt": "What do students find unclear?",
+        "answers": [
+          "Why certain books are suggested"
+        ],
+        "explanation": "The basis of recommendations is opaque to some users.",
+        "options": [
+          "Why certain books are suggested",
+          "When the library opens",
+          "How to borrow pens"
+        ],
+        "context": "Une bibliothèque universitaire a testé un système de suggestions de livres. L'outil peut être utile, mais plusieurs étudiants ne comprennent pas pourquoi certaines œuvres leur sont proposées. Le comité a demandé que les données soient conservées pendant une durée limitée. En comparant les résultats de plusieurs groupes, l'équipe a découvert que les conseils variaient selon les parcours antérieurs. Un bibliothécaire reste disponible pour expliquer ou corriger les choix de l'outil."
+      },
+      {
+        "id": "fr-b2-final-q27",
+        "sourceStepId": "b2-reading-b2-r19",
+        "prompt": "What data constraint is proposed?",
+        "answers": [
+          "Limited retention duration"
+        ],
+        "explanation": "The committee requests short retention.",
+        "options": [
+          "Limited retention duration",
+          "Public posting of identities",
+          "Unlimited storage"
+        ],
+        "context": "Une bibliothèque universitaire a testé un système de suggestions de livres. L'outil peut être utile, mais plusieurs étudiants ne comprennent pas pourquoi certaines œuvres leur sont proposées. Le comité a demandé que les données soient conservées pendant une durée limitée. En comparant les résultats de plusieurs groupes, l'équipe a découvert que les conseils variaient selon les parcours antérieurs. Un bibliothécaire reste disponible pour expliquer ou corriger les choix de l'outil."
+      },
+      {
+        "id": "fr-b2-final-q28",
+        "sourceStepId": "b2-reading-b2-r20",
+        "prompt": "What did group comparisons reveal?",
+        "answers": [
+          "Recommendations varied by previous study path"
+        ],
+        "explanation": "Suggestions varied by prior trajectories.",
+        "options": [
+          "Recommendations varied by previous study path",
+          "No one used the tool",
+          "All students got identical results"
+        ],
+        "context": "Une bibliothèque universitaire a testé un système de suggestions de livres. L'outil peut être utile, mais plusieurs étudiants ne comprennent pas pourquoi certaines œuvres leur sont proposées. Le comité a demandé que les données soient conservées pendant une durée limitée. En comparant les résultats de plusieurs groupes, l'équipe a découvert que les conseils variaient selon les parcours antérieurs. Un bibliothécaire reste disponible pour expliquer ou corriger les choix de l'outil."
+      },
+      {
+        "id": "fr-b2-final-q29",
+        "sourceStepId": "b2-reading-b2-r17",
+        "prompt": "Who remains available for explanations?",
+        "answers": [
+          "A librarian"
+        ],
+        "explanation": "A librarian can explain or correct choices.",
+        "options": [
+          "A private insurer",
+          "A librarian",
+          "A telephone robot only"
+        ],
+        "context": "Une bibliothèque universitaire a testé un système de suggestions de livres. L'outil peut être utile, mais plusieurs étudiants ne comprennent pas pourquoi certaines œuvres leur sont proposées. Le comité a demandé que les données soient conservées pendant une durée limitée. En comparant les résultats de plusieurs groupes, l'équipe a découvert que les conseils variaient selon les parcours antérieurs. Un bibliothécaire reste disponible pour expliquer ou corriger les choix de l'outil."
+      },
+      {
+        "id": "fr-b2-final-q30",
+        "sourceStepId": "b2-grammar-b2-g15",
+        "prompt": "Replace ces consignes and aux bénévoles with pronouns: « On a transmis ces consignes aux bénévoles. »",
+        "answers": [
+          "On les leur a transmises."
+        ],
+        "explanation": "Les goes before leur. The past participle transmises agrees with the preceding direct object, les consignes.",
+        "options": [
+          "On leur les a transmises.",
+          "On les leur a transmis.",
+          "On les leur a transmises."
+        ],
+        "context": "Une bibliothèque universitaire a testé un système de suggestions de livres. L'outil peut être utile, mais plusieurs étudiants ne comprennent pas pourquoi certaines œuvres leur sont proposées. Le comité a demandé que les données soient conservées pendant une durée limitée. En comparant les résultats de plusieurs groupes, l'équipe a découvert que les conseils variaient selon les parcours antérieurs. Un bibliothécaire reste disponible pour expliquer ou corriger les choix de l'outil."
+      },
+      {
+        "id": "fr-b2-final-q31",
+        "sourceStepId": "b2-reading-b2-r21",
+        "prompt": "What is the exhibition about?",
+        "answers": [
+          "Songs connected with migration"
+        ],
+        "explanation": "The exhibition concerns migration songs.",
+        "options": [
+          "Industrial machines",
+          "Sporting trophies",
+          "Songs connected with migration"
+        ],
+        "context": "Une exposition consacrée aux chansons de migration rassemble des enregistrements et des textes traduits. Certains visiteurs apprécient les notes explicatives; d'autres estiment qu'elles freinent l'écoute. C'est la pluralité des voix que la commissaire souhaite mettre en valeur. Une partie des témoignages ne peut pas être vérifiée, et le musée la présente comme une mémoire personnelle plutôt que comme une vérité documentaire. Un débat sera organisé avec les traducteurs."
+      },
+      {
+        "id": "fr-b2-final-q32",
+        "sourceStepId": "b2-reading-b2-r22",
+        "prompt": "What two types of material are included?",
+        "answers": [
+          "Recordings and translated texts"
+        ],
+        "explanation": "It combines recordings and translations.",
+        "options": [
+          "Recordings and translated texts",
+          "Only photographs",
+          "Only sculptures"
+        ],
+        "context": "Une exposition consacrée aux chansons de migration rassemble des enregistrements et des textes traduits. Certains visiteurs apprécient les notes explicatives; d'autres estiment qu'elles freinent l'écoute. C'est la pluralité des voix que la commissaire souhaite mettre en valeur. Une partie des témoignages ne peut pas être vérifiée, et le musée la présente comme une mémoire personnelle plutôt que comme une vérité documentaire. Un débat sera organisé avec les traducteurs."
+      },
+      {
+        "id": "fr-b2-final-q33",
+        "sourceStepId": "b2-reading-b2-r23",
+        "prompt": "What do some visitors dislike?",
+        "answers": [
+          "Explanatory notes interrupt listening"
+        ],
+        "explanation": "Some feel the notes impede their listening.",
+        "options": [
+          "The exhibition is too short",
+          "Explanatory notes interrupt listening",
+          "There are no benches"
+        ],
+        "context": "Une exposition consacrée aux chansons de migration rassemble des enregistrements et des textes traduits. Certains visiteurs apprécient les notes explicatives; d'autres estiment qu'elles freinent l'écoute. C'est la pluralité des voix que la commissaire souhaite mettre en valeur. Une partie des témoignages ne peut pas être vérifiée, et le musée la présente comme une mémoire personnelle plutôt que comme une vérité documentaire. Un débat sera organisé avec les traducteurs."
+      },
+      {
+        "id": "fr-b2-final-q34",
+        "sourceStepId": "b2-reading-b2-r24",
+        "prompt": "What does the curator most want to show?",
+        "answers": [
+          "Multiple voices"
+        ],
+        "explanation": "The aim is plurality of voices.",
+        "options": [
+          "The cost of equipment",
+          "One official narrative",
+          "Multiple voices"
+        ],
+        "context": "Une exposition consacrée aux chansons de migration rassemble des enregistrements et des textes traduits. Certains visiteurs apprécient les notes explicatives; d'autres estiment qu'elles freinent l'écoute. C'est la pluralité des voix que la commissaire souhaite mettre en valeur. Une partie des témoignages ne peut pas être vérifiée, et le musée la présente comme une mémoire personnelle plutôt que comme une vérité documentaire. Un débat sera organisé avec les traducteurs."
+      },
+      {
+        "id": "fr-b2-final-q35",
+        "sourceStepId": "b2-reading-b2-r21",
+        "prompt": "How are unverified accounts labelled?",
+        "answers": [
+          "As personal memory"
+        ],
+        "explanation": "Unverified stories are presented as individual memory.",
+        "options": [
+          "As legal precedent",
+          "As personal memory",
+          "As verified fact"
+        ],
+        "context": "Une exposition consacrée aux chansons de migration rassemble des enregistrements et des textes traduits. Certains visiteurs apprécient les notes explicatives; d'autres estiment qu'elles freinent l'écoute. C'est la pluralité des voix que la commissaire souhaite mettre en valeur. Une partie des témoignages ne peut pas être vérifiée, et le musée la présente comme une mémoire personnelle plutôt que comme une vérité documentaire. Un débat sera organisé avec les traducteurs."
+      },
+      {
+        "id": "fr-b2-final-q36",
+        "sourceStepId": "b2-grammar-b2-g18",
+        "prompt": "Which relative form is correct: ___ m’intéresse, c’est leur diversité.",
+        "answers": [
+          "Ce qui"
+        ],
+        "explanation": "Ce qui is subject of intéresse.",
+        "options": [
+          "Ce qui",
+          "Ce que",
+          "Ce dont"
+        ],
+        "context": "Une exposition consacrée aux chansons de migration rassemble des enregistrements et des textes traduits. Certains visiteurs apprécient les notes explicatives; d'autres estiment qu'elles freinent l'écoute. C'est la pluralité des voix que la commissaire souhaite mettre en valeur. Une partie des témoignages ne peut pas être vérifiée, et le musée la présente comme une mémoire personnelle plutôt que comme une vérité documentaire. Un débat sera organisé avec les traducteurs."
+      },
+      {
+        "id": "fr-b2-final-q37",
+        "sourceStepId": "b2-reading-b2-r25",
+        "prompt": "What will be restricted?",
+        "answers": [
+          "Morning delivery access"
+        ],
+        "explanation": "The proposal limits delivery-zone hours.",
+        "options": [
+          "All school enrolment",
+          "All pedestrian crossings",
+          "Morning delivery access"
+        ],
+        "context": "Un conseil municipal souhaite instaurer une zone de livraison limitée le matin. Les commerçants demandent des exceptions, tandis que des habitants souhaitent réduire le bruit. Le groupe de travail propose un essai de quatre mois, accompagné d'un relevé public des nuisances. L'adjointe regrette que les riverains aient été avertis si tard, mais elle s'engage à organiser une nouvelle réunion. La décision sera révisée si les résultats ne correspondent pas aux objectifs annoncés."
+      },
+      {
+        "id": "fr-b2-final-q38",
+        "sourceStepId": "b2-reading-b2-r26",
+        "prompt": "Who seeks exceptions?",
+        "answers": [
+          "Shopkeepers"
+        ],
+        "explanation": "Retailers ask for exceptions.",
+        "options": [
+          "Historians",
+          "Shopkeepers",
+          "School children"
+        ],
+        "context": "Un conseil municipal souhaite instaurer une zone de livraison limitée le matin. Les commerçants demandent des exceptions, tandis que des habitants souhaitent réduire le bruit. Le groupe de travail propose un essai de quatre mois, accompagné d'un relevé public des nuisances. L'adjointe regrette que les riverains aient été avertis si tard, mais elle s'engage à organiser une nouvelle réunion. La décision sera révisée si les résultats ne correspondent pas aux objectifs annoncés."
+      },
+      {
+        "id": "fr-b2-final-q39",
+        "sourceStepId": "b2-reading-b2-r27",
+        "prompt": "What do residents seek?",
+        "answers": [
+          "Less noise"
+        ],
+        "explanation": "The residents want noise reduced.",
+        "options": [
+          "Less noise",
+          "More advertising",
+          "Higher rents"
+        ],
+        "context": "Un conseil municipal souhaite instaurer une zone de livraison limitée le matin. Les commerçants demandent des exceptions, tandis que des habitants souhaitent réduire le bruit. Le groupe de travail propose un essai de quatre mois, accompagné d'un relevé public des nuisances. L'adjointe regrette que les riverains aient été avertis si tard, mais elle s'engage à organiser une nouvelle réunion. La décision sera révisée si les résultats ne correspondent pas aux objectifs annoncés."
+      },
+      {
+        "id": "fr-b2-final-q40",
+        "sourceStepId": "b2-reading-b2-r28",
+        "prompt": "How long is the trial?",
+        "answers": [
+          "Four months"
+        ],
+        "explanation": "The proposed trial lasts four months.",
+        "options": [
+          "Four months",
+          "Four years",
+          "Four days"
+        ],
+        "context": "Un conseil municipal souhaite instaurer une zone de livraison limitée le matin. Les commerçants demandent des exceptions, tandis que des habitants souhaitent réduire le bruit. Le groupe de travail propose un essai de quatre mois, accompagné d'un relevé public des nuisances. L'adjointe regrette que les riverains aient été avertis si tard, mais elle s'engage à organiser une nouvelle réunion. La décision sera révisée si les résultats ne correspondent pas aux objectifs annoncés."
+      },
+      {
+        "id": "fr-b2-final-q41",
+        "sourceStepId": "b2-reading-b2-r25",
+        "prompt": "What does the deputy regret?",
+        "answers": [
+          "Residents were informed too late"
+        ],
+        "explanation": "She regrets late notification.",
+        "options": [
+          "Residents were informed too late",
+          "The minutes are long",
+          "The room is small"
+        ],
+        "context": "Un conseil municipal souhaite instaurer une zone de livraison limitée le matin. Les commerçants demandent des exceptions, tandis que des habitants souhaitent réduire le bruit. Le groupe de travail propose un essai de quatre mois, accompagné d'un relevé public des nuisances. L'adjointe regrette que les riverains aient été avertis si tard, mais elle s'engage à organiser une nouvelle réunion. La décision sera révisée si les résultats ne correspondent pas aux objectifs annoncés."
+      },
+      {
+        "id": "fr-b2-final-q42",
+        "sourceStepId": "b2-grammar-b2-g21",
+        "prompt": "What condition would lead the council to revise the decision?",
+        "answers": [
+          "The results do not meet the stated objectives."
+        ],
+        "explanation": "The council has tied revision to the trial results rather than to the calendar or to an individual request.",
+        "options": [
+          "Some shopkeepers request an exception.",
+          "The experimental period reaches its midpoint.",
+          "The results do not meet the stated objectives."
+        ],
+        "context": "Un conseil municipal souhaite instaurer une zone de livraison limitée le matin. Les commerçants demandent des exceptions, tandis que des habitants souhaitent réduire le bruit. Le groupe de travail propose un essai de quatre mois, accompagné d'un relevé public des nuisances. L'adjointe regrette que les riverains aient été avertis si tard, mais elle s'engage à organiser une nouvelle réunion. La décision sera révisée si les résultats ne correspondent pas aux objectifs annoncés."
+      }
+    ]
+  }
+];
