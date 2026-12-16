@@ -1,95 +1,445 @@
 import type { PhraseCategory } from '../../../types/lectures/phrases';
 
 export const phrasesC2: PhraseCategory[] = [
-    {
-        level: "C2", unit: 1, id: "c2-decrypter-limplicite-et-les-sous-entendus", title: "Décrypter l’implicite et les sous-entendus", titleFR: "Décrypter l’implicite et les sous-entendus", description: "Functional expressions for décrypter l’implicite et les sous-entendus", descriptionFR: "Expressions pour décrypter l’implicite et les sous-entendus", icon: "💬", color: "#7C3AED",
-        phrases: [
-            { id: 1, french: "Je perçois une réserve derrière cette formulation.", english: "I sense a reservation behind that wording" },
-            { id: 2, french: "Faut-il prendre cette phrase au premier degré ?", english: "Should this sentence be taken literally?" },
-            { id: 3, french: "Cette politesse semble porter une critique implicite.", english: "This politeness seems to carry an implicit criticism" },
-            { id: 4, french: "L'éloge est si appuyé qu'il devient suspect.", english: "The praise is so emphatic it becomes suspect" },
-            { id: 5, french: "Je distinguerais l'intention affichée de l'effet produit.", english: "I would distinguish stated intent from actual effect" },
-            { id: 6, french: "L'ambiguïté demeure stratégiquement utile.", english: "The ambiguity remains strategically useful" },
-            { id: 7, french: "Cette réponse n'engage pas son auteur sans réserve.", english: "This answer does not commit its author unreservedly" },
-            { id: 8, french: "Le sous-entendu mérite d'être explicité avec prudence.", english: "The implication merits careful explanation" },
-        ],
-    },
-    {
-        level: "C2", unit: 2, id: "c2-analyser-la-forme-et-la-voix-litteraires", title: "Analyser la forme et la voix littéraires", titleFR: "Analyser la forme et la voix littéraires", description: "Functional expressions for analyser la forme et la voix littéraires", descriptionFR: "Expressions pour analyser la forme et la voix littéraires", icon: "💬", color: "#7C3AED",
-        phrases: [
-            { id: 1, french: "Le narrateur n'est pas nécessairement fiable.", english: "The narrator is not necessarily reliable" },
-            { id: 2, french: "Le décor fonctionne comme un contrepoint symbolique.", english: "The setting acts as a symbolic counterpoint" },
-            { id: 3, french: "Cette ellipse modifie rétrospectivement notre lecture.", english: "This omission retroactively changes our reading" },
-            { id: 4, french: "L'ironie repose sur une complicité avec le lecteur.", english: "Irony depends on a bond with the reader" },
-            { id: 5, french: "Ce pastiche réactive un code stylistique ancien.", english: "The pastiche reactivates an old stylistic code" },
-            { id: 6, french: "La focalisation ne se confond pas avec la voix narrative.", english: "Focalization is not the same as narrative voice" },
-            { id: 7, french: "La fin ouverte suspend toute résolution univoque.", english: "The open ending prevents an unambiguous resolution" },
-            { id: 8, french: "Il faut distinguer effet esthétique et interprétation morale.", english: "We must distinguish aesthetic effect and moral interpretation" },
-        ],
-    },
-    {
-        level: "C2", unit: 3, id: "c2-interroger-la-construction-du-passe", title: "Interroger la construction du passé", titleFR: "Interroger la construction du passé", description: "Functional expressions for interroger la construction du passé", descriptionFR: "Expressions pour interroger la construction du passé", icon: "💬", color: "#7C3AED",
-        phrases: [
-            { id: 1, french: "Il convient de distinguer mémoire et histoire.", english: "Memory and history should be distinguished" },
-            { id: 2, french: "Les archives portent la marque de leur production.", english: "Archives bear marks of their production" },
-            { id: 3, french: "Ce silence documentaire n'autorise pas toutes les hypothèses.", english: "This documentary silence does not authorize every hypothesis" },
-            { id: 4, french: "La commémoration sélectionne toujours des éléments.", english: "Commemoration always selects elements" },
-            { id: 5, french: "La nostalgie reconstruit le passé depuis le présent.", english: "Nostalgia reconstructs the past from the present" },
-            { id: 6, french: "Cette lecture repose sur une téléologie discutable.", english: "This reading rests on questionable teleology" },
-            { id: 7, french: "La source reste précieuse, quoique partielle.", english: "The source remains valuable, albeit partial" },
-            { id: 8, french: "Ce conflit d'interprétation ne se résout pas par décret.", english: "This interpretive conflict is not resolved by decree" },
-        ],
-    },
-    {
-        level: "C2", unit: 4, id: "c2-deliberer-sur-des-dilemmes-ethiques", title: "Délibérer sur des dilemmes éthiques", titleFR: "Délibérer sur des dilemmes éthiques", description: "Functional expressions for délibérer sur des dilemmes éthiques", descriptionFR: "Expressions pour délibérer sur des dilemmes éthiques", icon: "💬", color: "#7C3AED",
-        phrases: [
-            { id: 1, french: "Aucun principe ne résout ici toutes les tensions.", english: "No principle resolves all tensions here" },
-            { id: 2, french: "Il serait abusif de réduire le choix à deux options.", english: "It would be abusive to reduce the choice to two options" },
-            { id: 3, french: "La sincérité de l'intention ne suffit pas.", english: "Sincerity of intent is insufficient" },
-            { id: 4, french: "Cette décision engage des responsabilités différées.", english: "This decision entails deferred responsibilities" },
-            { id: 5, french: "Je reconnais le caractère légitime des deux exigences.", english: "I recognize the legitimacy of both demands" },
-            { id: 6, french: "L'exception doit pouvoir être publiquement justifiée.", english: "The exception must be publicly justified" },
-            { id: 7, french: "On ne saurait prétendre à une solution moralement pure.", english: "One cannot claim a morally pure solution" },
-            { id: 8, french: "La prudence n'exonère personne de décider.", english: "Caution does not absolve anyone from deciding" },
-        ],
-    },
-    {
-        level: "C2", unit: 5, id: "c2-mettre-a-lepreuve-les-discours-scientifiques", title: "Mettre à l’épreuve les discours scientifiques", titleFR: "Mettre à l’épreuve les discours scientifiques", description: "Functional expressions for mettre à l’épreuve les discours scientifiques", descriptionFR: "Expressions pour mettre à l’épreuve les discours scientifiques", icon: "💬", color: "#7C3AED",
-        phrases: [
-            { id: 1, french: "La précision apparente excède celle des données.", english: "Apparent precision exceeds that of the data" },
-            { id: 2, french: "Ce modèle prédit sans prescrire.", english: "This model predicts without prescribing" },
-            { id: 3, french: "Il ne s'ensuit nullement que la mesure soit efficace.", english: "It by no means follows that the measure is effective" },
-            { id: 4, french: "L'effet rebond mérite d'être intégré à l'analyse.", english: "The rebound effect should be included in the analysis" },
-            { id: 5, french: "Cette hypothèse reste à corroborer.", english: "This hypothesis remains to be corroborated" },
-            { id: 6, french: "Les présupposés du calcul doivent être explicites.", english: "The assumptions behind the calculation must be explicit" },
-            { id: 7, french: "La corrélation ne saurait tenir lieu de causalité.", english: "Correlation cannot stand in for causation" },
-            { id: 8, french: "La technique ne dispense pas d'arbitrages collectifs.", english: "Technology does not remove collective trade-offs" },
-        ],
-    },
-    {
-        level: "C2", unit: 6, id: "c2-naviguer-entre-registres-et-cultures", title: "Naviguer entre registres et cultures", titleFR: "Naviguer entre registres et cultures", description: "Functional expressions for naviguer entre registres et cultures", descriptionFR: "Expressions pour naviguer entre registres et cultures", icon: "💬", color: "#7C3AED",
-        phrases: [
-            { id: 1, french: "Cette formule relève d'un registre très soutenu.", english: "This phrase belongs to a highly formal register" },
-            { id: 2, french: "Je proposerais une traduction moins littérale.", english: "I would suggest a less literal translation" },
-            { id: 3, french: "L'expression comporte une connotation difficile à transférer.", english: "The expression carries a connotation difficult to transfer" },
-            { id: 4, french: "Le code linguistique change avec l'interlocuteur.", english: "The language code shifts with the interlocutor" },
-            { id: 5, french: "Cette ambiguïté peut être levée par le contexte.", english: "Context can resolve this ambiguity" },
-            { id: 6, french: "Il serait abusif d'assimiler accent et incompétence.", english: "It would be abusive to equate accent with incompetence" },
-            { id: 7, french: "La norme varie selon le genre discursif.", english: "The norm varies by discourse genre" },
-            { id: 8, french: "La fidélité peut nécessiter une reformulation créative.", english: "Fidelity may require a creative rephrasing" },
-        ],
-    },
-    {
-        level: "C2", unit: 7, id: "c2-medier-un-desaccord-de-haut-niveau", title: "Médier un désaccord de haut niveau", titleFR: "Médier un désaccord de haut niveau", description: "Functional expressions for médier un désaccord de haut niveau", descriptionFR: "Expressions pour médier un désaccord de haut niveau", icon: "💬", color: "#7C3AED",
-        phrases: [
-            { id: 1, french: "Je reformulerai d'abord la thèse adverse.", english: "I will first restate the opposing thesis" },
-            { id: 2, french: "Je concède ce point sans accepter votre conclusion.", english: "I concede this point without accepting your conclusion" },
-            { id: 3, french: "La portée de cette objection reste circonscrite.", english: "The objection's scope remains limited" },
-            { id: 4, french: "Nous divergeons sur l'inférence, non sur les faits.", english: "We differ on the inference, not the facts" },
-            { id: 5, french: "Évitons de fabriquer un consensus de façade.", english: "Let us avoid manufacturing superficial consensus" },
-            { id: 6, french: "Il importe de distinguer engagement ferme et hypothèse.", english: "We must distinguish firm commitment from hypothesis" },
-            { id: 7, french: "L'accord demeure conditionnel sur ce point.", english: "Agreement remains conditional on this point" },
-            { id: 8, french: "Je propose de consigner les divergences persistantes.", english: "I propose recording the remaining disagreements" },
-        ],
-    },
+  {
+    "level": "C2",
+    "unit": 1,
+    "id": "c2-phrases-u1",
+    "title": "Disagree without misrepresenting",
+    "titleFR": "L’art du désaccord",
+    "description": "C2 communicative functions: accurate stance, register control and mediation.",
+    "descriptionFR": "Formulations pour une argumentation précise et une médiation responsable.",
+    "icon": "💬",
+    "color": "#6D28D9",
+    "phrases": [
+      {
+        "id": 1,
+        "french": "À cette réserve près, je souscris à votre conclusion.",
+        "english": "Subject to that reservation, I agree with your conclusion."
+      },
+      {
+        "id": 2,
+        "french": "Le désaccord porte sur la portée du constat.",
+        "english": "The disagreement concerns the scope of the finding."
+      },
+      {
+        "id": 3,
+        "french": "Je ne conteste pas le fait, mais son interprétation.",
+        "english": "I do not dispute the fact, but its interpretation."
+      },
+      {
+        "id": 4,
+        "french": "Sous couvert de neutralité, le texte élude la question.",
+        "english": "Under the guise of neutrality, the text sidesteps the issue."
+      },
+      {
+        "id": 5,
+        "french": "La formulation laisse planer une ambiguïté.",
+        "english": "The wording leaves an ambiguity unresolved."
+      },
+      {
+        "id": 6,
+        "french": "À vous entendre, cette solution serait inévitable.",
+        "english": "To hear you tell it, this solution would be inevitable."
+      },
+      {
+        "id": 7,
+        "french": "Ce qui est démontré est plus restreint.",
+        "english": "What has been demonstrated is more limited."
+      },
+      {
+        "id": 8,
+        "french": "Ne prêtons pas à l’auteur une intention non établie.",
+        "english": "Let us not attribute an unproven intention to the author."
+      },
+      {
+        "id": 9,
+        "french": "Je m’en tiens aux éléments vérifiables.",
+        "english": "I will stick to verifiable evidence."
+      },
+      {
+        "id": 10,
+        "french": "La correction n’invalide pas l’ensemble du raisonnement.",
+        "english": "The correction does not invalidate the entire argument."
+      }
+    ]
+  },
+  {
+    "level": "C2",
+    "unit": 2,
+    "id": "c2-phrases-u2",
+    "title": "Mediate voices and meaning",
+    "titleFR": "Langues, voix et traduction",
+    "description": "C2 communicative functions: accurate stance, register control and mediation.",
+    "descriptionFR": "Formulations pour une argumentation précise et une médiation responsable.",
+    "icon": "💬",
+    "color": "#6D28D9",
+    "phrases": [
+      {
+        "id": 1,
+        "french": "Cette tournure conserve une équivoque voulue.",
+        "english": "This wording preserves an intentional ambiguity."
+      },
+      {
+        "id": 2,
+        "french": "La traduction a renforcé la certitude du locuteur.",
+        "english": "The translation made the speaker sound more certain."
+      },
+      {
+        "id": 3,
+        "french": "Le contexte fait pencher vers une lecture ironique.",
+        "english": "The context points toward an ironic reading."
+      },
+      {
+        "id": 4,
+        "french": "Le texte joue sur plusieurs niveaux d’énonciation.",
+        "english": "The text plays on several levels of voice."
+      },
+      {
+        "id": 5,
+        "french": "Une paraphrase trop lisse gommerait cette tension.",
+        "english": "An overly smooth paraphrase would erase that tension."
+      },
+      {
+        "id": 6,
+        "french": "Le référent de ce pronom reste incertain.",
+        "english": "The antecedent of this pronoun remains uncertain."
+      },
+      {
+        "id": 7,
+        "french": "Le changement de registre est significatif.",
+        "english": "The change of register is significant."
+      },
+      {
+        "id": 8,
+        "french": "Il faudrait garder une trace de la version écartée.",
+        "english": "We should keep a record of the rejected version."
+      },
+      {
+        "id": 9,
+        "french": "Le choix traduit une stratégie, non une nécessité.",
+        "english": "The choice reflects a strategy, not a necessity."
+      },
+      {
+        "id": 10,
+        "french": "J’expliciterais cette allusion sans l’aplatir.",
+        "english": "I would explain that allusion without flattening it."
+      }
+    ]
+  },
+  {
+    "level": "C2",
+    "unit": 3,
+    "id": "c2-phrases-u3",
+    "title": "State the limits of an inference",
+    "titleFR": "Savoirs, preuves et incertitudes",
+    "description": "C2 communicative functions: accurate stance, register control and mediation.",
+    "descriptionFR": "Formulations pour une argumentation précise et une médiation responsable.",
+    "icon": "💬",
+    "color": "#6D28D9",
+    "phrases": [
+      {
+        "id": 1,
+        "french": "Le dispositif ne permet pas de trancher cette hypothèse.",
+        "english": "The design does not allow us to settle that hypothesis."
+      },
+      {
+        "id": 2,
+        "french": "L’effet observé pourrait tenir à un facteur tiers.",
+        "english": "The observed effect may stem from a third factor."
+      },
+      {
+        "id": 3,
+        "french": "Le groupe témoin n’est pas strictement comparable.",
+        "english": "The control group is not strictly comparable."
+      },
+      {
+        "id": 4,
+        "french": "Le protocole ne couvre pas ce cas limite.",
+        "english": "The protocol does not cover that edge case."
+      },
+      {
+        "id": 5,
+        "french": "Cette conclusion excède les données disponibles.",
+        "english": "This conclusion goes beyond the available data."
+      },
+      {
+        "id": 6,
+        "french": "La robustesse varie selon les hypothèses retenues.",
+        "english": "Robustness varies according to the assumptions selected."
+      },
+      {
+        "id": 7,
+        "french": "Cette réserve ne réduit pas l’intérêt de l’étude.",
+        "english": "This reservation does not reduce the study’s value."
+      },
+      {
+        "id": 8,
+        "french": "À quelles conditions ce résultat serait-il reproductible ?",
+        "english": "Under what conditions would this result be reproducible?"
+      },
+      {
+        "id": 9,
+        "french": "L’incertitude doit être rendue visible.",
+        "english": "Uncertainty must be made visible."
+      },
+      {
+        "id": 10,
+        "french": "Il convient de distinguer corrélation et causalité.",
+        "english": "We must distinguish correlation from causation."
+      }
+    ]
+  },
+  {
+    "level": "C2",
+    "unit": 4,
+    "id": "c2-phrases-u4",
+    "title": "Read narrative layers and contested memory",
+    "titleFR": "Littérature, archives et mémoires",
+    "description": "C2 communicative functions: accurate stance, register control and mediation.",
+    "descriptionFR": "Formulations pour une argumentation précise et une médiation responsable.",
+    "icon": "💬",
+    "color": "#6D28D9",
+    "phrases": [
+      {
+        "id": 1,
+        "french": "La narration épouse ici la conscience du personnage.",
+        "english": "The narration here follows the character’s consciousness."
+      },
+      {
+        "id": 2,
+        "french": "Le récit ménage un écart entre les deux voix.",
+        "english": "The narrative maintains a gap between the two voices."
+      },
+      {
+        "id": 3,
+        "french": "Cette ellipse reconfigure la chronologie.",
+        "english": "This ellipsis reshapes the chronology."
+      },
+      {
+        "id": 4,
+        "french": "L’archive ne suffit pas à confirmer l’attribution.",
+        "english": "The archive is insufficient to confirm attribution."
+      },
+      {
+        "id": 5,
+        "french": "La scène rétrospective n’a pas valeur de preuve.",
+        "english": "The flashback is not evidentiary proof."
+      },
+      {
+        "id": 6,
+        "french": "La légende attribue une intention absente du document.",
+        "english": "The caption attributes an intention absent from the source."
+      },
+      {
+        "id": 7,
+        "french": "Le silence fait partie de la composition.",
+        "english": "The silence is part of the composition."
+      },
+      {
+        "id": 8,
+        "french": "La mise en scène ne doit pas simuler une certitude.",
+        "english": "The staging should not simulate certainty."
+      },
+      {
+        "id": 9,
+        "french": "Cette lecture conserve la pluralité des mémoires.",
+        "english": "This interpretation preserves the plurality of memories."
+      },
+      {
+        "id": 10,
+        "french": "La force émotive ne dispense pas de méthode.",
+        "english": "Emotional force does not remove the need for method."
+      }
+    ]
+  },
+  {
+    "level": "C2",
+    "unit": 5,
+    "id": "c2-phrases-u5",
+    "title": "Argue about rights and obligations",
+    "titleFR": "Droit, institutions et responsabilités",
+    "description": "C2 communicative functions: accurate stance, register control and mediation.",
+    "descriptionFR": "Formulations pour une argumentation précise et une médiation responsable.",
+    "icon": "💬",
+    "color": "#6D28D9",
+    "phrases": [
+      {
+        "id": 1,
+        "french": "Il appartient à l’autorité de motiver sa décision.",
+        "english": "The authority is responsible for explaining its decision."
+      },
+      {
+        "id": 2,
+        "french": "La mesure doit rester proportionnée à son objectif.",
+        "english": "The measure must remain proportionate to its aim."
+      },
+      {
+        "id": 3,
+        "french": "Cette garantie ne saurait être purement formelle.",
+        "english": "This safeguard cannot be merely formal."
+      },
+      {
+        "id": 4,
+        "french": "L’intéressé doit pouvoir présenter ses observations.",
+        "english": "The affected person must be able to submit comments."
+      },
+      {
+        "id": 5,
+        "french": "La procédure confond urgence et sanction.",
+        "english": "The procedure confuses urgency and punishment."
+      },
+      {
+        "id": 6,
+        "french": "L’absence d’opposition ne vaut pas consentement.",
+        "english": "An absence of opposition does not equal consent."
+      },
+      {
+        "id": 7,
+        "french": "Le champ de la règle doit être précisé.",
+        "english": "The rule’s scope must be specified."
+      },
+      {
+        "id": 8,
+        "french": "Les critères doivent être accessibles et contestables.",
+        "english": "The criteria must be accessible and challengeable."
+      },
+      {
+        "id": 9,
+        "french": "Nous proposons un réexamen dans un délai fixé.",
+        "english": "We propose a review within a set period."
+      },
+      {
+        "id": 10,
+        "french": "L’accord demeure subordonné à cette garantie.",
+        "english": "The agreement remains conditional on this safeguard."
+      }
+    ]
+  },
+  {
+    "level": "C2",
+    "unit": 6,
+    "id": "c2-phrases-u6",
+    "title": "Discuss uncertainty and public choice",
+    "titleFR": "Écologie, modèles et choix collectifs",
+    "description": "C2 communicative functions: accurate stance, register control and mediation.",
+    "descriptionFR": "Formulations pour une argumentation précise et une médiation responsable.",
+    "icon": "💬",
+    "color": "#6D28D9",
+    "phrases": [
+      {
+        "id": 1,
+        "french": "Le scénario repose sur des postulats explicités.",
+        "english": "The scenario rests on stated assumptions."
+      },
+      {
+        "id": 2,
+        "french": "Cette projection n’est pas une prévision certaine.",
+        "english": "This projection is not a certain prediction."
+      },
+      {
+        "id": 3,
+        "french": "L’indicateur agrégé masque des disparités.",
+        "english": "The aggregated indicator hides disparities."
+      },
+      {
+        "id": 4,
+        "french": "La réversibilité doit être prévue dès le départ.",
+        "english": "Reversibility should be planned from the outset."
+      },
+      {
+        "id": 5,
+        "french": "Le coût de l’inaction n’est pas uniformément réparti.",
+        "english": "The cost of inaction is not evenly distributed."
+      },
+      {
+        "id": 6,
+        "french": "La mesure peut produire un effet d’éviction.",
+        "english": "The measure may produce a displacement effect."
+      },
+      {
+        "id": 7,
+        "french": "Une solution robuste n’est pas forcément optimale partout.",
+        "english": "A robust solution is not necessarily optimal everywhere."
+      },
+      {
+        "id": 8,
+        "french": "Les hypothèses doivent pouvoir être discutées.",
+        "english": "Assumptions must be open to challenge."
+      },
+      {
+        "id": 9,
+        "french": "La communication gagnerait à montrer les fourchettes.",
+        "english": "Communication would benefit from showing the ranges."
+      },
+      {
+        "id": 10,
+        "french": "Il faut définir les conditions de révision.",
+        "english": "The conditions for revision must be defined."
+      }
+    ]
+  },
+  {
+    "level": "C2",
+    "unit": 7,
+    "id": "c2-phrases-u7",
+    "title": "Synthesize and defend a nuanced position",
+    "titleFR": "Synthétiser, nuancer et convaincre",
+    "description": "C2 communicative functions: accurate stance, register control and mediation.",
+    "descriptionFR": "Formulations pour une argumentation précise et une médiation responsable.",
+    "icon": "💬",
+    "color": "#6D28D9",
+    "phrases": [
+      {
+        "id": 1,
+        "french": "Les sources ne répondent pas à la même question.",
+        "english": "The sources do not answer the same question."
+      },
+      {
+        "id": 2,
+        "french": "Leur désaccord tient d’abord aux critères choisis.",
+        "english": "Their disagreement stems primarily from the criteria selected."
+      },
+      {
+        "id": 3,
+        "french": "Cette synthèse ne saurait abolir la divergence.",
+        "english": "This synthesis cannot erase the disagreement."
+      },
+      {
+        "id": 4,
+        "french": "Le texte invite à une lecture plus exigeante.",
+        "english": "The text calls for a more demanding reading."
+      },
+      {
+        "id": 5,
+        "french": "Ma réserve concerne la généralisation, non l’observation.",
+        "english": "My reservation concerns generalisation, not observation."
+      },
+      {
+        "id": 6,
+        "french": "Cette reformulation préserve la portée de l’argument.",
+        "english": "This reformulation preserves the argument’s scope."
+      },
+      {
+        "id": 7,
+        "french": "L’objection est recevable, mais non décisive.",
+        "english": "The objection is valid but not decisive."
+      },
+      {
+        "id": 8,
+        "french": "D’où la nécessité de préciser les termes du débat.",
+        "english": "Hence the need to clarify the terms of the debate."
+      },
+      {
+        "id": 9,
+        "french": "Je défendrais cette solution à titre provisoire.",
+        "english": "I would defend this solution provisionally."
+      },
+      {
+        "id": 10,
+        "french": "La conclusion reste ouverte à une révision motivée.",
+        "english": "The conclusion remains open to a reasoned revision."
+      }
+    ]
+  }
 ];

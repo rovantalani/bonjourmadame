@@ -146,6 +146,22 @@ Integration clarifies grammar and replaces free-response comprehension items
 with evidence-based choices. Literary tenses stay visible as reference on C1
 verb tables. Stable exam URLs use versioned progress for new passes.
 
+## French C2 rebuild
+
+The `French_C2_Complete_Course.zip` package replaces the earlier C2 curriculum.
+Its 119 roadmap steps cover seven teaching units and a final exam. C2 includes
+28 readings, 46 vocabulary modules, 21 grammar lessons, nine verbs with usage
+notes and seven phrase lessons. Its 248 vocabulary targets have distinct
+normalized keys within C2 and against A1–C1.
+
+Seven speaking and seven writing activities apply the unit material. The
+21 supplied listening scripts have two comprehension checks each and use the
+browser’s French speech synthesis. The seven unit exams and the final contain
+175 scored questions in total, with evidence-based comprehension choices and
+short grammar fills. The final offers optional partner-led oral practice with
+four playable excerpts and an article task with four written source documents.
+Exam progress is versioned under the existing URLs.
+
 ## Original French B1–C2 replacement
 
 The supplied `French_B1_to_C2_Complete` content replaces the four advanced French

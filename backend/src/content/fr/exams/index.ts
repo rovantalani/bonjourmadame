@@ -8,7 +8,8 @@ import { unitExamsC1 } from './c1';
 import { finalExamsC1 } from './final.c1';
 import { productivePracticeC1 } from './productive.c1';
 import { unitExamsC2 } from './c2';
-import { finalExamC2 } from './final.c2';
+import { finalExamsC2 } from './final.c2';
+import { productivePracticeC2 } from './productive.c2';
 import { unitExamsA2 } from './a2';
 import { finalExamsA2 } from './final.a2';
 import { productivePracticeA2 } from './productive.a2';
@@ -35,4 +36,9 @@ const examsC1 = [...unitExamsC1, ...finalExamsC1].map(exam => ({
     productivePractice: productivePracticeC1[exam.unit],
 }));
 
-export const unitExams = [...examsA1, ...finalExamsA1, ...examsA2, ...examsB1, ...examsB2, ...examsC1, ...unitExamsC2, finalExamC2];
+const examsC2 = [...unitExamsC2, ...finalExamsC2].map(exam => ({
+    ...exam,
+    productivePractice: productivePracticeC2[exam.unit],
+}));
+
+export const unitExams = [...examsA1, ...finalExamsA1, ...examsA2, ...examsB1, ...examsB2, ...examsC1, ...examsC2];

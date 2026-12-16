@@ -258,3 +258,14 @@ test('French C1 resolves verb usage notes and the final exam synthesis reference
     assert.equal(final.questions.length, 49);
     assert.equal(final.productivePractice.sources.length, 3);
 });
+
+test('French C2 exposes the final writing dossier and oral sources', async () => {
+    const final = await get('/api/learning/fr/exams/c2/final');
+    assert.equal(final.progressVersion, 2);
+    assert.equal(final.questions.length, 49);
+    for (const sources of [final.productivePractice.sources, final.productivePractice.speaking.listeningSources]) {
+        assert.equal(sources.length, 4);
+        assert.equal(new Set(sources.map(source => source.title)).size, 4);
+        assert.ok(sources.every(source => source.text.split(/\s+/).length > 300));
+    }
+});

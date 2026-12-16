@@ -19,7 +19,7 @@ test('guests can load French and English speaking exercises without scores', asy
         assert.equal(lessons.filter(lesson => lesson.level === 'B1').length, language === 'fr' ? 28 : 12);
         if (language === 'fr') assert.equal(lessons.filter(lesson => lesson.level === 'B2').length, 28);
         assert.equal(lessons.filter(lesson => lesson.level === 'C1').length, language === 'fr' ? 28 : 12);
-        assert.equal(lessons.filter(lesson => lesson.level === 'C2').length, language === 'fr' ? 7 : 12);
+        assert.equal(lessons.filter(lesson => lesson.level === 'C2').length, language === 'fr' ? 28 : 12);
         if (language === 'fr') {
             for (const [level, seconds] of [['A1', 120], ['A2', 180]]) {
                 for (let unit = 1; unit <= 7; unit++) {
@@ -31,7 +31,7 @@ test('guests can load French and English speaking exercises without scores', asy
         }
         if (language === 'fr') {
             for (let unit = 1; unit <= 7; unit++) {
-                for (const level of ['B2', 'C1']) {
+                for (const level of ['B2', 'C1', 'C2']) {
                     const advanced = lessons.filter(lesson => lesson.level === level && lesson.unit === unit);
                     assert.equal(advanced.filter(lesson => lesson.listeningQuestions?.length === 2).length, 3);
                     assert.equal(advanced.filter(lesson => lesson.taskRecordingSeconds >= 240).length, 1);

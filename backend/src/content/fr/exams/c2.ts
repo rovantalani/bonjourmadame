@@ -1,112 +1,1725 @@
 import type { UnitExam } from '../../../types/exams';
 
 export const unitExamsC2: UnitExam[] = [
-    { level: "C2", unit: 1, isDemo: false, passPercent: 80, questions: [
-            { id: "c2-u1-reading-leloge-qui-nen-est-pas-un", sourceStepId: "c2-reading-leloge-qui-nen-est-pas-un", context: "Le chroniqueur commence par féliciter une administration pour « l'audace remarquable » avec laquelle elle a remplacé un formulaire de quatre pages par un document de six pages. Il s'attarde ensuite sur les trois signatures supplémentaires exigées, preuve selon lui d'un « souci exemplaire de simplification ». La répétition de compliments disproportionnés transforme progressivement l'éloge apparent en critique mordante.\n\nCe procédé ne se réduit pas à dire le contraire de ce que l'on pense. Le lecteur doit identifier un décalage entre le vocabulaire laudatif et les faits décrits, puis reconstruire la position implicite de l'auteur. L'ironie suppose donc une complicité interprétative : elle laisse une part du jugement à celui qui lit. Sa force peut pourtant devenir sa faiblesse lorsque des lecteurs étrangers au contexte prennent les formules au premier degré.", prompt: "Quel indice principal révèle l’ironie du chroniqueur ?", answers: ["le contraste entre les compliments et la complexité accrue"], options: ["parce qu’une politesse excessive met l’attaque en relief","que le calendrier pourrait être irréaliste","confondre assurance rhétorique et solidité des preuves","le contraste entre les compliments et la complexité accrue"], explanation: "Réponse suggérée : le contraste entre les compliments et la complexité accrue. La justification figure dans le texte." },
-            { id: "c2-u1-reading-les-precautions-qui-accusent", sourceStepId: "c2-reading-les-precautions-qui-accusent", context: "« Sans vouloir mettre en doute votre compétence », écrit le directeur avant d'énumérer, sur trois pages, les erreurs imputées à son interlocuteur. Le préambule, conçu pour adoucir l'attaque, finit paradoxalement par la souligner. Plus la formule insiste sur sa bienveillance, plus le reproche devient perceptible.\n\nDans les échanges professionnels, les précautions oratoires remplissent plusieurs fonctions : préserver la relation, permettre une critique ou ménager une issue honorable. Mais elles peuvent aussi produire un effet inverse lorsque leur caractère ritualisé paraît trop évident. Le destinataire d'un message ne décode pas seulement ses propositions explicites ; il interprète les écarts entre l'intention affichée, le rapport hiérarchique et la violence réelle des mots choisis. La politesse, loin d'être une couche extérieure au sens, participe alors pleinement de l'argumentation.", prompt: "Pourquoi le préambule peut-il renforcer le reproche ?", answers: ["parce qu’une politesse excessive met l’attaque en relief"], options: ["que le calendrier pourrait être irréaliste","confondre assurance rhétorique et solidité des preuves","le contraste entre les compliments et la complexité accrue","parce qu’une politesse excessive met l’attaque en relief"], explanation: "Réponse suggérée : parce qu’une politesse excessive met l’attaque en relief. La justification figure dans le texte." },
-            { id: "c2-u1-reading-le-sous-entendu-au-cur-de-la-negociation", sourceStepId: "c2-reading-le-sous-entendu-au-cur-de-la-negociation", context: "À la question « Ce calendrier vous paraît-il réaliste ? », une négociatrice répond : « Disons qu'il est ambitieux. » Ni mensonge ni approbation, cette réponse déplace l'évaluation vers un terme suffisamment positif pour préserver la discussion, suffisamment ambigu pour signaler la réserve. L'interlocuteur comprend qu'un refus frontal a été évité, non que l'objection a disparu.\n\nDans une négociation complexe, l'implicite permet parfois de maintenir des options ouvertes. Il peut néanmoins devenir une source d'incompréhension si les participants n'attribuent pas les mêmes valeurs aux euphémismes. Un médiateur compétent ne se contente pas de traduire les mots prononcés ; il explicite, avec prudence, la marge d'incertitude qu'ils laissent. La fidélité à l'échange suppose alors de ne pas transformer une hésitation stratégique en engagement ferme.", prompt: "Quelle réserve la réponse « ambitieux » suggère-t-elle ?", answers: ["que le calendrier pourrait être irréaliste"], options: ["confondre assurance rhétorique et solidité des preuves","le contraste entre les compliments et la complexité accrue","parce qu’une politesse excessive met l’attaque en relief","que le calendrier pourrait être irréaliste"], explanation: "Réponse suggérée : que le calendrier pourrait être irréaliste. La justification figure dans le texte." },
-            { id: "c2-u1-reading-lautorite-dune-voix-hesitante", sourceStepId: "c2-reading-lautorite-dune-voix-hesitante", context: "Dans un entretien radiophonique, une chercheuse répond avec de nombreuses nuances : « À ce stade, les données suggèrent… », « sous certaines hypothèses… », « nous ne pouvons pas exclure… ». Son contradicteur, plus catégorique, paraît d'abord plus convaincant. Pourtant, la précision de ses affirmations ne repose sur aucun élément supplémentaire.\n\nL'exemple rappelle que l'assurance rhétorique et la solidité épistémique ne coïncident pas nécessairement. La prudence d'une experte peut signaler une maîtrise fine de son domaine plutôt qu'une fragilité de sa conclusion. Le problème est que l'espace médiatique récompense souvent les propositions tranchées. Comprendre un discours avancé suppose de distinguer l'intensité de l'énonciation du degré de preuve mobilisé, sans convertir l'incertitude scientifique en relativisme généralisé.", prompt: "Quelle confusion le texte critique-t-il ?", answers: ["confondre assurance rhétorique et solidité des preuves"], options: ["le contraste entre les compliments et la complexité accrue","parce qu’une politesse excessive met l’attaque en relief","que le calendrier pourrait être irréaliste","confondre assurance rhétorique et solidité des preuves"], explanation: "Réponse suggérée : confondre assurance rhétorique et solidité des preuves. La justification figure dans le texte." },
-            { id: "c2-u1-grammar-ironie-antiphrase-et-distance-1", sourceStepId: "c2-grammar-ironie-antiphrase-et-distance", prompt: "Retrouvez la forme ou l’expression de la leçon : Quelle ___ simplification : six formulaires au lieu de trois !", answers: ["admirable"], explanation: "La forme attendue est : admirable." },
-            { id: "c2-u1-grammar-ironie-antiphrase-et-distance-3", sourceStepId: "c2-grammar-ironie-antiphrase-et-distance", prompt: "Retrouvez la forme ou l’expression de la leçon : ___, encore une signature !", answers: ["Comme c'est pratique"], explanation: "La forme attendue est : Comme c'est pratique." },
-            { id: "c2-u1-grammar-precautions-oratoires-et-litote-1", sourceStepId: "c2-grammar-precautions-oratoires-et-litote", prompt: "Retrouvez la forme ou l’expression de la leçon : Votre réponse n'est ___.", answers: ["pas entièrement satisfaisante"], explanation: "La forme attendue est : pas entièrement satisfaisante." },
-            { id: "c2-u1-grammar-precautions-oratoires-et-litote-3", sourceStepId: "c2-grammar-precautions-oratoires-et-litote", prompt: "Retrouvez la forme ou l’expression de la leçon : Je ne suis ___ par cette méthode.", answers: ["guère convaincu"], explanation: "La forme attendue est : guère convaincu." },
-            { id: "c2-u1-grammar-modalite-epistemique-et-engagement-1", sourceStepId: "c2-grammar-modalite-epistemique-et-engagement", prompt: "Retrouvez la forme ou l’expression de la leçon : ___ le rapport, tout serait réglé.", answers: ["À en croire"], explanation: "La forme attendue est : À en croire." },
-            { id: "c2-u1-grammar-modalite-epistemique-et-engagement-3", sourceStepId: "c2-grammar-modalite-epistemique-et-engagement", prompt: "Retrouvez la forme ou l’expression de la leçon : Il est ___ que cela suffise.", answers: ["hautement improbable"], explanation: "La forme attendue est : hautement improbable." },
-            { id: "c2-u1-vocabulary-pragmatique-et-sous-entendus", sourceStepId: "c2-vocabulary-pragmatique-et-sous-entendus", prompt: "Traduisez en français : biting", answers: ["mordant"], explanation: "Traduction proposée : mordant." },
-            { id: "c2-u1-vocabulary-registre-et-ironie", sourceStepId: "c2-vocabulary-registre-et-ironie", prompt: "Traduisez en français : ritualized", answers: ["ritualisé"], explanation: "Traduction proposée : ritualisé." },
-            { id: "c2-u1-phrases", sourceStepId: "c2-phrases-decrypter-limplicite-et-les-sous-entendus", prompt: "Exprimez en français : I sense a reservation behind that wording", answers: ["Je perçois une réserve derrière cette formulation."], explanation: "Expression utile : Je perçois une réserve derrière cette formulation.." },
-            { id: "c2-u1-verb", sourceStepId: "c2-verbs-demystifier", prompt: "Conjuguez au présent à il/elle : démystifier", answers: ["démystifie"], explanation: "Au présent : il/elle démystifie." },
-    ] },
-    { level: "C2", unit: 2, isDemo: false, passPercent: 80, questions: [
-            { id: "c2-u2-reading-la-ville-comme-personnage", sourceStepId: "c2-reading-la-ville-comme-personnage", context: "Dans le roman, la ville n'est jamais décrite de face. Elle apparaît par fragments : un escalier humide, une vitrine éteinte, la rumeur indistincte d'un boulevard. À mesure que le narrateur traverse ces lieux, leur disposition semble reproduire son hésitation intérieure. Le quartier devient presque un interlocuteur silencieux, sans jamais recevoir de parole propre.\n\nUne lecture strictement documentaire manquerait cette fonction du décor. Les détails matériels ne servent pas seulement à situer l'action ; ils imposent un rythme, une tonalité et un réseau d'échos qui organisent la perception du personnage. Le texte refuse pourtant l'allégorie trop transparente : la pluie ne « signifie » pas automatiquement la tristesse. La puissance esthétique naît de cette correspondance inachevée entre espace urbain et expérience intime.", prompt: "Pourquoi la ville dépasse-t-elle la fonction de décor ?", answers: ["elle reflète et module l’expérience intérieure du narrateur"], options: ["elle recentre la lecture sur l’incertitude vécue par les personnages","lorsqu’il transforme la fonction d’un style reconnaissable","elle reflète et module l’expérience intérieure du narrateur","elle révèle un conflit intérieur sans le résoudre explicitement"], explanation: "Réponse suggérée : elle reflète et module l’expérience intérieure du narrateur. La justification figure dans le texte." },
-            { id: "c2-u2-reading-le-narrateur-qui-se-contredit", sourceStepId: "c2-reading-le-narrateur-qui-se-contredit", context: "Au début du récit, le narrateur affirme n'avoir jamais regretté son départ. Quelques pages plus loin, il détaille avec une précision presque douloureuse les gestes ordinaires qu'il ne retrouvera plus. Aucune confession explicite ne vient résoudre cette contradiction. Le lecteur doit décider si l'homme se trompe lui-même, cherche à convaincre son destinataire ou refuse simplement de nommer sa nostalgie.\n\nLa fiabilité narrative ne se mesure pas ici à l'exactitude factuelle de chaque souvenir. Elle dépend du rapport instable entre ce que la voix prétend savoir et ce que son récit révèle malgré elle. En maintenant cette tension, l'auteur empêche une interprétation univoque. L'incohérence devient un principe de construction du personnage, non une erreur que le lecteur devrait corriger.", prompt: "Quel rôle joue la contradiction du narrateur ?", answers: ["elle révèle un conflit intérieur sans le résoudre explicitement"], options: ["lorsqu’il transforme la fonction d’un style reconnaissable","elle reflète et module l’expérience intérieure du narrateur","elle révèle un conflit intérieur sans le résoudre explicitement","elle recentre la lecture sur l’incertitude vécue par les personnages"], explanation: "Réponse suggérée : elle révèle un conflit intérieur sans le résoudre explicitement. La justification figure dans le texte." },
-            { id: "c2-u2-reading-le-silence-apres-la-derniere-phrase", sourceStepId: "c2-reading-le-silence-apres-la-derniere-phrase", context: "Une nouvelle s'achève au moment où son héroïne ouvre une lettre. Le contenu n'est pas dévoilé. Une lecture impatiente y voit une intrigue interrompue, alors que la dernière page a soigneusement préparé l'incertitude : les personnages ont formulé des hypothèses incompatibles, chacune plausible, sans que l'une puisse être confirmée.\n\nCette fin ouverte ne relève pas d'un simple refus de conclure. Elle déplace l'attention du fait manquant vers la manière dont les protagonistes vivent dans l'attente d'une réponse. L'information dissimulée aurait réduit le champ des interprétations ; son absence transforme rétrospectivement les scènes précédentes. Le lecteur n'est donc pas invité à inventer arbitrairement la suite, mais à mesurer les limites d'un savoir que le récit a rendu désirable sans jamais le promettre.", prompt: "Que produit principalement la fin ouverte ?", answers: ["elle recentre la lecture sur l’incertitude vécue par les personnages"], options: ["elle reflète et module l’expérience intérieure du narrateur","elle révèle un conflit intérieur sans le résoudre explicitement","elle recentre la lecture sur l’incertitude vécue par les personnages","lorsqu’il transforme la fonction d’un style reconnaissable"], explanation: "Réponse suggérée : elle recentre la lecture sur l’incertitude vécue par les personnages. La justification figure dans le texte." },
-            { id: "c2-u2-reading-imiter-pour-inventer", sourceStepId: "c2-reading-imiter-pour-inventer", context: "Un écrivain contemporain adopte délibérément les longues périodes et les inversions d'un auteur du dix-neuvième siècle. Certains critiques dénoncent une imitation stérile. D'autres observent que ces tournures anciennes, placées au milieu d'objets et de situations modernes, produisent un décalage humoristique qui modifie leur fonction initiale.\n\nLe pastiche ne se définit donc pas uniquement par la ressemblance formelle. Il suppose que le lecteur reconnaisse un modèle tout en percevant ce que le déplacement lui fait subir. L'imitation peut devenir une enquête sur la mémoire des styles : ce qui était autrefois une convention sérieuse apparaît désormais comme un procédé, éventuellement comique. La création ne naît pas toujours de la rupture ; elle peut surgir de la reprise consciente d'une langue héritée.", prompt: "À quelle condition le pastiche devient-il créatif ?", answers: ["lorsqu’il transforme la fonction d’un style reconnaissable"], options: ["elle révèle un conflit intérieur sans le résoudre explicitement","elle recentre la lecture sur l’incertitude vécue par les personnages","lorsqu’il transforme la fonction d’un style reconnaissable","elle reflète et module l’expérience intérieure du narrateur"], explanation: "Réponse suggérée : lorsqu’il transforme la fonction d’un style reconnaissable. La justification figure dans le texte." },
-            { id: "c2-u2-grammar-le-passe-simple-et-sa-valeur-narrative-1", sourceStepId: "c2-grammar-le-passe-simple-et-sa-valeur-narrative", prompt: "Retrouvez la forme ou l’expression de la leçon : Il ___ sans un mot.", answers: ["entra"], explanation: "La forme attendue est : entra." },
-            { id: "c2-u2-grammar-le-passe-simple-et-sa-valeur-narrative-3", sourceStepId: "c2-grammar-le-passe-simple-et-sa-valeur-narrative", prompt: "Retrouvez la forme ou l’expression de la leçon : Les témoins ___.", answers: ["se turent"], explanation: "La forme attendue est : se turent." },
-            { id: "c2-u2-grammar-passe-anterieur-et-anteriorite-litteraire-1", sourceStepId: "c2-grammar-passe-anterieur-et-anteriorite-litteraire", prompt: "Retrouvez la forme ou l’expression de la leçon : Dès qu'il ___, il partit.", answers: ["eut fini"], explanation: "La forme attendue est : eut fini." },
-            { id: "c2-u2-grammar-passe-anterieur-et-anteriorite-litteraire-3", sourceStepId: "c2-grammar-passe-anterieur-et-anteriorite-litteraire", prompt: "Retrouvez la forme ou l’expression de la leçon : Sitôt qu'ils ___, ils se retirèrent.", answers: ["eurent compris"], explanation: "La forme attendue est : eurent compris." },
-            { id: "c2-u2-grammar-focalisation-et-voix-narrative-1", sourceStepId: "c2-grammar-focalisation-et-voix-narrative", prompt: "Retrouvez la forme ou l’expression de la leçon : ___, la rue était hostile.", answers: ["À ses yeux"], explanation: "La forme attendue est : À ses yeux." },
-            { id: "c2-u2-grammar-focalisation-et-voix-narrative-3", sourceStepId: "c2-grammar-focalisation-et-voix-narrative", prompt: "Retrouvez la forme ou l’expression de la leçon : ___ que le temps s'arrêtait.", answers: ["On eût dit"], explanation: "La forme attendue est : On eût dit." },
-            { id: "c2-u2-vocabulary-analyse-litteraire", sourceStepId: "c2-vocabulary-analyse-litteraire", prompt: "Traduisez en français : a tone", answers: ["une tonalité"], explanation: "Traduction proposée : une tonalité." },
-            { id: "c2-u2-vocabulary-narration-et-style", sourceStepId: "c2-vocabulary-narration-et-style", prompt: "Traduisez en français : unstable", answers: ["instable"], explanation: "Traduction proposée : instable." },
-            { id: "c2-u2-phrases", sourceStepId: "c2-phrases-analyser-la-forme-et-la-voix-litteraires", prompt: "Exprimez en français : The narrator is not necessarily reliable", answers: ["Le narrateur n'est pas nécessairement fiable."], explanation: "Expression utile : Le narrateur n'est pas nécessairement fiable.." },
-            { id: "c2-u2-verb", sourceStepId: "c2-verbs-insinuer", prompt: "Conjuguez au présent à il/elle : insinuer", answers: ["insinue"], explanation: "Au présent : il/elle insinue." },
-    ] },
-    { level: "C2", unit: 3, isDemo: false, passPercent: 80, questions: [
-            { id: "c2-u3-reading-le-monument-et-le-recit-national", sourceStepId: "c2-reading-le-monument-et-le-recit-national", context: "Une statue commémorative semble matérialiser un passé stable. Pourtant, la signification qu'on lui attribue varie avec les époques : hommage consensuel un jour, objet de contestation le lendemain. Ce qui change n'est pas nécessairement le savoir historique disponible, mais la manière dont une société négocie ce qu'elle souhaite rendre visible dans l'espace public.\n\nFace à une polémique, certains réclament le retrait immédiat du monument ; d'autres craignent qu'une telle décision efface la possibilité de débattre du passé. Une commission propose d'ajouter des dispositifs explicatifs et de conserver les archives des controverses elles-mêmes. La démarche ne cherche pas à neutraliser toute lecture politique. Elle reconnaît au contraire que la mémoire publique est toujours une construction située, dont les choix doivent pouvoir être discutés.", prompt: "Quelle solution la commission propose-t-elle ?", answers: ["contextualiser le monument et conserver les archives des controverses"], options: ["préserver un hommage et permettre une enquête critique","contextualiser le monument et conserver les archives des controverses","pour compenser les angles morts des archives administratives","elle sélectionne le passé en effaçant sa complexité"], explanation: "Réponse suggérée : contextualiser le monument et conserver les archives des controverses. La justification figure dans le texte." },
-            { id: "c2-u3-reading-les-archives-parlent-elles-delles-memes", sourceStepId: "c2-reading-les-archives-parlent-elles-delles-memes", context: "Un dossier administratif daté de 1912 mentionne avec précision les déplacements d'ouvriers recrutés pour un chantier. L'historienne qui l'étudie constate toutefois que les voix des travailleurs n'apparaissent presque jamais : l'administration décrit leurs trajets, leurs salaires et leurs absences, mais non leurs attentes.\n\nL'archive vaut donc à la fois comme source et comme trace d'un rapport de pouvoir. La traiter comme un miroir transparent du réel reviendrait à oublier les conditions de sa production. L'historienne croise ces documents avec des lettres privées et des témoignages ultérieurs, sans prétendre restaurer intégralement les expériences perdues. Sa méthode repose sur une exigence paradoxale : tirer parti des preuves disponibles tout en rendant visibles les silences qui les traversent.", prompt: "Pourquoi l’historienne croise-t-elle plusieurs types de sources ?", answers: ["pour compenser les angles morts des archives administratives"], options: ["contextualiser le monument et conserver les archives des controverses","pour compenser les angles morts des archives administratives","elle sélectionne le passé en effaçant sa complexité","préserver un hommage et permettre une enquête critique"], explanation: "Réponse suggérée : pour compenser les angles morts des archives administratives. La justification figure dans le texte." },
-            { id: "c2-u3-reading-la-nostalgie-des-epoques-inconnues", sourceStepId: "c2-reading-la-nostalgie-des-epoques-inconnues", context: "Une publicité promet de retrouver « l'authenticité » d'un village tel qu'il aurait été autrefois. Les images montrent une place sans voitures, des façades intactes et des habitants souriants. Rien ne rappelle les difficultés économiques, les conflits ou les inégalités qui traversaient pourtant cette période.\n\nL'historien interrogé ne méprise pas le désir de continuité que ces représentations expriment. Il observe seulement que la nostalgie sélectionne des fragments du passé pour répondre à des inquiétudes présentes. Elle peut nourrir une curiosité féconde à condition de ne pas se substituer à l'enquête. Le paradoxe de cette mémoire idéalisée est qu'elle affirme vouloir préserver la complexité d'un monde disparu tout en effaçant précisément ce qui le rendrait historiquement intelligible.", prompt: "Que reproche l’historien à la nostalgie idéalisée ?", answers: ["elle sélectionne le passé en effaçant sa complexité"], options: ["pour compenser les angles morts des archives administratives","elle sélectionne le passé en effaçant sa complexité","préserver un hommage et permettre une enquête critique","contextualiser le monument et conserver les archives des controverses"], explanation: "Réponse suggérée : elle sélectionne le passé en effaçant sa complexité. La justification figure dans le texte." },
-            { id: "c2-u3-reading-la-commemoration-et-les-generations", sourceStepId: "c2-reading-la-commemoration-et-les-generations", context: "À l'occasion d'un anniversaire historique, une municipalité organise une cérémonie solennelle et une série de rencontres avec des lycéens. Les anciens combattants souhaitent préserver les formes héritées de l'hommage ; les élèves préféreraient interroger les choix, les hésitations et parfois les erreurs de leurs prédécesseurs.\n\nLe désaccord ne recouvre pas simplement une opposition entre respect et irrévérence. Il révèle deux fonctions de la commémoration : maintenir une continuité symbolique et ouvrir un travail critique sur le passé. La coordinatrice propose que les témoignages soient suivis d'ateliers où les jeunes puissent questionner les sources. Le cérémonial ne disparaît pas, mais il cesse de prétendre constituer à lui seul une transmission complète. Une mémoire partagée peut ainsi demeurer commune sans imposer l'unanimité des interprétations.", prompt: "Quelles deux fonctions de la commémoration le texte distingue-t-il ?", answers: ["préserver un hommage et permettre une enquête critique"], options: ["elle sélectionne le passé en effaçant sa complexité","préserver un hommage et permettre une enquête critique","contextualiser le monument et conserver les archives des controverses","pour compenser les angles morts des archives administratives"], explanation: "Réponse suggérée : préserver un hommage et permettre une enquête critique. La justification figure dans le texte." },
-            { id: "c2-u3-grammar-registre-historiographique-et-precaution-1", sourceStepId: "c2-grammar-registre-historiographique-et-precaution", prompt: "Retrouvez la forme ou l’expression de la leçon : ___, ce point reste incertain.", answers: ["Dans l'état actuel des sources"], explanation: "La forme attendue est : Dans l'état actuel des sources." },
-            { id: "c2-u3-grammar-registre-historiographique-et-precaution-3", sourceStepId: "c2-grammar-registre-historiographique-et-precaution", prompt: "Retrouvez la forme ou l’expression de la leçon : ___ que le projet fut abandonné.", answers: ["Il ressort des archives"], explanation: "La forme attendue est : Il ressort des archives." },
-            { id: "c2-u3-grammar-subjonctif-imparfait-reconnaissance-1", sourceStepId: "c2-grammar-subjonctif-imparfait-reconnaissance", prompt: "Retrouvez la forme ou l’expression de la leçon : Il fallait qu'il ___.", answers: ["vînt"], explanation: "La forme attendue est : vînt." },
-            { id: "c2-u3-grammar-subjonctif-imparfait-reconnaissance-3", sourceStepId: "c2-grammar-subjonctif-imparfait-reconnaissance", prompt: "Retrouvez la forme ou l’expression de la leçon : On exigeait qu'il ___ silence.", answers: ["fît"], explanation: "La forme attendue est : fît." },
-            { id: "c2-u3-grammar-enoncer-la-reserve-sans-relativisme-1", sourceStepId: "c2-grammar-enoncer-la-reserve-sans-relativisme", prompt: "Retrouvez la forme ou l’expression de la leçon : ___ cette thèse soit exacte, elle reste partielle.", answers: ["Si tant est que"], explanation: "La forme attendue est : Si tant est que." },
-            { id: "c2-u3-grammar-enoncer-la-reserve-sans-relativisme-3", sourceStepId: "c2-grammar-enoncer-la-reserve-sans-relativisme", prompt: "Retrouvez la forme ou l’expression de la leçon : ___ établir la chronologie.", answers: ["Encore faudrait-il"], explanation: "La forme attendue est : Encore faudrait-il." },
-            { id: "c2-u3-vocabulary-memoire-et-sources", sourceStepId: "c2-vocabulary-memoire-et-sources", prompt: "Traduisez en français : a controversy", answers: ["une polémique"], explanation: "Traduction proposée : une polémique." },
-            { id: "c2-u3-vocabulary-historiographie", sourceStepId: "c2-vocabulary-historiographie", prompt: "Traduisez en français : a testimony", answers: ["un témoignage"], explanation: "Traduction proposée : un témoignage." },
-            { id: "c2-u3-phrases", sourceStepId: "c2-phrases-interroger-la-construction-du-passe", prompt: "Exprimez en français : Memory and history should be distinguished", answers: ["Il convient de distinguer mémoire et histoire."], explanation: "Expression utile : Il convient de distinguer mémoire et histoire.." },
-            { id: "c2-u3-verb", sourceStepId: "c2-verbs-recuser", prompt: "Conjuguez au présent à il/elle : récuser", answers: ["récuse"], explanation: "Au présent : il/elle récuse." },
-    ] },
-    { level: "C2", unit: 4, isDemo: false, passPercent: 80, questions: [
-            { id: "c2-u4-reading-le-dilemme-sans-solution-pure", sourceStepId: "c2-reading-le-dilemme-sans-solution-pure", context: "Un hôpital dispose d'un équipement rare et doit déterminer comment répartir son accès. L'égalité de traitement inviterait à suivre l'ordre des demandes ; la recherche du bénéfice médical maximal pourrait conduire à privilégier certains patients. Chacun de ces principes répond à une exigence défendable, mais leur application simultanée se révèle impossible dans toutes les situations.\n\nLe comité d'éthique refuse d'habiller son arbitrage d'une évidence factice. Il énonce les valeurs en tension, décrit les conséquences probables et prévoit une possibilité de réexamen. Cette prudence ne supprime pas la responsabilité de choisir. Au contraire, elle rappelle que certaines décisions exigent de reconnaître explicitement ce qu'elles sacrifient. La délibération éthique ne garantit pas l'innocence du résultat ; elle cherche à rendre la justification partageable.", prompt: "Pourquoi le comité refuse-t-il une réponse présentée comme évidente ?", answers: ["parce que plusieurs principes légitimes entrent en conflit"], options: ["parce que plusieurs principes légitimes entrent en conflit","l’intention sincère n’équivaut pas à une justification solide","l’arbitraire et l’imprévisibilité","les décideurs peuvent ne pas subir les conséquences de leurs choix"], explanation: "Réponse suggérée : parce que plusieurs principes légitimes entrent en conflit. La justification figure dans le texte." },
-            { id: "c2-u4-reading-la-sincerite-suffit-elle", sourceStepId: "c2-reading-la-sincerite-suffit-elle", context: "Dans un entretien, une responsable affirme avoir pris une décision « en toute sincérité ». L'argument paraît moralement rassurant : elle n'aurait pas cherché à tromper. Mais la sincérité d'une conviction ne garantit ni sa justesse ni son absence de conséquences néfastes.\n\nLe philosophe invité distingue alors deux exigences que le débat confond souvent : l'authenticité de l'intention et la qualité de la justification. On peut agir de bonne foi sur la base d'informations insuffisantes ; on peut aussi présenter des raisons solides sans éprouver l'émotion attendue. Juger une action suppose donc d'examiner ses motifs, ses moyens et ses effets. La sincérité mérite d'être prise en compte, mais elle ne saurait servir de dispense universelle de responsabilité.", prompt: "Quelle distinction le philosophe établit-il ?", answers: ["l’intention sincère n’équivaut pas à une justification solide"], options: ["l’intention sincère n’équivaut pas à une justification solide","l’arbitraire et l’imprévisibilité","les décideurs peuvent ne pas subir les conséquences de leurs choix","parce que plusieurs principes légitimes entrent en conflit"], explanation: "Réponse suggérée : l’intention sincère n’équivaut pas à une justification solide. La justification figure dans le texte." },
-            { id: "c2-u4-reading-luniversel-et-les-situations-singulieres", sourceStepId: "c2-reading-luniversel-et-les-situations-singulieres", context: "Une règle générale promet une certaine impartialité : elle ne dépend pas de la personne qui doit l'appliquer. Pourtant, son usage mécanique peut produire des injustices si elle ignore des circonstances décisives. À l'inverse, multiplier les exceptions risque de rendre les décisions imprévisibles et de favoriser l'arbitraire.\n\nLa difficulté consiste à articuler deux exigences qui paraissent antagonistes. L'universel fournit un principe de comparaison ; l'attention aux cas particuliers empêche de confondre égalité et uniformité. Dans un séminaire d'éthique, les participants ont découvert qu'aucune formule ne dispensait d'expliquer les raisons d'une exception. Une décision juste n'est pas nécessairement celle qui efface toute singularité, mais celle qui peut rendre compte publiquement de la pertinence des différences retenues.", prompt: "Quel danger accompagne la multiplication des exceptions ?", answers: ["l’arbitraire et l’imprévisibilité"], options: ["l’arbitraire et l’imprévisibilité","les décideurs peuvent ne pas subir les conséquences de leurs choix","parce que plusieurs principes légitimes entrent en conflit","l’intention sincère n’équivaut pas à une justification solide"], explanation: "Réponse suggérée : l’arbitraire et l’imprévisibilité. La justification figure dans le texte." },
-            { id: "c2-u4-reading-la-responsabilite-des-consequences-lointaines", sourceStepId: "c2-reading-la-responsabilite-des-consequences-lointaines", context: "Une décision prise aujourd'hui peut produire des effets qui ne se manifesteront que dans plusieurs décennies. Les personnes concernées ne participent évidemment pas aux délibérations présentes. Cette absence soulève une difficulté politique : comment tenir compte d'intérêts qui ne peuvent être directement exprimés ?\n\nCertains théoriciens proposent de représenter institutionnellement les générations futures. Leurs critiques craignent qu'un tel porte-parole prétende connaître des préférences impossibles à établir. Une position plus prudente consiste à fixer des obligations de justification pour les décisions irréversibles. L'objectif n'est pas d'inventer une volonté unanime du futur, mais de reconnaître une asymétrie : ceux qui décident disposent d'un pouvoir dont ils ne supporteront peut-être jamais les conséquences les plus lourdes.", prompt: "Quelle asymétrie justifie la protection des générations futures ?", answers: ["les décideurs peuvent ne pas subir les conséquences de leurs choix"], options: ["les décideurs peuvent ne pas subir les conséquences de leurs choix","parce que plusieurs principes légitimes entrent en conflit","l’intention sincère n’équivaut pas à une justification solide","l’arbitraire et l’imprévisibilité"], explanation: "Réponse suggérée : les décideurs peuvent ne pas subir les conséquences de leurs choix. La justification figure dans le texte." },
-            { id: "c2-u4-grammar-hypothese-contrefactuelle-et-irreel-du-passe-1", sourceStepId: "c2-grammar-hypothese-contrefactuelle-et-irreel-du-passe", prompt: "Retrouvez la forme ou l’expression de la leçon : Si l'on avait su, on ___ autrement.", answers: ["aurait agi"], explanation: "La forme attendue est : aurait agi." },
-            { id: "c2-u4-grammar-hypothese-contrefactuelle-et-irreel-du-passe-3", sourceStepId: "c2-grammar-hypothese-contrefactuelle-et-irreel-du-passe", prompt: "Retrouvez la forme ou l’expression de la leçon : Sans cette aide, le projet ___.", answers: ["aurait échoué"], explanation: "La forme attendue est : aurait échoué." },
-            { id: "c2-u4-grammar-concession-paradoxale-et-refutation-1", sourceStepId: "c2-grammar-concession-paradoxale-et-refutation", prompt: "Retrouvez la forme ou l’expression de la leçon : ___ il aurait raison, le problème resterait entier.", answers: ["Quand bien même"], explanation: "La forme attendue est : Quand bien même." },
-            { id: "c2-u4-grammar-concession-paradoxale-et-refutation-3", sourceStepId: "c2-grammar-concession-paradoxale-et-refutation", prompt: "Retrouvez la forme ou l’expression de la leçon : ___, cet argument ne suffit pas.", answers: ["Si convaincant soit-il"], explanation: "La forme attendue est : Si convaincant soit-il." },
-            { id: "c2-u4-vocabulary-philosophie-morale", sourceStepId: "c2-vocabulary-philosophie-morale", prompt: "Traduisez en français : a trade-off", answers: ["un arbitrage"], explanation: "Traduction proposée : un arbitrage." },
-            { id: "c2-u4-vocabulary-dilemmes-et-responsabilite", sourceStepId: "c2-vocabulary-dilemmes-et-responsabilite", prompt: "Traduisez en français : in good faith", answers: ["de bonne foi"], explanation: "Traduction proposée : de bonne foi." },
-            { id: "c2-u4-phrases", sourceStepId: "c2-phrases-deliberer-sur-des-dilemmes-ethiques", prompt: "Exprimez en français : No principle resolves all tensions here", answers: ["Aucun principe ne résout ici toutes les tensions."], explanation: "Expression utile : Aucun principe ne résout ici toutes les tensions.." },
-            { id: "c2-u4-verb", sourceStepId: "c2-verbs-ebranler", prompt: "Conjuguez au présent à il/elle : ébranler", answers: ["ébranle"], explanation: "Au présent : il/elle ébranle." },
-    ] },
-    { level: "C2", unit: 5, isDemo: false, passPercent: 80, questions: [
-            { id: "c2-u5-reading-la-technologie-comme-promesse-politique", sourceStepId: "c2-reading-la-technologie-comme-promesse-politique", context: "Dans les discours sur l'innovation, chaque nouveau dispositif semble devoir résoudre simultanément des problèmes économiques, sociaux et environnementaux. Le vocabulaire de la « solution » confère à la technique une évidence qui dispense parfois d'interroger les intérêts qu'elle sert.\n\nUn historien des techniques rappelle qu'aucun outil ne détermine à lui seul ses usages. Les infrastructures, les règles et la distribution des ressources façonnent ce qu'il devient possible d'en faire. Critiquer une promesse technologique ne revient donc pas à rejeter l'innovation. Cela consiste à demander qui définit le problème, qui choisit les critères de réussite et qui assume les conséquences d'un échec. Derrière l'apparente neutralité des objets se cachent souvent des arbitrages collectifs que le discours du progrès rend peu visibles.", prompt: "Quelle question politique le discours technologique risque-t-il d’éluder ?", answers: ["qui décide des objectifs et supporte les conséquences"], options: ["confondre précision numérique et validité scientifique","la décision implique des coûts, valeurs et objectifs supplémentaires","une hausse des usages qui annule une partie des économies attendues","qui décide des objectifs et supporte les conséquences"], explanation: "Réponse suggérée : qui décide des objectifs et supporte les conséquences. La justification figure dans le texte." },
-            { id: "c2-u5-reading-le-chiffre-et-son-prestige", sourceStepId: "c2-reading-le-chiffre-et-son-prestige", context: "Un responsable présente un résultat accompagné de trois décimales. Le public y voit spontanément la marque d'une mesure rigoureuse. Pourtant, la précision affichée peut être supérieure à celle de la méthode qui a produit la donnée. L'élégance du nombre dissimule alors des hypothèses fragiles.\n\nUn statisticien propose de publier des intervalles d'incertitude et des informations sur l'origine des chiffres. Il sait que cette présentation paraît moins spectaculaire, mais elle permet d'éviter une confusion entre exactitude arithmétique et validité scientifique. Le prestige du calcul ne doit pas se substituer à l'examen des conditions de production. Au fond, ce n'est pas la présence de nombres qui garantit l'objectivité d'un raisonnement, mais la possibilité d'en discuter les présupposés.", prompt: "Quelle confusion le statisticien cherche-t-il à éviter ?", answers: ["confondre précision numérique et validité scientifique"], options: ["la décision implique des coûts, valeurs et objectifs supplémentaires","une hausse des usages qui annule une partie des économies attendues","qui décide des objectifs et supporte les conséquences","confondre précision numérique et validité scientifique"], explanation: "Réponse suggérée : confondre précision numérique et validité scientifique. La justification figure dans le texte." },
-            { id: "c2-u5-reading-predire-nest-pas-decider", sourceStepId: "c2-reading-predire-nest-pas-decider", context: "Un modèle informatique estime la probabilité qu'une panne survienne sur un réseau électrique. Sa performance technique peut être excellente, mais la décision de remplacer immédiatement un équipement dépend d'autres facteurs : coûts, risques, disponibilité des équipes et conséquences pour les usagers.\n\nLe responsable du réseau distingue donc la prédiction de la prescription. La première fournit une information conditionnelle ; la seconde suppose de choisir entre des valeurs et des objectifs parfois incompatibles. Confondre les deux reviendrait à attribuer à un calcul une autorité politique qu'il n'a pas. Les modèles peuvent éclairer une décision, non en éliminer le caractère normatif. Plus ils deviennent sophistiqués, plus il importe de rendre explicites les critères humains qui transforment leurs résultats en actes.", prompt: "Pourquoi la prédiction ne suffit-elle pas à décider ?", answers: ["la décision implique des coûts, valeurs et objectifs supplémentaires"], options: ["une hausse des usages qui annule une partie des économies attendues","qui décide des objectifs et supporte les conséquences","confondre précision numérique et validité scientifique","la décision implique des coûts, valeurs et objectifs supplémentaires"], explanation: "Réponse suggérée : la décision implique des coûts, valeurs et objectifs supplémentaires. La justification figure dans le texte." },
-            { id: "c2-u5-reading-le-progres-et-ses-effets-rebonds", sourceStepId: "c2-reading-le-progres-et-ses-effets-rebonds", context: "Une nouvelle technologie promet de consommer deux fois moins d'énergie pour une opération donnée. Cette efficacité paraît annoncer une baisse automatique de la consommation totale. Pourtant, si le service devient moins coûteux, son usage peut se multiplier au point d'annuler une partie du gain initial.\n\nCe mécanisme, appelé effet rebond, ne condamne pas les améliorations techniques. Il rappelle qu'une performance mesurée à l'échelle d'un appareil n'équivaut pas à un résultat global. Une politique cohérente doit donc examiner les comportements induits et les conditions économiques qui les favorisent. La question pertinente n'est pas seulement « combien économise cet outil ? », mais « que devient l'ensemble du système lorsque cet outil se diffuse ? ». Le paradoxe oblige à penser l'innovation au-delà de ses performances isolées.", prompt: "Que désigne l’effet rebond ?", answers: ["une hausse des usages qui annule une partie des économies attendues"], options: ["qui décide des objectifs et supporte les conséquences","confondre précision numérique et validité scientifique","la décision implique des coûts, valeurs et objectifs supplémentaires","une hausse des usages qui annule une partie des économies attendues"], explanation: "Réponse suggérée : une hausse des usages qui annule une partie des économies attendues. La justification figure dans le texte." },
-            { id: "c2-u5-grammar-conditionnel-dinformation-et-de-conjecture-1", sourceStepId: "c2-grammar-conditionnel-dinformation-et-de-conjecture", prompt: "Retrouvez la forme ou l’expression de la leçon : L'accord ___ hier.", answers: ["aurait été conclu"], explanation: "La forme attendue est : aurait été conclu." },
-            { id: "c2-u5-grammar-conditionnel-dinformation-et-de-conjecture-3", sourceStepId: "c2-grammar-conditionnel-dinformation-et-de-conjecture", prompt: "Retrouvez la forme ou l’expression de la leçon : Le rapport ___ de nouvelles difficultés.", answers: ["ferait état"], explanation: "La forme attendue est : ferait état." },
-            { id: "c2-u5-grammar-definition-restriction-et-portee-logique-1", sourceStepId: "c2-grammar-definition-restriction-et-portee-logique", prompt: "Retrouvez la forme ou l’expression de la leçon : Ce résultat ne concerne ___ certains groupes.", answers: ["que"], explanation: "La forme attendue est : que." },
-            { id: "c2-u5-grammar-definition-restriction-et-portee-logique-3", sourceStepId: "c2-grammar-definition-restriction-et-portee-logique", prompt: "Retrouvez la forme ou l’expression de la leçon : Il n'est ___ responsable.", answers: ["pas nécessairement"], explanation: "La forme attendue est : pas nécessairement." },
-            { id: "c2-u5-grammar-refutation-dune-causalite-abusive-1", sourceStepId: "c2-grammar-refutation-dune-causalite-abusive", prompt: "Retrouvez la forme ou l’expression de la leçon : ___ la mesure soit inefficace.", answers: ["Il ne s'ensuit pas que"], explanation: "La forme attendue est : Il ne s'ensuit pas que." },
-            { id: "c2-u5-grammar-refutation-dune-causalite-abusive-3", sourceStepId: "c2-grammar-refutation-dune-causalite-abusive", prompt: "Retrouvez la forme ou l’expression de la leçon : Ce cas ___ généraliser.", answers: ["ne suffit pas à"], explanation: "La forme attendue est : ne suffit pas à." },
-            { id: "c2-u5-vocabulary-preuve-et-incertitude", sourceStepId: "c2-vocabulary-preuve-et-incertitude", prompt: "Traduisez en français : to shape", answers: ["façonner"], explanation: "Traduction proposée : façonner." },
-            { id: "c2-u5-vocabulary-technosciences", sourceStepId: "c2-vocabulary-technosciences", prompt: "Traduisez en français : validity", answers: ["la validité"], explanation: "Traduction proposée : la validité." },
-            { id: "c2-u5-phrases", sourceStepId: "c2-phrases-mettre-a-lepreuve-les-discours-scientifiques", prompt: "Exprimez en français : Apparent precision exceeds that of the data", answers: ["La précision apparente excède celle des données."], explanation: "Expression utile : La précision apparente excède celle des données.." },
-            { id: "c2-u5-verb", sourceStepId: "c2-verbs-conjecturer", prompt: "Conjuguez au présent à il/elle : conjecturer", answers: ["conjecture"], explanation: "Au présent : il/elle conjecture." },
-    ] },
-    { level: "C2", unit: 6, isDemo: false, passPercent: 80, questions: [
-            { id: "c2-u6-reading-une-langue-nest-pas-un-musee", sourceStepId: "c2-reading-une-langue-nest-pas-un-musee", context: "À chaque génération, certains déplorent que la langue se « dégrade » sous l'effet des usages nouveaux. Ils prennent pour preuve des emprunts, des raccourcis ou des tournures qui ne figuraient pas dans leurs manuels scolaires. Pourtant, l'histoire des langues montre que la variation constitue moins une anomalie qu'une condition ordinaire de leur vitalité.\n\nLe linguiste invité à une conférence refuse cependant l'opposition simpliste entre conservateurs et modernistes. Des normes communes facilitent la compréhension et jouent un rôle institutionnel réel. Le problème surgit lorsque l'on confond ces conventions avec une essence intemporelle de la langue. Reconnaître les registres, les changements et les contextes d'usage permet d'apprécier la précision d'une expression sans disqualifier d'emblée ceux qui parlent autrement.", prompt: "Quelle confusion le linguiste met-il en garde contre ?", answers: ["prendre les normes conventionnelles pour l’essence immuable de la langue"], options: ["comme une ressource souple adaptée aux situations","il peut masquer un préjugé lié à l’accent","prendre les normes conventionnelles pour l’essence immuable de la langue","quels effets ou nuances préserver en traduisant"], explanation: "Réponse suggérée : prendre les normes conventionnelles pour l’essence immuable de la langue. La justification figure dans le texte." },
-            { id: "c2-u6-reading-lintraduisible-une-frontiere-mouvante", sourceStepId: "c2-reading-lintraduisible-une-frontiere-mouvante", context: "Certains mots sont présentés comme « intraduisibles », comme si leur sens demeurait prisonnier de la langue qui les a façonnés. Or l'impossibilité de trouver un équivalent immédiat ne signifie pas qu'aucune traduction soit concevable. Elle oblige souvent à répartir sur plusieurs expressions des nuances concentrées dans un seul terme.\n\nUne traductrice raconte avoir préféré une périphrase là où un emprunt direct aurait créé une impression d'exotisme artificiel. Son choix ne supprimait pas toutes les pertes ; il révélait simplement que la traduction procède par hiérarchisation d'effets. Dire qu'un mot est intraduisible peut nourrir la curiosité linguistique, mais aussi figer les cultures dans une altérité prétendument insurmontable. La question la plus féconde est moins « peut-on traduire ? » que « que choisit-on de préserver ? ».", prompt: "Quelle question la traductrice juge-t-elle la plus utile ?", answers: ["quels effets ou nuances préserver en traduisant"], options: ["il peut masquer un préjugé lié à l’accent","prendre les normes conventionnelles pour l’essence immuable de la langue","quels effets ou nuances préserver en traduisant","comme une ressource souple adaptée aux situations"], explanation: "Réponse suggérée : quels effets ou nuances préserver en traduisant. La justification figure dans le texte." },
-            { id: "c2-u6-reading-le-plurilinguisme-au-quotidien", sourceStepId: "c2-reading-le-plurilinguisme-au-quotidien", context: "Dans une famille, les membres passent du français à l'arabe et à l'espagnol au cours d'un même repas. Les choix ne suivent aucune règle écrite : une plaisanterie revient dans la langue d'enfance, une question administrative se formule en français, un souvenir se raconte plus facilement dans une autre langue.\n\nCe va-et-vient n'indique pas une incapacité à « bien parler » chacune des langues. Il révèle un répertoire souple dans lequel les ressources linguistiques répondent à des fonctions affectives et sociales différentes. Une chercheuse souligne néanmoins que ce plurilinguisme n'est pas toujours reconnu à l'école ou au travail, où l'on exige souvent des frontières linguistiques strictes. L'enjeu n'est pas de nier la nécessité de normes communes, mais de ne pas confondre la pluralité des pratiques avec un déficit de compétence.", prompt: "Comment la chercheuse interprète-t-elle l’alternance des langues ?", answers: ["comme une ressource souple adaptée aux situations"], options: ["prendre les normes conventionnelles pour l’essence immuable de la langue","quels effets ou nuances préserver en traduisant","comme une ressource souple adaptée aux situations","il peut masquer un préjugé lié à l’accent"], explanation: "Réponse suggérée : comme une ressource souple adaptée aux situations. La justification figure dans le texte." },
-            { id: "c2-u6-reading-laccent-ce-jugement-deguise", sourceStepId: "c2-reading-laccent-ce-jugement-deguise", context: "Une candidate possède toutes les compétences exigées par un poste, mais un recruteur note qu'elle « manque de naturel » lorsqu'elle s'exprime. Interrogé sur cette impression, il évoque surtout son accent. Aucun élément ne montre pourtant que celui-ci gênerait la communication avec les clients.\n\nLe cas illustre un mécanisme de discrimination particulièrement insidieux : une norme sociale se présente comme une exigence professionnelle objective. La voix devient alors un indice supposé de compétence, de crédibilité ou d'appartenance. Sensibiliser les recruteurs ne consiste pas à nier que la clarté puisse parfois être nécessaire ; il s'agit de distinguer les besoins réels du poste des préférences tacites pour certaines façons de parler. L'argument du « naturel » mérite d'autant plus d'être interrogé qu'il paraît aller de soi.", prompt: "Pourquoi l’argument du « naturel » est-il suspect ?", answers: ["il peut masquer un préjugé lié à l’accent"], options: ["quels effets ou nuances préserver en traduisant","comme une ressource souple adaptée aux situations","il peut masquer un préjugé lié à l’accent","prendre les normes conventionnelles pour l’essence immuable de la langue"], explanation: "Réponse suggérée : il peut masquer un préjugé lié à l’accent. La justification figure dans le texte." },
-            { id: "c2-u6-grammar-variation-norme-et-registre-1", sourceStepId: "c2-grammar-variation-norme-et-registre", prompt: "Retrouvez la forme ou l’expression de la leçon : Je vous ___ de répondre.", answers: ["saurais gré"], explanation: "La forme attendue est : saurais gré." },
-            { id: "c2-u6-grammar-variation-norme-et-registre-3", sourceStepId: "c2-grammar-variation-norme-et-registre", prompt: "Retrouvez la forme ou l’expression de la leçon : Nous vous ___ patienter.", answers: ["prions de bien vouloir"], explanation: "La forme attendue est : prions de bien vouloir." },
-            { id: "c2-u6-grammar-ambiguite-syntaxique-et-reinterpretation-1", sourceStepId: "c2-grammar-ambiguite-syntaxique-et-reinterpretation", prompt: "Retrouvez la forme ou l’expression de la leçon : J'ai vu le professeur ___.", answers: ["avec des jumelles"], explanation: "La forme attendue est : avec des jumelles." },
-            { id: "c2-u6-grammar-ambiguite-syntaxique-et-reinterpretation-3", sourceStepId: "c2-grammar-ambiguite-syntaxique-et-reinterpretation", prompt: "Retrouvez la forme ou l’expression de la leçon : Nous avons discuté ___.", answers: ["de la décision du conseil"], explanation: "La forme attendue est : de la décision du conseil." },
-            { id: "c2-u6-vocabulary-sociolinguistique", sourceStepId: "c2-vocabulary-sociolinguistique", prompt: "Traduisez en français : vitality", answers: ["la vitalité"], explanation: "Traduction proposée : la vitalité." },
-            { id: "c2-u6-vocabulary-traduction-et-variation", sourceStepId: "c2-vocabulary-traduction-et-variation", prompt: "Traduisez en français : otherness", answers: ["une altérité"], explanation: "Traduction proposée : une altérité." },
-            { id: "c2-u6-phrases", sourceStepId: "c2-phrases-naviguer-entre-registres-et-cultures", prompt: "Exprimez en français : This phrase belongs to a highly formal register", answers: ["Cette formule relève d'un registre très soutenu."], explanation: "Expression utile : Cette formule relève d'un registre très soutenu.." },
-            { id: "c2-u6-verb", sourceStepId: "c2-verbs-corroborer", prompt: "Conjuguez au présent à il/elle : corroborer", answers: ["corrobore"], explanation: "Au présent : il/elle corrobore." },
-    ] },
-    { level: "C2", unit: 7, isDemo: false, passPercent: 80, questions: [
-            { id: "c2-u7-reading-la-synthese-qui-trahit-par-exces-de-clarte", sourceStepId: "c2-reading-la-synthese-qui-trahit-par-exces-de-clarte", context: "Chargée de résumer trois rapports contradictoires, une analyste rédige une note d'une limpidité séduisante : les experts « s'accordent » sur une solution unique. Or cet accord n'existait qu'à condition d'ignorer les réserves méthodologiques et les objectifs divergents qui structuraient les textes d'origine.\n\nLe problème n'était pas l'inexactitude d'une citation, mais la réorganisation des informations. En gommant les zones d'incertitude, la synthèse transformait des compatibilités partielles en consensus général. Une révision plus fidèle distinguera ce qui relève du constat partagé, de la projection conditionnelle et du désaccord de valeurs. La compétence du médiateur ne se mesure pas à l'élégance d'une conclusion unifiée, mais à sa capacité à préserver les différences qui restent décisives pour agir.", prompt: "Quelle erreur la synthèse initiale commet-elle ?", answers: ["elle fabrique un consensus en supprimant les réserves"], options: ["elles rendent la coopération crédible sans promettre un faux consensus","elle fabrique un consensus en supprimant les réserves","pour isoler précisément le désaccord sans attaquer la personne","il généralise abusivement un cas exceptionnel"], explanation: "Réponse suggérée : elle fabrique un consensus en supprimant les réserves. La justification figure dans le texte." },
-            { id: "c2-u7-reading-refuter-sans-humilier", sourceStepId: "c2-reading-refuter-sans-humilier", context: "Au cours d'une discussion scientifique, une participante expose une hypothèse que les données disponibles rendent peu probable. Son contradicteur pourrait souligner brutalement l'erreur et emporter l'adhésion immédiate du public. Il choisit pourtant de reformuler d'abord ce que l'argument cherche légitimement à expliquer.\n\nCette stratégie ne relève pas d'une politesse décorative. Elle permet d'isoler le point contestable sans attribuer à l'autre une ignorance générale. La réfutation devient plus précise, car elle porte sur la validité d'une inférence plutôt que sur la valeur d'une personne. Le débat gagne ainsi en exigence intellectuelle tout en préservant la possibilité d'une révision commune. Faire place à l'interlocuteur n'oblige pas à affaiblir sa critique ; cela peut au contraire en renforcer l'efficacité argumentative.", prompt: "Pourquoi reformuler l’argument adverse avant de le réfuter ?", answers: ["pour isoler précisément le désaccord sans attaquer la personne"], options: ["elle fabrique un consensus en supprimant les réserves","pour isoler précisément le désaccord sans attaquer la personne","il généralise abusivement un cas exceptionnel","elles rendent la coopération crédible sans promettre un faux consensus"], explanation: "Réponse suggérée : pour isoler précisément le désaccord sans attaquer la personne. La justification figure dans le texte." },
-            { id: "c2-u7-reading-lobjection-decisive-et-ses-limites", sourceStepId: "c2-reading-lobjection-decisive-et-ses-limites", context: "Dans une tribune, l'auteur annonce avoir découvert « l'objection définitive » à une politique publique. Son exemple est réel et embarrassant, mais il concerne une situation exceptionnelle. Le texte laisse entendre qu'un cas problématique suffit à invalider l'ensemble du dispositif.\n\nUne réponse rigoureuse devrait reconnaître la gravité de ce cas sans accepter automatiquement la généralisation. Elle demanderait si la difficulté découle du principe même de la politique ou de conditions particulières de mise en œuvre. Cette distinction n'escamote pas le dommage subi ; elle situe correctement sa portée argumentative. L'esprit critique consiste parfois à refuser aussi bien la minimisation d'une objection sérieuse que son élévation hâtive au rang de réfutation universelle.", prompt: "Quelle erreur de raisonnement l’auteur de la tribune commet-il ?", answers: ["il généralise abusivement un cas exceptionnel"], options: ["pour isoler précisément le désaccord sans attaquer la personne","il généralise abusivement un cas exceptionnel","elles rendent la coopération crédible sans promettre un faux consensus","elle fabrique un consensus en supprimant les réserves"], explanation: "Réponse suggérée : il généralise abusivement un cas exceptionnel. La justification figure dans le texte." },
-            { id: "c2-u7-reading-un-accord-qui-ne-gomme-pas-les-divergences", sourceStepId: "c2-reading-un-accord-qui-ne-gomme-pas-les-divergences", context: "Après plusieurs réunions, deux organisations publient une déclaration commune. Le texte paraît équilibré : il affirme des objectifs partagés tout en mentionnant les points sur lesquels aucun consensus n'a été trouvé. Certains commentateurs regrettent cette absence de conclusion tranchée, qu'ils interprètent comme un aveu d'échec.\n\nLes négociateurs soutiennent au contraire que la précision des désaccords constitue déjà un progrès. En distinguant les engagements immédiats des questions encore ouvertes, ils évitent de promettre ce qu'ils ne pourraient tenir. L'accord devient alors un instrument de coopération plutôt qu'une fiction d'unanimité. Sa solidité dépend moins de la disparition des divergences que de la confiance créée par leur formulation explicite et par les procédures prévues pour les traiter ultérieurement.", prompt: "Pourquoi les négociateurs considèrent-ils les divergences explicites comme un progrès ?", answers: ["elles rendent la coopération crédible sans promettre un faux consensus"], options: ["il généralise abusivement un cas exceptionnel","elles rendent la coopération crédible sans promettre un faux consensus","elle fabrique un consensus en supprimant les réserves","pour isoler précisément le désaccord sans attaquer la personne"], explanation: "Réponse suggérée : elles rendent la coopération crédible sans promettre un faux consensus. La justification figure dans le texte." },
-            { id: "c2-u7-grammar-polyphonie-et-attribution-des-voix-1", sourceStepId: "c2-grammar-polyphonie-et-attribution-des-voix", prompt: "Retrouvez la forme ou l’expression de la leçon : La mesure serait, ___, indispensable.", answers: ["selon ses défenseurs"], explanation: "La forme attendue est : selon ses défenseurs." },
-            { id: "c2-u7-grammar-polyphonie-et-attribution-des-voix-3", sourceStepId: "c2-grammar-polyphonie-et-attribution-des-voix", prompt: "Retrouvez la forme ou l’expression de la leçon : ___, le risque serait nul.", answers: ["Pour reprendre leur formule"], explanation: "La forme attendue est : Pour reprendre leur formule." },
-            { id: "c2-u7-grammar-argumentation-par-concession-strategique-1", sourceStepId: "c2-grammar-argumentation-par-concession-strategique", prompt: "Retrouvez la forme ou l’expression de la leçon : ___ cette hypothèse serait exacte, la conclusion ne suivrait pas.", answers: ["Quand bien même"], explanation: "La forme attendue est : Quand bien même." },
-            { id: "c2-u7-grammar-argumentation-par-concession-strategique-3", sourceStepId: "c2-grammar-argumentation-par-concession-strategique", prompt: "Retrouvez la forme ou l’expression de la leçon : ___ que la mesure échoue.", answers: ["Cela ne saurait toutefois signifier"], explanation: "La forme attendue est : Cela ne saurait toutefois signifier." },
-            { id: "c2-u7-grammar-clore-sans-feindre-lunanimite-1", sourceStepId: "c2-grammar-clore-sans-feindre-lunanimite", prompt: "Retrouvez la forme ou l’expression de la leçon : Nous ___ la méthode, non sur le calendrier.", answers: ["nous accordons sur"], explanation: "La forme attendue est : nous accordons sur." },
-            { id: "c2-u7-grammar-clore-sans-feindre-lunanimite-3", sourceStepId: "c2-grammar-clore-sans-feindre-lunanimite", prompt: "Retrouvez la forme ou l’expression de la leçon : La question ___ quant aux moyens.", answers: ["demeure ouverte"], explanation: "La forme attendue est : demeure ouverte." },
-            { id: "c2-u7-vocabulary-argumentation-experte", sourceStepId: "c2-vocabulary-argumentation-experte", prompt: "Traduisez en français : consensus", answers: ["un consensus"], explanation: "Traduction proposée : un consensus." },
-            { id: "c2-u7-vocabulary-mediation-et-negociation", sourceStepId: "c2-vocabulary-mediation-et-negociation", prompt: "Traduisez en français : a rebuttal", answers: ["une réfutation"], explanation: "Traduction proposée : une réfutation." },
-            { id: "c2-u7-phrases", sourceStepId: "c2-phrases-medier-un-desaccord-de-haut-niveau", prompt: "Exprimez en français : I will first restate the opposing thesis", answers: ["Je reformulerai d'abord la thèse adverse."], explanation: "Expression utile : Je reformulerai d'abord la thèse adverse.." },
-            { id: "c2-u7-verb", sourceStepId: "c2-verbs-refuter", prompt: "Conjuguez au présent à il/elle : réfuter", answers: ["réfute"], explanation: "Au présent : il/elle réfute." },
-    ] },
+  {
+    "level": "C2",
+    "unit": 1,
+    "isDemo": false,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "fr-c2-u01-source1-q1",
+        "sourceStepId": "c2-reading-c2-r01",
+        "context": "Une agence annonce une réduction de 40 % des délais de traitement. Un collectif d’usagers découvre que le calcul ne concerne que les demandes complètes déposées en ligne et exclut celles qui ont nécessité un rendez-vous. La direction soutient que la comparaison reste valable puisque la méthode est identique à celle de l’année précédente. Le collectif ne conteste pas l’évolution observée dans cette catégorie ; il refuse que le résultat soit présenté comme celui du service entier. L’agence accepte de modifier le titre du communiqué, mais propose de conserver le même graphique. Les usagers réclament une légende qui indique explicitement les dossiers exclus. Le problème n’est pas le chiffre, mais la population à laquelle on prétend l’appliquer.",
+        "prompt": "Un communiqué trop assuré. What does the 40% improvement actually describe?",
+        "options": [
+          "Processing time for every kind of request",
+          "Processing time for complete online applications",
+          "The share of users satisfied with the service"
+        ],
+        "answers": [
+          "Processing time for complete online applications"
+        ],
+        "explanation": "The denominator excludes other application channels."
+      },
+      {
+        "id": "fr-c2-u01-source1-q2",
+        "sourceStepId": "c2-reading-c2-r01",
+        "context": "Une agence annonce une réduction de 40 % des délais de traitement. Un collectif d’usagers découvre que le calcul ne concerne que les demandes complètes déposées en ligne et exclut celles qui ont nécessité un rendez-vous. La direction soutient que la comparaison reste valable puisque la méthode est identique à celle de l’année précédente. Le collectif ne conteste pas l’évolution observée dans cette catégorie ; il refuse que le résultat soit présenté comme celui du service entier. L’agence accepte de modifier le titre du communiqué, mais propose de conserver le même graphique. Les usagers réclament une légende qui indique explicitement les dossiers exclus. Le problème n’est pas le chiffre, mais la population à laquelle on prétend l’appliquer.",
+        "prompt": "Un communiqué trop assuré. Which part of the collective’s criticism is most precise?",
+        "options": [
+          "The headline overgeneralises a valid subgroup result",
+          "Online applications are necessarily unreliable",
+          "The agency must withdraw all measured data"
+        ],
+        "answers": [
+          "The headline overgeneralises a valid subgroup result"
+        ],
+        "explanation": "The collective challenges the generalisation, not the subgroup result."
+      },
+      {
+        "id": "fr-c2-u01-source1-q3",
+        "sourceStepId": "c2-reading-c2-r01",
+        "context": "Une agence annonce une réduction de 40 % des délais de traitement. Un collectif d’usagers découvre que le calcul ne concerne que les demandes complètes déposées en ligne et exclut celles qui ont nécessité un rendez-vous. La direction soutient que la comparaison reste valable puisque la méthode est identique à celle de l’année précédente. Le collectif ne conteste pas l’évolution observée dans cette catégorie ; il refuse que le résultat soit présenté comme celui du service entier. L’agence accepte de modifier le titre du communiqué, mais propose de conserver le même graphique. Les usagers réclament une légende qui indique explicitement les dossiers exclus. Le problème n’est pas le chiffre, mais la population à laquelle on prétend l’appliquer.",
+        "prompt": "Un communiqué trop assuré. Why is keeping the unchanged graphic insufficient?",
+        "options": [
+          "A graph can never communicate administrative performance",
+          "Its exclusions remain invisible without an explicit legend",
+          "The original result was mathematically impossible"
+        ],
+        "answers": [
+          "Its exclusions remain invisible without an explicit legend"
+        ],
+        "explanation": "The audience needs to know which cases were excluded."
+      },
+      {
+        "id": "fr-c2-u01-source1-q4",
+        "sourceStepId": "c2-reading-c2-r01",
+        "context": "Une agence annonce une réduction de 40 % des délais de traitement. Un collectif d’usagers découvre que le calcul ne concerne que les demandes complètes déposées en ligne et exclut celles qui ont nécessité un rendez-vous. La direction soutient que la comparaison reste valable puisque la méthode est identique à celle de l’année précédente. Le collectif ne conteste pas l’évolution observée dans cette catégorie ; il refuse que le résultat soit présenté comme celui du service entier. L’agence accepte de modifier le titre du communiqué, mais propose de conserver le même graphique. Les usagers réclament une légende qui indique explicitement les dossiers exclus. Le problème n’est pas le chiffre, mais la population à laquelle on prétend l’appliquer.",
+        "prompt": "Un communiqué trop assuré. What stance does the collective take toward the measured improvement?",
+        "options": [
+          "Unreserved celebration",
+          "Categorical denial",
+          "Qualified acceptance"
+        ],
+        "answers": [
+          "Qualified acceptance"
+        ],
+        "explanation": "It accepts the within-category finding but rejects a wider claim."
+      },
+      {
+        "id": "fr-c2-u01-source2-q1",
+        "sourceStepId": "c2-reading-c2-r02",
+        "context": "Un comité universitaire écrit que sa nouvelle politique a été adoptée à l’unanimité. Le procès-verbal montre qu’aucun membre n’a voté contre, mais que deux personnes se sont abstenues après avoir dénoncé l’absence de procédure d’appel. La présidence affirme qu’une abstention n’est pas une opposition. Une représentante étudiante répond que l’absence de vote négatif ne prouve pas un accord de fond. Le comité publie ensuite le décompte des voix, tout en conservant sur son site la formule « soutien sans réserve ». Une membre suggère d’expliquer les abstentions ; un autre redoute que la précision affaiblisse la confiance du public. La représentante insiste : celle-ci exige une description fidèle des désaccords, non un consensus décoratif.",
+        "prompt": "An apparently unanimous committee. What is the decisive distinction in the minutes?",
+        "options": [
+          "Procedural validity versus secret voting",
+          "Two negative votes versus one abstention",
+          "No negative votes versus full agreement"
+        ],
+        "answers": [
+          "No negative votes versus full agreement"
+        ],
+        "explanation": "Abstaining members did not endorse the policy."
+      },
+      {
+        "id": "fr-c2-u01-source2-q2",
+        "sourceStepId": "c2-reading-c2-r02",
+        "context": "Un comité universitaire écrit que sa nouvelle politique a été adoptée à l’unanimité. Le procès-verbal montre qu’aucun membre n’a voté contre, mais que deux personnes se sont abstenues après avoir dénoncé l’absence de procédure d’appel. La présidence affirme qu’une abstention n’est pas une opposition. Une représentante étudiante répond que l’absence de vote négatif ne prouve pas un accord de fond. Le comité publie ensuite le décompte des voix, tout en conservant sur son site la formule « soutien sans réserve ». Une membre suggère d’expliquer les abstentions ; un autre redoute que la précision affaiblisse la confiance du public. La représentante insiste : celle-ci exige une description fidèle des désaccords, non un consensus décoratif.",
+        "prompt": "An apparently unanimous committee. Which phrase most clearly overstates the evidence?",
+        "options": [
+          "Unqualified support",
+          "Appeal process",
+          "Vote tally"
+        ],
+        "answers": [
+          "Unqualified support"
+        ],
+        "explanation": "The public slogan suppresses qualified disagreement."
+      },
+      {
+        "id": "fr-c2-u01-source2-q3",
+        "sourceStepId": "c2-reading-c2-r02",
+        "context": "Un comité universitaire écrit que sa nouvelle politique a été adoptée à l’unanimité. Le procès-verbal montre qu’aucun membre n’a voté contre, mais que deux personnes se sont abstenues après avoir dénoncé l’absence de procédure d’appel. La présidence affirme qu’une abstention n’est pas une opposition. Une représentante étudiante répond que l’absence de vote négatif ne prouve pas un accord de fond. Le comité publie ensuite le décompte des voix, tout en conservant sur son site la formule « soutien sans réserve ». Une membre suggère d’expliquer les abstentions ; un autre redoute que la précision affaiblisse la confiance du public. La représentante insiste : celle-ci exige une description fidèle des désaccords, non un consensus décoratif.",
+        "prompt": "An apparently unanimous committee. Why does the student representative favour mentioning abstentions?",
+        "options": [
+          "To accuse the chair of altering the tally",
+          "To force a second vote on every policy",
+          "To represent the scope of consent accurately"
+        ],
+        "answers": [
+          "To represent the scope of consent accurately"
+        ],
+        "explanation": "The representative wants the public account to match the recorded reservations."
+      },
+      {
+        "id": "fr-c2-u01-source2-q4",
+        "sourceStepId": "c2-reading-c2-r02",
+        "context": "Un comité universitaire écrit que sa nouvelle politique a été adoptée à l’unanimité. Le procès-verbal montre qu’aucun membre n’a voté contre, mais que deux personnes se sont abstenues après avoir dénoncé l’absence de procédure d’appel. La présidence affirme qu’une abstention n’est pas une opposition. Une représentante étudiante répond que l’absence de vote négatif ne prouve pas un accord de fond. Le comité publie ensuite le décompte des voix, tout en conservant sur son site la formule « soutien sans réserve ». Une membre suggère d’expliquer les abstentions ; un autre redoute que la précision affaiblisse la confiance du public. La représentante insiste : celle-ci exige une description fidèle des désaccords, non un consensus décoratif.",
+        "prompt": "An apparently unanimous committee. What was the abstaining members’ substantive concern?",
+        "options": [
+          "The number of students on the committee",
+          "The date of publication of the minutes",
+          "The absence of an appeal process"
+        ],
+        "answers": [
+          "The absence of an appeal process"
+        ],
+        "explanation": "They objected to the missing route for challenge."
+      },
+      {
+        "id": "fr-c2-u01-language-q01",
+        "sourceStepId": "c2-grammar-c2-g01",
+        "prompt": "Complete the concession: « ___ la mesure soit imparfaite, elle reste nécessaire. »",
+        "options": [
+          "Encore que",
+          "Encore parce que",
+          "Quand"
+        ],
+        "answers": [
+          "Encore que"
+        ],
+        "explanation": "Encore que introduces a reservation and triggers subjunctive."
+      },
+      {
+        "id": "fr-c2-u01-language-q02",
+        "sourceStepId": "c2-grammar-c2-g02",
+        "prompt": "In « Nous maintenons cette enquête, quitte à déplaire », what is accepted?",
+        "options": [
+          "The risk of displeasing others",
+          "The duty to stop investigating",
+          "The certainty of pleasing everyone"
+        ],
+        "answers": [
+          "The risk of displeasing others"
+        ],
+        "explanation": "Quitte à names a possible cost accepted by the actor."
+      },
+      {
+        "id": "fr-c2-u01-language-q03",
+        "sourceStepId": "c2-grammar-c2-g03",
+        "prompt": "Complete the restriction: « Le rapport sera publié sous ___ d’un contrôle externe. »",
+        "answers": [
+          "réserve"
+        ],
+        "explanation": "Sous réserve de makes publication conditional on an identified check."
+      },
+      {
+        "id": "fr-c2-u01-language-q04",
+        "sourceStepId": "c2-grammar-c2-g01",
+        "prompt": "« La ministre aurait validé le texte » in a news report most directly signals what?",
+        "options": [
+          "A command to the minister",
+          "A reported but unconfirmed assertion",
+          "A completed hypothetical consequence after si"
+        ],
+        "answers": [
+          "A reported but unconfirmed assertion"
+        ],
+        "explanation": "The journalistic conditional attributes information without establishing it."
+      },
+      {
+        "id": "fr-c2-u01-language-q05",
+        "sourceStepId": "c2-grammar-c2-g02",
+        "prompt": "Choose the proper source frame: « ___ la direction, les objectifs sont atteints. »",
+        "options": [
+          "Selon",
+          "Depuis",
+          "Sans"
+        ],
+        "answers": [
+          "Selon"
+        ],
+        "explanation": "Selon names the source of the assertion."
+      },
+      {
+        "id": "fr-c2-u01-language-q06",
+        "sourceStepId": "c2-grammar-c2-g03",
+        "prompt": "Complete the attribution: « À en ___ le porte-parole, aucun recours n’est nécessaire. »",
+        "answers": [
+          "croire"
+        ],
+        "explanation": "À en croire reports a source’s position with possible distance."
+      },
+      {
+        "id": "fr-c2-u01-language-q07",
+        "sourceStepId": "c2-grammar-c2-g01",
+        "prompt": "Which reformulation isolates the METHOD as the target of criticism?",
+        "options": [
+          "La méthode aurait contesté le témoin.",
+          "C’est la méthode qui est contestée.",
+          "C’est le témoin qui est contesté."
+        ],
+        "answers": [
+          "C’est la méthode qui est contestée."
+        ],
+        "explanation": "The cleft selects the grammatical subject being challenged."
+      },
+      {
+        "id": "fr-c2-u01-language-q08",
+        "sourceStepId": "c2-grammar-c2-g02",
+        "prompt": "Complete the object-cleft: « Ce sont ces pièces ___ les experts ont demandées. »",
+        "answers": [
+          "que"
+        ],
+        "explanation": "The relative is the object of ont demandées."
+      },
+      {
+        "id": "fr-c2-u01-language-q09",
+        "sourceStepId": "c2-grammar-c2-g03",
+        "prompt": "Identify the rhetorical technique in « La réforme est, paraît-il, parfaite » when paired with contrary evidence.",
+        "options": [
+          "Literal certification",
+          "Irony",
+          "Causal proof"
+        ],
+        "answers": [
+          "Irony"
+        ],
+        "explanation": "The contrast between praise and evidence yields ironic distance."
+      },
+      {
+        "id": "fr-c2-u01-language-q10",
+        "sourceStepId": "c2-grammar-c2-g01",
+        "prompt": "Complete the dislocation: « Cette nuance, nous devons ___ préserver. »",
+        "answers": [
+          "la"
+        ],
+        "explanation": "The feminine direct-object pronoun resumes cette nuance."
+      }
+    ]
+  },
+  {
+    "level": "C2",
+    "unit": 2,
+    "isDemo": false,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "fr-c2-u02-source1-q1",
+        "sourceStepId": "c2-reading-c2-r05",
+        "context": "Un article rapporte qu’un élu municipal a promis de « réexaminer » un projet de logement contesté. Le titre traduit annonce qu’il « reviendra sur sa décision ». L’interprète explique que la formule initiale signalait un nouvel examen, non un résultat déjà arrêté. Un journaliste réplique que le titre ne faisait que rendre l’implication plus claire. L’interprète rejette cette justification : on ne peut transformer une possibilité incertaine en engagement public. Le journal publie une rectification, sans effacer le désaccord de fond sur le projet. Il met à disposition l’enregistrement et les mots d’origine, afin que les lecteurs puissent comparer la formulation effectivement prononcée à celle du titre.",
+        "prompt": "The misleading translated headline. What did the translated headline wrongly turn into a commitment?",
+        "options": [
+          "A promise to fund the plan",
+          "A promise to reconsider",
+          "A promise to reverse the decision"
+        ],
+        "answers": [
+          "A promise to reconsider"
+        ],
+        "explanation": "“Look again” signals review, not reversal."
+      },
+      {
+        "id": "fr-c2-u02-source1-q2",
+        "sourceStepId": "c2-reading-c2-r05",
+        "context": "Un article rapporte qu’un élu municipal a promis de « réexaminer » un projet de logement contesté. Le titre traduit annonce qu’il « reviendra sur sa décision ». L’interprète explique que la formule initiale signalait un nouvel examen, non un résultat déjà arrêté. Un journaliste réplique que le titre ne faisait que rendre l’implication plus claire. L’interprète rejette cette justification : on ne peut transformer une possibilité incertaine en engagement public. Le journal publie une rectification, sans effacer le désaccord de fond sur le projet. Il met à disposition l’enregistrement et les mots d’origine, afin que les lecteurs puissent comparer la formulation effectivement prononcée à celle du titre.",
+        "prompt": "The misleading translated headline. Why does the interpreter reject the journalist’s defence?",
+        "options": [
+          "It fails to quote enough housing statistics",
+          "It upgrades an uncertain implication into a definite commitment",
+          "It describes the town without naming it"
+        ],
+        "answers": [
+          "It upgrades an uncertain implication into a definite commitment"
+        ],
+        "explanation": "The meaning was strengthened beyond the speaker’s statement."
+      },
+      {
+        "id": "fr-c2-u02-source1-q3",
+        "sourceStepId": "c2-reading-c2-r05",
+        "context": "Un article rapporte qu’un élu municipal a promis de « réexaminer » un projet de logement contesté. Le titre traduit annonce qu’il « reviendra sur sa décision ». L’interprète explique que la formule initiale signalait un nouvel examen, non un résultat déjà arrêté. Un journaliste réplique que le titre ne faisait que rendre l’implication plus claire. L’interprète rejette cette justification : on ne peut transformer une possibilité incertaine en engagement public. Le journal publie une rectification, sans effacer le désaccord de fond sur le projet. Il met à disposition l’enregistrement et les mots d’origine, afin que les lecteurs puissent comparer la formulation effectivement prononcée à celle du titre.",
+        "prompt": "The misleading translated headline. What does the correction preserve?",
+        "options": [
+          "The claim that reversal was promised",
+          "A ban on translated headlines",
+          "The original disagreement about the housing plan"
+        ],
+        "answers": [
+          "The original disagreement about the housing plan"
+        ],
+        "explanation": "Correction changes attribution, not the underlying policy dispute."
+      },
+      {
+        "id": "fr-c2-u02-source1-q4",
+        "sourceStepId": "c2-reading-c2-r05",
+        "context": "Un article rapporte qu’un élu municipal a promis de « réexaminer » un projet de logement contesté. Le titre traduit annonce qu’il « reviendra sur sa décision ». L’interprète explique que la formule initiale signalait un nouvel examen, non un résultat déjà arrêté. Un journaliste réplique que le titre ne faisait que rendre l’implication plus claire. L’interprète rejette cette justification : on ne peut transformer une possibilité incertaine en engagement public. Le journal publie une rectification, sans effacer le désaccord de fond sur le projet. Il met à disposition l’enregistrement et les mots d’origine, afin que les lecteurs puissent comparer la formulation effectivement prononcée à celle du titre.",
+        "prompt": "The misleading translated headline. What evidence can readers check?",
+        "options": [
+          "The recording and original wording",
+          "The council’s future vote",
+          "A confidential translation manual"
+        ],
+        "answers": [
+          "The recording and original wording"
+        ],
+        "explanation": "The article makes the source language available for comparison."
+      },
+      {
+        "id": "fr-c2-u02-source2-q1",
+        "sourceStepId": "c2-reading-c2-r06",
+        "context": "Pour un documentaire, une sous-titreuse choisit une expression suggérant une résignation amusée ; une autre préfère une tournure évoquant une critique ouverte. Les deux ont entendu la même réplique. Le réalisateur remarque que la personne sourit avant une longue pause, mais la scène suivante révèle une perte matérielle causée par la politique évoquée. L’équipe reconnaît qu’aucun des deux sous-titres ne restitue complètement cette attitude mêlée. Elle retient une formule moins catégorique et laisse entendre le silence. Un spectateur pourra y percevoir de l’espoir, un autre une esquive. Les notes de production expliquent les solutions écartées et les raisons de ce choix, au lieu de présenter la traduction comme une évidence.",
+        "prompt": "The two subtitles. What makes the speaker’s attitude difficult to render?",
+        "options": [
+          "The subtitle must reproduce every syllable",
+          "The smile and later context support mixed interpretations",
+          "The speaker uses no words at all"
+        ],
+        "answers": [
+          "The smile and later context support mixed interpretations"
+        ],
+        "explanation": "The attitude is not reducible to amusement or criticism."
+      },
+      {
+        "id": "fr-c2-u02-source2-q2",
+        "sourceStepId": "c2-reading-c2-r06",
+        "context": "Pour un documentaire, une sous-titreuse choisit une expression suggérant une résignation amusée ; une autre préfère une tournure évoquant une critique ouverte. Les deux ont entendu la même réplique. Le réalisateur remarque que la personne sourit avant une longue pause, mais la scène suivante révèle une perte matérielle causée par la politique évoquée. L’équipe reconnaît qu’aucun des deux sous-titres ne restitue complètement cette attitude mêlée. Elle retient une formule moins catégorique et laisse entendre le silence. Un spectateur pourra y percevoir de l’espoir, un autre une esquive. Les notes de production expliquent les solutions écartées et les raisons de ce choix, au lieu de présenter la traduction comme une évidence.",
+        "prompt": "The two subtitles. Why does the team retain the audible pause?",
+        "options": [
+          "It proves the speaker is lying",
+          "It helps preserve unresolved nuance",
+          "It makes subtitles unnecessary"
+        ],
+        "answers": [
+          "It helps preserve unresolved nuance"
+        ],
+        "explanation": "The pause supports an interpretation that words alone cannot fix."
+      },
+      {
+        "id": "fr-c2-u02-source2-q3",
+        "sourceStepId": "c2-reading-c2-r06",
+        "context": "Pour un documentaire, une sous-titreuse choisit une expression suggérant une résignation amusée ; une autre préfère une tournure évoquant une critique ouverte. Les deux ont entendu la même réplique. Le réalisateur remarque que la personne sourit avant une longue pause, mais la scène suivante révèle une perte matérielle causée par la politique évoquée. L’équipe reconnaît qu’aucun des deux sous-titres ne restitue complètement cette attitude mêlée. Elle retient une formule moins catégorique et laisse entendre le silence. Un spectateur pourra y percevoir de l’espoir, un autre une esquive. Les notes de production expliquent les solutions écartées et les raisons de ce choix, au lieu de présenter la traduction comme une évidence.",
+        "prompt": "The two subtitles. What does the team avoid with the less emphatic sentence?",
+        "options": [
+          "A premature choice between competing readings",
+          "All involvement in the documentary’s editing",
+          "Any reference to the policy"
+        ],
+        "answers": [
+          "A premature choice between competing readings"
+        ],
+        "explanation": "The less emphatic version refuses to decide a nuance prematurely."
+      },
+      {
+        "id": "fr-c2-u02-source2-q4",
+        "sourceStepId": "c2-reading-c2-r06",
+        "context": "Pour un documentaire, une sous-titreuse choisit une expression suggérant une résignation amusée ; une autre préfère une tournure évoquant une critique ouverte. Les deux ont entendu la même réplique. Le réalisateur remarque que la personne sourit avant une longue pause, mais la scène suivante révèle une perte matérielle causée par la politique évoquée. L’équipe reconnaît qu’aucun des deux sous-titres ne restitue complètement cette attitude mêlée. Elle retient une formule moins catégorique et laisse entendre le silence. Un spectateur pourra y percevoir de l’espoir, un autre une esquive. Les notes de production expliquent les solutions écartées et les raisons de ce choix, au lieu de présenter la traduction comme une évidence.",
+        "prompt": "The two subtitles. What function do the production notes serve?",
+        "options": [
+          "They certify that the final sentence is the only possible translation",
+          "They replace the documentary’s original audio",
+          "They make a translation decision accountable"
+        ],
+        "answers": [
+          "They make a translation decision accountable"
+        ],
+        "explanation": "The notes disclose alternatives and criteria."
+      },
+      {
+        "id": "fr-c2-u02-language-q01",
+        "sourceStepId": "c2-grammar-c2-g04",
+        "prompt": "« On lui prête cette intention » means that the speaker…",
+        "options": [
+          "repeats an exact confession",
+          "confirms the intention as an observed fact",
+          "reports an attribution without establishing its truth"
+        ],
+        "answers": [
+          "reports an attribution without establishing its truth"
+        ],
+        "explanation": "Prêter an intention assigns a claim to others."
+      },
+      {
+        "id": "fr-c2-u02-language-q02",
+        "sourceStepId": "c2-grammar-c2-g05",
+        "prompt": "Complete: « Le critique ne confirme pas la thèse ; il la ___ seulement. » (évoquer, present)",
+        "answers": [
+          "évoque"
+        ],
+        "explanation": "Évoquer suggests mentioning rather than certifying."
+      },
+      {
+        "id": "fr-c2-u02-language-q03",
+        "sourceStepId": "c2-grammar-c2-g06",
+        "prompt": "Choose the most cautious reporting verb for an unverified possibility.",
+        "options": [
+          "envisage",
+          "garantit",
+          "prouve"
+        ],
+        "answers": [
+          "envisage"
+        ],
+        "explanation": "Envisager does not assert proof."
+      },
+      {
+        "id": "fr-c2-u02-language-q04",
+        "sourceStepId": "c2-grammar-c2-g04",
+        "prompt": "Complete: « Voici ce ___ l’équipe a besoin pour traduire la scène. »",
+        "answers": [
+          "dont"
+        ],
+        "explanation": "Avoir besoin de selects dont."
+      },
+      {
+        "id": "fr-c2-u02-language-q05",
+        "sourceStepId": "c2-grammar-c2-g05",
+        "prompt": "Choose: « Ce à ___ nous faisons référence est précisé dans l’annexe. »",
+        "options": [
+          "qui",
+          "dont",
+          "quoi"
+        ],
+        "answers": [
+          "quoi"
+        ],
+        "explanation": "Faire référence à calls for à quoi."
+      },
+      {
+        "id": "fr-c2-u02-language-q06",
+        "sourceStepId": "c2-grammar-c2-g06",
+        "prompt": "In « Selon que l’intonation monte ou descend », what does selon que express?",
+        "options": [
+          "A statement attributed to a linguist",
+          "An alternative condition",
+          "A consequence guaranteed by a rule"
+        ],
+        "answers": [
+          "An alternative condition"
+        ],
+        "explanation": "Selon que sets up contingent alternatives."
+      },
+      {
+        "id": "fr-c2-u02-language-q07",
+        "sourceStepId": "c2-grammar-c2-g04",
+        "prompt": "Which version names the responsible actor most clearly?",
+        "options": [
+          "La direction a supprimé la ligne.",
+          "Il a été procédé à une suppression.",
+          "La ligne a été supprimée."
+        ],
+        "answers": [
+          "La direction a supprimé la ligne."
+        ],
+        "explanation": "An active clause names the actor."
+      },
+      {
+        "id": "fr-c2-u02-language-q08",
+        "sourceStepId": "c2-grammar-c2-g05",
+        "prompt": "Complete the relative: « Une enquête, ___ la provenance est discutée, reste consultable. »",
+        "answers": [
+          "dont"
+        ],
+        "explanation": "Provenance de cette enquête permits dont."
+      },
+      {
+        "id": "fr-c2-u02-language-q09",
+        "sourceStepId": "c2-grammar-c2-g06",
+        "prompt": "Which principle best explains a justified shift from dense prose to an information leaflet?",
+        "options": [
+          "Audience and use determine the appropriate register",
+          "Every technical noun must be removed",
+          "Long sentences are always incorrect"
+        ],
+        "answers": [
+          "Audience and use determine the appropriate register"
+        ],
+        "explanation": "Register is functional, not a hierarchy of virtue."
+      },
+      {
+        "id": "fr-c2-u02-language-q10",
+        "sourceStepId": "c2-grammar-c2-g04",
+        "prompt": "Turn « La commission a révisé le règlement » into a noun phrase: « La ___ du règlement ».",
+        "answers": [
+          "révision"
+        ],
+        "explanation": "Révision is the action noun formed from réviser. The old object becomes du règlement."
+      }
+    ]
+  },
+  {
+    "level": "C2",
+    "unit": 3,
+    "isDemo": false,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "fr-c2-u03-source1-q1",
+        "sourceStepId": "c2-reading-c2-r09",
+        "context": "Une équipe compare les transports publics avant et après une réforme des horaires. Son graphique compte les voyageurs de trois lignes qui ont gagné des départs, mais omet une ligne dont le trajet a été raccourci. Les auteurs expliquent que les données de billetterie manquaient de cohérence sur celle-ci. Une note méthodologique reconnaît cette limite ; la synthèse destinée aux élus affirme pourtant que la réforme a amélioré l’accès sur l’ensemble du réseau. Une évaluatrice demande une conclusion limitée aux lignes observées et une estimation de l’effet de l’itinéraire absent. L’équipe admet que ses chiffres établissent une progression dans le sous-ensemble suivi, non l’amélioration générale annoncée.",
+        "prompt": "The selective chart. What weakens the network-wide claim?",
+        "options": [
+          "All counted lines lost passengers",
+          "A shortened route is outside the observation set",
+          "The ticketing system was never used"
+        ],
+        "answers": [
+          "A shortened route is outside the observation set"
+        ],
+        "explanation": "Missing-line data make the global claim unsupported."
+      },
+      {
+        "id": "fr-c2-u03-source1-q2",
+        "sourceStepId": "c2-reading-c2-r09",
+        "context": "Une équipe compare les transports publics avant et après une réforme des horaires. Son graphique compte les voyageurs de trois lignes qui ont gagné des départs, mais omet une ligne dont le trajet a été raccourci. Les auteurs expliquent que les données de billetterie manquaient de cohérence sur celle-ci. Une note méthodologique reconnaît cette limite ; la synthèse destinée aux élus affirme pourtant que la réforme a amélioré l’accès sur l’ensemble du réseau. Une évaluatrice demande une conclusion limitée aux lignes observées et une estimation de l’effet de l’itinéraire absent. L’équipe admet que ses chiffres établissent une progression dans le sous-ensemble suivi, non l’amélioration générale annoncée.",
+        "prompt": "The selective chart. Why was the shortened route omitted?",
+        "options": [
+          "Inconsistent ticketing data",
+          "Its service did not change",
+          "An official ban on reporting it"
+        ],
+        "answers": [
+          "Inconsistent ticketing data"
+        ],
+        "explanation": "The team gave a stated data-quality reason."
+      },
+      {
+        "id": "fr-c2-u03-source1-q3",
+        "sourceStepId": "c2-reading-c2-r09",
+        "context": "Une équipe compare les transports publics avant et après une réforme des horaires. Son graphique compte les voyageurs de trois lignes qui ont gagné des départs, mais omet une ligne dont le trajet a été raccourci. Les auteurs expliquent que les données de billetterie manquaient de cohérence sur celle-ci. Une note méthodologique reconnaît cette limite ; la synthèse destinée aux élus affirme pourtant que la réforme a amélioré l’accès sur l’ensemble du réseau. Une évaluatrice demande une conclusion limitée aux lignes observées et une estimation de l’effet de l’itinéraire absent. L’équipe admet que ses chiffres établissent une progression dans le sous-ensemble suivi, non l’amélioration générale annoncée.",
+        "prompt": "The selective chart. What does the reviewer request?",
+        "options": [
+          "A claim limited to observed lines and an estimate of missing effects",
+          "Removal of every positive finding",
+          "A chart with no methodological notes"
+        ],
+        "answers": [
+          "A claim limited to observed lines and an estimate of missing effects"
+        ],
+        "explanation": "The reviewer asks for proper scope and sensitivity analysis."
+      },
+      {
+        "id": "fr-c2-u03-source1-q4",
+        "sourceStepId": "c2-reading-c2-r09",
+        "context": "Une équipe compare les transports publics avant et après une réforme des horaires. Son graphique compte les voyageurs de trois lignes qui ont gagné des départs, mais omet une ligne dont le trajet a été raccourci. Les auteurs expliquent que les données de billetterie manquaient de cohérence sur celle-ci. Une note méthodologique reconnaît cette limite ; la synthèse destinée aux élus affirme pourtant que la réforme a amélioré l’accès sur l’ensemble du réseau. Une évaluatrice demande une conclusion limitée aux lignes observées et une estimation de l’effet de l’itinéraire absent. L’équipe admet que ses chiffres établissent une progression dans le sous-ensemble suivi, non l’amélioration générale annoncée.",
+        "prompt": "The selective chart. Which statement is supported by the evidence?",
+        "options": [
+          "The reform had no negative effects",
+          "Every resident has easier access",
+          "Observed lines improved under the selected measure"
+        ],
+        "answers": [
+          "Observed lines improved under the selected measure"
+        ],
+        "explanation": "Only the measured subset can be described confidently."
+      },
+      {
+        "id": "fr-c2-u03-source2-q1",
+        "sourceStepId": "c2-reading-c2-r10",
+        "context": "Un hôpital évalue un nouveau système de rappel des rendez-vous. Le nombre de consultations manquées baisse parmi les patients inscrits au service de messages. Le personnel constate cependant que l’inscription exige un téléphone personnel, alors que certaines personnes utilisent un appareil partagé. La clinique n’a pas compté les refus de participer et ne dispose pas de données comparables sur ces patients. La coordinatrice propose d’enregistrer les refus, d’étudier l’éventuelle exclusion de certains groupes et de demander pourquoi des personnes ne se sont pas inscrites. Le conseil de direction réclame malgré tout un pourcentage unique pour sa communication. La coordinatrice offre un chiffre prudent, rappelant qu’adoption, efficacité et équité ne constituent pas une seule mesure.",
+        "prompt": "The treatment pilot. Who is missing from the reported improvement?",
+        "options": [
+          "Staff responsible for reminders",
+          "Patients who did not enrol",
+          "Patients who received messages"
+        ],
+        "answers": [
+          "Patients who did not enrol"
+        ],
+        "explanation": "Nonparticipants are outside the measured group."
+      },
+      {
+        "id": "fr-c2-u03-source2-q2",
+        "sourceStepId": "c2-reading-c2-r10",
+        "context": "Un hôpital évalue un nouveau système de rappel des rendez-vous. Le nombre de consultations manquées baisse parmi les patients inscrits au service de messages. Le personnel constate cependant que l’inscription exige un téléphone personnel, alors que certaines personnes utilisent un appareil partagé. La clinique n’a pas compté les refus de participer et ne dispose pas de données comparables sur ces patients. La coordinatrice propose d’enregistrer les refus, d’étudier l’éventuelle exclusion de certains groupes et de demander pourquoi des personnes ne se sont pas inscrites. Le conseil de direction réclame malgré tout un pourcentage unique pour sa communication. La coordinatrice offre un chiffre prudent, rappelant qu’adoption, efficacité et équité ne constituent pas une seule mesure.",
+        "prompt": "The treatment pilot. Which condition may bias enrolment?",
+        "options": [
+          "Whether the hospital has a cafeteria",
+          "Access to a personal smartphone",
+          "The duration of the staff meeting"
+        ],
+        "answers": [
+          "Access to a personal smartphone"
+        ],
+        "explanation": "A personal device is required."
+      },
+      {
+        "id": "fr-c2-u03-source2-q3",
+        "sourceStepId": "c2-reading-c2-r10",
+        "context": "Un hôpital évalue un nouveau système de rappel des rendez-vous. Le nombre de consultations manquées baisse parmi les patients inscrits au service de messages. Le personnel constate cependant que l’inscription exige un téléphone personnel, alors que certaines personnes utilisent un appareil partagé. La clinique n’a pas compté les refus de participer et ne dispose pas de données comparables sur ces patients. La coordinatrice propose d’enregistrer les refus, d’étudier l’éventuelle exclusion de certains groupes et de demander pourquoi des personnes ne se sont pas inscrites. Le conseil de direction réclame malgré tout un pourcentage unique pour sa communication. La coordinatrice offre un chiffre prudent, rappelant qu’adoption, efficacité et équité ne constituent pas une seule mesure.",
+        "prompt": "The treatment pilot. Which concepts does the coordinator distinguish?",
+        "options": [
+          "Uptake, effectiveness and equity",
+          "Satisfaction, speed and billing",
+          "Age, height and postcode"
+        ],
+        "answers": [
+          "Uptake, effectiveness and equity"
+        ],
+        "explanation": "The text explicitly separates uptake, effect and fairness."
+      },
+      {
+        "id": "fr-c2-u03-source2-q4",
+        "sourceStepId": "c2-reading-c2-r10",
+        "context": "Un hôpital évalue un nouveau système de rappel des rendez-vous. Le nombre de consultations manquées baisse parmi les patients inscrits au service de messages. Le personnel constate cependant que l’inscription exige un téléphone personnel, alors que certaines personnes utilisent un appareil partagé. La clinique n’a pas compté les refus de participer et ne dispose pas de données comparables sur ces patients. La coordinatrice propose d’enregistrer les refus, d’étudier l’éventuelle exclusion de certains groupes et de demander pourquoi des personnes ne se sont pas inscrites. Le conseil de direction réclame malgré tout un pourcentage unique pour sa communication. La coordinatrice offre un chiffre prudent, rappelant qu’adoption, efficacité et équité ne constituent pas une seule mesure.",
+        "prompt": "The treatment pilot. Why is a single promotional percentage risky?",
+        "options": [
+          "It may obscure exclusion and generalisation limits",
+          "It can only be calculated with a larger font",
+          "It proves that no missed visits remain"
+        ],
+        "answers": [
+          "It may obscure exclusion and generalisation limits"
+        ],
+        "explanation": "The headline would erase the relevant denominator and exclusions."
+      },
+      {
+        "id": "fr-c2-u03-language-q01",
+        "sourceStepId": "c2-grammar-c2-g07",
+        "prompt": "Normal modern counterfactual: « Si nous avions anticipé, nous ___ changé la méthode. »",
+        "answers": [
+          "aurions"
+        ],
+        "explanation": "Si + pluperfect combines with the past conditional."
+      },
+      {
+        "id": "fr-c2-u03-language-q02",
+        "sourceStepId": "c2-grammar-c2-g08",
+        "prompt": "Which is a present unreal hypothetical?",
+        "options": [
+          "Si le dossier est public, chacun le consulte.",
+          "Si le dossier était public, chacun pourrait le consulter.",
+          "Le dossier étant public, chacun le consulte."
+        ],
+        "answers": [
+          "Si le dossier était public, chacun pourrait le consulter."
+        ],
+        "explanation": "Imperfect + conditional present signals a remote present condition."
+      },
+      {
+        "id": "fr-c2-u03-language-q03",
+        "sourceStepId": "c2-grammar-c2-g09",
+        "prompt": "Literary « eût examiné » corresponds in ordinary French to which form?",
+        "options": [
+          "avait examiné",
+          "examinera",
+          "a examiné"
+        ],
+        "answers": [
+          "avait examiné"
+        ],
+        "explanation": "The literary form can stand for an ordinary pluperfect in a hypothetical."
+      },
+      {
+        "id": "fr-c2-u03-language-q04",
+        "sourceStepId": "c2-grammar-c2-g07",
+        "prompt": "Complete: « Tout au plus ___-on observer une tendance. » (pouvoir)",
+        "answers": [
+          "peut"
+        ],
+        "explanation": "A fronted restrictive marker commonly triggers inversion."
+      },
+      {
+        "id": "fr-c2-u03-language-q05",
+        "sourceStepId": "c2-grammar-c2-g08",
+        "prompt": "« Il n’en demeure pas moins que la méthode éclaire le débat »…",
+        "options": [
+          "claims a contradiction has been proven",
+          "declares the method useless",
+          "keeps a claim despite an acknowledged reservation"
+        ],
+        "answers": [
+          "keeps a claim despite an acknowledged reservation"
+        ],
+        "explanation": "The connector preserves a proposition after concession."
+      },
+      {
+        "id": "fr-c2-u03-language-q06",
+        "sourceStepId": "c2-grammar-c2-g09",
+        "prompt": "Complete: « La moyenne masque des écarts ; il n’en demeure pas ___ que la série est utile. »",
+        "answers": [
+          "moins"
+        ],
+        "explanation": "Fixed concessive phrase."
+      },
+      {
+        "id": "fr-c2-u03-language-q07",
+        "sourceStepId": "c2-grammar-c2-g07",
+        "prompt": "Choose the correct construction.",
+        "options": [
+          "Non que l’étude sera inutile, mais son usage doit être limité.",
+          "Non que l’étude est inutile, mais son usage doit être limité.",
+          "Non que l’étude soit inutile, mais son usage doit être limité."
+        ],
+        "answers": [
+          "Non que l’étude soit inutile, mais son usage doit être limité."
+        ],
+        "explanation": "Non que generally takes subjunctive."
+      },
+      {
+        "id": "fr-c2-u03-language-q08",
+        "sourceStepId": "c2-grammar-c2-g08",
+        "prompt": "In « Non parce qu’il serait inutile, mais parce qu’il est opaque », what is rejected?",
+        "options": [
+          "The existence of a second reason",
+          "The fact that the project exists",
+          "The first proposed reason"
+        ],
+        "answers": [
+          "The first proposed reason"
+        ],
+        "explanation": "The structure explicitly rejects one causal explanation."
+      },
+      {
+        "id": "fr-c2-u03-language-q09",
+        "sourceStepId": "c2-grammar-c2-g09",
+        "prompt": "Complete: « Nous demandons une explication, non qu’il ___ tout publier, mais parce qu’il faut justifier le tri. » (falloir)",
+        "answers": [
+          "faille"
+        ],
+        "explanation": "Non que requires subjunctive."
+      },
+      {
+        "id": "fr-c2-u03-language-q10",
+        "sourceStepId": "c2-grammar-c2-g07",
+        "prompt": "What does a large confidence interval warrant?",
+        "options": [
+          "An unconditional causal proof",
+          "A qualified claim about precision",
+          "A conclusion that every estimate is wrong"
+        ],
+        "answers": [
+          "A qualified claim about precision"
+        ],
+        "explanation": "The interval bears on uncertainty, not blanket falsity."
+      }
+    ]
+  },
+  {
+    "level": "C2",
+    "unit": 4,
+    "isDemo": false,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "fr-c2-u04-source1-q1",
+        "sourceStepId": "c2-reading-c2-r13",
+        "context": "Un centre d’archives reçoit un journal intime non signé consacré à la fermeture d’une usine côtière. La donatrice affirme qu’il appartenait à son grand-père, mais l’écriture diffère de celle de ses lettres connues. Une historienne compare le papier, les dates et les noms ; elle découvre que certains passages reproduisent des articles de presse. Le carnet reste précieux pour comprendre comment la fermeture fut racontée, même s’il ne peut être considéré entièrement comme un témoignage direct. L’institution souhaite l’exposer avec une notice distinguant provenance documentée, compilation probable et attribution incertaine. Un mécène estime que ce doute diminuera la valeur de l’objet. L’historienne répond qu’une présentation rigoureuse protège sa véritable signification historique.",
+        "prompt": "The unsigned diary. What is uncertain about the diary?",
+        "options": [
+          "Its authorship and first-hand status",
+          "The factory’s location",
+          "Whether the donor exists"
+        ],
+        "answers": [
+          "Its authorship and first-hand status"
+        ],
+        "explanation": "Handwriting and copied material complicate attribution."
+      },
+      {
+        "id": "fr-c2-u04-source1-q2",
+        "sourceStepId": "c2-reading-c2-r13",
+        "context": "Un centre d’archives reçoit un journal intime non signé consacré à la fermeture d’une usine côtière. La donatrice affirme qu’il appartenait à son grand-père, mais l’écriture diffère de celle de ses lettres connues. Une historienne compare le papier, les dates et les noms ; elle découvre que certains passages reproduisent des articles de presse. Le carnet reste précieux pour comprendre comment la fermeture fut racontée, même s’il ne peut être considéré entièrement comme un témoignage direct. L’institution souhaite l’exposer avec une notice distinguant provenance documentée, compilation probable et attribution incertaine. Un mécène estime que ce doute diminuera la valeur de l’objet. L’historienne répond qu’une présentation rigoureuse protège sa véritable signification historique.",
+        "prompt": "The unsigned diary. How can it remain valuable despite uncertainty?",
+        "options": [
+          "As a complete verbatim witness transcript",
+          "As proof that newspapers fabricated events",
+          "As evidence of subsequent remembrance"
+        ],
+        "answers": [
+          "As evidence of subsequent remembrance"
+        ],
+        "explanation": "The diary documents memory even if some entries were compiled."
+      },
+      {
+        "id": "fr-c2-u04-source1-q3",
+        "sourceStepId": "c2-reading-c2-r13",
+        "context": "Un centre d’archives reçoit un journal intime non signé consacré à la fermeture d’une usine côtière. La donatrice affirme qu’il appartenait à son grand-père, mais l’écriture diffère de celle de ses lettres connues. Une historienne compare le papier, les dates et les noms ; elle découvre que certains passages reproduisent des articles de presse. Le carnet reste précieux pour comprendre comment la fermeture fut racontée, même s’il ne peut être considéré entièrement comme un témoignage direct. L’institution souhaite l’exposer avec une notice distinguant provenance documentée, compilation probable et attribution incertaine. Un mécène estime que ce doute diminuera la valeur de l’objet. L’historienne répond qu’une présentation rigoureuse protège sa véritable signification historique.",
+        "prompt": "The unsigned diary. What will the exhibition label separate?",
+        "options": [
+          "Verified provenance, likely compilation and unresolved attribution",
+          "Only the donor’s positive comments",
+          "The number of visitors by age"
+        ],
+        "answers": [
+          "Verified provenance, likely compilation and unresolved attribution"
+        ],
+        "explanation": "The curator plans to make degrees of certainty legible."
+      },
+      {
+        "id": "fr-c2-u04-source1-q4",
+        "sourceStepId": "c2-reading-c2-r13",
+        "context": "Un centre d’archives reçoit un journal intime non signé consacré à la fermeture d’une usine côtière. La donatrice affirme qu’il appartenait à son grand-père, mais l’écriture diffère de celle de ses lettres connues. Une historienne compare le papier, les dates et les noms ; elle découvre que certains passages reproduisent des articles de presse. Le carnet reste précieux pour comprendre comment la fermeture fut racontée, même s’il ne peut être considéré entièrement comme un témoignage direct. L’institution souhaite l’exposer avec une notice distinguant provenance documentée, compilation probable et attribution incertaine. Un mécène estime que ce doute diminuera la valeur de l’objet. L’historienne répond qu’une présentation rigoureuse protège sa véritable signification historique.",
+        "prompt": "The unsigned diary. Why does the historian resist hiding doubt?",
+        "options": [
+          "The donor has asked for a blank label",
+          "All archives must be kept secret",
+          "It would misrepresent the object’s evidential status"
+        ],
+        "answers": [
+          "It would misrepresent the object’s evidential status"
+        ],
+        "explanation": "The historian seeks an accurate account of the source."
+      },
+      {
+        "id": "fr-c2-u04-source2-q1",
+        "sourceStepId": "c2-reading-c2-r14",
+        "context": "Un metteur en scène présente une pièce classique sans la réconciliation finale. Une critique qualifie cette suppression de trahison ; le metteur en scène prétend qu’elle fait apparaître le conflit encore présent sous une conclusion trop harmonieuse. Les deux conviennent que l’auteur avait bien écrit une réconciliation, mais divergent sur l’effet éthique de sa représentation actuelle. Pendant une rencontre, une comédienne souligne que la dernière scène repose sur une promesse conditionnelle et non sur une garantie de changement. Ce détail ne clôt pas la controverse : il complique à la fois la lecture du metteur en scène et celle de sa contradictrice. Le texte original conserve peut-être une hésitation que les deux avaient d’abord négligée.",
+        "prompt": "A director’s new ending. What do the critic and director agree about?",
+        "options": [
+          "The author opposed every staging change",
+          "The new version follows the ending exactly",
+          "The original text included a reconciliation"
+        ],
+        "answers": [
+          "The original text included a reconciliation"
+        ],
+        "explanation": "They accept the existence of the original ending."
+      },
+      {
+        "id": "fr-c2-u04-source2-q2",
+        "sourceStepId": "c2-reading-c2-r14",
+        "context": "Un metteur en scène présente une pièce classique sans la réconciliation finale. Une critique qualifie cette suppression de trahison ; le metteur en scène prétend qu’elle fait apparaître le conflit encore présent sous une conclusion trop harmonieuse. Les deux conviennent que l’auteur avait bien écrit une réconciliation, mais divergent sur l’effet éthique de sa représentation actuelle. Pendant une rencontre, une comédienne souligne que la dernière scène repose sur une promesse conditionnelle et non sur une garantie de changement. Ce détail ne clôt pas la controverse : il complique à la fois la lecture du metteur en scène et celle de sa contradictrice. Le texte original conserve peut-être une hésitation que les deux avaient d’abord négligée.",
+        "prompt": "A director’s new ending. What evidence complicates their disagreement?",
+        "options": [
+          "The theatre was sold out",
+          "The original promise was conditional",
+          "The actors preferred fewer scenes"
+        ],
+        "answers": [
+          "The original promise was conditional"
+        ],
+        "explanation": "The conditional wording undermines absolute readings."
+      },
+      {
+        "id": "fr-c2-u04-source2-q3",
+        "sourceStepId": "c2-reading-c2-r14",
+        "context": "Un metteur en scène présente une pièce classique sans la réconciliation finale. Une critique qualifie cette suppression de trahison ; le metteur en scène prétend qu’elle fait apparaître le conflit encore présent sous une conclusion trop harmonieuse. Les deux conviennent que l’auteur avait bien écrit une réconciliation, mais divergent sur l’effet éthique de sa représentation actuelle. Pendant une rencontre, une comédienne souligne que la dernière scène repose sur une promesse conditionnelle et non sur une garantie de changement. Ce détail ne clôt pas la controverse : il complique à la fois la lecture du metteur en scène et celle de sa contradictrice. Le texte original conserve peut-être une hésitation que les deux avaient d’abord négligée.",
+        "prompt": "A director’s new ending. What does the director claim the omission reveals?",
+        "options": [
+          "An error in the programme’s dates",
+          "An unresolved conflict beneath a neat resolution",
+          "A lack of theatrical technique"
+        ],
+        "answers": [
+          "An unresolved conflict beneath a neat resolution"
+        ],
+        "explanation": "The revision foregrounds the remaining conflict."
+      },
+      {
+        "id": "fr-c2-u04-source2-q4",
+        "sourceStepId": "c2-reading-c2-r14",
+        "context": "Un metteur en scène présente une pièce classique sans la réconciliation finale. Une critique qualifie cette suppression de trahison ; le metteur en scène prétend qu’elle fait apparaître le conflit encore présent sous une conclusion trop harmonieuse. Les deux conviennent que l’auteur avait bien écrit une réconciliation, mais divergent sur l’effet éthique de sa représentation actuelle. Pendant une rencontre, une comédienne souligne que la dernière scène repose sur une promesse conditionnelle et non sur une garantie de changement. Ce détail ne clôt pas la controverse : il complique à la fois la lecture du metteur en scène et celle de sa contradictrice. Le texte original conserve peut-être une hésitation que les deux avaient d’abord négligée.",
+        "prompt": "A director’s new ending. Why does the actor’s observation not settle the debate?",
+        "options": [
+          "Textual nuance still permits competing ethical interpretations",
+          "The original play no longer exists",
+          "The reviewer refused to read the script"
+        ],
+        "answers": [
+          "Textual nuance still permits competing ethical interpretations"
+        ],
+        "explanation": "A conditional promise does not dictate one staging decision."
+      },
+      {
+        "id": "fr-c2-u04-language-q01",
+        "sourceStepId": "c2-grammar-c2-g10",
+        "prompt": "Narrative event in literary French: « Elle ___ la lettre puis sortit. » (lire, passé simple)",
+        "answers": [
+          "lut"
+        ],
+        "explanation": "Lut is the passé simple of lire."
+      },
+      {
+        "id": "fr-c2-u04-language-q02",
+        "sourceStepId": "c2-grammar-c2-g11",
+        "prompt": "Background in a literary scene: « La pluie ___ tandis que la porte s’ouvrit. » (tomber, imparfait)",
+        "answers": [
+          "tombait"
+        ],
+        "explanation": "Imparfait describes the ongoing setting."
+      },
+      {
+        "id": "fr-c2-u04-language-q03",
+        "sourceStepId": "c2-grammar-c2-g12",
+        "prompt": "Which line most likely contains free indirect discourse?",
+        "options": [
+          "Il avait donc menti ? Quelle insolence !",
+          "Elle dit : « Il a menti. »",
+          "Elle écrivit une lettre datée de lundi."
+        ],
+        "answers": [
+          "Il avait donc menti ? Quelle insolence !"
+        ],
+        "explanation": "Rhetorical question and evaluation can reflect a character’s unannounced voice."
+      },
+      {
+        "id": "fr-c2-u04-language-q04",
+        "sourceStepId": "c2-grammar-c2-g10",
+        "prompt": "Does free indirect discourse necessarily prove a character’s belief is true?",
+        "options": [
+          "Only in a legal report",
+          "No",
+          "Yes"
+        ],
+        "answers": [
+          "No"
+        ],
+        "explanation": "The character’s perspective is not an omniscient fact."
+      },
+      {
+        "id": "fr-c2-u04-language-q05",
+        "sourceStepId": "c2-grammar-c2-g11",
+        "prompt": "Complete the inversion: « À peine ___-il sorti que l’alarme retentit. » (être, imperfect)",
+        "answers": [
+          "était"
+        ],
+        "explanation": "Inverted auxiliary in temporal construction."
+      },
+      {
+        "id": "fr-c2-u04-language-q06",
+        "sourceStepId": "c2-grammar-c2-g12",
+        "prompt": "« À peine avait-elle parlé ___ les portes se fermèrent. »",
+        "answers": [
+          "que"
+        ],
+        "explanation": "Immediate succession: à peine…que."
+      },
+      {
+        "id": "fr-c2-u04-language-q07",
+        "sourceStepId": "c2-grammar-c2-g10",
+        "prompt": "Choose the correctly agreed detached participle.",
+        "options": [
+          "Les archives consultées, le chercheur rédigea sa note.",
+          "Les archives consultés, le chercheur rédigea sa note.",
+          "Les archives consulté, le chercheur rédigea sa note."
+        ],
+        "answers": [
+          "Les archives consultées, le chercheur rédigea sa note."
+        ],
+        "explanation": "Consultées agrees with feminine plural archives."
+      },
+      {
+        "id": "fr-c2-u04-language-q08",
+        "sourceStepId": "c2-grammar-c2-g11",
+        "prompt": "Why must a museum label distinguish confirmed provenance from conjecture?",
+        "options": [
+          "To guarantee all conflicting evidence disappears",
+          "To prevent visitors from asking questions",
+          "To avoid promoting an inference to a fact"
+        ],
+        "answers": [
+          "To avoid promoting an inference to a fact"
+        ],
+        "explanation": "Degrees of certainty matter in source interpretation."
+      },
+      {
+        "id": "fr-c2-u04-language-q09",
+        "sourceStepId": "c2-grammar-c2-g12",
+        "prompt": "Complete: « Le témoin ___ son récit en 1924. » (rédiger, passé simple)",
+        "answers": [
+          "rédigea"
+        ],
+        "explanation": "Third-person -er passé simple."
+      },
+      {
+        "id": "fr-c2-u04-language-q10",
+        "sourceStepId": "c2-grammar-c2-g10",
+        "prompt": "Which temporal connector makes a sequence explicit in ordinary prose?",
+        "options": [
+          "Pourtant que",
+          "Une fois que",
+          "Puisque si"
+        ],
+        "answers": [
+          "Une fois que"
+        ],
+        "explanation": "Une fois que introduces a completed prior event."
+      }
+    ]
+  },
+  {
+    "level": "C2",
+    "unit": 5,
+    "isDemo": false,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "fr-c2-u05-source1-q1",
+        "sourceStepId": "c2-reading-c2-r17",
+        "context": "Un conseil territorial refuse une subvention à une association de quartier au motif que son projet serait « insuffisamment conforme aux priorités ». Le guide de candidature énumère cinq priorités sans les hiérarchiser. Une deuxième association reçoit une aide pour un projet proche, et le conseil refuse d’expliquer les distinctions appliquées. La médiatrice ne demande pas que les deux organismes obtiennent la même somme. Elle souhaite que les critères décisifs et les éléments retenus soient communiqués afin que la différence de traitement puisse être contestée. Le conseil propose de publier uniquement les notes finales. La médiatrice observe que des chiffres sans explication de leur calcul ne constituent pas une motivation intelligible.",
+        "prompt": "The unexplained rejection. What is missing from the grant decision?",
+        "options": [
+          "A universally identical grant amount",
+          "A list of the associations’ postal addresses",
+          "An intelligible explanation of the decisive criteria"
+        ],
+        "answers": [
+          "An intelligible explanation of the decisive criteria"
+        ],
+        "explanation": "The applicant cannot tell why priorities were applied differently."
+      },
+      {
+        "id": "fr-c2-u05-source1-q2",
+        "sourceStepId": "c2-reading-c2-r17",
+        "context": "Un conseil territorial refuse une subvention à une association de quartier au motif que son projet serait « insuffisamment conforme aux priorités ». Le guide de candidature énumère cinq priorités sans les hiérarchiser. Une deuxième association reçoit une aide pour un projet proche, et le conseil refuse d’expliquer les distinctions appliquées. La médiatrice ne demande pas que les deux organismes obtiennent la même somme. Elle souhaite que les critères décisifs et les éléments retenus soient communiqués afin que la différence de traitement puisse être contestée. Le conseil propose de publier uniquement les notes finales. La médiatrice observe que des chiffres sans explication de leur calcul ne constituent pas une motivation intelligible.",
+        "prompt": "The unexplained rejection. What does the ombudsperson not demand?",
+        "options": [
+          "Equal funding regardless of circumstances",
+          "Disclosure of relevant criteria",
+          "A reviewable explanation"
+        ],
+        "answers": [
+          "Equal funding regardless of circumstances"
+        ],
+        "explanation": "She explicitly accepts different outcomes when justified."
+      },
+      {
+        "id": "fr-c2-u05-source1-q3",
+        "sourceStepId": "c2-reading-c2-r17",
+        "context": "Un conseil territorial refuse une subvention à une association de quartier au motif que son projet serait « insuffisamment conforme aux priorités ». Le guide de candidature énumère cinq priorités sans les hiérarchiser. Une deuxième association reçoit une aide pour un projet proche, et le conseil refuse d’expliquer les distinctions appliquées. La médiatrice ne demande pas que les deux organismes obtiennent la même somme. Elle souhaite que les critères décisifs et les éléments retenus soient communiqués afin que la différence de traitement puisse être contestée. Le conseil propose de publier uniquement les notes finales. La médiatrice observe que des chiffres sans explication de leur calcul ne constituent pas une motivation intelligible.",
+        "prompt": "The unexplained rejection. Why are final scores alone inadequate?",
+        "options": [
+          "Their calculation and weighting remain opaque",
+          "Numbers are forbidden in grants decisions",
+          "The organisation never supplied a proposal"
+        ],
+        "answers": [
+          "Their calculation and weighting remain opaque"
+        ],
+        "explanation": "Scores do not identify the reasoning."
+      },
+      {
+        "id": "fr-c2-u05-source1-q4",
+        "sourceStepId": "c2-reading-c2-r17",
+        "context": "Un conseil territorial refuse une subvention à une association de quartier au motif que son projet serait « insuffisamment conforme aux priorités ». Le guide de candidature énumère cinq priorités sans les hiérarchiser. Une deuxième association reçoit une aide pour un projet proche, et le conseil refuse d’expliquer les distinctions appliquées. La médiatrice ne demande pas que les deux organismes obtiennent la même somme. Elle souhaite que les critères décisifs et les éléments retenus soient communiqués afin que la différence de traitement puisse être contestée. Le conseil propose de publier uniquement les notes finales. La médiatrice observe que des chiffres sans explication de leur calcul ne constituent pas une motivation intelligible.",
+        "prompt": "The unexplained rejection. What possibility should the explanation preserve?",
+        "options": [
+          "Meaningful contestation",
+          "Guaranteed approval of the application",
+          "A change of the council’s official language"
+        ],
+        "answers": [
+          "Meaningful contestation"
+        ],
+        "explanation": "Reasons allow affected parties to challenge a decision."
+      },
+      {
+        "id": "fr-c2-u05-source2-q1",
+        "sourceStepId": "c2-reading-c2-r18",
+        "context": "Un employeur retire une ingénieure d’un projet après avoir reçu une plainte sur l’accès à certaines données. Les journaux de connexion contestés ne lui sont pas communiqués et elle ne peut répondre avant la diffusion d’une note interne. L’enquête confirme ensuite un problème de sécurité, mais découvre qu’un autre salarié utilisait le même compte partagé. Les enquêteurs distinguent la défaillance technique, la politique de gestion des comptes et les actes individuels. Ils recommandent des mesures de protection immédiates sans attribuer prématurément une faute personnelle. Un responsable estime que l’examen prend trop de temps. Le rapport lui répond que la vitesse ne remplace ni l’accès aux preuves ni la possibilité loyale de les contester.",
+        "prompt": "A rushed disciplinary process. What makes the initial process procedurally weak?",
+        "options": [
+          "The project did not involve data access",
+          "The engineer lacked the disputed evidence and a chance to respond",
+          "No genuine security issue existed"
+        ],
+        "answers": [
+          "The engineer lacked the disputed evidence and a chance to respond"
+        ],
+        "explanation": "A response requires access to the allegations."
+      },
+      {
+        "id": "fr-c2-u05-source2-q2",
+        "sourceStepId": "c2-reading-c2-r18",
+        "context": "Un employeur retire une ingénieure d’un projet après avoir reçu une plainte sur l’accès à certaines données. Les journaux de connexion contestés ne lui sont pas communiqués et elle ne peut répondre avant la diffusion d’une note interne. L’enquête confirme ensuite un problème de sécurité, mais découvre qu’un autre salarié utilisait le même compte partagé. Les enquêteurs distinguent la défaillance technique, la politique de gestion des comptes et les actes individuels. Ils recommandent des mesures de protection immédiates sans attribuer prématurément une faute personnelle. Un responsable estime que l’examen prend trop de temps. Le rapport lui répond que la vitesse ne remplace ni l’accès aux preuves ni la possibilité loyale de les contester.",
+        "prompt": "A rushed disciplinary process. What does the shared account complicate?",
+        "options": [
+          "Attribution of individual responsibility",
+          "Whether logs exist",
+          "The date on the notice"
+        ],
+        "answers": [
+          "Attribution of individual responsibility"
+        ],
+        "explanation": "The logs do not uniquely identify one person."
+      },
+      {
+        "id": "fr-c2-u05-source2-q3",
+        "sourceStepId": "c2-reading-c2-r18",
+        "context": "Un employeur retire une ingénieure d’un projet après avoir reçu une plainte sur l’accès à certaines données. Les journaux de connexion contestés ne lui sont pas communiqués et elle ne peut répondre avant la diffusion d’une note interne. L’enquête confirme ensuite un problème de sécurité, mais découvre qu’un autre salarié utilisait le même compte partagé. Les enquêteurs distinguent la défaillance technique, la politique de gestion des comptes et les actes individuels. Ils recommandent des mesures de protection immédiates sans attribuer prématurément une faute personnelle. Un responsable estime que l’examen prend trop de temps. Le rapport lui répond que la vitesse ne remplace ni l’accès aux preuves ni la possibilité loyale de les contester.",
+        "prompt": "A rushed disciplinary process. What distinction do investigators preserve?",
+        "options": [
+          "Old software versus new monitors",
+          "Systemic control failures versus personal misconduct",
+          "The office versus the workshop"
+        ],
+        "answers": [
+          "Systemic control failures versus personal misconduct"
+        ],
+        "explanation": "The review separates policies, technical issues and acts of individuals."
+      },
+      {
+        "id": "fr-c2-u05-source2-q4",
+        "sourceStepId": "c2-reading-c2-r18",
+        "context": "Un employeur retire une ingénieure d’un projet après avoir reçu une plainte sur l’accès à certaines données. Les journaux de connexion contestés ne lui sont pas communiqués et elle ne peut répondre avant la diffusion d’une note interne. L’enquête confirme ensuite un problème de sécurité, mais découvre qu’un autre salarié utilisait le même compte partagé. Les enquêteurs distinguent la défaillance technique, la politique de gestion des comptes et les actes individuels. Ils recommandent des mesures de protection immédiates sans attribuer prématurément une faute personnelle. Un responsable estime que l’examen prend trop de temps. Le rapport lui répond que la vitesse ne remplace ni l’accès aux preuves ni la possibilité loyale de les contester.",
+        "prompt": "A rushed disciplinary process. Which response can proceed without prejudging guilt?",
+        "options": [
+          "Publishing an accusation as a proven verdict",
+          "Cancelling every disciplinary right",
+          "Immediate security safeguards"
+        ],
+        "answers": [
+          "Immediate security safeguards"
+        ],
+        "explanation": "A technical correction need not await attribution of personal fault."
+      },
+      {
+        "id": "fr-c2-u05-language-q01",
+        "sourceStepId": "c2-grammar-c2-g13",
+        "prompt": "Complete: « Au cas où le financement ___ insuffisant, la règle sera revue. » (être, conditional present)",
+        "answers": [
+          "serait"
+        ],
+        "explanation": "Au cas où takes conditional."
+      },
+      {
+        "id": "fr-c2-u05-language-q02",
+        "sourceStepId": "c2-grammar-c2-g14",
+        "prompt": "Complete: « Pour peu que la procédure ___ publique, les recours seront possibles. » (être)",
+        "answers": [
+          "soit"
+        ],
+        "explanation": "Pour peu que takes subjunctive."
+      },
+      {
+        "id": "fr-c2-u05-language-q03",
+        "sourceStepId": "c2-grammar-c2-g15",
+        "prompt": "Which wording names an enforceable duty-bearer?",
+        "options": [
+          "La justification serait sans doute bienvenue.",
+          "Il incombe au service de justifier le refus.",
+          "On pourrait peut-être expliquer."
+        ],
+        "answers": [
+          "Il incombe au service de justifier le refus."
+        ],
+        "explanation": "Incomber à assigns responsibility."
+      },
+      {
+        "id": "fr-c2-u05-language-q04",
+        "sourceStepId": "c2-grammar-c2-g13",
+        "prompt": "« Ils ne sont pas tenus de signer » means…",
+        "options": [
+          "They have already signed",
+          "They are not required to sign",
+          "They are forbidden to sign"
+        ],
+        "answers": [
+          "They are not required to sign"
+        ],
+        "explanation": "Not required differs from prohibited."
+      },
+      {
+        "id": "fr-c2-u05-language-q05",
+        "sourceStepId": "c2-grammar-c2-g14",
+        "prompt": "Complete: « Il incombe ___ autorités de contrôler la procédure. »",
+        "answers": [
+          "aux"
+        ],
+        "explanation": "À + les contracts to aux."
+      },
+      {
+        "id": "fr-c2-u05-language-q06",
+        "sourceStepId": "c2-grammar-c2-g15",
+        "prompt": "Choose the correct participle in this recipient construction.",
+        "options": [
+          "Elle s’est vus remettre un avis.",
+          "Elle s’est vue remettre un avis.",
+          "Elle s’est vu remettre un avis."
+        ],
+        "answers": [
+          "Elle s’est vu remettre un avis."
+        ],
+        "explanation": "Vu is invariable before infinitive when the subject is recipient."
+      },
+      {
+        "id": "fr-c2-u05-language-q07",
+        "sourceStepId": "c2-grammar-c2-g13",
+        "prompt": "Choose the sentence with past-participle agreement.",
+        "options": [
+          "Elle s’est vue écartée.",
+          "Elle s’est vus écartée.",
+          "Elle s’est vu écartée."
+        ],
+        "answers": [
+          "Elle s’est vue écartée."
+        ],
+        "explanation": "Vue agrees when followed by a past participle, not infinitive."
+      },
+      {
+        "id": "fr-c2-u05-language-q08",
+        "sourceStepId": "c2-grammar-c2-g14",
+        "prompt": "What risk arises in « Il a été décidé de suspendre l’aide »?",
+        "options": [
+          "The tense identifies the decision-maker precisely",
+          "The decision-maker is not identified",
+          "The sentence is grammatically impossible"
+        ],
+        "answers": [
+          "The decision-maker is not identified"
+        ],
+        "explanation": "Impersonal passive hides agency."
+      },
+      {
+        "id": "fr-c2-u05-language-q09",
+        "sourceStepId": "c2-grammar-c2-g15",
+        "prompt": "Complete: « Les responsables sont tenus ___ conserver les pièces. »",
+        "answers": [
+          "de"
+        ],
+        "explanation": "Tenu de + infinitive."
+      },
+      {
+        "id": "fr-c2-u05-language-q10",
+        "sourceStepId": "c2-grammar-c2-g13",
+        "prompt": "Which claim respects an accused person’s procedural rights?",
+        "options": [
+          "A quick accusation is more important than evidence.",
+          "The allegation proves guilt.",
+          "The inquiry has identified an unresolved allegation."
+        ],
+        "answers": [
+          "The inquiry has identified an unresolved allegation."
+        ],
+        "explanation": "The first formulation distinguishes allegation from finding."
+      }
+    ]
+  },
+  {
+    "level": "C2",
+    "unit": 6,
+    "isDemo": false,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "fr-c2-u06-source1-q1",
+        "sourceStepId": "c2-reading-c2-r21",
+        "context": "Une région présente un niveau marin unique prévu pour 2050 et le qualifie de prévision, non de scénario. Ses consultants ont pourtant étudié trois trajectoires d’émissions et plusieurs hypothèses d’affaissement local des sols. Des habitants du littoral demandent de combien le résultat varierait selon ces hypothèses. Un technicien soutient que le public préfère un nombre simple ; une représentante associative rétorque qu’effacer l’incertitude prive les foyers d’informations nécessaires à leur préparation. La région publie finalement un graphique révisé distinguant tendances observées, fourchettes modélisées et décisions prudentes dans les différents scénarios. Le problème initial tenait moins au calcul qu’au statut attribué à son résultat.",
+        "prompt": "The coastal forecast. What does the initial presentation conceal?",
+        "options": [
+          "The dependence on multiple modelling assumptions",
+          "The location of the coastline",
+          "Whether technicians have a projector"
+        ],
+        "answers": [
+          "The dependence on multiple modelling assumptions"
+        ],
+        "explanation": "A single figure hides scenarios and subsidence assumptions."
+      },
+      {
+        "id": "fr-c2-u06-source1-q2",
+        "sourceStepId": "c2-reading-c2-r21",
+        "context": "Une région présente un niveau marin unique prévu pour 2050 et le qualifie de prévision, non de scénario. Ses consultants ont pourtant étudié trois trajectoires d’émissions et plusieurs hypothèses d’affaissement local des sols. Des habitants du littoral demandent de combien le résultat varierait selon ces hypothèses. Un technicien soutient que le public préfère un nombre simple ; une représentante associative rétorque qu’effacer l’incertitude prive les foyers d’informations nécessaires à leur préparation. La région publie finalement un graphique révisé distinguant tendances observées, fourchettes modélisées et décisions prudentes dans les différents scénarios. Le problème initial tenait moins au calcul qu’au statut attribué à son résultat.",
+        "prompt": "The coastal forecast. Why does the representative favour ranges?",
+        "options": [
+          "Ranges automatically reduce sea level",
+          "Households need uncertainty information for planning",
+          "Every possible figure is equally probable"
+        ],
+        "answers": [
+          "Households need uncertainty information for planning"
+        ],
+        "explanation": "The planning consequences vary by assumptions."
+      },
+      {
+        "id": "fr-c2-u06-source1-q3",
+        "sourceStepId": "c2-reading-c2-r21",
+        "context": "Une région présente un niveau marin unique prévu pour 2050 et le qualifie de prévision, non de scénario. Ses consultants ont pourtant étudié trois trajectoires d’émissions et plusieurs hypothèses d’affaissement local des sols. Des habitants du littoral demandent de combien le résultat varierait selon ces hypothèses. Un technicien soutient que le public préfère un nombre simple ; une représentante associative rétorque qu’effacer l’incertitude prive les foyers d’informations nécessaires à leur préparation. La région publie finalement un graphique révisé distinguant tendances observées, fourchettes modélisées et décisions prudentes dans les différents scénarios. Le problème initial tenait moins au calcul qu’au statut attribué à son résultat.",
+        "prompt": "The coastal forecast. What three categories appear in the revised chart?",
+        "options": [
+          "Observed trends, modelled ranges and robust decisions",
+          "Historical photographs, quotations and advertisements",
+          "Only the lowest, middle and highest rainfall totals"
+        ],
+        "answers": [
+          "Observed trends, modelled ranges and robust decisions"
+        ],
+        "explanation": "The revised chart clarifies evidence, projections and action."
+      },
+      {
+        "id": "fr-c2-u06-source1-q4",
+        "sourceStepId": "c2-reading-c2-r21",
+        "context": "Une région présente un niveau marin unique prévu pour 2050 et le qualifie de prévision, non de scénario. Ses consultants ont pourtant étudié trois trajectoires d’émissions et plusieurs hypothèses d’affaissement local des sols. Des habitants du littoral demandent de combien le résultat varierait selon ces hypothèses. Un technicien soutient que le public préfère un nombre simple ; une représentante associative rétorque qu’effacer l’incertitude prive les foyers d’informations nécessaires à leur préparation. La région publie finalement un graphique révisé distinguant tendances observées, fourchettes modélisées et décisions prudentes dans les différents scénarios. Le problème initial tenait moins au calcul qu’au statut attribué à son résultat.",
+        "prompt": "The coastal forecast. What is the central communication problem?",
+        "options": [
+          "Presenting scenario-dependent estimates as a single forecast",
+          "A lack of interest in local environmental issues",
+          "The use of graphs rather than photographs"
+        ],
+        "answers": [
+          "Presenting scenario-dependent estimates as a single forecast"
+        ],
+        "explanation": "The status of the number was overstated."
+      },
+      {
+        "id": "fr-c2-u06-source2-q1",
+        "sourceStepId": "c2-reading-c2-r22",
+        "context": "Une université emploie un logiciel pour détecter d’éventuels plagiats. Une étudiante est sanctionnée après que le système a signalé un passage contenant une citation correctement référencée. Le premier examen se contente de répéter le score informatique. Une seconde personne consulte la source et constate que la citation était attribuée ; la sanction est annulée. L’établissement instaure alors une procédure d’appel exigeant une explication humaine du passage contesté. Les enseignants continuent d’utiliser le repérage automatique, mais ne peuvent plus traiter une probabilité comme un verdict disciplinaire. La nouvelle procédure ne promet pas une détection sans erreur : elle organise le droit de contester une erreur et la possibilité de la corriger.",
+        "prompt": "The algorithmic appeal. What caused the mistaken penalty?",
+        "options": [
+          "A student’s refusal to submit the essay",
+          "A flagged but properly cited quotation",
+          "A confirmed uncited copied essay"
+        ],
+        "answers": [
+          "A flagged but properly cited quotation"
+        ],
+        "explanation": "The system misclassified an acknowledged quotation."
+      },
+      {
+        "id": "fr-c2-u06-source2-q2",
+        "sourceStepId": "c2-reading-c2-r22",
+        "context": "Une université emploie un logiciel pour détecter d’éventuels plagiats. Une étudiante est sanctionnée après que le système a signalé un passage contenant une citation correctement référencée. Le premier examen se contente de répéter le score informatique. Une seconde personne consulte la source et constate que la citation était attribuée ; la sanction est annulée. L’établissement instaure alors une procédure d’appel exigeant une explication humaine du passage contesté. Les enseignants continuent d’utiliser le repérage automatique, mais ne peuvent plus traiter une probabilité comme un verdict disciplinaire. La nouvelle procédure ne promet pas une détection sans erreur : elle organise le droit de contester une erreur et la possibilité de la corriger.",
+        "prompt": "The algorithmic appeal. Why was the first review inadequate?",
+        "options": [
+          "It asked for a human explanation",
+          "It consulted the original source",
+          "It repeated the score without checking the source"
+        ],
+        "answers": [
+          "It repeated the score without checking the source"
+        ],
+        "explanation": "An automated score alone does not establish misconduct."
+      },
+      {
+        "id": "fr-c2-u06-source2-q3",
+        "sourceStepId": "c2-reading-c2-r22",
+        "context": "Une université emploie un logiciel pour détecter d’éventuels plagiats. Une étudiante est sanctionnée après que le système a signalé un passage contenant une citation correctement référencée. Le premier examen se contente de répéter le score informatique. Une seconde personne consulte la source et constate que la citation était attribuée ; la sanction est annulée. L’établissement instaure alors une procédure d’appel exigeant une explication humaine du passage contesté. Les enseignants continuent d’utiliser le repérage automatique, mais ne peuvent plus traiter une probabilité comme un verdict disciplinaire. La nouvelle procédure ne promet pas une détection sans erreur : elle organise le droit de contester une erreur et la possibilité de la corriger.",
+        "prompt": "The algorithmic appeal. What change did the university make?",
+        "options": [
+          "Human review and an appeal pathway",
+          "Automatic penalties without explanation",
+          "A permanent ban on all automated tools"
+        ],
+        "answers": [
+          "Human review and an appeal pathway"
+        ],
+        "explanation": "The system remains but decisions become contestable."
+      },
+      {
+        "id": "fr-c2-u06-source2-q4",
+        "sourceStepId": "c2-reading-c2-r22",
+        "context": "Une université emploie un logiciel pour détecter d’éventuels plagiats. Une étudiante est sanctionnée après que le système a signalé un passage contenant une citation correctement référencée. Le premier examen se contente de répéter le score informatique. Une seconde personne consulte la source et constate que la citation était attribuée ; la sanction est annulée. L’établissement instaure alors une procédure d’appel exigeant une explication humaine du passage contesté. Les enseignants continuent d’utiliser le repérage automatique, mais ne peuvent plus traiter une probabilité comme un verdict disciplinaire. La nouvelle procédure ne promet pas une détection sans erreur : elle organise le droit de contester une erreur et la possibilité de la corriger.",
+        "prompt": "The algorithmic appeal. Which claim is carefully avoided?",
+        "options": [
+          "That students may appeal",
+          "That properly cited quotations exist",
+          "That the new process guarantees zero errors"
+        ],
+        "answers": [
+          "That the new process guarantees zero errors"
+        ],
+        "explanation": "The final sentence rejects a promise of infallibility."
+      },
+      {
+        "id": "fr-c2-u06-language-q01",
+        "sourceStepId": "c2-grammar-c2-g16",
+        "prompt": "Complete the decreasing correlation: « ___ l’indice est agrégé, moins il décrit le détail local. »",
+        "answers": [
+          "Plus"
+        ],
+        "explanation": "Paired comparative."
+      },
+      {
+        "id": "fr-c2-u06-language-q02",
+        "sourceStepId": "c2-grammar-c2-g17",
+        "prompt": "« La carte est d’autant plus utile que les zones manquantes sont signalées » gives…",
+        "options": [
+          "a simple comparison of two cities",
+          "a reason for the increased value of the map",
+          "proof that a map is infallible"
+        ],
+        "answers": [
+          "a reason for the increased value of the map"
+        ],
+        "explanation": "D’autant plus…que introduces the reason for the degree."
+      },
+      {
+        "id": "fr-c2-u06-language-q03",
+        "sourceStepId": "c2-grammar-c2-g18",
+        "prompt": "Complete: « Cette limite est d’autant ___ grave que les décisions sont irréversibles. »",
+        "answers": [
+          "plus"
+        ],
+        "explanation": "The degree of gravity is intensified."
+      },
+      {
+        "id": "fr-c2-u06-language-q04",
+        "sourceStepId": "c2-grammar-c2-g16",
+        "prompt": "Which statement rejects a supposed implication while accepting the policy?",
+        "options": [
+          "Nous acceptons toutes les modalités.",
+          "Nous rejetons l’aide et son principe.",
+          "Loin de rejeter l’aide, nous contestons son calendrier."
+        ],
+        "answers": [
+          "Loin de rejeter l’aide, nous contestons son calendrier."
+        ],
+        "explanation": "Loin de excludes a mistaken interpretation."
+      },
+      {
+        "id": "fr-c2-u06-language-q05",
+        "sourceStepId": "c2-grammar-c2-g17",
+        "prompt": "Complete: « Il approuve le projet sans pour ___ approuver son coût. »",
+        "answers": [
+          "autant"
+        ],
+        "explanation": "Sans pour autant limits the inference."
+      },
+      {
+        "id": "fr-c2-u06-language-q06",
+        "sourceStepId": "c2-grammar-c2-g18",
+        "prompt": "« Le rapport n’a étudié que deux quartiers » means…",
+        "options": [
+          "Two neighbourhoods were excluded",
+          "Only two neighbourhoods were studied",
+          "No neighbourhood was studied"
+        ],
+        "answers": [
+          "Only two neighbourhoods were studied"
+        ],
+        "explanation": "Ne…que is restrictive."
+      },
+      {
+        "id": "fr-c2-u06-language-q07",
+        "sourceStepId": "c2-grammar-c2-g16",
+        "prompt": "Complete: « Quand bien même le modèle ___ fiable, il resterait contestable. » (être, conditional present)",
+        "answers": [
+          "serait"
+        ],
+        "explanation": "Quand bien même commonly takes conditional."
+      },
+      {
+        "id": "fr-c2-u06-language-q08",
+        "sourceStepId": "c2-grammar-c2-g17",
+        "prompt": "Complete: « Si tant est que l’essai ___ pertinent, il mérite examen. » (être)",
+        "answers": [
+          "soit"
+        ],
+        "explanation": "Si tant est que triggers subjunctive."
+      },
+      {
+        "id": "fr-c2-u06-language-q09",
+        "sourceStepId": "c2-grammar-c2-g18",
+        "prompt": "Which choice distinguishes projection from observed fact?",
+        "options": [
+          "Les hypothèses ne changent jamais.",
+          "La hausse future a déjà été observée.",
+          "Le scénario prévoit une hausse sous certaines hypothèses."
+        ],
+        "answers": [
+          "Le scénario prévoit une hausse sous certaines hypothèses."
+        ],
+        "explanation": "Scenarios depend on explicit assumptions."
+      },
+      {
+        "id": "fr-c2-u06-language-q10",
+        "sourceStepId": "c2-grammar-c2-g16",
+        "prompt": "Complete: « Même ___ le coût baisse, la procédure doit rester contrôlable. »",
+        "answers": [
+          "si"
+        ],
+        "explanation": "Même si expresses concession with an indicative clause."
+      }
+    ]
+  },
+  {
+    "level": "C2",
+    "unit": 7,
+    "isDemo": false,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "fr-c2-u07-source1-q1",
+        "sourceStepId": "c2-reading-c2-r25",
+        "context": "Une analyste rassemble trois études sur l’engagement des jeunes. La première mesure le vote, la deuxième le bénévolat et la dernière la présence aux réunions de quartier. Son premier texte affirme qu’elles démontrent toutes une baisse de l’engagement civique. Un collègue souligne que ces activités ne sont pas interchangeables et que les tranches d’âge étudiées diffèrent. L’analyste réécrit sa conclusion : la participation évolue de manière contrastée selon l’activité, sans qu’un déclin général soit établi. Elle précise aussi pourquoi elle a sélectionné ces études et quelles populations restent absentes. Le rapport devient moins spectaculaire, mais plus utile aux responsables qui doivent décider dans quels services publics investir.",
+        "prompt": "A synthesis that erased its sources. What was invalid in the original synthesis?",
+        "options": [
+          "Writing for local planners",
+          "Treating different forms of participation as interchangeable",
+          "Using more than one study"
+        ],
+        "answers": [
+          "Treating different forms of participation as interchangeable"
+        ],
+        "explanation": "Different outcomes and age groups were merged into one claim."
+      },
+      {
+        "id": "fr-c2-u07-source1-q2",
+        "sourceStepId": "c2-reading-c2-r25",
+        "context": "Une analyste rassemble trois études sur l’engagement des jeunes. La première mesure le vote, la deuxième le bénévolat et la dernière la présence aux réunions de quartier. Son premier texte affirme qu’elles démontrent toutes une baisse de l’engagement civique. Un collègue souligne que ces activités ne sont pas interchangeables et que les tranches d’âge étudiées diffèrent. L’analyste réécrit sa conclusion : la participation évolue de manière contrastée selon l’activité, sans qu’un déclin général soit établi. Elle précise aussi pourquoi elle a sélectionné ces études et quelles populations restent absentes. Le rapport devient moins spectaculaire, mais plus utile aux responsables qui doivent décider dans quels services publics investir.",
+        "prompt": "A synthesis that erased its sources. What does the revision retain?",
+        "options": [
+          "Activity-specific changes without claiming a general decline",
+          "The conclusion that all studies are false",
+          "A proven universal decline"
+        ],
+        "answers": [
+          "Activity-specific changes without claiming a general decline"
+        ],
+        "explanation": "The conclusion is narrowed to what sources measure."
+      },
+      {
+        "id": "fr-c2-u07-source1-q3",
+        "sourceStepId": "c2-reading-c2-r25",
+        "context": "Une analyste rassemble trois études sur l’engagement des jeunes. La première mesure le vote, la deuxième le bénévolat et la dernière la présence aux réunions de quartier. Son premier texte affirme qu’elles démontrent toutes une baisse de l’engagement civique. Un collègue souligne que ces activités ne sont pas interchangeables et que les tranches d’âge étudiées diffèrent. L’analyste réécrit sa conclusion : la participation évolue de manière contrastée selon l’activité, sans qu’un déclin général soit établi. Elle précise aussi pourquoi elle a sélectionné ces études et quelles populations restent absentes. Le rapport devient moins spectaculaire, mais plus utile aux responsables qui doivent décider dans quels services publics investir.",
+        "prompt": "A synthesis that erased its sources. Why mention selection and missing populations?",
+        "options": [
+          "To replace analysis with footnotes",
+          "To show that the author personally voted",
+          "To make the synthesis’s limits auditable"
+        ],
+        "answers": [
+          "To make the synthesis’s limits auditable"
+        ],
+        "explanation": "Source coverage determines the legitimacy of generalisation."
+      },
+      {
+        "id": "fr-c2-u07-source1-q4",
+        "sourceStepId": "c2-reading-c2-r25",
+        "context": "Une analyste rassemble trois études sur l’engagement des jeunes. La première mesure le vote, la deuxième le bénévolat et la dernière la présence aux réunions de quartier. Son premier texte affirme qu’elles démontrent toutes une baisse de l’engagement civique. Un collègue souligne que ces activités ne sont pas interchangeables et que les tranches d’âge étudiées diffèrent. L’analyste réécrit sa conclusion : la participation évolue de manière contrastée selon l’activité, sans qu’un déclin général soit établi. Elle précise aussi pourquoi elle a sélectionné ces études et quelles populations restent absentes. Le rapport devient moins spectaculaire, mais plus utile aux responsables qui doivent décider dans quels services publics investir.",
+        "prompt": "A synthesis that erased its sources. What is the benefit of the less dramatic claim?",
+        "options": [
+          "It eliminates the need for any future evidence",
+          "It provides a better basis for targeted planning",
+          "It guarantees that programmes will succeed"
+        ],
+        "answers": [
+          "It provides a better basis for targeted planning"
+        ],
+        "explanation": "Specific evidence can inform specific decisions."
+      },
+      {
+        "id": "fr-c2-u07-source2-q1",
+        "sourceStepId": "c2-reading-c2-r26",
+        "context": "Dans une conférence publique, un orateur déclare que le nouveau musée « donne enfin la parole à tous ». Certains visiteurs y entendent un éloge de la participation ; d’autres, une accusation implicite selon laquelle les anciennes institutions auraient volontairement réduit les communautés au silence. Au débat, l’orateur précise qu’il voulait saluer la présence nouvelle de témoignages rarement exposés, non prétendre que personne n’avait jamais été écouté auparavant. Cette correction importe : la formule initiale suggérait un verdict moral trop général sur ses prédécesseurs. L’orateur conserve son appréciation positive, tout en réduisant la portée historique de sa phrase. Le public peut alors débattre de la question de fond : le nouveau dispositif partage-t-il réellement l’autorité d’interprétation ?",
+        "prompt": "An audience that hears two meanings. What made the initial claim ambiguous?",
+        "options": [
+          "The museum had no displayed objects",
+          "The lecture had no question period",
+          "It could imply that earlier institutions intentionally silenced people"
+        ],
+        "answers": [
+          "It could imply that earlier institutions intentionally silenced people"
+        ],
+        "explanation": "“Finally” invites a strong judgment about the past."
+      },
+      {
+        "id": "fr-c2-u07-source2-q2",
+        "sourceStepId": "c2-reading-c2-r26",
+        "context": "Dans une conférence publique, un orateur déclare que le nouveau musée « donne enfin la parole à tous ». Certains visiteurs y entendent un éloge de la participation ; d’autres, une accusation implicite selon laquelle les anciennes institutions auraient volontairement réduit les communautés au silence. Au débat, l’orateur précise qu’il voulait saluer la présence nouvelle de témoignages rarement exposés, non prétendre que personne n’avait jamais été écouté auparavant. Cette correction importe : la formule initiale suggérait un verdict moral trop général sur ses prédécesseurs. L’orateur conserve son appréciation positive, tout en réduisant la portée historique de sa phrase. Le public peut alors débattre de la question de fond : le nouveau dispositif partage-t-il réellement l’autorité d’interprétation ?",
+        "prompt": "An audience that hears two meanings. How does the speaker revise the claim?",
+        "options": [
+          "By specifying previously underrepresented testimonies",
+          "By withdrawing all support for participation",
+          "By asserting that no one was ever heard"
+        ],
+        "answers": [
+          "By specifying previously underrepresented testimonies"
+        ],
+        "explanation": "He narrows the claim about past institutional practice."
+      },
+      {
+        "id": "fr-c2-u07-source2-q3",
+        "sourceStepId": "c2-reading-c2-r26",
+        "context": "Dans une conférence publique, un orateur déclare que le nouveau musée « donne enfin la parole à tous ». Certains visiteurs y entendent un éloge de la participation ; d’autres, une accusation implicite selon laquelle les anciennes institutions auraient volontairement réduit les communautés au silence. Au débat, l’orateur précise qu’il voulait saluer la présence nouvelle de témoignages rarement exposés, non prétendre que personne n’avait jamais été écouté auparavant. Cette correction importe : la formule initiale suggérait un verdict moral trop général sur ses prédécesseurs. L’orateur conserve son appréciation positive, tout en réduisant la portée historique de sa phrase. Le public peut alors débattre de la question de fond : le nouveau dispositif partage-t-il réellement l’autorité d’interprétation ?",
+        "prompt": "An audience that hears two meanings. What substantive issue remains open?",
+        "options": [
+          "Whether interpretive authority is genuinely shared",
+          "Whether the talk happened in French",
+          "Whether the speaker owns the museum"
+        ],
+        "answers": [
+          "Whether interpretive authority is genuinely shared"
+        ],
+        "explanation": "Correction of wording does not resolve institutional practice."
+      },
+      {
+        "id": "fr-c2-u07-source2-q4",
+        "sourceStepId": "c2-reading-c2-r26",
+        "context": "Dans une conférence publique, un orateur déclare que le nouveau musée « donne enfin la parole à tous ». Certains visiteurs y entendent un éloge de la participation ; d’autres, une accusation implicite selon laquelle les anciennes institutions auraient volontairement réduit les communautés au silence. Au débat, l’orateur précise qu’il voulait saluer la présence nouvelle de témoignages rarement exposés, non prétendre que personne n’avait jamais été écouté auparavant. Cette correction importe : la formule initiale suggérait un verdict moral trop général sur ses prédécesseurs. L’orateur conserve son appréciation positive, tout en réduisant la portée historique de sa phrase. Le public peut alors débattre de la question de fond : le nouveau dispositif partage-t-il réellement l’autorité d’interprétation ?",
+        "prompt": "An audience that hears two meanings. What does the revised statement preserve?",
+        "options": [
+          "Absolute condemnation of predecessors",
+          "Qualified praise",
+          "A claim of universal agreement"
+        ],
+        "answers": [
+          "Qualified praise"
+        ],
+        "explanation": "The speaker remains positive while reducing overstatement."
+      },
+      {
+        "id": "fr-c2-u07-language-q01",
+        "sourceStepId": "c2-grammar-c2-g19",
+        "prompt": "In « Ils ont modifié l’échantillon ; ce faisant, ils ont changé la question », what is the relation?",
+        "options": [
+          "The second claim follows from the action in the first",
+          "The second claim contradicts the chronology",
+          "Two unrelated events are juxtaposed"
+        ],
+        "answers": [
+          "The second claim follows from the action in the first"
+        ],
+        "explanation": "Ce faisant resumes the previous action."
+      },
+      {
+        "id": "fr-c2-u07-language-q02",
+        "sourceStepId": "c2-grammar-c2-g20",
+        "prompt": "Complete: « Les sources sont incompatibles, d’___ la prudence de la conclusion. »",
+        "answers": [
+          "où"
+        ],
+        "explanation": "D’où introduces a consequence."
+      },
+      {
+        "id": "fr-c2-u07-language-q03",
+        "sourceStepId": "c2-grammar-c2-g21",
+        "prompt": "Which synthesis avoids false consensus?",
+        "options": [
+          "Les sources partagent un constat, mais divergent sur ses causes.",
+          "Toutes les sources disent exactement la même chose.",
+          "Aucun désaccord ne mérite mention."
+        ],
+        "answers": [
+          "Les sources partagent un constat, mais divergent sur ses causes."
+        ],
+        "explanation": "An honest synthesis tracks both convergence and divergence."
+      },
+      {
+        "id": "fr-c2-u07-language-q04",
+        "sourceStepId": "c2-grammar-c2-g19",
+        "prompt": "Complete: « Tout en ___ la critique, nous défendons le projet. » (entendre, present participle)",
+        "answers": [
+          "entendant"
+        ],
+        "explanation": "Tout en + present participle."
+      },
+      {
+        "id": "fr-c2-u07-language-q05",
+        "sourceStepId": "c2-grammar-c2-g20",
+        "prompt": "Complete: « Quoique cette version ___ séduisante, elle efface une nuance. » (être)",
+        "answers": [
+          "soit"
+        ],
+        "explanation": "Quoique + subjunctive."
+      },
+      {
+        "id": "fr-c2-u07-language-q06",
+        "sourceStepId": "c2-grammar-c2-g21",
+        "prompt": "Choose the detached participle with correct agreement.",
+        "options": [
+          "Les archives relus, la note fut corrigée.",
+          "Les archives relu, la note fut corrigée.",
+          "Les archives relues, la note fut corrigée."
+        ],
+        "answers": [
+          "Les archives relues, la note fut corrigée."
+        ],
+        "explanation": "Relues agrees with feminine plural archives."
+      },
+      {
+        "id": "fr-c2-u07-language-q07",
+        "sourceStepId": "c2-grammar-c2-g19",
+        "prompt": "« Ce résultat n’est pas sans intérêt » uses which rhetorical figure?",
+        "options": [
+          "Hyperbole",
+          "Anaphora",
+          "Litotes"
+        ],
+        "answers": [
+          "Litotes"
+        ],
+        "explanation": "An understated evaluation by negating its opposite."
+      },
+      {
+        "id": "fr-c2-u07-language-q08",
+        "sourceStepId": "c2-grammar-c2-g20",
+        "prompt": "Complete: « Il n’est pas exclu que la conclusion ___ revue. » (être, subjunctive present)",
+        "answers": [
+          "soit"
+        ],
+        "explanation": "Subjunctive after possibility expressed negatively."
+      },
+      {
+        "id": "fr-c2-u07-language-q09",
+        "sourceStepId": "c2-grammar-c2-g21",
+        "prompt": "« Qui pourrait sérieusement le nier ? » in an editorial is primarily…",
+        "options": [
+          "a request for a list of names",
+          "a rhetorical challenge",
+          "a neutral survey question"
+        ],
+        "answers": [
+          "a rhetorical challenge"
+        ],
+        "explanation": "The question presupposes a stance."
+      },
+      {
+        "id": "fr-c2-u07-language-q10",
+        "sourceStepId": "c2-grammar-c2-g19",
+        "prompt": "What should a C2 reformulation preserve above all?",
+        "options": [
+          "Only the source’s approximate topic",
+          "The source’s scope, stance and degree of certainty",
+          "The most forceful words regardless of evidence"
+        ],
+        "answers": [
+          "The source’s scope, stance and degree of certainty"
+        ],
+        "explanation": "Fair mediation preserves nuance and evidential status."
+      }
+    ]
+  }
 ];
