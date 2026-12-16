@@ -59,3 +59,21 @@ test('starting another recording stops the previous one', () => {
     assert.deepEqual(calls.map(call => call.action), ['speak', 'cancel', 'speak']);
     assert.equal(calls[2].utterance.text, 'word');
 });
+
+test('an extended excerpt plays in order and stopping prevents subsequent speech', () => {
+    const { useSpeech, calls } = setup();
+    const audio = useSpeech();
+    const excerpt = 'Voici une phrase à écouter. '.repeat(24).trim();
+    audio.speak(excerpt, 'fr-FR', 0.9);
+    const first = calls[0].utterance;
+    assert.ok(first.text.length < excerpt.length);
+    first.onend();
+    const second = calls[1].utterance;
+    assert.ok(excerpt.startsWith(first.text + second.text));
+    assert.equal(second.lang, 'fr-FR');
+    assert.equal(second.rate, 0.9);
+    const lateEnd = second.onend;
+    audio.stop();
+    lateEnd();
+    assert.deepEqual(calls.map(call => call.action), ['speak', 'speak', 'cancel']);
+});

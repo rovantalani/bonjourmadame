@@ -1,38 +1,644 @@
 import type { UnitExam } from '../../../types/exams';
 
-export const finalExamC2: UnitExam = {
-    level: "C2",
-    unit: 'final',
-    isDemo: false,
-    passPercent: 80,
-    questions: [
-        { id: "c2-final-u1-reading-leloge-qui-nen-est-pas-un", sourceStepId: "c2-reading-leloge-qui-nen-est-pas-un", context: "Le chroniqueur commence par féliciter une administration pour « l'audace remarquable » avec laquelle elle a remplacé un formulaire de quatre pages par un document de six pages. Il s'attarde ensuite sur les trois signatures supplémentaires exigées, preuve selon lui d'un « souci exemplaire de simplification ». La répétition de compliments disproportionnés transforme progressivement l'éloge apparent en critique mordante.\n\nCe procédé ne se réduit pas à dire le contraire de ce que l'on pense. Le lecteur doit identifier un décalage entre le vocabulaire laudatif et les faits décrits, puis reconstruire la position implicite de l'auteur. L'ironie suppose donc une complicité interprétative : elle laisse une part du jugement à celui qui lit. Sa force peut pourtant devenir sa faiblesse lorsque des lecteurs étrangers au contexte prennent les formules au premier degré.", prompt: "Quel indice principal révèle l’ironie du chroniqueur ?", answers: ["le contraste entre les compliments et la complexité accrue"], options: ["parce qu’une politesse excessive met l’attaque en relief","que le calendrier pourrait être irréaliste","confondre assurance rhétorique et solidité des preuves","le contraste entre les compliments et la complexité accrue"], explanation: "Réponse suggérée : le contraste entre les compliments et la complexité accrue. La justification figure dans le texte." },
-        { id: "c2-final-u1-reading-lautorite-dune-voix-hesitante", sourceStepId: "c2-reading-lautorite-dune-voix-hesitante", context: "Dans un entretien radiophonique, une chercheuse répond avec de nombreuses nuances : « À ce stade, les données suggèrent… », « sous certaines hypothèses… », « nous ne pouvons pas exclure… ». Son contradicteur, plus catégorique, paraît d'abord plus convaincant. Pourtant, la précision de ses affirmations ne repose sur aucun élément supplémentaire.\n\nL'exemple rappelle que l'assurance rhétorique et la solidité épistémique ne coïncident pas nécessairement. La prudence d'une experte peut signaler une maîtrise fine de son domaine plutôt qu'une fragilité de sa conclusion. Le problème est que l'espace médiatique récompense souvent les propositions tranchées. Comprendre un discours avancé suppose de distinguer l'intensité de l'énonciation du degré de preuve mobilisé, sans convertir l'incertitude scientifique en relativisme généralisé.", prompt: "Quelle confusion le texte critique-t-il ?", answers: ["confondre assurance rhétorique et solidité des preuves"], options: ["le contraste entre les compliments et la complexité accrue","parce qu’une politesse excessive met l’attaque en relief","que le calendrier pourrait être irréaliste","confondre assurance rhétorique et solidité des preuves"], explanation: "Réponse suggérée : confondre assurance rhétorique et solidité des preuves. La justification figure dans le texte." },
-        { id: "c2-final-u1-grammar-ironie-antiphrase-et-distance-1", sourceStepId: "c2-grammar-ironie-antiphrase-et-distance", prompt: "Retrouvez la forme ou l’expression de la leçon : Quelle ___ simplification : six formulaires au lieu de trois !", answers: ["admirable"], explanation: "La forme attendue est : admirable." },
-        { id: "c2-final-u1-vocabulary-pragmatique-et-sous-entendus", sourceStepId: "c2-vocabulary-pragmatique-et-sous-entendus", prompt: "Traduisez en français : biting", answers: ["mordant"], explanation: "Traduction proposée : mordant." },
-        { id: "c2-final-u2-reading-la-ville-comme-personnage", sourceStepId: "c2-reading-la-ville-comme-personnage", context: "Dans le roman, la ville n'est jamais décrite de face. Elle apparaît par fragments : un escalier humide, une vitrine éteinte, la rumeur indistincte d'un boulevard. À mesure que le narrateur traverse ces lieux, leur disposition semble reproduire son hésitation intérieure. Le quartier devient presque un interlocuteur silencieux, sans jamais recevoir de parole propre.\n\nUne lecture strictement documentaire manquerait cette fonction du décor. Les détails matériels ne servent pas seulement à situer l'action ; ils imposent un rythme, une tonalité et un réseau d'échos qui organisent la perception du personnage. Le texte refuse pourtant l'allégorie trop transparente : la pluie ne « signifie » pas automatiquement la tristesse. La puissance esthétique naît de cette correspondance inachevée entre espace urbain et expérience intime.", prompt: "Pourquoi la ville dépasse-t-elle la fonction de décor ?", answers: ["elle reflète et module l’expérience intérieure du narrateur"], options: ["elle recentre la lecture sur l’incertitude vécue par les personnages","lorsqu’il transforme la fonction d’un style reconnaissable","elle reflète et module l’expérience intérieure du narrateur","elle révèle un conflit intérieur sans le résoudre explicitement"], explanation: "Réponse suggérée : elle reflète et module l’expérience intérieure du narrateur. La justification figure dans le texte." },
-        { id: "c2-final-u2-reading-imiter-pour-inventer", sourceStepId: "c2-reading-imiter-pour-inventer", context: "Un écrivain contemporain adopte délibérément les longues périodes et les inversions d'un auteur du dix-neuvième siècle. Certains critiques dénoncent une imitation stérile. D'autres observent que ces tournures anciennes, placées au milieu d'objets et de situations modernes, produisent un décalage humoristique qui modifie leur fonction initiale.\n\nLe pastiche ne se définit donc pas uniquement par la ressemblance formelle. Il suppose que le lecteur reconnaisse un modèle tout en percevant ce que le déplacement lui fait subir. L'imitation peut devenir une enquête sur la mémoire des styles : ce qui était autrefois une convention sérieuse apparaît désormais comme un procédé, éventuellement comique. La création ne naît pas toujours de la rupture ; elle peut surgir de la reprise consciente d'une langue héritée.", prompt: "À quelle condition le pastiche devient-il créatif ?", answers: ["lorsqu’il transforme la fonction d’un style reconnaissable"], options: ["elle révèle un conflit intérieur sans le résoudre explicitement","elle recentre la lecture sur l’incertitude vécue par les personnages","lorsqu’il transforme la fonction d’un style reconnaissable","elle reflète et module l’expérience intérieure du narrateur"], explanation: "Réponse suggérée : lorsqu’il transforme la fonction d’un style reconnaissable. La justification figure dans le texte." },
-        { id: "c2-final-u2-grammar-le-passe-simple-et-sa-valeur-narrative-1", sourceStepId: "c2-grammar-le-passe-simple-et-sa-valeur-narrative", prompt: "Retrouvez la forme ou l’expression de la leçon : Il ___ sans un mot.", answers: ["entra"], explanation: "La forme attendue est : entra." },
-        { id: "c2-final-u2-phrases", sourceStepId: "c2-phrases-analyser-la-forme-et-la-voix-litteraires", prompt: "Exprimez en français : The narrator is not necessarily reliable", answers: ["Le narrateur n'est pas nécessairement fiable."], explanation: "Expression utile : Le narrateur n'est pas nécessairement fiable.." },
-        { id: "c2-final-u3-reading-le-monument-et-le-recit-national", sourceStepId: "c2-reading-le-monument-et-le-recit-national", context: "Une statue commémorative semble matérialiser un passé stable. Pourtant, la signification qu'on lui attribue varie avec les époques : hommage consensuel un jour, objet de contestation le lendemain. Ce qui change n'est pas nécessairement le savoir historique disponible, mais la manière dont une société négocie ce qu'elle souhaite rendre visible dans l'espace public.\n\nFace à une polémique, certains réclament le retrait immédiat du monument ; d'autres craignent qu'une telle décision efface la possibilité de débattre du passé. Une commission propose d'ajouter des dispositifs explicatifs et de conserver les archives des controverses elles-mêmes. La démarche ne cherche pas à neutraliser toute lecture politique. Elle reconnaît au contraire que la mémoire publique est toujours une construction située, dont les choix doivent pouvoir être discutés.", prompt: "Quelle solution la commission propose-t-elle ?", answers: ["contextualiser le monument et conserver les archives des controverses"], options: ["préserver un hommage et permettre une enquête critique","contextualiser le monument et conserver les archives des controverses","pour compenser les angles morts des archives administratives","elle sélectionne le passé en effaçant sa complexité"], explanation: "Réponse suggérée : contextualiser le monument et conserver les archives des controverses. La justification figure dans le texte." },
-        { id: "c2-final-u3-reading-la-commemoration-et-les-generations", sourceStepId: "c2-reading-la-commemoration-et-les-generations", context: "À l'occasion d'un anniversaire historique, une municipalité organise une cérémonie solennelle et une série de rencontres avec des lycéens. Les anciens combattants souhaitent préserver les formes héritées de l'hommage ; les élèves préféreraient interroger les choix, les hésitations et parfois les erreurs de leurs prédécesseurs.\n\nLe désaccord ne recouvre pas simplement une opposition entre respect et irrévérence. Il révèle deux fonctions de la commémoration : maintenir une continuité symbolique et ouvrir un travail critique sur le passé. La coordinatrice propose que les témoignages soient suivis d'ateliers où les jeunes puissent questionner les sources. Le cérémonial ne disparaît pas, mais il cesse de prétendre constituer à lui seul une transmission complète. Une mémoire partagée peut ainsi demeurer commune sans imposer l'unanimité des interprétations.", prompt: "Quelles deux fonctions de la commémoration le texte distingue-t-il ?", answers: ["préserver un hommage et permettre une enquête critique"], options: ["elle sélectionne le passé en effaçant sa complexité","préserver un hommage et permettre une enquête critique","contextualiser le monument et conserver les archives des controverses","pour compenser les angles morts des archives administratives"], explanation: "Réponse suggérée : préserver un hommage et permettre une enquête critique. La justification figure dans le texte." },
-        { id: "c2-final-u3-grammar-registre-historiographique-et-precaution-1", sourceStepId: "c2-grammar-registre-historiographique-et-precaution", prompt: "Retrouvez la forme ou l’expression de la leçon : ___, ce point reste incertain.", answers: ["Dans l'état actuel des sources"], explanation: "La forme attendue est : Dans l'état actuel des sources." },
-        { id: "c2-final-u3-vocabulary-memoire-et-sources", sourceStepId: "c2-vocabulary-memoire-et-sources", prompt: "Traduisez en français : a controversy", answers: ["une polémique"], explanation: "Traduction proposée : une polémique." },
-        { id: "c2-final-u4-reading-le-dilemme-sans-solution-pure", sourceStepId: "c2-reading-le-dilemme-sans-solution-pure", context: "Un hôpital dispose d'un équipement rare et doit déterminer comment répartir son accès. L'égalité de traitement inviterait à suivre l'ordre des demandes ; la recherche du bénéfice médical maximal pourrait conduire à privilégier certains patients. Chacun de ces principes répond à une exigence défendable, mais leur application simultanée se révèle impossible dans toutes les situations.\n\nLe comité d'éthique refuse d'habiller son arbitrage d'une évidence factice. Il énonce les valeurs en tension, décrit les conséquences probables et prévoit une possibilité de réexamen. Cette prudence ne supprime pas la responsabilité de choisir. Au contraire, elle rappelle que certaines décisions exigent de reconnaître explicitement ce qu'elles sacrifient. La délibération éthique ne garantit pas l'innocence du résultat ; elle cherche à rendre la justification partageable.", prompt: "Pourquoi le comité refuse-t-il une réponse présentée comme évidente ?", answers: ["parce que plusieurs principes légitimes entrent en conflit"], options: ["parce que plusieurs principes légitimes entrent en conflit","l’intention sincère n’équivaut pas à une justification solide","l’arbitraire et l’imprévisibilité","les décideurs peuvent ne pas subir les conséquences de leurs choix"], explanation: "Réponse suggérée : parce que plusieurs principes légitimes entrent en conflit. La justification figure dans le texte." },
-        { id: "c2-final-u4-reading-la-responsabilite-des-consequences-lointaines", sourceStepId: "c2-reading-la-responsabilite-des-consequences-lointaines", context: "Une décision prise aujourd'hui peut produire des effets qui ne se manifesteront que dans plusieurs décennies. Les personnes concernées ne participent évidemment pas aux délibérations présentes. Cette absence soulève une difficulté politique : comment tenir compte d'intérêts qui ne peuvent être directement exprimés ?\n\nCertains théoriciens proposent de représenter institutionnellement les générations futures. Leurs critiques craignent qu'un tel porte-parole prétende connaître des préférences impossibles à établir. Une position plus prudente consiste à fixer des obligations de justification pour les décisions irréversibles. L'objectif n'est pas d'inventer une volonté unanime du futur, mais de reconnaître une asymétrie : ceux qui décident disposent d'un pouvoir dont ils ne supporteront peut-être jamais les conséquences les plus lourdes.", prompt: "Quelle asymétrie justifie la protection des générations futures ?", answers: ["les décideurs peuvent ne pas subir les conséquences de leurs choix"], options: ["les décideurs peuvent ne pas subir les conséquences de leurs choix","parce que plusieurs principes légitimes entrent en conflit","l’intention sincère n’équivaut pas à une justification solide","l’arbitraire et l’imprévisibilité"], explanation: "Réponse suggérée : les décideurs peuvent ne pas subir les conséquences de leurs choix. La justification figure dans le texte." },
-        { id: "c2-final-u4-grammar-hypothese-contrefactuelle-et-irreel-du-passe-1", sourceStepId: "c2-grammar-hypothese-contrefactuelle-et-irreel-du-passe", prompt: "Retrouvez la forme ou l’expression de la leçon : Si l'on avait su, on ___ autrement.", answers: ["aurait agi"], explanation: "La forme attendue est : aurait agi." },
-        { id: "c2-final-u4-phrases", sourceStepId: "c2-phrases-deliberer-sur-des-dilemmes-ethiques", prompt: "Exprimez en français : No principle resolves all tensions here", answers: ["Aucun principe ne résout ici toutes les tensions."], explanation: "Expression utile : Aucun principe ne résout ici toutes les tensions.." },
-        { id: "c2-final-u5-reading-la-technologie-comme-promesse-politique", sourceStepId: "c2-reading-la-technologie-comme-promesse-politique", context: "Dans les discours sur l'innovation, chaque nouveau dispositif semble devoir résoudre simultanément des problèmes économiques, sociaux et environnementaux. Le vocabulaire de la « solution » confère à la technique une évidence qui dispense parfois d'interroger les intérêts qu'elle sert.\n\nUn historien des techniques rappelle qu'aucun outil ne détermine à lui seul ses usages. Les infrastructures, les règles et la distribution des ressources façonnent ce qu'il devient possible d'en faire. Critiquer une promesse technologique ne revient donc pas à rejeter l'innovation. Cela consiste à demander qui définit le problème, qui choisit les critères de réussite et qui assume les conséquences d'un échec. Derrière l'apparente neutralité des objets se cachent souvent des arbitrages collectifs que le discours du progrès rend peu visibles.", prompt: "Quelle question politique le discours technologique risque-t-il d’éluder ?", answers: ["qui décide des objectifs et supporte les conséquences"], options: ["confondre précision numérique et validité scientifique","la décision implique des coûts, valeurs et objectifs supplémentaires","une hausse des usages qui annule une partie des économies attendues","qui décide des objectifs et supporte les conséquences"], explanation: "Réponse suggérée : qui décide des objectifs et supporte les conséquences. La justification figure dans le texte." },
-        { id: "c2-final-u5-reading-le-progres-et-ses-effets-rebonds", sourceStepId: "c2-reading-le-progres-et-ses-effets-rebonds", context: "Une nouvelle technologie promet de consommer deux fois moins d'énergie pour une opération donnée. Cette efficacité paraît annoncer une baisse automatique de la consommation totale. Pourtant, si le service devient moins coûteux, son usage peut se multiplier au point d'annuler une partie du gain initial.\n\nCe mécanisme, appelé effet rebond, ne condamne pas les améliorations techniques. Il rappelle qu'une performance mesurée à l'échelle d'un appareil n'équivaut pas à un résultat global. Une politique cohérente doit donc examiner les comportements induits et les conditions économiques qui les favorisent. La question pertinente n'est pas seulement « combien économise cet outil ? », mais « que devient l'ensemble du système lorsque cet outil se diffuse ? ». Le paradoxe oblige à penser l'innovation au-delà de ses performances isolées.", prompt: "Que désigne l’effet rebond ?", answers: ["une hausse des usages qui annule une partie des économies attendues"], options: ["qui décide des objectifs et supporte les conséquences","confondre précision numérique et validité scientifique","la décision implique des coûts, valeurs et objectifs supplémentaires","une hausse des usages qui annule une partie des économies attendues"], explanation: "Réponse suggérée : une hausse des usages qui annule une partie des économies attendues. La justification figure dans le texte." },
-        { id: "c2-final-u5-grammar-conditionnel-dinformation-et-de-conjecture-1", sourceStepId: "c2-grammar-conditionnel-dinformation-et-de-conjecture", prompt: "Retrouvez la forme ou l’expression de la leçon : L'accord ___ hier.", answers: ["aurait été conclu"], explanation: "La forme attendue est : aurait été conclu." },
-        { id: "c2-final-u5-vocabulary-preuve-et-incertitude", sourceStepId: "c2-vocabulary-preuve-et-incertitude", prompt: "Traduisez en français : to shape", answers: ["façonner"], explanation: "Traduction proposée : façonner." },
-        { id: "c2-final-u6-reading-une-langue-nest-pas-un-musee", sourceStepId: "c2-reading-une-langue-nest-pas-un-musee", context: "À chaque génération, certains déplorent que la langue se « dégrade » sous l'effet des usages nouveaux. Ils prennent pour preuve des emprunts, des raccourcis ou des tournures qui ne figuraient pas dans leurs manuels scolaires. Pourtant, l'histoire des langues montre que la variation constitue moins une anomalie qu'une condition ordinaire de leur vitalité.\n\nLe linguiste invité à une conférence refuse cependant l'opposition simpliste entre conservateurs et modernistes. Des normes communes facilitent la compréhension et jouent un rôle institutionnel réel. Le problème surgit lorsque l'on confond ces conventions avec une essence intemporelle de la langue. Reconnaître les registres, les changements et les contextes d'usage permet d'apprécier la précision d'une expression sans disqualifier d'emblée ceux qui parlent autrement.", prompt: "Quelle confusion le linguiste met-il en garde contre ?", answers: ["prendre les normes conventionnelles pour l’essence immuable de la langue"], options: ["comme une ressource souple adaptée aux situations","il peut masquer un préjugé lié à l’accent","prendre les normes conventionnelles pour l’essence immuable de la langue","quels effets ou nuances préserver en traduisant"], explanation: "Réponse suggérée : prendre les normes conventionnelles pour l’essence immuable de la langue. La justification figure dans le texte." },
-        { id: "c2-final-u6-reading-laccent-ce-jugement-deguise", sourceStepId: "c2-reading-laccent-ce-jugement-deguise", context: "Une candidate possède toutes les compétences exigées par un poste, mais un recruteur note qu'elle « manque de naturel » lorsqu'elle s'exprime. Interrogé sur cette impression, il évoque surtout son accent. Aucun élément ne montre pourtant que celui-ci gênerait la communication avec les clients.\n\nLe cas illustre un mécanisme de discrimination particulièrement insidieux : une norme sociale se présente comme une exigence professionnelle objective. La voix devient alors un indice supposé de compétence, de crédibilité ou d'appartenance. Sensibiliser les recruteurs ne consiste pas à nier que la clarté puisse parfois être nécessaire ; il s'agit de distinguer les besoins réels du poste des préférences tacites pour certaines façons de parler. L'argument du « naturel » mérite d'autant plus d'être interrogé qu'il paraît aller de soi.", prompt: "Pourquoi l’argument du « naturel » est-il suspect ?", answers: ["il peut masquer un préjugé lié à l’accent"], options: ["quels effets ou nuances préserver en traduisant","comme une ressource souple adaptée aux situations","il peut masquer un préjugé lié à l’accent","prendre les normes conventionnelles pour l’essence immuable de la langue"], explanation: "Réponse suggérée : il peut masquer un préjugé lié à l’accent. La justification figure dans le texte." },
-        { id: "c2-final-u6-grammar-variation-norme-et-registre-1", sourceStepId: "c2-grammar-variation-norme-et-registre", prompt: "Retrouvez la forme ou l’expression de la leçon : Je vous ___ de répondre.", answers: ["saurais gré"], explanation: "La forme attendue est : saurais gré." },
-        { id: "c2-final-u6-phrases", sourceStepId: "c2-phrases-naviguer-entre-registres-et-cultures", prompt: "Exprimez en français : This phrase belongs to a highly formal register", answers: ["Cette formule relève d'un registre très soutenu."], explanation: "Expression utile : Cette formule relève d'un registre très soutenu.." },
-        { id: "c2-final-u7-reading-la-synthese-qui-trahit-par-exces-de-clarte", sourceStepId: "c2-reading-la-synthese-qui-trahit-par-exces-de-clarte", context: "Chargée de résumer trois rapports contradictoires, une analyste rédige une note d'une limpidité séduisante : les experts « s'accordent » sur une solution unique. Or cet accord n'existait qu'à condition d'ignorer les réserves méthodologiques et les objectifs divergents qui structuraient les textes d'origine.\n\nLe problème n'était pas l'inexactitude d'une citation, mais la réorganisation des informations. En gommant les zones d'incertitude, la synthèse transformait des compatibilités partielles en consensus général. Une révision plus fidèle distinguera ce qui relève du constat partagé, de la projection conditionnelle et du désaccord de valeurs. La compétence du médiateur ne se mesure pas à l'élégance d'une conclusion unifiée, mais à sa capacité à préserver les différences qui restent décisives pour agir.", prompt: "Quelle erreur la synthèse initiale commet-elle ?", answers: ["elle fabrique un consensus en supprimant les réserves"], options: ["elles rendent la coopération crédible sans promettre un faux consensus","elle fabrique un consensus en supprimant les réserves","pour isoler précisément le désaccord sans attaquer la personne","il généralise abusivement un cas exceptionnel"], explanation: "Réponse suggérée : elle fabrique un consensus en supprimant les réserves. La justification figure dans le texte." },
-        { id: "c2-final-u7-reading-un-accord-qui-ne-gomme-pas-les-divergences", sourceStepId: "c2-reading-un-accord-qui-ne-gomme-pas-les-divergences", context: "Après plusieurs réunions, deux organisations publient une déclaration commune. Le texte paraît équilibré : il affirme des objectifs partagés tout en mentionnant les points sur lesquels aucun consensus n'a été trouvé. Certains commentateurs regrettent cette absence de conclusion tranchée, qu'ils interprètent comme un aveu d'échec.\n\nLes négociateurs soutiennent au contraire que la précision des désaccords constitue déjà un progrès. En distinguant les engagements immédiats des questions encore ouvertes, ils évitent de promettre ce qu'ils ne pourraient tenir. L'accord devient alors un instrument de coopération plutôt qu'une fiction d'unanimité. Sa solidité dépend moins de la disparition des divergences que de la confiance créée par leur formulation explicite et par les procédures prévues pour les traiter ultérieurement.", prompt: "Pourquoi les négociateurs considèrent-ils les divergences explicites comme un progrès ?", answers: ["elles rendent la coopération crédible sans promettre un faux consensus"], options: ["il généralise abusivement un cas exceptionnel","elles rendent la coopération crédible sans promettre un faux consensus","elle fabrique un consensus en supprimant les réserves","pour isoler précisément le désaccord sans attaquer la personne"], explanation: "Réponse suggérée : elles rendent la coopération crédible sans promettre un faux consensus. La justification figure dans le texte." },
-        { id: "c2-final-u7-grammar-polyphonie-et-attribution-des-voix-1", sourceStepId: "c2-grammar-polyphonie-et-attribution-des-voix", prompt: "Retrouvez la forme ou l’expression de la leçon : La mesure serait, ___, indispensable.", answers: ["selon ses défenseurs"], explanation: "La forme attendue est : selon ses défenseurs." },
-        { id: "c2-final-u7-vocabulary-argumentation-experte", sourceStepId: "c2-vocabulary-argumentation-experte", prompt: "Traduisez en français : consensus", answers: ["un consensus"], explanation: "Traduction proposée : un consensus." },
-    ],
-};
+export const finalExamsC2: UnitExam[] = [
+  {
+    "level": "C2",
+    "unit": "final",
+    "isDemo": false,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "fr-c2-final-source1-q1",
+        "sourceStepId": "c2-reading-c2-r01",
+        "context": "Le comité de réhabilitation d’un ancien cinéma publie un communiqué annonçant que « les habitants réclament une transformation rapide ». L’enquête citée posait pourtant une autre question : les personnes interrogées souhaitaient-elles qu’un usage culturel soit maintenu sur le site ? À cette demande, une majorité avait répondu oui ; rien n’indiquait qu’elle approuvait le calendrier proposé. Lors d’une réunion, une médiatrice fait observer que les réponses disent quelque chose de la finalité du lieu, non du rythme de sa transformation. Un élu admet la différence, mais craint qu’une clarification affaiblisse le soutien public. Une habitante réplique que l’enthousiasme pour un objectif ne donne pas mandat sur tous les moyens. La commission décide de publier le questionnaire complet ainsi qu’une version corrigée du communiqué. Elle refuse cependant de présenter l’enquête comme inutile : bien interprétée, elle constitue une information précieuse sur les usages désirés. La discussion laisse ouverte la question du financement, pour laquelle les documents disponibles ne permettent pas encore de conclure.",
+        "prompt": "Final source 1 — Le droit de ne pas être réduit à une formule. What did the original survey actually establish?",
+        "options": [
+          "Support for immediate construction works",
+          "Support for maintaining a cultural use",
+          "Support for every detail of the funding plan"
+        ],
+        "answers": [
+          "Support for maintaining a cultural use"
+        ],
+        "explanation": "The survey asked about the future function, not the timetable."
+      },
+      {
+        "id": "fr-c2-final-source1-q2",
+        "sourceStepId": "c2-reading-c2-r01",
+        "context": "Le comité de réhabilitation d’un ancien cinéma publie un communiqué annonçant que « les habitants réclament une transformation rapide ». L’enquête citée posait pourtant une autre question : les personnes interrogées souhaitaient-elles qu’un usage culturel soit maintenu sur le site ? À cette demande, une majorité avait répondu oui ; rien n’indiquait qu’elle approuvait le calendrier proposé. Lors d’une réunion, une médiatrice fait observer que les réponses disent quelque chose de la finalité du lieu, non du rythme de sa transformation. Un élu admet la différence, mais craint qu’une clarification affaiblisse le soutien public. Une habitante réplique que l’enthousiasme pour un objectif ne donne pas mandat sur tous les moyens. La commission décide de publier le questionnaire complet ainsi qu’une version corrigée du communiqué. Elle refuse cependant de présenter l’enquête comme inutile : bien interprétée, elle constitue une information précieuse sur les usages désirés. La discussion laisse ouverte la question du financement, pour laquelle les documents disponibles ne permettent pas encore de conclure.",
+        "prompt": "Final source 1 — Le droit de ne pas être réduit à une formule. Which inference did the communiqué overstate?",
+        "options": [
+          "Approval of the proposed speed of transformation",
+          "The existence of a public questionnaire",
+          "Interest in the cinema’s cultural purpose"
+        ],
+        "answers": [
+          "Approval of the proposed speed of transformation"
+        ],
+        "explanation": "The published claim improperly turned support for a goal into a mandate over timing."
+      },
+      {
+        "id": "fr-c2-final-source1-q3",
+        "sourceStepId": "c2-reading-c2-r01",
+        "context": "Le comité de réhabilitation d’un ancien cinéma publie un communiqué annonçant que « les habitants réclament une transformation rapide ». L’enquête citée posait pourtant une autre question : les personnes interrogées souhaitaient-elles qu’un usage culturel soit maintenu sur le site ? À cette demande, une majorité avait répondu oui ; rien n’indiquait qu’elle approuvait le calendrier proposé. Lors d’une réunion, une médiatrice fait observer que les réponses disent quelque chose de la finalité du lieu, non du rythme de sa transformation. Un élu admet la différence, mais craint qu’une clarification affaiblisse le soutien public. Une habitante réplique que l’enthousiasme pour un objectif ne donne pas mandat sur tous les moyens. La commission décide de publier le questionnaire complet ainsi qu’une version corrigée du communiqué. Elle refuse cependant de présenter l’enquête comme inutile : bien interprétée, elle constitue une information précieuse sur les usages désirés. La discussion laisse ouverte la question du financement, pour laquelle les documents disponibles ne permettent pas encore de conclure.",
+        "prompt": "Final source 1 — Le droit de ne pas être réduit à une formule. Why publish the full questionnaire?",
+        "options": [
+          "To prevent any further public debate",
+          "To replace the missing funding plan",
+          "To enable readers to inspect the scope of the evidence"
+        ],
+        "answers": [
+          "To enable readers to inspect the scope of the evidence"
+        ],
+        "explanation": "The exact question matters for interpretation."
+      },
+      {
+        "id": "fr-c2-final-source1-q4",
+        "sourceStepId": "c2-reading-c2-r01",
+        "context": "Le comité de réhabilitation d’un ancien cinéma publie un communiqué annonçant que « les habitants réclament une transformation rapide ». L’enquête citée posait pourtant une autre question : les personnes interrogées souhaitaient-elles qu’un usage culturel soit maintenu sur le site ? À cette demande, une majorité avait répondu oui ; rien n’indiquait qu’elle approuvait le calendrier proposé. Lors d’une réunion, une médiatrice fait observer que les réponses disent quelque chose de la finalité du lieu, non du rythme de sa transformation. Un élu admet la différence, mais craint qu’une clarification affaiblisse le soutien public. Une habitante réplique que l’enthousiasme pour un objectif ne donne pas mandat sur tous les moyens. La commission décide de publier le questionnaire complet ainsi qu’une version corrigée du communiqué. Elle refuse cependant de présenter l’enquête comme inutile : bien interprétée, elle constitue une information précieuse sur les usages désirés. La discussion laisse ouverte la question du financement, pour laquelle les documents disponibles ne permettent pas encore de conclure.",
+        "prompt": "Final source 1 — Le droit de ne pas être réduit à une formule. What remains unresolved at the end?",
+        "options": [
+          "Whether a majority values cultural use",
+          "Whether the committee ever met",
+          "How the project will be financed"
+        ],
+        "answers": [
+          "How the project will be financed"
+        ],
+        "explanation": "Funding is explicitly still open."
+      },
+      {
+        "id": "fr-c2-final-source1-q5",
+        "sourceStepId": "c2-reading-c2-r01",
+        "context": "Le comité de réhabilitation d’un ancien cinéma publie un communiqué annonçant que « les habitants réclament une transformation rapide ». L’enquête citée posait pourtant une autre question : les personnes interrogées souhaitaient-elles qu’un usage culturel soit maintenu sur le site ? À cette demande, une majorité avait répondu oui ; rien n’indiquait qu’elle approuvait le calendrier proposé. Lors d’une réunion, une médiatrice fait observer que les réponses disent quelque chose de la finalité du lieu, non du rythme de sa transformation. Un élu admet la différence, mais craint qu’une clarification affaiblisse le soutien public. Une habitante réplique que l’enthousiasme pour un objectif ne donne pas mandat sur tous les moyens. La commission décide de publier le questionnaire complet ainsi qu’une version corrigée du communiqué. Elle refuse cependant de présenter l’enquête comme inutile : bien interprétée, elle constitue une information précieuse sur les usages désirés. La discussion laisse ouverte la question du financement, pour laquelle les documents disponibles ne permettent pas encore de conclure.",
+        "prompt": "Final source 1 — Le droit de ne pas être réduit à une formule. Complete a cautious inference: « Il ___ que l’enquête porte sur l’usage, non le délai. » (sembler, present)",
+        "answers": [
+          "semble"
+        ],
+        "explanation": "Impersonal semble introduces an inference."
+      },
+      {
+        "id": "fr-c2-final-source1-q6",
+        "sourceStepId": "c2-reading-c2-r01",
+        "context": "Le comité de réhabilitation d’un ancien cinéma publie un communiqué annonçant que « les habitants réclament une transformation rapide ». L’enquête citée posait pourtant une autre question : les personnes interrogées souhaitaient-elles qu’un usage culturel soit maintenu sur le site ? À cette demande, une majorité avait répondu oui ; rien n’indiquait qu’elle approuvait le calendrier proposé. Lors d’une réunion, une médiatrice fait observer que les réponses disent quelque chose de la finalité du lieu, non du rythme de sa transformation. Un élu admet la différence, mais craint qu’une clarification affaiblisse le soutien public. Une habitante réplique que l’enthousiasme pour un objectif ne donne pas mandat sur tous les moyens. La commission décide de publier le questionnaire complet ainsi qu’une version corrigée du communiqué. Elle refuse cependant de présenter l’enquête comme inutile : bien interprétée, elle constitue une information précieuse sur les usages désirés. La discussion laisse ouverte la question du financement, pour laquelle les documents disponibles ne permettent pas encore de conclure.",
+        "prompt": "In « la question du financement, pour laquelle les documents disponibles ne permettent pas encore de conclure », which preposition precedes laquelle?",
+        "answers": [
+          "pour"
+        ],
+        "explanation": "Pour introduces the relative phrase, and laquelle agrees with la question."
+      },
+      {
+        "id": "fr-c2-final-source1-q7",
+        "sourceStepId": "c2-reading-c2-r01",
+        "context": "Le comité de réhabilitation d’un ancien cinéma publie un communiqué annonçant que « les habitants réclament une transformation rapide ». L’enquête citée posait pourtant une autre question : les personnes interrogées souhaitaient-elles qu’un usage culturel soit maintenu sur le site ? À cette demande, une majorité avait répondu oui ; rien n’indiquait qu’elle approuvait le calendrier proposé. Lors d’une réunion, une médiatrice fait observer que les réponses disent quelque chose de la finalité du lieu, non du rythme de sa transformation. Un élu admet la différence, mais craint qu’une clarification affaiblisse le soutien public. Une habitante réplique que l’enthousiasme pour un objectif ne donne pas mandat sur tous les moyens. La commission décide de publier le questionnaire complet ainsi qu’une version corrigée du communiqué. Elle refuse cependant de présenter l’enquête comme inutile : bien interprétée, elle constitue une information précieuse sur les usages désirés. La discussion laisse ouverte la question du financement, pour laquelle les documents disponibles ne permettent pas encore de conclure.",
+        "prompt": "Final source 1 — Le droit de ne pas être réduit à une formule. Complete: « L’enquête est utile, sous ___ de ne pas la surinterpréter. »",
+        "answers": [
+          "réserve"
+        ],
+        "explanation": "Subject to an interpretive limitation."
+      },
+      {
+        "id": "fr-c2-final-source2-q1",
+        "sourceStepId": "c2-reading-c2-r05",
+        "context": "Pour un dialogue théâtral, une traductrice doit rendre une phrase ambiguë : « Je verrai ce que je peux faire. » Le directeur de scène réclame une version catégorique, car il veut que le public croie à une promesse avant la déception finale. La traductrice rappelle que la phrase française peut signaler une disposition favorable sans garantir un résultat. Elle ne s’oppose pas à la tension dramatique, mais refuse de la fabriquer par une certitude absente du texte. Pendant les répétitions, une actrice propose de laisser un silence après « je verrai ». Cette proposition modifie l’attente sans supprimer la réserve initiale. Un spectateur pourra y entendre de l’espoir, un autre une esquive. La compagnie conserve les deux lectures possibles et explique dans le programme que le choix ne porte pas sur le sens des mots isolés, mais sur la manière dont la scène distribue l’incertitude entre la voix, le rythme et le contexte.",
+        "prompt": "Final source 2 — Le traducteur et la promesse. Why does the translator resist a categorical rendering?",
+        "options": [
+          "It would create a promise the French line does not guarantee",
+          "The original line is completely silent",
+          "The theatre has prohibited translation"
+        ],
+        "answers": [
+          "It would create a promise the French line does not guarantee"
+        ],
+        "explanation": "She wants to preserve the uncertainty of the source."
+      },
+      {
+        "id": "fr-c2-final-source2-q2",
+        "sourceStepId": "c2-reading-c2-r05",
+        "context": "Pour un dialogue théâtral, une traductrice doit rendre une phrase ambiguë : « Je verrai ce que je peux faire. » Le directeur de scène réclame une version catégorique, car il veut que le public croie à une promesse avant la déception finale. La traductrice rappelle que la phrase française peut signaler une disposition favorable sans garantir un résultat. Elle ne s’oppose pas à la tension dramatique, mais refuse de la fabriquer par une certitude absente du texte. Pendant les répétitions, une actrice propose de laisser un silence après « je verrai ». Cette proposition modifie l’attente sans supprimer la réserve initiale. Un spectateur pourra y entendre de l’espoir, un autre une esquive. La compagnie conserve les deux lectures possibles et explique dans le programme que le choix ne porte pas sur le sens des mots isolés, mais sur la manière dont la scène distribue l’incertitude entre la voix, le rythme et le contexte.",
+        "prompt": "Final source 2 — Le traducteur et la promesse. What does the actress’s pause achieve?",
+        "options": [
+          "It proves the character is dishonest",
+          "It eliminates the ambiguity of the line",
+          "It changes dramatic expectation without fixing the meaning"
+        ],
+        "answers": [
+          "It changes dramatic expectation without fixing the meaning"
+        ],
+        "explanation": "The pause alters delivery while leaving the reservation intact."
+      },
+      {
+        "id": "fr-c2-final-source2-q3",
+        "sourceStepId": "c2-reading-c2-r05",
+        "context": "Pour un dialogue théâtral, une traductrice doit rendre une phrase ambiguë : « Je verrai ce que je peux faire. » Le directeur de scène réclame une version catégorique, car il veut que le public croie à une promesse avant la déception finale. La traductrice rappelle que la phrase française peut signaler une disposition favorable sans garantir un résultat. Elle ne s’oppose pas à la tension dramatique, mais refuse de la fabriquer par une certitude absente du texte. Pendant les répétitions, une actrice propose de laisser un silence après « je verrai ». Cette proposition modifie l’attente sans supprimer la réserve initiale. Un spectateur pourra y entendre de l’espoir, un autre une esquive. La compagnie conserve les deux lectures possibles et explique dans le programme que le choix ne porte pas sur le sens des mots isolés, mais sur la manière dont la scène distribue l’incertitude entre la voix, le rythme et le contexte.",
+        "prompt": "Final source 2 — Le traducteur et la promesse. What kind of fidelity is defended?",
+        "options": [
+          "Uniform register regardless of context",
+          "Literal repetition of every syllable",
+          "Fidelity to pragmatic force and ambiguity"
+        ],
+        "answers": [
+          "Fidelity to pragmatic force and ambiguity"
+        ],
+        "explanation": "The meaning depends on force, rhythm and situation."
+      },
+      {
+        "id": "fr-c2-final-source2-q4",
+        "sourceStepId": "c2-reading-c2-r05",
+        "context": "Pour un dialogue théâtral, une traductrice doit rendre une phrase ambiguë : « Je verrai ce que je peux faire. » Le directeur de scène réclame une version catégorique, car il veut que le public croie à une promesse avant la déception finale. La traductrice rappelle que la phrase française peut signaler une disposition favorable sans garantir un résultat. Elle ne s’oppose pas à la tension dramatique, mais refuse de la fabriquer par une certitude absente du texte. Pendant les répétitions, une actrice propose de laisser un silence après « je verrai ». Cette proposition modifie l’attente sans supprimer la réserve initiale. Un spectateur pourra y entendre de l’espoir, un autre une esquive. La compagnie conserve les deux lectures possibles et explique dans le programme que le choix ne porte pas sur le sens des mots isolés, mais sur la manière dont la scène distribue l’incertitude entre la voix, le rythme et le contexte.",
+        "prompt": "Final source 2 — Le traducteur et la promesse. What remains deliberately open to the audience?",
+        "options": [
+          "Whether the actor knows the script",
+          "Whether the reply is hope or evasion",
+          "Whether the dialogue was written in French"
+        ],
+        "answers": [
+          "Whether the reply is hope or evasion"
+        ],
+        "explanation": "The staging permits rival interpretations."
+      },
+      {
+        "id": "fr-c2-final-source2-q5",
+        "sourceStepId": "c2-reading-c2-r05",
+        "context": "Pour un dialogue théâtral, une traductrice doit rendre une phrase ambiguë : « Je verrai ce que je peux faire. » Le directeur de scène réclame une version catégorique, car il veut que le public croie à une promesse avant la déception finale. La traductrice rappelle que la phrase française peut signaler une disposition favorable sans garantir un résultat. Elle ne s’oppose pas à la tension dramatique, mais refuse de la fabriquer par une certitude absente du texte. Pendant les répétitions, une actrice propose de laisser un silence après « je verrai ». Cette proposition modifie l’attente sans supprimer la réserve initiale. Un spectateur pourra y entendre de l’espoir, un autre une esquive. La compagnie conserve les deux lectures possibles et explique dans le programme que le choix ne porte pas sur le sens des mots isolés, mais sur la manière dont la scène distribue l’incertitude entre la voix, le rythme et le contexte.",
+        "prompt": "Final source 2 — Le traducteur et la promesse. Complete the concession: « ___ la réplique soit brève, elle reste équivoque. »",
+        "answers": [
+          "Quoique",
+          "Bien que",
+          "Encore que"
+        ],
+        "explanation": "Quoique, bien que and encore que can introduce a concession with the subjunctive."
+      },
+      {
+        "id": "fr-c2-final-source2-q6",
+        "sourceStepId": "c2-reading-c2-r05",
+        "context": "Pour un dialogue théâtral, une traductrice doit rendre une phrase ambiguë : « Je verrai ce que je peux faire. » Le directeur de scène réclame une version catégorique, car il veut que le public croie à une promesse avant la déception finale. La traductrice rappelle que la phrase française peut signaler une disposition favorable sans garantir un résultat. Elle ne s’oppose pas à la tension dramatique, mais refuse de la fabriquer par une certitude absente du texte. Pendant les répétitions, une actrice propose de laisser un silence après « je verrai ». Cette proposition modifie l’attente sans supprimer la réserve initiale. Un spectateur pourra y entendre de l’espoir, un autre une esquive. La compagnie conserve les deux lectures possibles et explique dans le programme que le choix ne porte pas sur le sens des mots isolés, mais sur la manière dont la scène distribue l’incertitude entre la voix, le rythme et le contexte.",
+        "prompt": "Final source 2 — Le traducteur et la promesse. Complete: « La promesse ___-elle vraiment formulée ? » (être, present)",
+        "answers": [
+          "est"
+        ],
+        "explanation": "Formal inversion for a yes/no question."
+      },
+      {
+        "id": "fr-c2-final-source2-q7",
+        "sourceStepId": "c2-reading-c2-r05",
+        "context": "Pour un dialogue théâtral, une traductrice doit rendre une phrase ambiguë : « Je verrai ce que je peux faire. » Le directeur de scène réclame une version catégorique, car il veut que le public croie à une promesse avant la déception finale. La traductrice rappelle que la phrase française peut signaler une disposition favorable sans garantir un résultat. Elle ne s’oppose pas à la tension dramatique, mais refuse de la fabriquer par une certitude absente du texte. Pendant les répétitions, une actrice propose de laisser un silence après « je verrai ». Cette proposition modifie l’attente sans supprimer la réserve initiale. Un spectateur pourra y entendre de l’espoir, un autre une esquive. La compagnie conserve les deux lectures possibles et explique dans le programme que le choix ne porte pas sur le sens des mots isolés, mais sur la manière dont la scène distribue l’incertitude entre la voix, le rythme et le contexte.",
+        "prompt": "Final source 2 — Le traducteur et la promesse. In « je verrai », give the full two-word tense name in French.",
+        "answers": [
+          "futur simple"
+        ],
+        "explanation": "Verrai is the first-person singular future of voir."
+      },
+      {
+        "id": "fr-c2-final-source3-q1",
+        "sourceStepId": "c2-reading-c2-r09",
+        "context": "Une équipe compare deux méthodes de prévision de l’érosion d’une rivière. La première fournit des résultats stables lorsque les précipitations ressemblent aux données historiques ; la seconde est moins précise sur ces périodes, mais résiste mieux à des scénarios climatiques éloignés du passé observé. La direction veut désigner un vainqueur unique pour éviter de troubler les responsables locaux. La chercheuse principale propose plutôt d’exposer les conditions où chaque modèle fonctionne et les décisions auxquelles il peut utilement contribuer. Une représentante du territoire demande ce qui se passerait si les deux modèles sous-estimaient les épisodes extrêmes. L’équipe reconnaît une limite commune et recommande de maintenir des marges de sécurité dans les projets irréversibles. Le rapport final ne présente pas l’incertitude comme une défaite des scientifiques, mais comme une propriété des situations qu’ils étudient. Les élus obtiennent des recommandations conditionnelles plutôt qu’une assurance que les modèles ne peuvent fournir.",
+        "prompt": "Final source 3 — L’expertise aux frontières du calcul. What is the trade-off between the two models?",
+        "options": [
+          "One model always predicts less erosion",
+          "Price versus the number of staff employed",
+          "Historical-period precision versus robustness in novel scenarios"
+        ],
+        "answers": [
+          "Historical-period precision versus robustness in novel scenarios"
+        ],
+        "explanation": "The models perform differently under different conditions."
+      },
+      {
+        "id": "fr-c2-final-source3-q2",
+        "sourceStepId": "c2-reading-c2-r09",
+        "context": "Une équipe compare deux méthodes de prévision de l’érosion d’une rivière. La première fournit des résultats stables lorsque les précipitations ressemblent aux données historiques ; la seconde est moins précise sur ces périodes, mais résiste mieux à des scénarios climatiques éloignés du passé observé. La direction veut désigner un vainqueur unique pour éviter de troubler les responsables locaux. La chercheuse principale propose plutôt d’exposer les conditions où chaque modèle fonctionne et les décisions auxquelles il peut utilement contribuer. Une représentante du territoire demande ce qui se passerait si les deux modèles sous-estimaient les épisodes extrêmes. L’équipe reconnaît une limite commune et recommande de maintenir des marges de sécurité dans les projets irréversibles. Le rapport final ne présente pas l’incertitude comme une défaite des scientifiques, mais comme une propriété des situations qu’ils étudient. Les élus obtiennent des recommandations conditionnelles plutôt qu’une assurance que les modèles ne peuvent fournir.",
+        "prompt": "Final source 3 — L’expertise aux frontières du calcul. Why does the lead researcher reject a single winner?",
+        "options": [
+          "Both models have exactly identical outputs",
+          "Each model is useful under different assumptions",
+          "The local officials do not need any information"
+        ],
+        "answers": [
+          "Each model is useful under different assumptions"
+        ],
+        "explanation": "Model usefulness depends on decisions and conditions."
+      },
+      {
+        "id": "fr-c2-final-source3-q3",
+        "sourceStepId": "c2-reading-c2-r09",
+        "context": "Une équipe compare deux méthodes de prévision de l’érosion d’une rivière. La première fournit des résultats stables lorsque les précipitations ressemblent aux données historiques ; la seconde est moins précise sur ces périodes, mais résiste mieux à des scénarios climatiques éloignés du passé observé. La direction veut désigner un vainqueur unique pour éviter de troubler les responsables locaux. La chercheuse principale propose plutôt d’exposer les conditions où chaque modèle fonctionne et les décisions auxquelles il peut utilement contribuer. Une représentante du territoire demande ce qui se passerait si les deux modèles sous-estimaient les épisodes extrêmes. L’équipe reconnaît une limite commune et recommande de maintenir des marges de sécurité dans les projets irréversibles. Le rapport final ne présente pas l’incertitude comme une défaite des scientifiques, mais comme une propriété des situations qu’ils étudient. Les élus obtiennent des recommandations conditionnelles plutôt qu’une assurance que les modèles ne peuvent fournir.",
+        "prompt": "Final source 3 — L’expertise aux frontières du calcul. What shared limitation concerns the local representative?",
+        "options": [
+          "The river does not have a known location",
+          "Both models may underestimate extreme events",
+          "Neither model measures rainfall"
+        ],
+        "answers": [
+          "Both models may underestimate extreme events"
+        ],
+        "explanation": "The question explicitly targets joint underestimation."
+      },
+      {
+        "id": "fr-c2-final-source3-q4",
+        "sourceStepId": "c2-reading-c2-r09",
+        "context": "Une équipe compare deux méthodes de prévision de l’érosion d’une rivière. La première fournit des résultats stables lorsque les précipitations ressemblent aux données historiques ; la seconde est moins précise sur ces périodes, mais résiste mieux à des scénarios climatiques éloignés du passé observé. La direction veut désigner un vainqueur unique pour éviter de troubler les responsables locaux. La chercheuse principale propose plutôt d’exposer les conditions où chaque modèle fonctionne et les décisions auxquelles il peut utilement contribuer. Une représentante du territoire demande ce qui se passerait si les deux modèles sous-estimaient les épisodes extrêmes. L’équipe reconnaît une limite commune et recommande de maintenir des marges de sécurité dans les projets irréversibles. Le rapport final ne présente pas l’incertitude comme une défaite des scientifiques, mais comme une propriété des situations qu’ils étudient. Les élus obtiennent des recommandations conditionnelles plutôt qu’une assurance que les modèles ne peuvent fournir.",
+        "prompt": "Final source 3 — L’expertise aux frontières du calcul. How does the final report treat uncertainty?",
+        "options": [
+          "As a property requiring conditional decisions",
+          "As proof that no modelling is useful",
+          "As an error caused solely by the director"
+        ],
+        "answers": [
+          "As a property requiring conditional decisions"
+        ],
+        "explanation": "The text treats uncertainty as intrinsic to the studied scenarios."
+      },
+      {
+        "id": "fr-c2-final-source3-q5",
+        "sourceStepId": "c2-reading-c2-r09",
+        "context": "Une équipe compare deux méthodes de prévision de l’érosion d’une rivière. La première fournit des résultats stables lorsque les précipitations ressemblent aux données historiques ; la seconde est moins précise sur ces périodes, mais résiste mieux à des scénarios climatiques éloignés du passé observé. La direction veut désigner un vainqueur unique pour éviter de troubler les responsables locaux. La chercheuse principale propose plutôt d’exposer les conditions où chaque modèle fonctionne et les décisions auxquelles il peut utilement contribuer. Une représentante du territoire demande ce qui se passerait si les deux modèles sous-estimaient les épisodes extrêmes. L’équipe reconnaît une limite commune et recommande de maintenir des marges de sécurité dans les projets irréversibles. Le rapport final ne présente pas l’incertitude comme une défaite des scientifiques, mais comme une propriété des situations qu’ils étudient. Les élus obtiennent des recommandations conditionnelles plutôt qu’une assurance que les modèles ne peuvent fournir.",
+        "prompt": "Final source 3 — L’expertise aux frontières du calcul. Complete the counterfactual: « Si les modèles avaient intégré ces épisodes, ils les ___ mieux anticipés. » (avoir, conditional past)",
+        "answers": [
+          "auraient"
+        ],
+        "explanation": "Si + pluperfect, past conditional."
+      },
+      {
+        "id": "fr-c2-final-source3-q6",
+        "sourceStepId": "c2-reading-c2-r09",
+        "context": "Une équipe compare deux méthodes de prévision de l’érosion d’une rivière. La première fournit des résultats stables lorsque les précipitations ressemblent aux données historiques ; la seconde est moins précise sur ces périodes, mais résiste mieux à des scénarios climatiques éloignés du passé observé. La direction veut désigner un vainqueur unique pour éviter de troubler les responsables locaux. La chercheuse principale propose plutôt d’exposer les conditions où chaque modèle fonctionne et les décisions auxquelles il peut utilement contribuer. Une représentante du territoire demande ce qui se passerait si les deux modèles sous-estimaient les épisodes extrêmes. L’équipe reconnaît une limite commune et recommande de maintenir des marges de sécurité dans les projets irréversibles. Le rapport final ne présente pas l’incertitude comme une défaite des scientifiques, mais comme une propriété des situations qu’ils étudient. Les élus obtiennent des recommandations conditionnelles plutôt qu’une assurance que les modèles ne peuvent fournir.",
+        "prompt": "Final source 3 — L’expertise aux frontières du calcul. Complete: « Tout au ___ peut-on défendre cette hypothèse. »",
+        "answers": [
+          "plus"
+        ],
+        "explanation": "Upper bound on inference."
+      },
+      {
+        "id": "fr-c2-final-source3-q7",
+        "sourceStepId": "c2-reading-c2-r09",
+        "context": "Une équipe compare deux méthodes de prévision de l’érosion d’une rivière. La première fournit des résultats stables lorsque les précipitations ressemblent aux données historiques ; la seconde est moins précise sur ces périodes, mais résiste mieux à des scénarios climatiques éloignés du passé observé. La direction veut désigner un vainqueur unique pour éviter de troubler les responsables locaux. La chercheuse principale propose plutôt d’exposer les conditions où chaque modèle fonctionne et les décisions auxquelles il peut utilement contribuer. Une représentante du territoire demande ce qui se passerait si les deux modèles sous-estimaient les épisodes extrêmes. L’équipe reconnaît une limite commune et recommande de maintenir des marges de sécurité dans les projets irréversibles. Le rapport final ne présente pas l’incertitude comme une défaite des scientifiques, mais comme une propriété des situations qu’ils étudient. Les élus obtiennent des recommandations conditionnelles plutôt qu’une assurance que les modèles ne peuvent fournir.",
+        "prompt": "Final source 3 — L’expertise aux frontières du calcul. Complete the connector: « Il n’en demeure pas ___ que ».",
+        "answers": [
+          "moins"
+        ],
+        "explanation": "Fixed concessive phrase."
+      },
+      {
+        "id": "fr-c2-final-source4-q1",
+        "sourceStepId": "c2-reading-c2-r13",
+        "context": "Un centre d’archives acquiert un carnet mêlant des souvenirs de voyage et des extraits de lettres familiales. L’une des pages raconte une traversée au passé simple ; la suivante commente le même épisode avec une ironie perceptible seulement dans les adjectifs. Une chercheuse attribue les deux passages à la même narratrice, mais un examen de l’encre révèle des ajouts postérieurs. Rien ne prouve qu’ils soient de sa main. Le musée avait envisagé un parcours immersif dans lequel une voix unique lirait l’ensemble. Après expertise, il choisit plusieurs voix et annonce les parties dont l’origine reste incertaine. Certains visiteurs trouvent le résultat moins émouvant. La conservatrice répond qu’une émotion obtenue au prix d’une attribution indémontrée risquerait de faire d’un document complexe un simple récit édifiant. L’exposition conserve la force des mots tout en laissant visibles les traces de leur transmission.",
+        "prompt": "Final source 4 — Deux vies dans le même carnet. What prevents treating the notebook as one continuous eyewitness voice?",
+        "options": [
+          "A confirmed contemporary recording of the author",
+          "Later additions with unproven authorship",
+          "A complete absence of written material"
+        ],
+        "answers": [
+          "Later additions with unproven authorship"
+        ],
+        "explanation": "The ink and unknown additions complicate attribution."
+      },
+      {
+        "id": "fr-c2-final-source4-q2",
+        "sourceStepId": "c2-reading-c2-r13",
+        "context": "Un centre d’archives acquiert un carnet mêlant des souvenirs de voyage et des extraits de lettres familiales. L’une des pages raconte une traversée au passé simple ; la suivante commente le même épisode avec une ironie perceptible seulement dans les adjectifs. Une chercheuse attribue les deux passages à la même narratrice, mais un examen de l’encre révèle des ajouts postérieurs. Rien ne prouve qu’ils soient de sa main. Le musée avait envisagé un parcours immersif dans lequel une voix unique lirait l’ensemble. Après expertise, il choisit plusieurs voix et annonce les parties dont l’origine reste incertaine. Certains visiteurs trouvent le résultat moins émouvant. La conservatrice répond qu’une émotion obtenue au prix d’une attribution indémontrée risquerait de faire d’un document complexe un simple récit édifiant. L’exposition conserve la force des mots tout en laissant visibles les traces de leur transmission.",
+        "prompt": "Final source 4 — Deux vies dans le même carnet. Why does the museum choose several voices?",
+        "options": [
+          "To reflect uncertain attribution rather than manufacture unity",
+          "To deny that the notebook has historical value",
+          "To make the text longer without interpretation"
+        ],
+        "answers": [
+          "To reflect uncertain attribution rather than manufacture unity"
+        ],
+        "explanation": "The staged voices express the archive’s complexity."
+      },
+      {
+        "id": "fr-c2-final-source4-q3",
+        "sourceStepId": "c2-reading-c2-r13",
+        "context": "Un centre d’archives acquiert un carnet mêlant des souvenirs de voyage et des extraits de lettres familiales. L’une des pages raconte une traversée au passé simple ; la suivante commente le même épisode avec une ironie perceptible seulement dans les adjectifs. Une chercheuse attribue les deux passages à la même narratrice, mais un examen de l’encre révèle des ajouts postérieurs. Rien ne prouve qu’ils soient de sa main. Le musée avait envisagé un parcours immersif dans lequel une voix unique lirait l’ensemble. Après expertise, il choisit plusieurs voix et annonce les parties dont l’origine reste incertaine. Certains visiteurs trouvent le résultat moins émouvant. La conservatrice répond qu’une émotion obtenue au prix d’une attribution indémontrée risquerait de faire d’un document complexe un simple récit édifiant. L’exposition conserve la force des mots tout en laissant visibles les traces de leur transmission.",
+        "prompt": "Final source 4 — Deux vies dans le même carnet. What is the curator’s central ethical objection?",
+        "options": [
+          "Museums must avoid every emotional response",
+          "Emotion should not rely on an unproven claim of authorship",
+          "Literary prose cannot appear in exhibitions"
+        ],
+        "answers": [
+          "Emotion should not rely on an unproven claim of authorship"
+        ],
+        "explanation": "The museum refuses an edifying fiction presented as fact."
+      },
+      {
+        "id": "fr-c2-final-source4-q4",
+        "sourceStepId": "c2-reading-c2-r13",
+        "context": "Un centre d’archives acquiert un carnet mêlant des souvenirs de voyage et des extraits de lettres familiales. L’une des pages raconte une traversée au passé simple ; la suivante commente le même épisode avec une ironie perceptible seulement dans les adjectifs. Une chercheuse attribue les deux passages à la même narratrice, mais un examen de l’encre révèle des ajouts postérieurs. Rien ne prouve qu’ils soient de sa main. Le musée avait envisagé un parcours immersif dans lequel une voix unique lirait l’ensemble. Après expertise, il choisit plusieurs voix et annonce les parties dont l’origine reste incertaine. Certains visiteurs trouvent le résultat moins émouvant. La conservatrice répond qu’une émotion obtenue au prix d’une attribution indémontrée risquerait de faire d’un document complexe un simple récit édifiant. L’exposition conserve la force des mots tout en laissant visibles les traces de leur transmission.",
+        "prompt": "Final source 4 — Deux vies dans le même carnet. What remains valuable despite uncertainty?",
+        "options": [
+          "The transmitted words and the visible history of their transmission",
+          "Only the pages proven to be recent",
+          "An invented single narrator"
+        ],
+        "answers": [
+          "The transmitted words and the visible history of their transmission"
+        ],
+        "explanation": "The exhibition shows both language and documentary layers."
+      },
+      {
+        "id": "fr-c2-final-source4-q5",
+        "sourceStepId": "c2-reading-c2-r13",
+        "context": "Un centre d’archives acquiert un carnet mêlant des souvenirs de voyage et des extraits de lettres familiales. L’une des pages raconte une traversée au passé simple ; la suivante commente le même épisode avec une ironie perceptible seulement dans les adjectifs. Une chercheuse attribue les deux passages à la même narratrice, mais un examen de l’encre révèle des ajouts postérieurs. Rien ne prouve qu’ils soient de sa main. Le musée avait envisagé un parcours immersif dans lequel une voix unique lirait l’ensemble. Après expertise, il choisit plusieurs voix et annonce les parties dont l’origine reste incertaine. Certains visiteurs trouvent le résultat moins émouvant. La conservatrice répond qu’une émotion obtenue au prix d’une attribution indémontrée risquerait de faire d’un document complexe un simple récit édifiant. L’exposition conserve la force des mots tout en laissant visibles les traces de leur transmission.",
+        "prompt": "Final source 4 — Deux vies dans le même carnet. Complete in literary passé simple: « Elle ___ la première page. » (lire)",
+        "answers": [
+          "lut"
+        ],
+        "explanation": "Lut is the passé simple."
+      },
+      {
+        "id": "fr-c2-final-source4-q6",
+        "sourceStepId": "c2-reading-c2-r13",
+        "context": "Un centre d’archives acquiert un carnet mêlant des souvenirs de voyage et des extraits de lettres familiales. L’une des pages raconte une traversée au passé simple ; la suivante commente le même épisode avec une ironie perceptible seulement dans les adjectifs. Une chercheuse attribue les deux passages à la même narratrice, mais un examen de l’encre révèle des ajouts postérieurs. Rien ne prouve qu’ils soient de sa main. Le musée avait envisagé un parcours immersif dans lequel une voix unique lirait l’ensemble. Après expertise, il choisit plusieurs voix et annonce les parties dont l’origine reste incertaine. Certains visiteurs trouvent le résultat moins émouvant. La conservatrice répond qu’une émotion obtenue au prix d’une attribution indémontrée risquerait de faire d’un document complexe un simple récit édifiant. L’exposition conserve la force des mots tout en laissant visibles les traces de leur transmission.",
+        "prompt": "Final source 4 — Deux vies dans le même carnet. Complete the concession: « Tout en ___ les mots, le musée signale le doute. » (préserver, present participle)",
+        "answers": [
+          "préservant"
+        ],
+        "explanation": "Tout en + participle."
+      },
+      {
+        "id": "fr-c2-final-source4-q7",
+        "sourceStepId": "c2-reading-c2-r13",
+        "context": "Un centre d’archives acquiert un carnet mêlant des souvenirs de voyage et des extraits de lettres familiales. L’une des pages raconte une traversée au passé simple ; la suivante commente le même épisode avec une ironie perceptible seulement dans les adjectifs. Une chercheuse attribue les deux passages à la même narratrice, mais un examen de l’encre révèle des ajouts postérieurs. Rien ne prouve qu’ils soient de sa main. Le musée avait envisagé un parcours immersif dans lequel une voix unique lirait l’ensemble. Après expertise, il choisit plusieurs voix et annonce les parties dont l’origine reste incertaine. Certains visiteurs trouvent le résultat moins émouvant. La conservatrice répond qu’une émotion obtenue au prix d’une attribution indémontrée risquerait de faire d’un document complexe un simple récit édifiant. L’exposition conserve la force des mots tout en laissant visibles les traces de leur transmission.",
+        "prompt": "Final source 4 — Deux vies dans le même carnet. In « Les ajouts semblent tardifs », identify the adjective agreeing with plural ajouts.",
+        "answers": [
+          "tardifs"
+        ],
+        "explanation": "Masculine plural agreement."
+      },
+      {
+        "id": "fr-c2-final-source5-q1",
+        "sourceStepId": "c2-reading-c2-r17",
+        "context": "Une institution informe un entrepreneur que son autorisation est retirée pour non-respect des règles de sécurité. Le courrier ne cite aucun contrôle précis. L’intéressé demande les éléments sur lesquels la décision repose ; on lui répond qu’il peut déposer un recours, sans lui indiquer quelles pièces consulter. Une médiatrice rappelle qu’une procédure de contestation n’est effective que si la personne connaît les faits qu’elle doit discuter. Le directeur invoque une urgence réelle : une installation avait présenté un danger immédiat. La médiatrice admet que des mesures conservatoires puissent être prises rapidement, mais refuse que cette urgence dispense l’autorité de justifier la suite de la procédure. Le service fournit finalement les relevés techniques et fixe une date pour les observations. La suspension demeure provisoire ; sa légitimité dépendra notamment de la possibilité offerte à l’intéressé de répondre de manière informée.",
+        "prompt": "Final source 5 — À qui incombe l’explication ? Why is the first appeal route ineffective?",
+        "options": [
+          "The entrepreneur has already accepted the decision",
+          "The person lacks the evidence needed to contest the decision",
+          "No safety issue was observed"
+        ],
+        "answers": [
+          "The person lacks the evidence needed to contest the decision"
+        ],
+        "explanation": "An appeal without access to grounds is not meaningful."
+      },
+      {
+        "id": "fr-c2-final-source5-q2",
+        "sourceStepId": "c2-reading-c2-r17",
+        "context": "Une institution informe un entrepreneur que son autorisation est retirée pour non-respect des règles de sécurité. Le courrier ne cite aucun contrôle précis. L’intéressé demande les éléments sur lesquels la décision repose ; on lui répond qu’il peut déposer un recours, sans lui indiquer quelles pièces consulter. Une médiatrice rappelle qu’une procédure de contestation n’est effective que si la personne connaît les faits qu’elle doit discuter. Le directeur invoque une urgence réelle : une installation avait présenté un danger immédiat. La médiatrice admet que des mesures conservatoires puissent être prises rapidement, mais refuse que cette urgence dispense l’autorité de justifier la suite de la procédure. Le service fournit finalement les relevés techniques et fixe une date pour les observations. La suspension demeure provisoire ; sa légitimité dépendra notamment de la possibilité offerte à l’intéressé de répondre de manière informée.",
+        "prompt": "Final source 5 — À qui incombe l’explication ? What does the mediator concede?",
+        "options": [
+          "Urgent provisional safeguards may be necessary",
+          "A safety finding proves all future allegations",
+          "The authority never needs to give reasons"
+        ],
+        "answers": [
+          "Urgent provisional safeguards may be necessary"
+        ],
+        "explanation": "Safety may warrant immediate interim action."
+      },
+      {
+        "id": "fr-c2-final-source5-q3",
+        "sourceStepId": "c2-reading-c2-r17",
+        "context": "Une institution informe un entrepreneur que son autorisation est retirée pour non-respect des règles de sécurité. Le courrier ne cite aucun contrôle précis. L’intéressé demande les éléments sur lesquels la décision repose ; on lui répond qu’il peut déposer un recours, sans lui indiquer quelles pièces consulter. Une médiatrice rappelle qu’une procédure de contestation n’est effective que si la personne connaît les faits qu’elle doit discuter. Le directeur invoque une urgence réelle : une installation avait présenté un danger immédiat. La médiatrice admet que des mesures conservatoires puissent être prises rapidement, mais refuse que cette urgence dispense l’autorité de justifier la suite de la procédure. Le service fournit finalement les relevés techniques et fixe une date pour les observations. La suspension demeure provisoire ; sa légitimité dépendra notamment de la possibilité offerte à l’intéressé de répondre de manière informée.",
+        "prompt": "Final source 5 — À qui incombe l’explication ? What does the mediator insist on afterwards?",
+        "options": [
+          "Automatic cancellation of all inspections",
+          "Disclosure of grounds and a genuine opportunity to respond",
+          "The permanent closure of every installation"
+        ],
+        "answers": [
+          "Disclosure of grounds and a genuine opportunity to respond"
+        ],
+        "explanation": "Due process remains relevant after urgent measures."
+      },
+      {
+        "id": "fr-c2-final-source5-q4",
+        "sourceStepId": "c2-reading-c2-r17",
+        "context": "Une institution informe un entrepreneur que son autorisation est retirée pour non-respect des règles de sécurité. Le courrier ne cite aucun contrôle précis. L’intéressé demande les éléments sur lesquels la décision repose ; on lui répond qu’il peut déposer un recours, sans lui indiquer quelles pièces consulter. Une médiatrice rappelle qu’une procédure de contestation n’est effective que si la personne connaît les faits qu’elle doit discuter. Le directeur invoque une urgence réelle : une installation avait présenté un danger immédiat. La médiatrice admet que des mesures conservatoires puissent être prises rapidement, mais refuse que cette urgence dispense l’autorité de justifier la suite de la procédure. Le service fournit finalement les relevés techniques et fixe une date pour les observations. La suspension demeure provisoire ; sa légitimité dépendra notamment de la possibilité offerte à l’intéressé de répondre de manière informée.",
+        "prompt": "Final source 5 — À qui incombe l’explication ? What is the final status of the suspension?",
+        "options": [
+          "Automatically cancelled without any review",
+          "Final and immune from challenge",
+          "Provisional pending an informed procedure"
+        ],
+        "answers": [
+          "Provisional pending an informed procedure"
+        ],
+        "explanation": "The last sentence says the suspension remains provisional."
+      },
+      {
+        "id": "fr-c2-final-source5-q5",
+        "sourceStepId": "c2-reading-c2-r17",
+        "context": "Une institution informe un entrepreneur que son autorisation est retirée pour non-respect des règles de sécurité. Le courrier ne cite aucun contrôle précis. L’intéressé demande les éléments sur lesquels la décision repose ; on lui répond qu’il peut déposer un recours, sans lui indiquer quelles pièces consulter. Une médiatrice rappelle qu’une procédure de contestation n’est effective que si la personne connaît les faits qu’elle doit discuter. Le directeur invoque une urgence réelle : une installation avait présenté un danger immédiat. La médiatrice admet que des mesures conservatoires puissent être prises rapidement, mais refuse que cette urgence dispense l’autorité de justifier la suite de la procédure. Le service fournit finalement les relevés techniques et fixe une date pour les observations. La suspension demeure provisoire ; sa légitimité dépendra notamment de la possibilité offerte à l’intéressé de répondre de manière informée.",
+        "prompt": "Final source 5 — À qui incombe l’explication ? Complete the obligation: « Il incombe ___ autorité de communiquer les pièces. »",
+        "answers": [
+          "à l’"
+        ],
+        "explanation": "À + definite article before vowel."
+      },
+      {
+        "id": "fr-c2-final-source5-q6",
+        "sourceStepId": "c2-reading-c2-r17",
+        "context": "Une institution informe un entrepreneur que son autorisation est retirée pour non-respect des règles de sécurité. Le courrier ne cite aucun contrôle précis. L’intéressé demande les éléments sur lesquels la décision repose ; on lui répond qu’il peut déposer un recours, sans lui indiquer quelles pièces consulter. Une médiatrice rappelle qu’une procédure de contestation n’est effective que si la personne connaît les faits qu’elle doit discuter. Le directeur invoque une urgence réelle : une installation avait présenté un danger immédiat. La médiatrice admet que des mesures conservatoires puissent être prises rapidement, mais refuse que cette urgence dispense l’autorité de justifier la suite de la procédure. Le service fournit finalement les relevés techniques et fixe une date pour les observations. La suspension demeure provisoire ; sa légitimité dépendra notamment de la possibilité offerte à l’intéressé de répondre de manière informée.",
+        "prompt": "Final source 5 — À qui incombe l’explication ? Complete: « L’entrepreneur s’est ___ notifier une suspension. »",
+        "answers": [
+          "vu"
+        ],
+        "explanation": "Se voir + infinitive with recipient subject."
+      },
+      {
+        "id": "fr-c2-final-source5-q7",
+        "sourceStepId": "c2-reading-c2-r17",
+        "context": "Une institution informe un entrepreneur que son autorisation est retirée pour non-respect des règles de sécurité. Le courrier ne cite aucun contrôle précis. L’intéressé demande les éléments sur lesquels la décision repose ; on lui répond qu’il peut déposer un recours, sans lui indiquer quelles pièces consulter. Une médiatrice rappelle qu’une procédure de contestation n’est effective que si la personne connaît les faits qu’elle doit discuter. Le directeur invoque une urgence réelle : une installation avait présenté un danger immédiat. La médiatrice admet que des mesures conservatoires puissent être prises rapidement, mais refuse que cette urgence dispense l’autorité de justifier la suite de la procédure. Le service fournit finalement les relevés techniques et fixe une date pour les observations. La suspension demeure provisoire ; sa légitimité dépendra notamment de la possibilité offerte à l’intéressé de répondre de manière informée.",
+        "prompt": "Final source 5 — À qui incombe l’explication ? Complete: « Au cas où le danger ___ confirmé, la mesure serait prolongée. » (être, conditional present)",
+        "answers": [
+          "serait"
+        ],
+        "explanation": "Au cas où takes conditional."
+      },
+      {
+        "id": "fr-c2-final-source6-q1",
+        "sourceStepId": "c2-reading-c2-r21",
+        "context": "Dans un quartier régulièrement inondé, deux équipes présentent des cartes de risque. L’une utilise un modèle physique précis mais pauvre en observations locales ; l’autre intègre les témoignages des habitants mais ne peut distinguer tous les mécanismes. Le maire souhaite publier la carte la plus simple. Une association soutient que la simplicité peut être utile, à condition d’indiquer les zones peu documentées et les hypothèses fragiles. Plus les cartes sont interprétées comme des verdicts, moins les habitants osent les discuter. Le comité décide de présenter des cartes complémentaires, accompagnées d’un registre public des corrections. Il renonce à promettre que chaque incident pourra être anticipé. En échange, il annonce les seuils qui déclencheront un réexamen du plan. Ce choix n’efface ni les divergences ni les contraintes financières ; il permet de savoir ce qui a été décidé, sur quelle base et comment l’on pourra le contester.",
+        "prompt": "Final source 6 — Une ville modélisée à voix multiples. What is the principal limitation of the physical model?",
+        "options": [
+          "It lacks sufficient local observations",
+          "It ignores physical processes altogether",
+          "It uses only recorded interviews"
+        ],
+        "answers": [
+          "It lacks sufficient local observations"
+        ],
+        "explanation": "The source explicitly notes sparse local data."
+      },
+      {
+        "id": "fr-c2-final-source6-q2",
+        "sourceStepId": "c2-reading-c2-r21",
+        "context": "Dans un quartier régulièrement inondé, deux équipes présentent des cartes de risque. L’une utilise un modèle physique précis mais pauvre en observations locales ; l’autre intègre les témoignages des habitants mais ne peut distinguer tous les mécanismes. Le maire souhaite publier la carte la plus simple. Une association soutient que la simplicité peut être utile, à condition d’indiquer les zones peu documentées et les hypothèses fragiles. Plus les cartes sont interprétées comme des verdicts, moins les habitants osent les discuter. Le comité décide de présenter des cartes complémentaires, accompagnées d’un registre public des corrections. Il renonce à promettre que chaque incident pourra être anticipé. En échange, il annonce les seuils qui déclencheront un réexamen du plan. Ce choix n’efface ni les divergences ni les contraintes financières ; il permet de savoir ce qui a été décidé, sur quelle base et comment l’on pourra le contester.",
+        "prompt": "Final source 6 — Une ville modélisée à voix multiples. Why use complementary maps?",
+        "options": [
+          "Their different strengths expose different uncertainties",
+          "One map is known to be entirely false",
+          "Residents cannot understand any map"
+        ],
+        "answers": [
+          "Their different strengths expose different uncertainties"
+        ],
+        "explanation": "Combining maps makes assumptions visible."
+      },
+      {
+        "id": "fr-c2-final-source6-q3",
+        "sourceStepId": "c2-reading-c2-r21",
+        "context": "Dans un quartier régulièrement inondé, deux équipes présentent des cartes de risque. L’une utilise un modèle physique précis mais pauvre en observations locales ; l’autre intègre les témoignages des habitants mais ne peut distinguer tous les mécanismes. Le maire souhaite publier la carte la plus simple. Une association soutient que la simplicité peut être utile, à condition d’indiquer les zones peu documentées et les hypothèses fragiles. Plus les cartes sont interprétées comme des verdicts, moins les habitants osent les discuter. Le comité décide de présenter des cartes complémentaires, accompagnées d’un registre public des corrections. Il renonce à promettre que chaque incident pourra être anticipé. En échange, il annonce les seuils qui déclencheront un réexamen du plan. Ce choix n’efface ni les divergences ni les contraintes financières ; il permet de savoir ce qui a été décidé, sur quelle base et comment l’on pourra le contester.",
+        "prompt": "Final source 6 — Une ville modélisée à voix multiples. What does the public correction register establish?",
+        "options": [
+          "A guarantee of perfect prediction",
+          "A ban on future model changes",
+          "A traceable path for revisions"
+        ],
+        "answers": [
+          "A traceable path for revisions"
+        ],
+        "explanation": "The register documents changes and reasons."
+      },
+      {
+        "id": "fr-c2-final-source6-q4",
+        "sourceStepId": "c2-reading-c2-r21",
+        "context": "Dans un quartier régulièrement inondé, deux équipes présentent des cartes de risque. L’une utilise un modèle physique précis mais pauvre en observations locales ; l’autre intègre les témoignages des habitants mais ne peut distinguer tous les mécanismes. Le maire souhaite publier la carte la plus simple. Une association soutient que la simplicité peut être utile, à condition d’indiquer les zones peu documentées et les hypothèses fragiles. Plus les cartes sont interprétées comme des verdicts, moins les habitants osent les discuter. Le comité décide de présenter des cartes complémentaires, accompagnées d’un registre public des corrections. Il renonce à promettre que chaque incident pourra être anticipé. En échange, il annonce les seuils qui déclencheront un réexamen du plan. Ce choix n’efface ni les divergences ni les contraintes financières ; il permet de savoir ce qui a été décidé, sur quelle base et comment l’on pourra le contester.",
+        "prompt": "Final source 6 — Une ville modélisée à voix multiples. What does the committee explicitly refuse to promise?",
+        "options": [
+          "Re-examination after triggers",
+          "Publication of thresholds",
+          "Anticipation of every possible incident"
+        ],
+        "answers": [
+          "Anticipation of every possible incident"
+        ],
+        "explanation": "It accepts that not every event can be predicted."
+      },
+      {
+        "id": "fr-c2-final-source6-q5",
+        "sourceStepId": "c2-reading-c2-r21",
+        "context": "Dans un quartier régulièrement inondé, deux équipes présentent des cartes de risque. L’une utilise un modèle physique précis mais pauvre en observations locales ; l’autre intègre les témoignages des habitants mais ne peut distinguer tous les mécanismes. Le maire souhaite publier la carte la plus simple. Une association soutient que la simplicité peut être utile, à condition d’indiquer les zones peu documentées et les hypothèses fragiles. Plus les cartes sont interprétées comme des verdicts, moins les habitants osent les discuter. Le comité décide de présenter des cartes complémentaires, accompagnées d’un registre public des corrections. Il renonce à promettre que chaque incident pourra être anticipé. En échange, il annonce les seuils qui déclencheront un réexamen du plan. Ce choix n’efface ni les divergences ni les contraintes financières ; il permet de savoir ce qui a été décidé, sur quelle base et comment l’on pourra le contester.",
+        "prompt": "Final source 6 — Une ville modélisée à voix multiples. Complete the sentence to show that opacity makes a challenge harder: « Plus les cartes sont opaques, ___ la contestation est possible. »",
+        "answers": [
+          "moins"
+        ],
+        "explanation": "Paired comparative."
+      },
+      {
+        "id": "fr-c2-final-source6-q6",
+        "sourceStepId": "c2-reading-c2-r21",
+        "context": "Dans un quartier régulièrement inondé, deux équipes présentent des cartes de risque. L’une utilise un modèle physique précis mais pauvre en observations locales ; l’autre intègre les témoignages des habitants mais ne peut distinguer tous les mécanismes. Le maire souhaite publier la carte la plus simple. Une association soutient que la simplicité peut être utile, à condition d’indiquer les zones peu documentées et les hypothèses fragiles. Plus les cartes sont interprétées comme des verdicts, moins les habitants osent les discuter. Le comité décide de présenter des cartes complémentaires, accompagnées d’un registre public des corrections. Il renonce à promettre que chaque incident pourra être anticipé. En échange, il annonce les seuils qui déclencheront un réexamen du plan. Ce choix n’efface ni les divergences ni les contraintes financières ; il permet de savoir ce qui a été décidé, sur quelle base et comment l’on pourra le contester.",
+        "prompt": "Final source 6 — Une ville modélisée à voix multiples. Complete: « Quand bien même le modèle ___ précis, il ne suffirait pas. » (être, conditional present)",
+        "answers": [
+          "serait"
+        ],
+        "explanation": "Hypothetical concession takes conditional."
+      },
+      {
+        "id": "fr-c2-final-source6-q7",
+        "sourceStepId": "c2-reading-c2-r21",
+        "context": "Dans un quartier régulièrement inondé, deux équipes présentent des cartes de risque. L’une utilise un modèle physique précis mais pauvre en observations locales ; l’autre intègre les témoignages des habitants mais ne peut distinguer tous les mécanismes. Le maire souhaite publier la carte la plus simple. Une association soutient que la simplicité peut être utile, à condition d’indiquer les zones peu documentées et les hypothèses fragiles. Plus les cartes sont interprétées comme des verdicts, moins les habitants osent les discuter. Le comité décide de présenter des cartes complémentaires, accompagnées d’un registre public des corrections. Il renonce à promettre que chaque incident pourra être anticipé. En échange, il annonce les seuils qui déclencheront un réexamen du plan. Ce choix n’efface ni les divergences ni les contraintes financières ; il permet de savoir ce qui a été décidé, sur quelle base et comment l’on pourra le contester.",
+        "prompt": "Final source 6 — Une ville modélisée à voix multiples. Complete the scope marker: « Cette carte n’indique ___ les zones documentées. »",
+        "answers": [
+          "que"
+        ],
+        "explanation": "Restrictive ne…que."
+      },
+      {
+        "id": "fr-c2-final-source7-q1",
+        "sourceStepId": "c2-reading-c2-r25",
+        "context": "À l’issue d’une concertation, une présidente prononce un discours saluant le compromis. Les associations reconnaissent une avancée : les comptes rendus seront désormais publics. Mais elles regrettent qu’aucun engagement ne précise les suites données aux objections. Le texte préparé par le cabinet contient la phrase « personne ne conteste plus les orientations ». Une conseillère recommande de la supprimer, car les participants ont seulement accepté de poursuivre le travail sur une base commune. La présidente choisit finalement de remercier les interlocuteurs sans leur attribuer un accord qu’ils n’ont pas donné. Elle annonce un calendrier de réponses argumentées et demande que les désaccords encore ouverts figurent dans le prochain rapport. Sa parole devient moins triomphale et plus exacte. Un observateur note que la force du discours vient précisément de ce qu’il distingue la décision prise de la confiance qui reste à construire.",
+        "prompt": "Final source 7 — Un discours à plusieurs destinataires. Why is the cabinet’s original sentence misleading?",
+        "options": [
+          "Agreement to continue is not full endorsement",
+          "No accounts were ever made public",
+          "All participants rejected the meeting"
+        ],
+        "answers": [
+          "Agreement to continue is not full endorsement"
+        ],
+        "explanation": "The original statement erases continuing disagreement."
+      },
+      {
+        "id": "fr-c2-final-source7-q2",
+        "sourceStepId": "c2-reading-c2-r25",
+        "context": "À l’issue d’une concertation, une présidente prononce un discours saluant le compromis. Les associations reconnaissent une avancée : les comptes rendus seront désormais publics. Mais elles regrettent qu’aucun engagement ne précise les suites données aux objections. Le texte préparé par le cabinet contient la phrase « personne ne conteste plus les orientations ». Une conseillère recommande de la supprimer, car les participants ont seulement accepté de poursuivre le travail sur une base commune. La présidente choisit finalement de remercier les interlocuteurs sans leur attribuer un accord qu’ils n’ont pas donné. Elle annonce un calendrier de réponses argumentées et demande que les désaccords encore ouverts figurent dans le prochain rapport. Sa parole devient moins triomphale et plus exacte. Un observateur note que la force du discours vient précisément de ce qu’il distingue la décision prise de la confiance qui reste à construire.",
+        "prompt": "Final source 7 — Un discours à plusieurs destinataires. What will the new calendar specify?",
+        "options": [
+          "The names of people barred from future meetings",
+          "Only dates for a celebratory ceremony",
+          "Reasoned responses to outstanding objections"
+        ],
+        "answers": [
+          "Reasoned responses to outstanding objections"
+        ],
+        "explanation": "The speaker commits to answering objections."
+      },
+      {
+        "id": "fr-c2-final-source7-q3",
+        "sourceStepId": "c2-reading-c2-r25",
+        "context": "À l’issue d’une concertation, une présidente prononce un discours saluant le compromis. Les associations reconnaissent une avancée : les comptes rendus seront désormais publics. Mais elles regrettent qu’aucun engagement ne précise les suites données aux objections. Le texte préparé par le cabinet contient la phrase « personne ne conteste plus les orientations ». Une conseillère recommande de la supprimer, car les participants ont seulement accepté de poursuivre le travail sur une base commune. La présidente choisit finalement de remercier les interlocuteurs sans leur attribuer un accord qu’ils n’ont pas donné. Elle annonce un calendrier de réponses argumentées et demande que les désaccords encore ouverts figurent dans le prochain rapport. Sa parole devient moins triomphale et plus exacte. Un observateur note que la force du discours vient précisément de ce qu’il distingue la décision prise de la confiance qui reste à construire.",
+        "prompt": "Final source 7 — Un discours à plusieurs destinataires. Which distinction gives the revised speech force?",
+        "options": [
+          "Public documents versus private speeches",
+          "Decision already taken versus trust still to be built",
+          "Formal address versus regional accent"
+        ],
+        "answers": [
+          "Decision already taken versus trust still to be built"
+        ],
+        "explanation": "The observer names the gap between decision and trust."
+      },
+      {
+        "id": "fr-c2-final-source7-q4",
+        "sourceStepId": "c2-reading-c2-r25",
+        "context": "À l’issue d’une concertation, une présidente prononce un discours saluant le compromis. Les associations reconnaissent une avancée : les comptes rendus seront désormais publics. Mais elles regrettent qu’aucun engagement ne précise les suites données aux objections. Le texte préparé par le cabinet contient la phrase « personne ne conteste plus les orientations ». Une conseillère recommande de la supprimer, car les participants ont seulement accepté de poursuivre le travail sur une base commune. La présidente choisit finalement de remercier les interlocuteurs sans leur attribuer un accord qu’ils n’ont pas donné. Elle annonce un calendrier de réponses argumentées et demande que les désaccords encore ouverts figurent dans le prochain rapport. Sa parole devient moins triomphale et plus exacte. Un observateur note que la force du discours vient précisément de ce qu’il distingue la décision prise de la confiance qui reste à construire.",
+        "prompt": "Final source 7 — Un discours à plusieurs destinataires. What does the revised wording avoid?",
+        "options": [
+          "Attributing assent participants never gave",
+          "Making any commitment to follow-up",
+          "Acknowledging a shared basis for work"
+        ],
+        "answers": [
+          "Attributing assent participants never gave"
+        ],
+        "explanation": "It preserves actual positions instead of manufacturing consensus."
+      },
+      {
+        "id": "fr-c2-final-source7-q5",
+        "sourceStepId": "c2-reading-c2-r25",
+        "context": "À l’issue d’une concertation, une présidente prononce un discours saluant le compromis. Les associations reconnaissent une avancée : les comptes rendus seront désormais publics. Mais elles regrettent qu’aucun engagement ne précise les suites données aux objections. Le texte préparé par le cabinet contient la phrase « personne ne conteste plus les orientations ». Une conseillère recommande de la supprimer, car les participants ont seulement accepté de poursuivre le travail sur une base commune. La présidente choisit finalement de remercier les interlocuteurs sans leur attribuer un accord qu’ils n’ont pas donné. Elle annonce un calendrier de réponses argumentées et demande que les désaccords encore ouverts figurent dans le prochain rapport. Sa parole devient moins triomphale et plus exacte. Un observateur note que la force du discours vient précisément de ce qu’il distingue la décision prise de la confiance qui reste à construire.",
+        "prompt": "Final source 7 — Un discours à plusieurs destinataires. Complete: « Ce faisant, elle ___ le sens du compromis. » (préciser, present)",
+        "answers": [
+          "précise"
+        ],
+        "explanation": "Ce faisant resumes the correction of wording."
+      },
+      {
+        "id": "fr-c2-final-source7-q6",
+        "sourceStepId": "c2-reading-c2-r25",
+        "context": "À l’issue d’une concertation, une présidente prononce un discours saluant le compromis. Les associations reconnaissent une avancée : les comptes rendus seront désormais publics. Mais elles regrettent qu’aucun engagement ne précise les suites données aux objections. Le texte préparé par le cabinet contient la phrase « personne ne conteste plus les orientations ». Une conseillère recommande de la supprimer, car les participants ont seulement accepté de poursuivre le travail sur une base commune. La présidente choisit finalement de remercier les interlocuteurs sans leur attribuer un accord qu’ils n’ont pas donné. Elle annonce un calendrier de réponses argumentées et demande que les désaccords encore ouverts figurent dans le prochain rapport. Sa parole devient moins triomphale et plus exacte. Un observateur note que la force du discours vient précisément de ce qu’il distingue la décision prise de la confiance qui reste à construire.",
+        "prompt": "Final source 7 — Un discours à plusieurs destinataires. Complete a litotes: « Le résultat n’est pas ___ intérêt. »",
+        "answers": [
+          "sans"
+        ],
+        "explanation": "Understated positive evaluation."
+      },
+      {
+        "id": "fr-c2-final-source7-q7",
+        "sourceStepId": "c2-reading-c2-r25",
+        "context": "À l’issue d’une concertation, une présidente prononce un discours saluant le compromis. Les associations reconnaissent une avancée : les comptes rendus seront désormais publics. Mais elles regrettent qu’aucun engagement ne précise les suites données aux objections. Le texte préparé par le cabinet contient la phrase « personne ne conteste plus les orientations ». Une conseillère recommande de la supprimer, car les participants ont seulement accepté de poursuivre le travail sur une base commune. La présidente choisit finalement de remercier les interlocuteurs sans leur attribuer un accord qu’ils n’ont pas donné. Elle annonce un calendrier de réponses argumentées et demande que les désaccords encore ouverts figurent dans le prochain rapport. Sa parole devient moins triomphale et plus exacte. Un observateur note que la force du discours vient précisément de ce qu’il distingue la décision prise de la confiance qui reste à construire.",
+        "prompt": "Final source 7 — Un discours à plusieurs destinataires. Complete: « Quoique les objections ___ nombreuses, le débat continue. » (être)",
+        "answers": [
+          "soient"
+        ],
+        "explanation": "Subjunctive after quoique."
+      }
+    ]
+  }
+];

@@ -58,9 +58,9 @@ export const TENSES_BY_LEVEL: Record<string, TenseDef[]> = {
         { key: 'futurAnterieur',           label: 'Futur antérieur',             quizzable: true },
         { key: 'conditionnelPasse',        label: 'Conditionnel passé',          quizzable: true },
         { key: 'subjonctifPasse',          label: 'Subjonctif passé',            quizzable: true },
-        { key: 'passeSimple',              label: 'Passé simple',                quizzable: true },
-        { key: 'subjonctifImparfait',      label: 'Subjonctif imparfait',        quizzable: true },
-        { key: 'subjonctifPlusQueParfait', label: 'Subjonctif plus-que-parfait', quizzable: true },
+        { key: 'passeSimple',              label: 'Passé simple',                quizzable: false },
+        { key: 'subjonctifImparfait',      label: 'Subjonctif imparfait',        quizzable: false },
+        { key: 'subjonctifPlusQueParfait', label: 'Subjonctif plus-que-parfait', quizzable: false },
         { key: 'passeAnterieur',           label: 'Passé antérieur',             quizzable: false },
     ],
 };

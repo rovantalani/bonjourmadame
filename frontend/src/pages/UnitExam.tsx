@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { useParams } from 'react-router-dom';
+import { useSpeech } from '../hooks/useSpeech';
 import { useLearning } from '../context/LearningContext';
 import { useLearningNavigate } from '../hooks/useLearningNavigation';
 import { examProgressPath, recordQuizPass, setContentStatus, getContentStatus } from '../utils/courseProgress';
@@ -24,20 +25,38 @@ function QuestionContext({ context, repeated, french }: { context?: string; repe
         : passage;
 }
 
+function PracticeAudio({ title, text }: { title: string; text: string }) {
+    const { speak, stop, speaking, supported } = useSpeech();
+    return <li>
+        <span lang="fr">{title}</span>{' '}
+        {supported && <button type="button" aria-label={`${speaking ? 'Stop' : 'Play'} ${title}`}
+            onClick={() => speaking ? stop() : speak(text, 'fr-FR')}>
+            {speaking ? 'Stop' : 'Play'}
+        </button>}
+        <details className="exam-repeat-context">
+            <summary>{supported ? 'Read transcript' : 'Read transcript · Audio unavailable'}</summary>
+            <blockquote lang="fr">{text}</blockquote>
+        </details>
+    </li>;
+}
+
 function ProductivePractice({ speaking, writing, sources }: ExamProductivePractice) {
     return <details className="exam-notice">
         <summary>Speaking and writing practice</summary>
         <p>Use these tasks with a teacher or practice partner. They are separate from the quiz score.</p>
-        {sources?.map(source => <details className="exam-repeat-context" key={source.title}>
-            <summary>{source.title}</summary>
-            <blockquote lang="fr">{source.text}</blockquote>
-        </details>)}
         <h2>Speaking · {speaking.target}</h2>
         <p>{speaking.prompt}</p>
+        {speaking.listeningSources && <ol>{speaking.listeningSources.map(source =>
+            <PracticeAudio key={source.title} {...source} />)}
+        </ol>}
         <details><summary>Prompt for your practice partner</summary><p>{speaking.partnerPrompt}</p></details>
         <ul>{speaking.criteria.map(criterion => <li key={criterion}>{criterion}</li>)}</ul>
         <h2>Writing · {writing.target}</h2>
         <p>{writing.prompt}</p>
+        {sources?.map(source => <details className="exam-repeat-context" key={source.title}>
+            <summary>{source.title}</summary>
+            <blockquote lang="fr">{source.text}</blockquote>
+        </details>)}
         <ul>{writing.criteria.map(criterion => <li key={criterion}>{criterion}</li>)}</ul>
     </details>;
 }

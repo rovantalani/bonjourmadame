@@ -60,24 +60,35 @@ export function useSpeech() {
         const synth = window.speechSynthesis;
         if (!synth || typeof SpeechSynthesisUtterance === 'undefined') return;
         stopCurrentSpeech?.();
-        const utterance = new SpeechSynthesisUtterance(text);
+        const chunks = text.length <= 240 ? [text] : text.match(/.{1,240}(?:\s+|$)|\S+/gs) ?? [];
         const voice = selectVoice(synth.getVoices().length ? synth.getVoices() : voices.current, lang);
-        utterance.lang = voice?.lang ?? lang;
-        utterance.rate = rate;
-        if (voice) utterance.voice = voice;
-        activeUtterance.current = utterance;
-        stopCurrentSpeech = stop;
-        utterance.onstart = () => setSpeaking(true);
         const finish = () => {
-            if (activeUtterance.current !== utterance) return;
             activeUtterance.current = null;
             stopCurrentSpeech = null;
             setSpeaking(false);
         };
-        utterance.onend = finish;
-        utterance.onerror = finish;
+        const playChunk = (index: number) => {
+            const chunk = chunks[index];
+            if (chunk === undefined) {
+                finish();
+                return;
+            }
+            const utterance = new SpeechSynthesisUtterance(chunk);
+            utterance.lang = voice?.lang ?? lang;
+            utterance.rate = rate;
+            if (voice) utterance.voice = voice;
+            activeUtterance.current = utterance;
+            utterance.onend = () => {
+                if (activeUtterance.current === utterance) playChunk(index + 1);
+            };
+            utterance.onerror = () => {
+                if (activeUtterance.current === utterance) finish();
+            };
+            synth.speak(utterance);
+        };
+        stopCurrentSpeech = stop;
         setSpeaking(true);
-        synth.speak(utterance);
+        playChunk(0);
     }, [stop]);
 
     return { speak, stop, speaking, supported };

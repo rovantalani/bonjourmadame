@@ -1,143 +1,1141 @@
 import type { Course } from '../../../types/courses';
 
 export const courseC2: Course = {
-    level: "C2",
-    title: "Mastery and Nuance",
-    description: "Handle literary registers, implicit arguments, rhetorical subtleties and sophisticated mediation.",
-    color: "var(--course-c2)",
-    textColor: "var(--level-c2-text)",
-    units: [
-        { number: 1, title: "Nuances du discours" },
-        { number: 2, title: "Littérature et esthétique" },
-        { number: 3, title: "Mémoire et histoire" },
-        { number: 4, title: "Philosophie et valeurs" },
-        { number: 5, title: "Sciences, pouvoir et incertitude" },
-        { number: 6, title: "Langue, identité et traduction" },
-        { number: 7, title: "Rhétorique et médiation experte" },
-        { number: 8, title: 'FINAL EXAM', kind: 'final-exam' },
-    ],
-    steps: [
-        // Unit 1 — Nuances du discours
-        { id: "c2-vocabulary-pragmatique-et-sous-entendus", title: "Pragmatique et sous-entendus", module: "vocabulary", type: "vocabulary", contentId: "c2-pragmatique-et-sous-entendus", path: "/vocabulary/c2-pragmatique-et-sous-entendus", unit: 1 },
-        { id: "c2-reading-leloge-qui-nen-est-pas-un", title: "Reading: L’éloge qui n’en est pas un", module: "lectures", type: "reading", contentId: "c2-leloge-qui-nen-est-pas-un", path: "/lectures/reading/c2-leloge-qui-nen-est-pas-un", unit: 1 },
-        { id: "c2-reading-vocab-leloge-qui-nen-est-pas-un", title: "Vocabulary: L’éloge qui n’en est pas un", module: "vocabulary", type: "vocabulary", contentId: "c2-leloge-qui-nen-est-pas-un", path: "/vocabulary/c2-leloge-qui-nen-est-pas-un", unit: 1 },
-        { id: "c2-grammar-ironie-antiphrase-et-distance", title: "Ironie, antiphrase et distance", module: "lectures", type: "grammar", contentId: "c2-ironie-antiphrase-et-distance", path: "/lectures/grammar/c2-ironie-antiphrase-et-distance", unit: 1 },
-        { id: "c2-reading-les-precautions-qui-accusent", title: "Reading: Les précautions qui accusent", module: "lectures", type: "reading", contentId: "c2-les-precautions-qui-accusent", path: "/lectures/reading/c2-les-precautions-qui-accusent", unit: 1 },
-        { id: "c2-reading-vocab-les-precautions-qui-accusent", title: "Vocabulary: Les précautions qui accusent", module: "vocabulary", type: "vocabulary", contentId: "c2-les-precautions-qui-accusent", path: "/vocabulary/c2-les-precautions-qui-accusent", unit: 1 },
-        { id: "c2-grammar-precautions-oratoires-et-litote", title: "Précautions oratoires et litote", module: "lectures", type: "grammar", contentId: "c2-precautions-oratoires-et-litote", path: "/lectures/grammar/c2-precautions-oratoires-et-litote", unit: 1 },
-        { id: "c2-verbs-demystifier", title: "Verb: démystifier", module: "verbs", type: "verbs", contentId: "c2-demystifier", path: "/verbs/c2-demystifier/table", unit: 1 },
-        { id: "c2-vocabulary-registre-et-ironie", title: "Registre et ironie", module: "vocabulary", type: "vocabulary", contentId: "c2-registre-et-ironie", path: "/vocabulary/c2-registre-et-ironie", unit: 1 },
-        { id: "c2-reading-le-sous-entendu-au-cur-de-la-negociation", title: "Reading: Le sous-entendu au cœur de la négociation", module: "lectures", type: "reading", contentId: "c2-le-sous-entendu-au-cur-de-la-negociation", path: "/lectures/reading/c2-le-sous-entendu-au-cur-de-la-negociation", unit: 1 },
-        { id: "c2-reading-vocab-le-sous-entendu-au-cur-de-la-negociation", title: "Vocabulary: Le sous-entendu au cœur de la négociation", module: "vocabulary", type: "vocabulary", contentId: "c2-le-sous-entendu-au-cur-de-la-negociation", path: "/vocabulary/c2-le-sous-entendu-au-cur-de-la-negociation", unit: 1 },
-        { id: "c2-grammar-modalite-epistemique-et-engagement", title: "Modalité épistémique et engagement", module: "lectures", type: "grammar", contentId: "c2-modalite-epistemique-et-engagement", path: "/lectures/grammar/c2-modalite-epistemique-et-engagement", unit: 1 },
-        { id: "c2-phrases-decrypter-limplicite-et-les-sous-entendus", title: "Décrypter l’implicite et les sous-entendus", module: "lectures", type: "phrases", contentId: "c2-decrypter-limplicite-et-les-sous-entendus", path: "/lectures/phrases/c2-decrypter-limplicite-et-les-sous-entendus", unit: 1 },
-        { id: "c2-reading-lautorite-dune-voix-hesitante", title: "Reading: L’autorité d’une voix hésitante", module: "lectures", type: "reading", contentId: "c2-lautorite-dune-voix-hesitante", path: "/lectures/reading/c2-lautorite-dune-voix-hesitante", unit: 1 },
-        { id: "c2-reading-vocab-lautorite-dune-voix-hesitante", title: "Vocabulary: L’autorité d’une voix hésitante", module: "vocabulary", type: "vocabulary", contentId: "c2-lautorite-dune-voix-hesitante", path: "/vocabulary/c2-lautorite-dune-voix-hesitante", unit: 1 },
-        { id: "c2-exam-1", title: "Unit 1 exam", module: "exams", type: "exams", contentId: "c2-exam-1", path: "/exams/1", unit: 1, available: true, isDemo: false },
-        // Unit 2 — Littérature et esthétique
-        { id: "c2-vocabulary-analyse-litteraire", title: "Analyse littéraire", module: "vocabulary", type: "vocabulary", contentId: "c2-analyse-litteraire", path: "/vocabulary/c2-analyse-litteraire", unit: 2 },
-        { id: "c2-reading-la-ville-comme-personnage", title: "Reading: La ville comme personnage", module: "lectures", type: "reading", contentId: "c2-la-ville-comme-personnage", path: "/lectures/reading/c2-la-ville-comme-personnage", unit: 2 },
-        { id: "c2-reading-vocab-la-ville-comme-personnage", title: "Vocabulary: La ville comme personnage", module: "vocabulary", type: "vocabulary", contentId: "c2-la-ville-comme-personnage", path: "/vocabulary/c2-la-ville-comme-personnage", unit: 2 },
-        { id: "c2-grammar-le-passe-simple-et-sa-valeur-narrative", title: "Le passé simple et sa valeur narrative", module: "lectures", type: "grammar", contentId: "c2-le-passe-simple-et-sa-valeur-narrative", path: "/lectures/grammar/c2-le-passe-simple-et-sa-valeur-narrative", unit: 2 },
-        { id: "c2-reading-le-narrateur-qui-se-contredit", title: "Reading: Le narrateur qui se contredit", module: "lectures", type: "reading", contentId: "c2-le-narrateur-qui-se-contredit", path: "/lectures/reading/c2-le-narrateur-qui-se-contredit", unit: 2 },
-        { id: "c2-reading-vocab-le-narrateur-qui-se-contredit", title: "Vocabulary: Le narrateur qui se contredit", module: "vocabulary", type: "vocabulary", contentId: "c2-le-narrateur-qui-se-contredit", path: "/vocabulary/c2-le-narrateur-qui-se-contredit", unit: 2 },
-        { id: "c2-grammar-passe-anterieur-et-anteriorite-litteraire", title: "Passé antérieur et antériorité littéraire", module: "lectures", type: "grammar", contentId: "c2-passe-anterieur-et-anteriorite-litteraire", path: "/lectures/grammar/c2-passe-anterieur-et-anteriorite-litteraire", unit: 2 },
-        { id: "c2-verbs-insinuer", title: "Verb: insinuer", module: "verbs", type: "verbs", contentId: "c2-insinuer", path: "/verbs/c2-insinuer/table", unit: 2 },
-        { id: "c2-vocabulary-narration-et-style", title: "Narration et style", module: "vocabulary", type: "vocabulary", contentId: "c2-narration-et-style", path: "/vocabulary/c2-narration-et-style", unit: 2 },
-        { id: "c2-reading-le-silence-apres-la-derniere-phrase", title: "Reading: Le silence après la dernière phrase", module: "lectures", type: "reading", contentId: "c2-le-silence-apres-la-derniere-phrase", path: "/lectures/reading/c2-le-silence-apres-la-derniere-phrase", unit: 2 },
-        { id: "c2-reading-vocab-le-silence-apres-la-derniere-phrase", title: "Vocabulary: Le silence après la dernière phrase", module: "vocabulary", type: "vocabulary", contentId: "c2-le-silence-apres-la-derniere-phrase", path: "/vocabulary/c2-le-silence-apres-la-derniere-phrase", unit: 2 },
-        { id: "c2-grammar-focalisation-et-voix-narrative", title: "Focalisation et voix narrative", module: "lectures", type: "grammar", contentId: "c2-focalisation-et-voix-narrative", path: "/lectures/grammar/c2-focalisation-et-voix-narrative", unit: 2 },
-        { id: "c2-verbs-detourner", title: "Verb: détourner", module: "verbs", type: "verbs", contentId: "c2-detourner", path: "/verbs/c2-detourner/table", unit: 2 },
-        { id: "c2-phrases-analyser-la-forme-et-la-voix-litteraires", title: "Analyser la forme et la voix littéraires", module: "lectures", type: "phrases", contentId: "c2-analyser-la-forme-et-la-voix-litteraires", path: "/lectures/phrases/c2-analyser-la-forme-et-la-voix-litteraires", unit: 2 },
-        { id: "c2-reading-imiter-pour-inventer", title: "Reading: Imiter pour inventer", module: "lectures", type: "reading", contentId: "c2-imiter-pour-inventer", path: "/lectures/reading/c2-imiter-pour-inventer", unit: 2 },
-        { id: "c2-reading-vocab-imiter-pour-inventer", title: "Vocabulary: Imiter pour inventer", module: "vocabulary", type: "vocabulary", contentId: "c2-imiter-pour-inventer", path: "/vocabulary/c2-imiter-pour-inventer", unit: 2 },
-        { id: "c2-exam-2", title: "Unit 2 exam", module: "exams", type: "exams", contentId: "c2-exam-2", path: "/exams/2", unit: 2, available: true, isDemo: false },
-        // Unit 3 — Mémoire et histoire
-        { id: "c2-vocabulary-memoire-et-sources", title: "Mémoire et sources", module: "vocabulary", type: "vocabulary", contentId: "c2-memoire-et-sources", path: "/vocabulary/c2-memoire-et-sources", unit: 3 },
-        { id: "c2-reading-le-monument-et-le-recit-national", title: "Reading: Le monument et le récit national", module: "lectures", type: "reading", contentId: "c2-le-monument-et-le-recit-national", path: "/lectures/reading/c2-le-monument-et-le-recit-national", unit: 3 },
-        { id: "c2-reading-vocab-le-monument-et-le-recit-national", title: "Vocabulary: Le monument et le récit national", module: "vocabulary", type: "vocabulary", contentId: "c2-le-monument-et-le-recit-national", path: "/vocabulary/c2-le-monument-et-le-recit-national", unit: 3 },
-        { id: "c2-grammar-registre-historiographique-et-precaution", title: "Registre historiographique et précaution", module: "lectures", type: "grammar", contentId: "c2-registre-historiographique-et-precaution", path: "/lectures/grammar/c2-registre-historiographique-et-precaution", unit: 3 },
-        { id: "c2-reading-les-archives-parlent-elles-delles-memes", title: "Reading: Les archives parlent-elles d’elles-mêmes ?", module: "lectures", type: "reading", contentId: "c2-les-archives-parlent-elles-delles-memes", path: "/lectures/reading/c2-les-archives-parlent-elles-delles-memes", unit: 3 },
-        { id: "c2-reading-vocab-les-archives-parlent-elles-delles-memes", title: "Vocabulary: Les archives parlent-elles d’elles-mêmes ?", module: "vocabulary", type: "vocabulary", contentId: "c2-les-archives-parlent-elles-delles-memes", path: "/vocabulary/c2-les-archives-parlent-elles-delles-memes", unit: 3 },
-        { id: "c2-grammar-subjonctif-imparfait-reconnaissance", title: "Subjonctif imparfait : reconnaissance", module: "lectures", type: "grammar", contentId: "c2-subjonctif-imparfait-reconnaissance", path: "/lectures/grammar/c2-subjonctif-imparfait-reconnaissance", unit: 3 },
-        { id: "c2-verbs-recuser", title: "Verb: récuser", module: "verbs", type: "verbs", contentId: "c2-recuser", path: "/verbs/c2-recuser/table", unit: 3 },
-        { id: "c2-vocabulary-historiographie", title: "Historiographie", module: "vocabulary", type: "vocabulary", contentId: "c2-historiographie", path: "/vocabulary/c2-historiographie", unit: 3 },
-        { id: "c2-reading-la-nostalgie-des-epoques-inconnues", title: "Reading: La nostalgie des époques inconnues", module: "lectures", type: "reading", contentId: "c2-la-nostalgie-des-epoques-inconnues", path: "/lectures/reading/c2-la-nostalgie-des-epoques-inconnues", unit: 3 },
-        { id: "c2-reading-vocab-la-nostalgie-des-epoques-inconnues", title: "Vocabulary: La nostalgie des époques inconnues", module: "vocabulary", type: "vocabulary", contentId: "c2-la-nostalgie-des-epoques-inconnues", path: "/vocabulary/c2-la-nostalgie-des-epoques-inconnues", unit: 3 },
-        { id: "c2-grammar-enoncer-la-reserve-sans-relativisme", title: "Énoncer la réserve sans relativisme", module: "lectures", type: "grammar", contentId: "c2-enoncer-la-reserve-sans-relativisme", path: "/lectures/grammar/c2-enoncer-la-reserve-sans-relativisme", unit: 3 },
-        { id: "c2-verbs-rehabiliter", title: "Verb: réhabiliter", module: "verbs", type: "verbs", contentId: "c2-rehabiliter", path: "/verbs/c2-rehabiliter/table", unit: 3 },
-        { id: "c2-phrases-interroger-la-construction-du-passe", title: "Interroger la construction du passé", module: "lectures", type: "phrases", contentId: "c2-interroger-la-construction-du-passe", path: "/lectures/phrases/c2-interroger-la-construction-du-passe", unit: 3 },
-        { id: "c2-reading-la-commemoration-et-les-generations", title: "Reading: La commémoration et les générations", module: "lectures", type: "reading", contentId: "c2-la-commemoration-et-les-generations", path: "/lectures/reading/c2-la-commemoration-et-les-generations", unit: 3 },
-        { id: "c2-reading-vocab-la-commemoration-et-les-generations", title: "Vocabulary: La commémoration et les générations", module: "vocabulary", type: "vocabulary", contentId: "c2-la-commemoration-et-les-generations", path: "/vocabulary/c2-la-commemoration-et-les-generations", unit: 3 },
-        { id: "c2-exam-3", title: "Unit 3 exam", module: "exams", type: "exams", contentId: "c2-exam-3", path: "/exams/3", unit: 3, available: true, isDemo: false },
-        // Unit 4 — Philosophie et valeurs
-        { id: "c2-vocabulary-philosophie-morale", title: "Philosophie morale", module: "vocabulary", type: "vocabulary", contentId: "c2-philosophie-morale", path: "/vocabulary/c2-philosophie-morale", unit: 4 },
-        { id: "c2-reading-le-dilemme-sans-solution-pure", title: "Reading: Le dilemme sans solution pure", module: "lectures", type: "reading", contentId: "c2-le-dilemme-sans-solution-pure", path: "/lectures/reading/c2-le-dilemme-sans-solution-pure", unit: 4 },
-        { id: "c2-reading-vocab-le-dilemme-sans-solution-pure", title: "Vocabulary: Le dilemme sans solution pure", module: "vocabulary", type: "vocabulary", contentId: "c2-le-dilemme-sans-solution-pure", path: "/vocabulary/c2-le-dilemme-sans-solution-pure", unit: 4 },
-        { id: "c2-grammar-hypothese-contrefactuelle-et-irreel-du-passe", title: "Hypothèse contrefactuelle et irréel du passé", module: "lectures", type: "grammar", contentId: "c2-hypothese-contrefactuelle-et-irreel-du-passe", path: "/lectures/grammar/c2-hypothese-contrefactuelle-et-irreel-du-passe", unit: 4 },
-        { id: "c2-reading-la-sincerite-suffit-elle", title: "Reading: La sincérité suffit-elle ?", module: "lectures", type: "reading", contentId: "c2-la-sincerite-suffit-elle", path: "/lectures/reading/c2-la-sincerite-suffit-elle", unit: 4 },
-        { id: "c2-reading-vocab-la-sincerite-suffit-elle", title: "Vocabulary: La sincérité suffit-elle ?", module: "vocabulary", type: "vocabulary", contentId: "c2-la-sincerite-suffit-elle", path: "/vocabulary/c2-la-sincerite-suffit-elle", unit: 4 },
-        { id: "c2-grammar-concession-paradoxale-et-refutation", title: "Concession paradoxale et réfutation", module: "lectures", type: "grammar", contentId: "c2-concession-paradoxale-et-refutation", path: "/lectures/grammar/c2-concession-paradoxale-et-refutation", unit: 4 },
-        { id: "c2-verbs-ebranler", title: "Verb: ébranler", module: "verbs", type: "verbs", contentId: "c2-ebranler", path: "/verbs/c2-ebranler/table", unit: 4 },
-        { id: "c2-vocabulary-dilemmes-et-responsabilite", title: "Dilemmes et responsabilité", module: "vocabulary", type: "vocabulary", contentId: "c2-dilemmes-et-responsabilite", path: "/vocabulary/c2-dilemmes-et-responsabilite", unit: 4 },
-        { id: "c2-reading-luniversel-et-les-situations-singulieres", title: "Reading: L’universel et les situations singulières", module: "lectures", type: "reading", contentId: "c2-luniversel-et-les-situations-singulieres", path: "/lectures/reading/c2-luniversel-et-les-situations-singulieres", unit: 4 },
-        { id: "c2-reading-vocab-luniversel-et-les-situations-singulieres", title: "Vocabulary: L’universel et les situations singulières", module: "vocabulary", type: "vocabulary", contentId: "c2-luniversel-et-les-situations-singulieres", path: "/vocabulary/c2-luniversel-et-les-situations-singulieres", unit: 4 },
-        { id: "c2-phrases-deliberer-sur-des-dilemmes-ethiques", title: "Délibérer sur des dilemmes éthiques", module: "lectures", type: "phrases", contentId: "c2-deliberer-sur-des-dilemmes-ethiques", path: "/lectures/phrases/c2-deliberer-sur-des-dilemmes-ethiques", unit: 4 },
-        { id: "c2-reading-la-responsabilite-des-consequences-lointaines", title: "Reading: La responsabilité des conséquences lointaines", module: "lectures", type: "reading", contentId: "c2-la-responsabilite-des-consequences-lointaines", path: "/lectures/reading/c2-la-responsabilite-des-consequences-lointaines", unit: 4 },
-        { id: "c2-reading-vocab-la-responsabilite-des-consequences-lointaines", title: "Vocabulary: La responsabilité des conséquences lointaines", module: "vocabulary", type: "vocabulary", contentId: "c2-la-responsabilite-des-consequences-lointaines", path: "/vocabulary/c2-la-responsabilite-des-consequences-lointaines", unit: 4 },
-        { id: "c2-exam-4", title: "Unit 4 exam", module: "exams", type: "exams", contentId: "c2-exam-4", path: "/exams/4", unit: 4, available: true, isDemo: false },
-        // Unit 5 — Sciences, pouvoir et incertitude
-        { id: "c2-vocabulary-preuve-et-incertitude", title: "Preuve et incertitude", module: "vocabulary", type: "vocabulary", contentId: "c2-preuve-et-incertitude", path: "/vocabulary/c2-preuve-et-incertitude", unit: 5 },
-        { id: "c2-reading-la-technologie-comme-promesse-politique", title: "Reading: La technologie comme promesse politique", module: "lectures", type: "reading", contentId: "c2-la-technologie-comme-promesse-politique", path: "/lectures/reading/c2-la-technologie-comme-promesse-politique", unit: 5 },
-        { id: "c2-reading-vocab-la-technologie-comme-promesse-politique", title: "Vocabulary: La technologie comme promesse politique", module: "vocabulary", type: "vocabulary", contentId: "c2-la-technologie-comme-promesse-politique", path: "/vocabulary/c2-la-technologie-comme-promesse-politique", unit: 5 },
-        { id: "c2-grammar-conditionnel-dinformation-et-de-conjecture", title: "Conditionnel d’information et de conjecture", module: "lectures", type: "grammar", contentId: "c2-conditionnel-dinformation-et-de-conjecture", path: "/lectures/grammar/c2-conditionnel-dinformation-et-de-conjecture", unit: 5 },
-        { id: "c2-reading-le-chiffre-et-son-prestige", title: "Reading: Le chiffre et son prestige", module: "lectures", type: "reading", contentId: "c2-le-chiffre-et-son-prestige", path: "/lectures/reading/c2-le-chiffre-et-son-prestige", unit: 5 },
-        { id: "c2-reading-vocab-le-chiffre-et-son-prestige", title: "Vocabulary: Le chiffre et son prestige", module: "vocabulary", type: "vocabulary", contentId: "c2-le-chiffre-et-son-prestige", path: "/vocabulary/c2-le-chiffre-et-son-prestige", unit: 5 },
-        { id: "c2-grammar-definition-restriction-et-portee-logique", title: "Définition, restriction et portée logique", module: "lectures", type: "grammar", contentId: "c2-definition-restriction-et-portee-logique", path: "/lectures/grammar/c2-definition-restriction-et-portee-logique", unit: 5 },
-        { id: "c2-verbs-conjecturer", title: "Verb: conjecturer", module: "verbs", type: "verbs", contentId: "c2-conjecturer", path: "/verbs/c2-conjecturer/table", unit: 5 },
-        { id: "c2-vocabulary-technosciences", title: "Technosciences", module: "vocabulary", type: "vocabulary", contentId: "c2-technosciences", path: "/vocabulary/c2-technosciences", unit: 5 },
-        { id: "c2-reading-predire-nest-pas-decider", title: "Reading: Prédire n’est pas décider", module: "lectures", type: "reading", contentId: "c2-predire-nest-pas-decider", path: "/lectures/reading/c2-predire-nest-pas-decider", unit: 5 },
-        { id: "c2-reading-vocab-predire-nest-pas-decider", title: "Vocabulary: Prédire n’est pas décider", module: "vocabulary", type: "vocabulary", contentId: "c2-predire-nest-pas-decider", path: "/vocabulary/c2-predire-nest-pas-decider", unit: 5 },
-        { id: "c2-grammar-refutation-dune-causalite-abusive", title: "Réfutation d’une causalité abusive", module: "lectures", type: "grammar", contentId: "c2-refutation-dune-causalite-abusive", path: "/lectures/grammar/c2-refutation-dune-causalite-abusive", unit: 5 },
-        { id: "c2-phrases-mettre-a-lepreuve-les-discours-scientifiques", title: "Mettre à l’épreuve les discours scientifiques", module: "lectures", type: "phrases", contentId: "c2-mettre-a-lepreuve-les-discours-scientifiques", path: "/lectures/phrases/c2-mettre-a-lepreuve-les-discours-scientifiques", unit: 5 },
-        { id: "c2-reading-le-progres-et-ses-effets-rebonds", title: "Reading: Le progrès et ses effets rebonds", module: "lectures", type: "reading", contentId: "c2-le-progres-et-ses-effets-rebonds", path: "/lectures/reading/c2-le-progres-et-ses-effets-rebonds", unit: 5 },
-        { id: "c2-reading-vocab-le-progres-et-ses-effets-rebonds", title: "Vocabulary: Le progrès et ses effets rebonds", module: "vocabulary", type: "vocabulary", contentId: "c2-le-progres-et-ses-effets-rebonds", path: "/vocabulary/c2-le-progres-et-ses-effets-rebonds", unit: 5 },
-        { id: "c2-exam-5", title: "Unit 5 exam", module: "exams", type: "exams", contentId: "c2-exam-5", path: "/exams/5", unit: 5, available: true, isDemo: false },
-        // Unit 6 — Langue, identité et traduction
-        { id: "c2-vocabulary-sociolinguistique", title: "Sociolinguistique", module: "vocabulary", type: "vocabulary", contentId: "c2-sociolinguistique", path: "/vocabulary/c2-sociolinguistique", unit: 6 },
-        { id: "c2-reading-une-langue-nest-pas-un-musee", title: "Reading: Une langue n’est pas un musée", module: "lectures", type: "reading", contentId: "c2-une-langue-nest-pas-un-musee", path: "/lectures/reading/c2-une-langue-nest-pas-un-musee", unit: 6 },
-        { id: "c2-reading-vocab-une-langue-nest-pas-un-musee", title: "Vocabulary: Une langue n’est pas un musée", module: "vocabulary", type: "vocabulary", contentId: "c2-une-langue-nest-pas-un-musee", path: "/vocabulary/c2-une-langue-nest-pas-un-musee", unit: 6 },
-        { id: "c2-grammar-variation-norme-et-registre", title: "Variation, norme et registre", module: "lectures", type: "grammar", contentId: "c2-variation-norme-et-registre", path: "/lectures/grammar/c2-variation-norme-et-registre", unit: 6 },
-        { id: "c2-reading-lintraduisible-une-frontiere-mouvante", title: "Reading: L’intraduisible, une frontière mouvante", module: "lectures", type: "reading", contentId: "c2-lintraduisible-une-frontiere-mouvante", path: "/lectures/reading/c2-lintraduisible-une-frontiere-mouvante", unit: 6 },
-        { id: "c2-reading-vocab-lintraduisible-une-frontiere-mouvante", title: "Vocabulary: L’intraduisible, une frontière mouvante", module: "vocabulary", type: "vocabulary", contentId: "c2-lintraduisible-une-frontiere-mouvante", path: "/vocabulary/c2-lintraduisible-une-frontiere-mouvante", unit: 6 },
-        { id: "c2-grammar-ambiguite-syntaxique-et-reinterpretation", title: "Ambiguïté syntaxique et réinterprétation", module: "lectures", type: "grammar", contentId: "c2-ambiguite-syntaxique-et-reinterpretation", path: "/lectures/grammar/c2-ambiguite-syntaxique-et-reinterpretation", unit: 6 },
-        { id: "c2-verbs-corroborer", title: "Verb: corroborer", module: "verbs", type: "verbs", contentId: "c2-corroborer", path: "/verbs/c2-corroborer/table", unit: 6 },
-        { id: "c2-vocabulary-traduction-et-variation", title: "Traduction et variation", module: "vocabulary", type: "vocabulary", contentId: "c2-traduction-et-variation", path: "/vocabulary/c2-traduction-et-variation", unit: 6 },
-        { id: "c2-reading-le-plurilinguisme-au-quotidien", title: "Reading: Le plurilinguisme au quotidien", module: "lectures", type: "reading", contentId: "c2-le-plurilinguisme-au-quotidien", path: "/lectures/reading/c2-le-plurilinguisme-au-quotidien", unit: 6 },
-        { id: "c2-reading-vocab-le-plurilinguisme-au-quotidien", title: "Vocabulary: Le plurilinguisme au quotidien", module: "vocabulary", type: "vocabulary", contentId: "c2-le-plurilinguisme-au-quotidien", path: "/vocabulary/c2-le-plurilinguisme-au-quotidien", unit: 6 },
-        { id: "c2-verbs-transcender", title: "Verb: transcender", module: "verbs", type: "verbs", contentId: "c2-transcender", path: "/verbs/c2-transcender/table", unit: 6 },
-        { id: "c2-phrases-naviguer-entre-registres-et-cultures", title: "Naviguer entre registres et cultures", module: "lectures", type: "phrases", contentId: "c2-naviguer-entre-registres-et-cultures", path: "/lectures/phrases/c2-naviguer-entre-registres-et-cultures", unit: 6 },
-        { id: "c2-reading-laccent-ce-jugement-deguise", title: "Reading: L’accent, ce jugement déguisé", module: "lectures", type: "reading", contentId: "c2-laccent-ce-jugement-deguise", path: "/lectures/reading/c2-laccent-ce-jugement-deguise", unit: 6 },
-        { id: "c2-reading-vocab-laccent-ce-jugement-deguise", title: "Vocabulary: L’accent, ce jugement déguisé", module: "vocabulary", type: "vocabulary", contentId: "c2-laccent-ce-jugement-deguise", path: "/vocabulary/c2-laccent-ce-jugement-deguise", unit: 6 },
-        { id: "c2-exam-6", title: "Unit 6 exam", module: "exams", type: "exams", contentId: "c2-exam-6", path: "/exams/6", unit: 6, available: true, isDemo: false },
-        // Unit 7 — Rhétorique et médiation experte
-        { id: "c2-vocabulary-argumentation-experte", title: "Argumentation experte", module: "vocabulary", type: "vocabulary", contentId: "c2-argumentation-experte", path: "/vocabulary/c2-argumentation-experte", unit: 7 },
-        { id: "c2-reading-la-synthese-qui-trahit-par-exces-de-clarte", title: "Reading: La synthèse qui trahit par excès de clarté", module: "lectures", type: "reading", contentId: "c2-la-synthese-qui-trahit-par-exces-de-clarte", path: "/lectures/reading/c2-la-synthese-qui-trahit-par-exces-de-clarte", unit: 7 },
-        { id: "c2-reading-vocab-la-synthese-qui-trahit-par-exces-de-clarte", title: "Vocabulary: La synthèse qui trahit par excès de clarté", module: "vocabulary", type: "vocabulary", contentId: "c2-la-synthese-qui-trahit-par-exces-de-clarte", path: "/vocabulary/c2-la-synthese-qui-trahit-par-exces-de-clarte", unit: 7 },
-        { id: "c2-grammar-polyphonie-et-attribution-des-voix", title: "Polyphonie et attribution des voix", module: "lectures", type: "grammar", contentId: "c2-polyphonie-et-attribution-des-voix", path: "/lectures/grammar/c2-polyphonie-et-attribution-des-voix", unit: 7 },
-        { id: "c2-reading-refuter-sans-humilier", title: "Reading: Réfuter sans humilier", module: "lectures", type: "reading", contentId: "c2-refuter-sans-humilier", path: "/lectures/reading/c2-refuter-sans-humilier", unit: 7 },
-        { id: "c2-reading-vocab-refuter-sans-humilier", title: "Vocabulary: Réfuter sans humilier", module: "vocabulary", type: "vocabulary", contentId: "c2-refuter-sans-humilier", path: "/vocabulary/c2-refuter-sans-humilier", unit: 7 },
-        { id: "c2-grammar-argumentation-par-concession-strategique", title: "Argumentation par concession stratégique", module: "lectures", type: "grammar", contentId: "c2-argumentation-par-concession-strategique", path: "/lectures/grammar/c2-argumentation-par-concession-strategique", unit: 7 },
-        { id: "c2-verbs-refuter", title: "Verb: réfuter", module: "verbs", type: "verbs", contentId: "c2-refuter", path: "/verbs/c2-refuter/table", unit: 7 },
-        { id: "c2-vocabulary-mediation-et-negociation", title: "Médiation et négociation", module: "vocabulary", type: "vocabulary", contentId: "c2-mediation-et-negociation", path: "/vocabulary/c2-mediation-et-negociation", unit: 7 },
-        { id: "c2-reading-lobjection-decisive-et-ses-limites", title: "Reading: L’objection décisive et ses limites", module: "lectures", type: "reading", contentId: "c2-lobjection-decisive-et-ses-limites", path: "/lectures/reading/c2-lobjection-decisive-et-ses-limites", unit: 7 },
-        { id: "c2-reading-vocab-lobjection-decisive-et-ses-limites", title: "Vocabulary: L’objection décisive et ses limites", module: "vocabulary", type: "vocabulary", contentId: "c2-lobjection-decisive-et-ses-limites", path: "/vocabulary/c2-lobjection-decisive-et-ses-limites", unit: 7 },
-        { id: "c2-grammar-clore-sans-feindre-lunanimite", title: "Clore sans feindre l’unanimité", module: "lectures", type: "grammar", contentId: "c2-clore-sans-feindre-lunanimite", path: "/lectures/grammar/c2-clore-sans-feindre-lunanimite", unit: 7 },
-        { id: "c2-phrases-medier-un-desaccord-de-haut-niveau", title: "Médier un désaccord de haut niveau", module: "lectures", type: "phrases", contentId: "c2-medier-un-desaccord-de-haut-niveau", path: "/lectures/phrases/c2-medier-un-desaccord-de-haut-niveau", unit: 7 },
-        { id: "c2-reading-un-accord-qui-ne-gomme-pas-les-divergences", title: "Reading: Un accord qui ne gomme pas les divergences", module: "lectures", type: "reading", contentId: "c2-un-accord-qui-ne-gomme-pas-les-divergences", path: "/lectures/reading/c2-un-accord-qui-ne-gomme-pas-les-divergences", unit: 7 },
-        { id: "c2-reading-vocab-un-accord-qui-ne-gomme-pas-les-divergences", title: "Vocabulary: Un accord qui ne gomme pas les divergences", module: "vocabulary", type: "vocabulary", contentId: "c2-un-accord-qui-ne-gomme-pas-les-divergences", path: "/vocabulary/c2-un-accord-qui-ne-gomme-pas-les-divergences", unit: 7 },
-        { id: "c2-exam-7", title: "Unit 7 exam", module: "exams", type: "exams", contentId: "c2-exam-7", path: "/exams/7", unit: 7, available: true, isDemo: false },
-        // Unit 8 — FINAL EXAM
-        { id: "c2-exam-final", title: "C2 final exam", module: "exams", type: "exams", contentId: "c2-exam-final", path: "/exams/final", unit: 8, available: true, isDemo: false },
-    ],
+  "level": "C2",
+  "title": "French C2 — Stylistic mastery, mediation and critical synthesis",
+  "description": "Seven advanced CEFR C2 units, 28 independent readings, reading-first grammar and original cumulative practice assessments.",
+  "color": "var(--course-c2)",
+  "textColor": "var(--level-c2-text)",
+  "units": [
+    {
+      "number": 1,
+      "title": "L’art du désaccord"
+    },
+    {
+      "number": 2,
+      "title": "Langues, voix et traduction"
+    },
+    {
+      "number": 3,
+      "title": "Savoirs, preuves et incertitudes"
+    },
+    {
+      "number": 4,
+      "title": "Littérature, archives et mémoires"
+    },
+    {
+      "number": 5,
+      "title": "Droit, institutions et responsabilités"
+    },
+    {
+      "number": 6,
+      "title": "Écologie, modèles et choix collectifs"
+    },
+    {
+      "number": 7,
+      "title": "Synthétiser, nuancer et convaincre"
+    },
+    {
+      "number": 8,
+      "title": "FINAL EXAM",
+      "kind": "final-exam"
+    }
+  ],
+  "steps": [
+    {
+      "id": "c2-vocabulary-c2-general-u1-1",
+      "title": "Disagreement and facework",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-general-u1-1",
+      "path": "/vocabulary/c2-general-u1-1",
+      "unit": 1
+    },
+    {
+      "id": "c2-reading-c2-r01",
+      "title": "Reading: L’objection que personne ne voulait entendre",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r01",
+      "path": "/lectures/reading/c2-r01",
+      "unit": 1
+    },
+    {
+      "id": "c2-vocabulary-c2-r01",
+      "title": "Reading vocabulary: L’objection que personne ne voulait entendre",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r01",
+      "path": "/vocabulary/c2-r01",
+      "unit": 1
+    },
+    {
+      "id": "c2-grammar-c2-g01",
+      "title": "Conceding without capitulating: encore que, quitte à, sous réserve de",
+      "module": "lectures",
+      "type": "grammar",
+      "contentId": "c2-g01",
+      "path": "/lectures/grammar/c2-g01",
+      "unit": 1
+    },
+    {
+      "id": "c2-verbs-contester",
+      "title": "Verb and tense nuance: contester",
+      "module": "verbs",
+      "type": "verbs",
+      "contentId": "c2-contester",
+      "path": "/verbs/c2-contester/learn",
+      "unit": 1
+    },
+    {
+      "id": "c2-vocabulary-c2-general-u1-2",
+      "title": "Irony and institutional rhetoric",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-general-u1-2",
+      "path": "/vocabulary/c2-general-u1-2",
+      "unit": 1
+    },
+    {
+      "id": "c2-reading-c2-r02",
+      "title": "Reading: Les sourires de la note interne",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r02",
+      "path": "/lectures/reading/c2-r02",
+      "unit": 1
+    },
+    {
+      "id": "c2-vocabulary-c2-r02",
+      "title": "Reading vocabulary: Les sourires de la note interne",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r02",
+      "path": "/vocabulary/c2-r02",
+      "unit": 1
+    },
+    {
+      "id": "c2-grammar-c2-g02",
+      "title": "Reported certainty, irony and the journalistic conditional",
+      "module": "lectures",
+      "type": "grammar",
+      "contentId": "c2-g02",
+      "path": "/lectures/grammar/c2-g02",
+      "unit": 1
+    },
+    {
+      "id": "c2-verbs-nuancer",
+      "title": "Verb and tense nuance: nuancer",
+      "module": "verbs",
+      "type": "verbs",
+      "contentId": "c2-nuancer",
+      "path": "/verbs/c2-nuancer/learn",
+      "unit": 1
+    },
+    {
+      "id": "c2-vocabulary-c2-general-u1-3",
+      "title": "Legal and editorial reasoning",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-general-u1-3",
+      "path": "/vocabulary/c2-general-u1-3",
+      "unit": 1
+    },
+    {
+      "id": "c2-reading-c2-r03",
+      "title": "Reading: Le juge, le témoin et la formule",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r03",
+      "path": "/lectures/reading/c2-r03",
+      "unit": 1
+    },
+    {
+      "id": "c2-vocabulary-c2-r03",
+      "title": "Reading vocabulary: Le juge, le témoin et la formule",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r03",
+      "path": "/vocabulary/c2-r03",
+      "unit": 1
+    },
+    {
+      "id": "c2-grammar-c2-g03",
+      "title": "Cleft structures and the distribution of argumentative focus",
+      "module": "lectures",
+      "type": "grammar",
+      "contentId": "c2-g03",
+      "path": "/lectures/grammar/c2-g03",
+      "unit": 1
+    },
+    {
+      "id": "c2-reading-c2-r04",
+      "title": "Reading: Corriger sans se dédire",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r04",
+      "path": "/lectures/reading/c2-r04",
+      "unit": 1
+    },
+    {
+      "id": "c2-vocabulary-c2-r04",
+      "title": "Reading vocabulary: Corriger sans se dédire",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r04",
+      "path": "/vocabulary/c2-r04",
+      "unit": 1
+    },
+    {
+      "id": "c2-phrases-c2-phrases-u1",
+      "title": "Useful phrases: Disagree without misrepresenting",
+      "module": "lectures",
+      "type": "phrases",
+      "contentId": "c2-phrases-u1",
+      "path": "/lectures/phrases/c2-phrases-u1",
+      "unit": 1
+    },
+    {
+      "id": "fr-c2-exam-1",
+      "title": "Unit 1 exam",
+      "module": "exams",
+      "type": "exams",
+      "contentId": "c2-exam-1",
+      "path": "/exams/1",
+      "unit": 1,
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "id": "c2-vocabulary-c2-general-u2-1",
+      "title": "Translation philosophy",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-general-u2-1",
+      "path": "/vocabulary/c2-general-u2-1",
+      "unit": 2
+    },
+    {
+      "id": "c2-reading-c2-r05",
+      "title": "Reading: Une traduction qui refuse de trancher",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r05",
+      "path": "/lectures/reading/c2-r05",
+      "unit": 2
+    },
+    {
+      "id": "c2-vocabulary-c2-r05",
+      "title": "Reading vocabulary: Une traduction qui refuse de trancher",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r05",
+      "path": "/vocabulary/c2-r05",
+      "unit": 2
+    },
+    {
+      "id": "c2-grammar-c2-g04",
+      "title": "Polyphony: relaying someone else’s judgment fairly",
+      "module": "lectures",
+      "type": "grammar",
+      "contentId": "c2-g04",
+      "path": "/lectures/grammar/c2-g04",
+      "unit": 2
+    },
+    {
+      "id": "c2-verbs-reformuler",
+      "title": "Verb and tense nuance: reformuler",
+      "module": "verbs",
+      "type": "verbs",
+      "contentId": "c2-reformuler",
+      "path": "/verbs/c2-reformuler/learn",
+      "unit": 2
+    },
+    {
+      "id": "c2-vocabulary-c2-general-u2-2",
+      "title": "Voices, accents and registers",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-general-u2-2",
+      "path": "/vocabulary/c2-general-u2-2",
+      "unit": 2
+    },
+    {
+      "id": "c2-reading-c2-r06",
+      "title": "Reading: Procès-verbal de trois interprètes",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r06",
+      "path": "/lectures/reading/c2-r06",
+      "unit": 2
+    },
+    {
+      "id": "c2-vocabulary-c2-r06",
+      "title": "Reading vocabulary: Procès-verbal de trois interprètes",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r06",
+      "path": "/vocabulary/c2-r06",
+      "unit": 2
+    },
+    {
+      "id": "c2-grammar-c2-g05",
+      "title": "Exact reference: ce dont, ce à quoi and contrastive antecedents",
+      "module": "lectures",
+      "type": "grammar",
+      "contentId": "c2-g05",
+      "path": "/lectures/grammar/c2-g05",
+      "unit": 2
+    },
+    {
+      "id": "c2-vocabulary-c2-general-u2-3",
+      "title": "Language policy and ethics",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-general-u2-3",
+      "path": "/vocabulary/c2-general-u2-3",
+      "unit": 2
+    },
+    {
+      "id": "c2-reading-c2-r07",
+      "title": "Reading: Ce dont la communauté a besoin",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r07",
+      "path": "/lectures/reading/c2-r07",
+      "unit": 2
+    },
+    {
+      "id": "c2-vocabulary-c2-r07",
+      "title": "Reading vocabulary: Ce dont la communauté a besoin",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r07",
+      "path": "/vocabulary/c2-r07",
+      "unit": 2
+    },
+    {
+      "id": "c2-grammar-c2-g06",
+      "title": "Register choices: deliberate friction and syntactic density",
+      "module": "lectures",
+      "type": "grammar",
+      "contentId": "c2-g06",
+      "path": "/lectures/grammar/c2-g06",
+      "unit": 2
+    },
+    {
+      "id": "c2-reading-c2-r08",
+      "title": "Reading: Lettre ouverte à une maison d’édition",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r08",
+      "path": "/lectures/reading/c2-r08",
+      "unit": 2
+    },
+    {
+      "id": "c2-vocabulary-c2-r08",
+      "title": "Reading vocabulary: Lettre ouverte à une maison d’édition",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r08",
+      "path": "/vocabulary/c2-r08",
+      "unit": 2
+    },
+    {
+      "id": "c2-phrases-c2-phrases-u2",
+      "title": "Useful phrases: Mediate voices and meaning",
+      "module": "lectures",
+      "type": "phrases",
+      "contentId": "c2-phrases-u2",
+      "path": "/lectures/phrases/c2-phrases-u2",
+      "unit": 2
+    },
+    {
+      "id": "fr-c2-exam-2",
+      "title": "Unit 2 exam",
+      "module": "exams",
+      "type": "exams",
+      "contentId": "c2-exam-2",
+      "path": "/exams/2",
+      "unit": 2,
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "id": "c2-vocabulary-c2-general-u3-1",
+      "title": "Method and causality",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-general-u3-1",
+      "path": "/vocabulary/c2-general-u3-1",
+      "unit": 3
+    },
+    {
+      "id": "c2-reading-c2-r09",
+      "title": "Reading: Une hypothèse trop commode",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r09",
+      "path": "/lectures/reading/c2-r09",
+      "unit": 3
+    },
+    {
+      "id": "c2-vocabulary-c2-r09",
+      "title": "Reading vocabulary: Une hypothèse trop commode",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r09",
+      "path": "/vocabulary/c2-r09",
+      "unit": 3
+    },
+    {
+      "id": "c2-grammar-c2-g07",
+      "title": "Counterfactual hindsight and literary temporal distance",
+      "module": "lectures",
+      "type": "grammar",
+      "contentId": "c2-g07",
+      "path": "/lectures/grammar/c2-g07",
+      "unit": 3
+    },
+    {
+      "id": "c2-verbs-approfondir",
+      "title": "Verb and tense nuance: approfondir",
+      "module": "verbs",
+      "type": "verbs",
+      "contentId": "c2-approfondir",
+      "path": "/verbs/c2-approfondir/learn",
+      "unit": 3
+    },
+    {
+      "id": "c2-vocabulary-c2-general-u3-2",
+      "title": "Scientific uncertainty",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-general-u3-2",
+      "path": "/vocabulary/c2-general-u3-2",
+      "unit": 3
+    },
+    {
+      "id": "c2-reading-c2-r10",
+      "title": "Reading: Un rapport sans promesse de miracle",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r10",
+      "path": "/lectures/reading/c2-r10",
+      "unit": 3
+    },
+    {
+      "id": "c2-vocabulary-c2-r10",
+      "title": "Reading vocabulary: Un rapport sans promesse de miracle",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r10",
+      "path": "/vocabulary/c2-r10",
+      "unit": 3
+    },
+    {
+      "id": "c2-grammar-c2-g08",
+      "title": "Controlling degree: tout au plus, il n’en demeure pas moins",
+      "module": "lectures",
+      "type": "grammar",
+      "contentId": "c2-g08",
+      "path": "/lectures/grammar/c2-g08",
+      "unit": 3
+    },
+    {
+      "id": "c2-vocabulary-c2-general-u3-3",
+      "title": "Ethical oversight",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-general-u3-3",
+      "path": "/vocabulary/c2-general-u3-3",
+      "unit": 3
+    },
+    {
+      "id": "c2-reading-c2-r11",
+      "title": "Reading: Non que la machine se trompe toujours",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r11",
+      "path": "/lectures/reading/c2-r11",
+      "unit": 3
+    },
+    {
+      "id": "c2-vocabulary-c2-r11",
+      "title": "Reading vocabulary: Non que la machine se trompe toujours",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r11",
+      "path": "/vocabulary/c2-r11",
+      "unit": 3
+    },
+    {
+      "id": "c2-grammar-c2-g09",
+      "title": "Non que… mais parce que: rejecting a false cause",
+      "module": "lectures",
+      "type": "grammar",
+      "contentId": "c2-g09",
+      "path": "/lectures/grammar/c2-g09",
+      "unit": 3
+    },
+    {
+      "id": "c2-reading-c2-r12",
+      "title": "Reading: Lettre à une commission de déontologie",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r12",
+      "path": "/lectures/reading/c2-r12",
+      "unit": 3
+    },
+    {
+      "id": "c2-vocabulary-c2-r12",
+      "title": "Reading vocabulary: Lettre à une commission de déontologie",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r12",
+      "path": "/vocabulary/c2-r12",
+      "unit": 3
+    },
+    {
+      "id": "c2-phrases-c2-phrases-u3",
+      "title": "Useful phrases: State the limits of an inference",
+      "module": "lectures",
+      "type": "phrases",
+      "contentId": "c2-phrases-u3",
+      "path": "/lectures/phrases/c2-phrases-u3",
+      "unit": 3
+    },
+    {
+      "id": "fr-c2-exam-3",
+      "title": "Unit 3 exam",
+      "module": "exams",
+      "type": "exams",
+      "contentId": "c2-exam-3",
+      "path": "/exams/3",
+      "unit": 3,
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "id": "c2-vocabulary-c2-general-u4-1",
+      "title": "Narrative techniques",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-general-u4-1",
+      "path": "/vocabulary/c2-general-u4-1",
+      "unit": 4
+    },
+    {
+      "id": "c2-reading-c2-r13",
+      "title": "Reading: Le conservateur ouvrit le carnet",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r13",
+      "path": "/lectures/reading/c2-r13",
+      "unit": 4
+    },
+    {
+      "id": "c2-vocabulary-c2-r13",
+      "title": "Reading vocabulary: Le conservateur ouvrit le carnet",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r13",
+      "path": "/vocabulary/c2-r13",
+      "unit": 4
+    },
+    {
+      "id": "c2-grammar-c2-g10",
+      "title": "Literary narration: passé simple, imparfait and narrator distance",
+      "module": "lectures",
+      "type": "grammar",
+      "contentId": "c2-g10",
+      "path": "/lectures/grammar/c2-g10",
+      "unit": 4
+    },
+    {
+      "id": "c2-verbs-déchiffrer",
+      "title": "Verb and tense nuance: déchiffrer",
+      "module": "verbs",
+      "type": "verbs",
+      "contentId": "c2-dechiffrer",
+      "path": "/verbs/c2-dechiffrer/learn",
+      "unit": 4
+    },
+    {
+      "id": "c2-vocabulary-c2-general-u4-2",
+      "title": "Memory and archives",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-general-u4-2",
+      "path": "/vocabulary/c2-general-u4-2",
+      "unit": 4
+    },
+    {
+      "id": "c2-reading-c2-r14",
+      "title": "Reading: Elle aurait donc inventé cette scène ?",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r14",
+      "path": "/lectures/reading/c2-r14",
+      "unit": 4
+    },
+    {
+      "id": "c2-vocabulary-c2-r14",
+      "title": "Reading vocabulary: Elle aurait donc inventé cette scène ?",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r14",
+      "path": "/vocabulary/c2-r14",
+      "unit": 4
+    },
+    {
+      "id": "c2-grammar-c2-g11",
+      "title": "Free indirect discourse and shifting narrative consciousness",
+      "module": "lectures",
+      "type": "grammar",
+      "contentId": "c2-g11",
+      "path": "/lectures/grammar/c2-g11",
+      "unit": 4
+    },
+    {
+      "id": "c2-vocabulary-c2-general-u4-3",
+      "title": "Literary critical discourse",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-general-u4-3",
+      "path": "/vocabulary/c2-general-u4-3",
+      "unit": 4
+    },
+    {
+      "id": "c2-reading-c2-r15",
+      "title": "Reading: À peine le rideau fut-il levé",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r15",
+      "path": "/lectures/reading/c2-r15",
+      "unit": 4
+    },
+    {
+      "id": "c2-vocabulary-c2-r15",
+      "title": "Reading vocabulary: À peine le rideau fut-il levé",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r15",
+      "path": "/vocabulary/c2-r15",
+      "unit": 4
+    },
+    {
+      "id": "c2-grammar-c2-g12",
+      "title": "Temporal compression: à peine…que and detached participles",
+      "module": "lectures",
+      "type": "grammar",
+      "contentId": "c2-g12",
+      "path": "/lectures/grammar/c2-g12",
+      "unit": 4
+    },
+    {
+      "id": "c2-reading-c2-r16",
+      "title": "Reading: La plaque et la place",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r16",
+      "path": "/lectures/reading/c2-r16",
+      "unit": 4
+    },
+    {
+      "id": "c2-vocabulary-c2-r16",
+      "title": "Reading vocabulary: La plaque et la place",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r16",
+      "path": "/vocabulary/c2-r16",
+      "unit": 4
+    },
+    {
+      "id": "c2-phrases-c2-phrases-u4",
+      "title": "Useful phrases: Read narrative layers and contested memory",
+      "module": "lectures",
+      "type": "phrases",
+      "contentId": "c2-phrases-u4",
+      "path": "/lectures/phrases/c2-phrases-u4",
+      "unit": 4
+    },
+    {
+      "id": "fr-c2-exam-4",
+      "title": "Unit 4 exam",
+      "module": "exams",
+      "type": "exams",
+      "contentId": "c2-exam-4",
+      "path": "/exams/4",
+      "unit": 4,
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "id": "c2-vocabulary-c2-general-u5-1",
+      "title": "Administrative ethics",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-general-u5-1",
+      "path": "/vocabulary/c2-general-u5-1",
+      "unit": 5
+    },
+    {
+      "id": "c2-reading-c2-r17",
+      "title": "Reading: Au cas où la règle serait injuste",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r17",
+      "path": "/lectures/reading/c2-r17",
+      "unit": 5
+    },
+    {
+      "id": "c2-vocabulary-c2-r17",
+      "title": "Reading vocabulary: Au cas où la règle serait injuste",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r17",
+      "path": "/vocabulary/c2-r17",
+      "unit": 5
+    },
+    {
+      "id": "c2-grammar-c2-g13",
+      "title": "Conditional legal provisions: au cas où and pour peu que",
+      "module": "lectures",
+      "type": "grammar",
+      "contentId": "c2-g13",
+      "path": "/lectures/grammar/c2-g13",
+      "unit": 5
+    },
+    {
+      "id": "c2-verbs-préconiser",
+      "title": "Verb and tense nuance: préconiser",
+      "module": "verbs",
+      "type": "verbs",
+      "contentId": "c2-preconiser",
+      "path": "/verbs/c2-preconiser/learn",
+      "unit": 5
+    },
+    {
+      "id": "c2-reading-c2-r18",
+      "title": "Reading: Le devoir d’expliquer",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r18",
+      "path": "/lectures/reading/c2-r18",
+      "unit": 5
+    },
+    {
+      "id": "c2-vocabulary-c2-r18",
+      "title": "Reading vocabulary: Le devoir d’expliquer",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r18",
+      "path": "/vocabulary/c2-r18",
+      "unit": 5
+    },
+    {
+      "id": "c2-grammar-c2-g14",
+      "title": "Deontic authority: obligation, permission and responsibility",
+      "module": "lectures",
+      "type": "grammar",
+      "contentId": "c2-g14",
+      "path": "/lectures/grammar/c2-g14",
+      "unit": 5
+    },
+    {
+      "id": "c2-vocabulary-c2-general-u5-2",
+      "title": "Accountability and remedy",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-general-u5-2",
+      "path": "/vocabulary/c2-general-u5-2",
+      "unit": 5
+    },
+    {
+      "id": "c2-reading-c2-r19",
+      "title": "Reading: Elle s’est vu notifier une décision",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r19",
+      "path": "/lectures/reading/c2-r19",
+      "unit": 5
+    },
+    {
+      "id": "c2-vocabulary-c2-r19",
+      "title": "Reading vocabulary: Elle s’est vu notifier une décision",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r19",
+      "path": "/vocabulary/c2-r19",
+      "unit": 5
+    },
+    {
+      "id": "c2-grammar-c2-g15",
+      "title": "Passive perspective and se voir + infinitive",
+      "module": "lectures",
+      "type": "grammar",
+      "contentId": "c2-g15",
+      "path": "/lectures/grammar/c2-g15",
+      "unit": 5
+    },
+    {
+      "id": "c2-reading-c2-r20",
+      "title": "Reading: Le compromis à clauses ouvertes",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r20",
+      "path": "/lectures/reading/c2-r20",
+      "unit": 5
+    },
+    {
+      "id": "c2-vocabulary-c2-r20",
+      "title": "Reading vocabulary: Le compromis à clauses ouvertes",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r20",
+      "path": "/vocabulary/c2-r20",
+      "unit": 5
+    },
+    {
+      "id": "c2-phrases-c2-phrases-u5",
+      "title": "Useful phrases: Argue about rights and obligations",
+      "module": "lectures",
+      "type": "phrases",
+      "contentId": "c2-phrases-u5",
+      "path": "/lectures/phrases/c2-phrases-u5",
+      "unit": 5
+    },
+    {
+      "id": "fr-c2-exam-5",
+      "title": "Unit 5 exam",
+      "module": "exams",
+      "type": "exams",
+      "contentId": "c2-exam-5",
+      "path": "/exams/5",
+      "unit": 5,
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "id": "c2-vocabulary-c2-general-u6-1",
+      "title": "Environmental modelling",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-general-u6-1",
+      "path": "/vocabulary/c2-general-u6-1",
+      "unit": 6
+    },
+    {
+      "id": "c2-reading-c2-r21",
+      "title": "Reading: Plus on mesure, moins on voit ?",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r21",
+      "path": "/lectures/reading/c2-r21",
+      "unit": 6
+    },
+    {
+      "id": "c2-vocabulary-c2-r21",
+      "title": "Reading vocabulary: Plus on mesure, moins on voit ?",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r21",
+      "path": "/vocabulary/c2-r21",
+      "unit": 6
+    },
+    {
+      "id": "c2-grammar-c2-g16",
+      "title": "Correlation and argumentative scaling: plus…plus, d’autant…que",
+      "module": "lectures",
+      "type": "grammar",
+      "contentId": "c2-g16",
+      "path": "/lectures/grammar/c2-g16",
+      "unit": 6
+    },
+    {
+      "id": "c2-verbs-moduler",
+      "title": "Verb and tense nuance: moduler",
+      "module": "verbs",
+      "type": "verbs",
+      "contentId": "c2-moduler",
+      "path": "/verbs/c2-moduler/learn",
+      "unit": 6
+    },
+    {
+      "id": "c2-reading-c2-r22",
+      "title": "Reading: Ce que le tableau de bord ne compte pas",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r22",
+      "path": "/lectures/reading/c2-r22",
+      "unit": 6
+    },
+    {
+      "id": "c2-vocabulary-c2-r22",
+      "title": "Reading vocabulary: Ce que le tableau de bord ne compte pas",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r22",
+      "path": "/vocabulary/c2-r22",
+      "unit": 6
+    },
+    {
+      "id": "c2-grammar-c2-g17",
+      "title": "Scoped negation and refutation without overclaiming",
+      "module": "lectures",
+      "type": "grammar",
+      "contentId": "c2-g17",
+      "path": "/lectures/grammar/c2-g17",
+      "unit": 6
+    },
+    {
+      "id": "c2-vocabulary-c2-general-u6-2",
+      "title": "Public-facing technology",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-general-u6-2",
+      "path": "/vocabulary/c2-general-u6-2",
+      "unit": 6
+    },
+    {
+      "id": "c2-reading-c2-r23",
+      "title": "Reading: Quand bien même le modèle serait exact",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r23",
+      "path": "/lectures/reading/c2-r23",
+      "unit": 6
+    },
+    {
+      "id": "c2-vocabulary-c2-r23",
+      "title": "Reading vocabulary: Quand bien même le modèle serait exact",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r23",
+      "path": "/vocabulary/c2-r23",
+      "unit": 6
+    },
+    {
+      "id": "c2-grammar-c2-g18",
+      "title": "Conceding hypotheticals: quand bien même, si tant est que",
+      "module": "lectures",
+      "type": "grammar",
+      "contentId": "c2-g18",
+      "path": "/lectures/grammar/c2-g18",
+      "unit": 6
+    },
+    {
+      "id": "c2-reading-c2-r24",
+      "title": "Reading: Charte d’un outil que l’on peut contester",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r24",
+      "path": "/lectures/reading/c2-r24",
+      "unit": 6
+    },
+    {
+      "id": "c2-vocabulary-c2-r24",
+      "title": "Reading vocabulary: Charte d’un outil que l’on peut contester",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r24",
+      "path": "/vocabulary/c2-r24",
+      "unit": 6
+    },
+    {
+      "id": "c2-phrases-c2-phrases-u6",
+      "title": "Useful phrases: Discuss uncertainty and public choice",
+      "module": "lectures",
+      "type": "phrases",
+      "contentId": "c2-phrases-u6",
+      "path": "/lectures/phrases/c2-phrases-u6",
+      "unit": 6
+    },
+    {
+      "id": "fr-c2-exam-6",
+      "title": "Unit 6 exam",
+      "module": "exams",
+      "type": "exams",
+      "contentId": "c2-exam-6",
+      "path": "/exams/6",
+      "unit": 6,
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "id": "c2-vocabulary-c2-general-u7-1",
+      "title": "Cross-source synthesis",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-general-u7-1",
+      "path": "/vocabulary/c2-general-u7-1",
+      "unit": 7
+    },
+    {
+      "id": "c2-reading-c2-r25",
+      "title": "Reading: Ce faisant, on change la question",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r25",
+      "path": "/lectures/reading/c2-r25",
+      "unit": 7
+    },
+    {
+      "id": "c2-vocabulary-c2-r25",
+      "title": "Reading vocabulary: Ce faisant, on change la question",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r25",
+      "path": "/vocabulary/c2-r25",
+      "unit": 7
+    },
+    {
+      "id": "c2-grammar-c2-g19",
+      "title": "Macro-cohesion: ce faisant, d’où and resumptive links",
+      "module": "lectures",
+      "type": "grammar",
+      "contentId": "c2-g19",
+      "path": "/lectures/grammar/c2-g19",
+      "unit": 7
+    },
+    {
+      "id": "c2-verbs-relativiser",
+      "title": "Verb and tense nuance: relativiser",
+      "module": "verbs",
+      "type": "verbs",
+      "contentId": "c2-relativiser",
+      "path": "/verbs/c2-relativiser/learn",
+      "unit": 7
+    },
+    {
+      "id": "c2-reading-c2-r26",
+      "title": "Reading: Le droit de ne pas se reconnaître",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r26",
+      "path": "/lectures/reading/c2-r26",
+      "unit": 7
+    },
+    {
+      "id": "c2-vocabulary-c2-r26",
+      "title": "Reading vocabulary: Le droit de ne pas se reconnaître",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r26",
+      "path": "/vocabulary/c2-r26",
+      "unit": 7
+    },
+    {
+      "id": "c2-grammar-c2-g20",
+      "title": "Condensed subordinate structures and agency control",
+      "module": "lectures",
+      "type": "grammar",
+      "contentId": "c2-g20",
+      "path": "/lectures/grammar/c2-g20",
+      "unit": 7
+    },
+    {
+      "id": "c2-verbs-distinguer",
+      "title": "Verb and tense nuance: distinguer",
+      "module": "verbs",
+      "type": "verbs",
+      "contentId": "c2-distinguer",
+      "path": "/verbs/c2-distinguer/learn",
+      "unit": 7
+    },
+    {
+      "id": "c2-vocabulary-c2-general-u7-2",
+      "title": "Persuasion and rhetorical restraint",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-general-u7-2",
+      "path": "/vocabulary/c2-general-u7-2",
+      "unit": 7
+    },
+    {
+      "id": "c2-reading-c2-r27",
+      "title": "Reading: Un discours sans victoire annoncée",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r27",
+      "path": "/lectures/reading/c2-r27",
+      "unit": 7
+    },
+    {
+      "id": "c2-vocabulary-c2-r27",
+      "title": "Reading vocabulary: Un discours sans victoire annoncée",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r27",
+      "path": "/vocabulary/c2-r27",
+      "unit": 7
+    },
+    {
+      "id": "c2-grammar-c2-g21",
+      "title": "Litotes, implied evaluative force and strategic questions",
+      "module": "lectures",
+      "type": "grammar",
+      "contentId": "c2-g21",
+      "path": "/lectures/grammar/c2-g21",
+      "unit": 7
+    },
+    {
+      "id": "c2-reading-c2-r28",
+      "title": "Reading: Tenir ensemble ce qui résiste",
+      "module": "lectures",
+      "type": "reading",
+      "contentId": "c2-r28",
+      "path": "/lectures/reading/c2-r28",
+      "unit": 7
+    },
+    {
+      "id": "c2-vocabulary-c2-r28",
+      "title": "Reading vocabulary: Tenir ensemble ce qui résiste",
+      "module": "vocabulary",
+      "type": "vocabulary",
+      "contentId": "c2-r28",
+      "path": "/vocabulary/c2-r28",
+      "unit": 7
+    },
+    {
+      "id": "c2-phrases-c2-phrases-u7",
+      "title": "Useful phrases: Synthesize and defend a nuanced position",
+      "module": "lectures",
+      "type": "phrases",
+      "contentId": "c2-phrases-u7",
+      "path": "/lectures/phrases/c2-phrases-u7",
+      "unit": 7
+    },
+    {
+      "id": "fr-c2-exam-7",
+      "title": "Unit 7 exam",
+      "module": "exams",
+      "type": "exams",
+      "contentId": "c2-exam-7",
+      "path": "/exams/7",
+      "unit": 7,
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    },
+    {
+      "id": "fr-c2-final-exam",
+      "title": "C2 cumulative final examination",
+      "module": "exams",
+      "type": "exams",
+      "contentId": "c2-exam-final",
+      "path": "/exams/final",
+      "unit": 8,
+      "available": true,
+      "isDemo": false,
+      "progressVersion": 2
+    }
+  ]
 };

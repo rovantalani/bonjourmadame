@@ -70,11 +70,11 @@ test('advanced writing admits longer essays within a fixed bound; A1 retains its
     reset();
     const text = 'Un argument développé. '.repeat(400);
     assert.ok(text.length > 6000 && text.length <= 12000);
-    const response = await request({ text, feedbackLanguage: 'en' }, 'fr', 'c2-writing-1', false);
+    const response = await request({ text, feedbackLanguage: 'en' }, 'fr', 'c2-writing-u1', false);
     assert.equal(response.status, 200);
     assert.ok(calls.some(call => call[0] === 'evaluate'));
     reset();
-    assert.equal((await request({ text: 'x'.repeat(12001), feedbackLanguage: 'en' }, 'fr', 'c2-writing-1', false)).status, 400);
+    assert.equal((await request({ text: 'x'.repeat(12001), feedbackLanguage: 'en' }, 'fr', 'c2-writing-u1', false)).status, 400);
     assert.equal(calls.length, 0);
     assert.equal((await request({ text, feedbackLanguage: 'en' }, 'fr', 'a1-writing-u1', false)).status, 400);
 });
