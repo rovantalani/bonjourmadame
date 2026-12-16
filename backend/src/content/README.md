@@ -126,6 +126,26 @@ can be assessed fairly. Repeated exam passages are expanded on first use and
 available on demand beside later questions. Existing exam URLs use versioned
 progress for new passes.
 
+## French C1 rebuild
+
+The `French_C1_Complete_Course.zip` package replaces the earlier C1 curriculum.
+Its 119 roadmap steps include 28 paired readings and vocabulary quizzes,
+18 standalone vocabulary quizzes, 21 grammar lessons, nine verbs with usage
+notes, seven phrase lessons and eight exams. The seven unit exams contain 126
+questions and the final contains 49. The 248 C1 vocabulary entries have distinct
+normalized keys within C1 and against rebuilt A1–B2.
+
+The speaking overview includes seven recording tasks and 21 listening exercises.
+The listening activities use the supplied scripts, script-specific comprehension
+questions and French browser speech synthesis. Seven writing activities include
+reference texts and matching word-count guidance. The exams offer optional
+partner-led speaking and writing practice, with three independent French source
+documents for the final synthesis.
+
+Integration clarifies grammar and replaces free-response comprehension items
+with evidence-based choices. Literary tenses stay visible as reference on C1
+verb tables. Stable exam URLs use versioned progress for new passes.
+
 ## Original French B1–C2 replacement
 
 The supplied `French_B1_to_C2_Complete` content replaces the four advanced French

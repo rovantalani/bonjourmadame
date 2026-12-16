@@ -17,6 +17,7 @@ interface ExamPracticeTask {
 }
 
 export interface ExamProductivePractice {
+    sources?: { title: string; text: string }[];
     speaking: ExamPracticeTask & { partnerPrompt: string };
     writing: ExamPracticeTask;
 }
